@@ -1,5 +1,6 @@
 // Builds image and video elements for a post item.
 // Until real media arrives (stage 2), items without a `src` get a painted placeholder.
+import { t } from './i18n.js';
 
 function placeholderSVG(item, label) {
   const h = item.hue ?? 200;
@@ -32,14 +33,14 @@ export function mediaEl(item, { large = false, label = 'SIGNAL', tileW = 0 } = {
       v.muted = !large; v.loop = true; v.playsInline = true; v.preload = 'metadata';
       if (large) { v.controls = true; v.autoplay = true; }
       v.dataset.autoplay = large ? '' : 'grid';
-      v.setAttribute('aria-label', item.alt || 'Video');
+      v.setAttribute('aria-label', item.alt || t('Video'));
       return v;
     }
     const d = document.createElement('div');
     d.className = 'static';
     d.style.setProperty('--ph', `hsl(${item.hue ?? 200},40%,30%)`);
     d.setAttribute('role', 'img');
-    d.setAttribute('aria-label', item.alt || 'Placeholder video');
+    d.setAttribute('aria-label', item.alt || t('Placeholder video'));
     return d;
   }
   const img = document.createElement('img');

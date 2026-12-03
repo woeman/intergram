@@ -20,6 +20,9 @@ import { reducedMotion } from './util.js';
 import { url } from './media.js';
 import { load, save } from './store.js';
 import { toggleSound, soundOn, stopSound, chime } from './drift-sound.js';
+import { t as tr, N, currentLang } from './i18n.js';
+// Courier Prime has no Vietnamese letters; the page uses Space Mono instead, so the canvas does too
+const MONO = () => currentLang() === 'vi' ? '"Space Mono", monospace' : '"Courier Prime", monospace';
 
 let canvas, ctx, W = 0, H = 0, DPR = 1;
 let running = false, raf = 0, lastT = 0, T = 0, tuneT = 0, paletteCheck = 0;
@@ -526,7 +529,7 @@ function image(src) {
 const PIECE_P = 0.7, PIECE_CELL = 1250;
 const KINDS = ['fleet', 'asteroids', 'station', 'comet', 'whale', 'postcards', 'jellies', 'billboard', 'asteroids', 'postcards'];
 const FIXED = { '0,0': 'fleet', '1,0': 'asteroids', '-1,0': 'postcards', '0,-1': 'whale', '1,1': 'station', '-1,1': 'jellies', '0,1': 'comet', '-1,-1': 'billboard' };
-const ADS = ['BRINE-O · WORTH THE WAIT', 'MOONLOAF · BREAD THAT COMES BACK', 'THURSDAY INSURANCE', 'KRILL CRUNCHIES · THEY CRUNCH BACK', 'STATIC COLA · FIZZY ON EVERY CHANNEL', 'GLOOP'];
+const ADS = [N('BRINE-O · WORTH THE WAIT'), N('MOONLOAF · BREAD THAT COMES BACK'), N('THURSDAY INSURANCE'), N('KRILL CRUNCHIES · THEY CRUNCH BACK'), N('STATIC COLA · FIZZY ON EVERY CHANNEL'), N('GLOOP')];
 const NAMES = ['Marrowgate', 'Pennywhistle', 'Quorra', 'Oblong', 'Fitch', 'Unwin', 'Ord', 'Vale', 'Gorrow', 'Brine'];
 
 function pieceAt(cx, cy) {
@@ -543,14 +546,14 @@ function pieceAt(cx, cy) {
 function label(p) {
   const r = rng(p.seed), n = NAMES[Math.floor(r() * NAMES.length)], k = 1 + Math.floor(r() * 900);
   return {
-    fleet: [`The ${n} Reach`, 'A fleet skirmish. Nobody is winning.'],
-    asteroids: [`Field ${k}`, 'Asteroids. The rocks will move for you.'],
-    station: [`${n.toUpperCase()}-${k}`, 'Derelict station. Closed for renovations since forever.'],
-    comet: [`Comet ${n}`, 'Passing through, as usual.'],
-    whale: ['The Big Quiet', 'A very large whale. It is not bothered by you.'],
-    postcards: ['Dead Letter Drift', 'Lost postcards. Tap one to read it.'],
-    jellies: [`${n} Shallows`, 'Jellyfish, drifting like you.'],
-    billboard: ['Roadside, Somehow', 'A billboard. Even out here.'],
+    fleet: [tr('The {n} Reach', { n }), tr('A fleet skirmish. Nobody is winning.')],
+    asteroids: [tr('Field {k}', { k }), tr('Asteroids. The rocks will move for you.')],
+    station: [`${n.toUpperCase()}-${k}`, tr('Derelict station. Closed for renovations since forever.')],
+    comet: [tr('Comet {n}', { n }), tr('Passing through, as usual.')],
+    whale: [tr('The Big Quiet'), tr('A very large whale. It is not bothered by you.')],
+    postcards: [tr('Dead Letter Drift'), tr('Lost postcards. Tap one to read it.')],
+    jellies: [tr('{n} Shallows', { n }), tr('Jellyfish, drifting like you.')],
+    billboard: [tr('Roadside, Somehow'), tr('A billboard. Even out here.')],
   }[p.kind];
 }
 
@@ -686,11 +689,11 @@ function drawStation(sx, sy, p) {
   ctx.restore();
   ctx.save(); ctx.translate(sx + R + 30, sy - R * .7); ctx.rotate(-.1);       // the hanging sign
   ctx.fillStyle = 'rgba(20,14,8,.85)'; ctx.fillRect(-4, -18, 150, 30);
-  ctx.font = '700 13px "Courier Prime", monospace';
+  ctx.font = `700 13px ${MONO()}`;
   const lit = Math.sin(T / 300) > -.7;
   ctx.shadowColor = palette[2]; ctx.shadowBlur = lit ? 10 : 0;
   ctx.fillStyle = lit ? palette[2] : hexA(palette[2], .25);
-  ctx.fillText('NO VACANCY', 8, 2);
+  ctx.fillText(tr('NO VACANCY'), 8, 2);
   ctx.restore(); ctx.shadowBlur = 0;
 }
 
@@ -785,7 +788,7 @@ function drawPostcards(sx, sy, p) {
     const sh = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2);
     sh.addColorStop(0, 'rgba(255,236,200,.14)'); sh.addColorStop(1, 'rgba(40,20,10,.28)');
     ctx.fillStyle = sh; ctx.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 34);
-    ctx.font = '700 11px "Courier Prime", monospace'; ctx.fillStyle = '#2b2a22';
+    ctx.font = `700 11px ${MONO()}`; ctx.fillStyle = '#2b2a22';
     ctx.fillText(pic.post.account, -w / 2, h / 2 + 17);
     ctx.restore();
     hits.push({ x, y: y + bob, w: w + 20, h: h + 34, rot, post: pic.post });
@@ -816,7 +819,7 @@ function drawJellies(sx, sy, p) {
 }
 
 function drawBillboard(sx, sy, p) {
-  const r = rng(p.seed), text = ADS[Math.floor(r() * ADS.length)];
+  const r = rng(p.seed), text = tr(ADS[Math.floor(r() * ADS.length)]);
   ctx.save(); ctx.translate(sx, sy); ctx.rotate((r() - .5) * .15);
   const flick = reducedMotion() || Math.sin(T / 90) > -.92 || Math.sin(T / 1300) > .3;
   if (flick) {                                             // the sign lights up the space around it
@@ -832,7 +835,7 @@ function drawBillboard(sx, sy, p) {
   ctx.fillStyle = flick ? palette[2] : 'rgba(233,185,73,.2)';
   const [a, b] = text.split(' · ');
   ctx.fillText(a, 0, b ? -6 : 10);
-  if (b) { ctx.font = '700 15px "Courier Prime", monospace'; ctx.fillStyle = flick ? '#fff1d6' : 'rgba(255,241,214,.2)'; ctx.fillText(b, 0, 26); }
+  if (b) { ctx.font = `700 15px ${MONO()}`; ctx.fillStyle = flick ? '#fff1d6' : 'rgba(255,241,214,.2)'; ctx.fillText(b, 0, 26); }
   ctx.restore(); ctx.textAlign = 'start'; ctx.shadowBlur = 0;
 }
 
@@ -865,7 +868,7 @@ function showCard(p) {
   if (!p) return;
   const [name, sub] = label(p);
   cardTimer = setTimeout(() => {
-    hud.kicker.textContent = `Now passing · ${String(p.seed % 1000).padStart(3, '0')}`;
+    hud.kicker.textContent = tr('Now passing · {n}', { n: String(p.seed % 1000).padStart(3, '0') });
     hud.name.textContent = name;
     hud.name.dataset.text = name;
     hud.sub.textContent = sub;

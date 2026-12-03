@@ -9,6 +9,7 @@ import { initInbox } from './inbox.js';
 import { initMarket, show as showMarket } from './market.js';
 import { initAds } from './ads.js';
 import { initUplink, showUplink, stopUplink } from './uplink.js';
+import { initI18n, LANGS, currentLang, setLang, translateData, t } from './i18n.js';
 import { initDrift, startDrift, stopDrift, setDriftOpen } from './drift.js';
 
 const TABS = ['feed', 'forum', 'market', 'work', 'drift'];
@@ -33,8 +34,21 @@ function route() {
   if (active === 'market') showMarket(rest);
   if (active === 'feed') { document.title = 'Intergram'; feedShown(); }
   if (active === 'work') showUplink(); else stopUplink();
-  if (active === 'drift') { document.title = 'Drift · Intergram'; startDrift(); } else stopDrift();
+  if (active === 'drift') { document.title = `${t('Drift')} · Intergram`; startDrift(); } else stopDrift();
   window.scrollTo(0, scrolls[lastHash] || 0);
+}
+
+function initLanguages() {
+  const seg = document.getElementById('lang-seg');
+  seg.replaceChildren(...LANGS.map(l => {
+    const lab = document.createElement('label');
+    lab.innerHTML = `<input type="radio" name="lang" value="${l.id}"><span lang="${l.html}"></span>`;
+    lab.querySelector('span').textContent = l.name;
+    lab.querySelector('input').checked = l.id === currentLang();
+    return lab;
+  }));
+  seg.addEventListener('change', e => setLang(e.target.value));
+  document.querySelector('#about .translated-note').hidden = currentLang() === 'en';
 }
 
 function initSettings(themes) {
@@ -83,13 +97,15 @@ function initSettings(themes) {
 }
 
 async function start() {
+  await initI18n();
+  initLanguages();
   const themes = await initThemes();
   const prefs = initSettings(themes);
   route();
   window.addEventListener('hashchange', route);
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
-  const get = async (f, fallback) => { try { return await (await fetch('data/' + f)).json(); } catch { return fallback; } };
+  const get = async (f, fallback) => { try { return await translateData(f, await (await fetch('data/' + f)).json()); } catch { return fallback; } };
   const [data, forum, market, ads, drift, replies, uplink] = await Promise.all([
     get('posts.json', { posts: [], accounts: {} }), get('forum.json', { communities: [], threads: [] }),
     get('market.json', { listings: [] }), get('ads.json', { ads: [] }), get('drift.json', {}),
