@@ -39,19 +39,20 @@ function castVote(box, dir) {
   box.querySelector('.up').setAttribute('aria-pressed', next === 1);
   box.querySelector('.down').setAttribute('aria-pressed', next === -1);
   box.querySelector('.n').textContent = fmtCount(Number(box.dataset.base) + next);
+  const pts = box.closest('.cmt')?.querySelector(':scope > .cmt-head .pts');
+  if (pts) pts.textContent = `${fmtCount(Number(box.dataset.base) + next)} pts`;
   box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
 }
 
 function onClick(e) {
   const v = e.target.closest('.vote button');
   if (v) { e.preventDefault(); castVote(v.closest('.vote'), Number(v.dataset.dir)); return; }
-  const fold = e.target.closest('[data-fold]');
-  if (fold) {
-    const li = fold.closest('.cmt');
-    const shut = li.classList.toggle('folded');
-    li.querySelector(':scope > .cmt-head [data-fold]').setAttribute('aria-expanded', !shut);
-    return;
-  }
+  const all = e.target.closest('[data-fold-all]');
+  if (all) { foldAll(all); return; }
+  // Fold a comment from its button, the coloured line beside it, or anywhere on its name row
+  // (but not when someone is just selecting text).
+  const fold = e.target.closest('[data-fold], .cmt-head');
+  if (fold && !String(getSelection?.() || '')) { toggleFold(fold.closest('.cmt')); return; }
   const s = e.target.closest('[data-sort]');
   if (s) { sort = s.dataset.sort; save('forumSort', sort); show(currentRest); return; }
   const j = e.target.closest('[data-join]');
@@ -62,6 +63,38 @@ function onClick(e) {
     j.setAttribute('aria-pressed', !!joined[id]);
     j.textContent = joined[id] ? 'Tuned in' : 'Tune in';
   }
+}
+
+// ---------- folding comments away ----------
+function setFold(li, shut) {
+  li.classList.toggle('folded', shut);
+  li.querySelector(':scope > .cmt-head .fold').setAttribute('aria-expanded', !shut);
+}
+
+function toggleFold(li) {
+  const shut = !li.classList.contains('folded');
+  setFold(li, shut);
+  // Folding a long comment can leave its name row above the screen; bring it back into view.
+  const head = li.querySelector(':scope > .cmt-head');
+  const top = head.getBoundingClientRect().top;
+  const bar = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0;
+  if (shut && top < bar + 8) head.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  updateFoldAll();
+}
+
+function foldAll(btn) {
+  const shut = btn.getAttribute('aria-pressed') !== 'true';
+  for (const li of view.querySelectorAll('.cmts.top > .cmt')) setFold(li, shut);
+  updateFoldAll();
+}
+
+function updateFoldAll() {
+  const btn = view.querySelector('[data-fold-all]');
+  if (!btn) return;
+  const tops = [...view.querySelectorAll('.cmts.top > .cmt')];
+  const allShut = tops.length > 0 && tops.every(li => li.classList.contains('folded'));
+  btn.setAttribute('aria-pressed', allShut);
+  btn.textContent = allShut ? 'Unfold all' : 'Fold all';
 }
 
 // ---------- the list of threads ----------
@@ -111,15 +144,19 @@ function listHTML(cid) {
 }
 
 // ---------- one thread and its comments ----------
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
 function commentHTML(c, key, depth) {
   const n = countComments(c.replies);
+  const op = c.by === currentAuthor;
   return `<li class="cmt${depth >= 5 ? ' deep' : ''}" style="--d:${depth}">
     <button class="rail" data-fold tabindex="-1" aria-hidden="true"></button>
     <div class="cmt-head">
       <span class="av-slot" data-av="${esc(c.by)}"></span>
-      <b class="by${c.by === currentAuthor ? ' op' : ''}">${esc(c.by)}</b>${c.by === currentAuthor ? '<span class="op-tag">OP</span>' : ''}
-      <button class="fold" data-fold aria-expanded="true" aria-label="Fold this comment${n ? ` and ${n} ${n === 1 ? 'reply' : 'replies'}` : ''}">
-        <span class="when-open">–</span><span class="when-shut">+ ${n ? `${n} more` : 'show'}</span>
+      <b class="by${op ? ' op' : ''}">${esc(c.by)}</b>${op ? '<span class="op-tag">OP</span>' : ''}
+      <span class="shut-note"><span class="pts">${fmtCount(c.votes + (votes[key] || 0))} pts</span>${n ? ` · <span class="hid">${plural(n, 'reply', 'replies')} hidden</span>` : ''}</span>
+      <button class="fold" data-fold aria-expanded="true" aria-label="Fold ${esc(c.by)}'s comment${n ? ` and ${plural(n, 'reply', 'replies')}` : ''}">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><path d="M6 10h8"/><path class="plus" d="M10 6v8"/></svg>
       </button>
     </div>
     <div class="cmt-body">
@@ -145,8 +182,11 @@ function threadHTML(t) {
         ${t.body ? `<div class="tf-body">${t.body.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
       </div>
     </article>
-    <h2 class="cmt-count">${n} ${n === 1 ? 'comment' : 'comments'}</h2>
-    <p class="fine-ink">Tap the line beside a comment to fold it away.</p>
+    <div class="cmt-bar">
+      <h2 class="cmt-count">${n} ${n === 1 ? 'comment' : 'comments'}</h2>
+      ${t.comments.length > 1 ? '<button class="text-btn fold-all" data-fold-all aria-pressed="false">Fold all</button>' : ''}
+    </div>
+    <p class="fine-ink">Tap a name, or the line beside a comment, to fold it and its replies away. Tap again to open it.</p>
     <ul class="cmts top">${t.comments.map((r, i) => commentHTML(r, `${t.id}/${i}`, 0)).join('')}</ul>`;
 }
 
