@@ -244,11 +244,13 @@
    "label": "Outside Broadcast: court and course",
    "items": [
     "121226befd2c",
-    "b9964330dcc2"
+    "b9964330dcc2",
+    "82f6412d87dd"
    ],
    "review": [
     54,
-    58
+    58,
+    55
    ]
   },
   {
@@ -279,11 +281,15 @@
    "label": "Outside Broadcast: nature segment",
    "items": [
     "2740201864e5",
-    "da4de42dabb1"
+    "da4de42dabb1",
+    "8ce00064d13b",
+    "e5092430b4fd"
    ],
    "review": [
     66,
-    67
+    67,
+    62,
+    63
    ]
   },
   {
@@ -327,13 +333,15 @@
     "688ac45e38b4",
     "7d762a64dbf2",
     "09af221b8f9c",
-    "c5d1ac685e4a"
+    "c5d1ac685e4a",
+    "c069006aae4b"
    ],
    "review": [
     72,
     80,
     77,
-    86
+    86,
+    78
    ]
   },
   {
@@ -585,12 +593,14 @@
    "items": [
     "0cafefa649b9",
     "7c411faceba7",
-    "168eff4cae41"
+    "168eff4cae41",
+    "fbd4032285dd"
    ],
    "review": [
     129,
     130,
-    132
+    132,
+    131
    ]
   },
   {
@@ -1037,31 +1047,6 @@
   }
  ],
  "flagged": [
-  {
-   "id": "82f6412d87dd",
-   "n": 55,
-   "why": "pose copies a famous sprinter's victory pose"
-  },
-  {
-   "id": "8ce00064d13b",
-   "n": 62,
-   "why": "the man looks like a real TV naturalist"
-  },
-  {
-   "id": "e5092430b4fd",
-   "n": 63,
-   "why": "the man looks like a real TV wildlife presenter"
-  },
-  {
-   "id": "c069006aae4b",
-   "n": 78,
-   "why": "four identical suited figures read as a real band"
-  },
-  {
-   "id": "fbd4032285dd",
-   "n": 131,
-   "why": "the moustached man looks like a real painter"
-  },
   {
    "id": "0c7a2536112f",
    "n": 228,
