@@ -106,3 +106,8 @@ async function start() {
 }
 
 start();
+
+// The service worker lets phones install Intergram as an app (sw.js explains what it does).
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
