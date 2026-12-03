@@ -63,15 +63,21 @@
 
       <section id="view-drift" class="view drift-view" hidden aria-label="Drift">
         <canvas id="drift-canvas" aria-hidden="true"></canvas>
-        <div class="drift-hud" aria-live="polite">
-          <span class="dh-title">Drift</span>
-          <span id="drift-coords">0.000 / 0.000</span>
-          <span id="drift-near"></span>
+        <div class="drift-hud">
+          <span class="dh-title" data-text="Drift">Drift</span>
+          <span class="dh-read"><i class="dh-arrow" id="drift-arrow" aria-hidden="true"></i><span id="drift-coords">X +0.000  Y +0.000</span></span>
+          <span class="dh-read dh-speed">Drift speed <span id="drift-speed">0.00 c</span></span>
+        </div>
+        <div class="drift-card" id="drift-card" aria-live="polite">
+          <span class="dc-kicker" id="drift-kicker"></span>
+          <strong class="dc-name" id="drift-name"></strong>
+          <span class="dc-sub" id="drift-sub"></span>
         </div>
         <p class="drift-hint" id="drift-hint">Drag to drift. Flick to glide. Arrow keys work too.</p>
         <div class="drift-ctrl">
           <button class="text-btn" id="drift-home">Home</button>
           <button class="text-btn" id="drift-auto" aria-pressed="false">Autopilot</button>
+          <button class="text-btn" id="drift-sound" aria-pressed="false">Sound</button>
         </div>
         <p class="sr-only">Drift is a calm, endless flight through painted space. It is decoration only: there is nothing to win or miss.</p>
       </section>
