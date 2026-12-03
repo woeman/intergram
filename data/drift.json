@@ -1,0 +1,4 @@
+{
+  "_note": "Painted layers for Drift. Each layer is a picture painted on black, repeated across space and blended on top with a 'screen' blend, so black becomes see-through. parallax: how fast it moves (0.05 = very far away, 1 = moves with your finger). scale: size. opacity: 0 to 1. Example: {\"src\": \"drift/nebula-1.webp\", \"parallax\": 0.1, \"scale\": 1.5, \"opacity\": 0.8}. The src is inside the media folder. Leave the list empty to use only the drawn space.",
+  "layers": []
+}

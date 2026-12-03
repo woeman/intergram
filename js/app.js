@@ -1,20 +1,37 @@
 // Intergram: starts the app, switches tabs and wires up settings.
 import { initThemes, applyTheme, currentTheme } from './theme.js';
-import { initFeed, setFeedOptions } from './feed.js';
+import { initFeed, setFeedOptions, feedShown } from './feed.js';
 import { initViewer, openPost, setAccounts } from './ui.js';
 import { load, save } from './store.js';
 import { setMediaBase } from './media.js';
+import { initForum, show as showForum } from './forum.js';
+import { initMarket, show as showMarket } from './market.js';
+import { initAds } from './ads.js';
+import { initDrift, startDrift, stopDrift, setDriftOpen } from './drift.js';
 
 const TABS = ['feed', 'forum', 'market', 'drift'];
+let ready = false;
+const scrolls = {};      // where each page was scrolled to, so Back returns to the same spot
+let lastHash = '';
 
 function route() {
-  const tab = (location.hash.match(/^#\/(\w+)/) || [])[1];
+  const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  const tab = parts[0];
   const active = TABS.includes(tab) ? tab : 'feed';
+  const rest = parts.slice(1);
+  if (lastHash) scrolls[lastHash] = window.scrollY;
+  lastHash = location.hash || '#/feed';
   for (const t of TABS) document.getElementById('view-' + t).hidden = t !== active;
   for (const a of document.querySelectorAll('.tabs a[data-tab]')) {
     if (a.dataset.tab === active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   document.body.dataset.tab = active;
+  if (!ready) return;
+  if (active === 'forum') showForum(rest);
+  if (active === 'market') showMarket(rest);
+  if (active === 'feed') { document.title = 'Intergram'; feedShown(); }
+  if (active === 'drift') { document.title = 'Drift · Intergram'; startDrift(); } else stopDrift();
+  window.scrollTo(0, scrolls[lastHash] || 0);
 }
 
 function initSettings(themes) {
@@ -69,9 +86,23 @@ async function start() {
   window.addEventListener('hashchange', route);
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
-  const data = await (await fetch('data/posts.json')).json();
+  const get = async (f, fallback) => { try { return await (await fetch('data/' + f)).json(); } catch { return fallback; } };
+  const [data, forum, market, ads, drift] = await Promise.all([
+    get('posts.json', { posts: [], accounts: {} }), get('forum.json', { communities: [], threads: [] }),
+    get('market.json', { listings: [] }), get('ads.json', { ads: [] }), get('drift.json', {}),
+  ]);
   setAccounts(data.accounts);
-  initFeed(data, { phoneCols: prefs.cols, showCaptions: prefs.showCaptions, onOpen: p => openPost(p, data.accounts) });
+  initForum(forum);
+  initMarket(market, data.posts);
+  initAds(ads.ads);
+  initDrift(drift, data.posts);
+  setDriftOpen(p => openPost(p, data.accounts));
+  initFeed(data, {
+    phoneCols: prefs.cols, showCaptions: prefs.showCaptions, onOpen: p => openPost(p, data.accounts),
+    extras: { forum: forum.threads, market: market.listings, ads: ads.ads },
+  });
+  ready = true;
+  route();
 }
 
 start();
