@@ -3,25 +3,50 @@
 // How it works, in plain terms:
 // - Space is split into invisible square cells. Each cell's contents come from a number made
 //   from its position (a "seed"), so the same place always looks the same and there are no edges.
-// - Several layers move at different speeds (parallax): nebulae far away, then far stars,
-//   planets, set pieces (battles, asteroids, a whale...), near stars and dust closest of all.
+// - Many layers move at different speeds (parallax). From far to near: a marbled nebula sky,
+//   far stars, spiral galaxies, old striped suns, planets, mid clouds, set pieces (battles,
+//   asteroids, a whale...), near stars, clouds you fly through, and out-of-focus dust.
+// - One sun lights everything from the upper left, so planets, rocks and ships agree.
+// - The view banks and pulls back a little as you speed up, and stars stretch into streaks.
+// - The faded-print finish on top (light leaks, vignette, grain, scanlines) is plain CSS over the
+//   canvas (see .drift-view in app.css): it never changes, so the browser draws it once.
+// - If a device can't keep up, it quietly drops the costliest extras (see "quality" below).
+// - Opening Drift "tunes in" like an old television warming up.
 // - Drag (or flick) to move; it glides to a stop. Arrow keys, WASD and the mouse wheel work too.
-// - It only draws while the Drift tab is open and the page is visible.
+// - It only draws while the Drift tab is open and the page is visible. Reduced motion gets a
+//   still, calm version: no banking, streaks, twinkling or static.
 // - Painted layers on black can be added later in data/drift.json (see the note in that file).
 import { reducedMotion } from './util.js';
 import { url } from './media.js';
 import { load, save } from './store.js';
+import { toggleSound, soundOn, stopSound, chime } from './drift-sound.js';
 
 let canvas, ctx, W = 0, H = 0, DPR = 1;
-let running = false, raf = 0, lastT = 0, T = 0;
+let running = false, raf = 0, lastT = 0, T = 0, tuneT = 0, paletteCheck = 0;
 let cam = { x: 0, y: 0 }, vel = { x: 0, y: 0 };
+let bank = 0, zoom = 1, speed = 0;
 let drag = null, keys = new Set(), home = null, auto = false, autoA = 0.4;
-let palette = ['#d9824a', '#c4457e', '#e9b949', '#6b4fa0', '#79b3a0'];
+let palette = ['#d9824a', '#c4457e', '#e9b949', '#6b4fa0', '#79b3a0'];  // accent, psy1, psy2, psy3, accent2
+let bgCol = '#14231f', paletteKey = '';
 let pics = [], posts = [], painted = [], onOpen = () => {};
 let hits = [];          // postcards on screen, for tapping
 let hud = {}, hintTimer = 0, saveTimer = 0;
 const imgCache = new Map();
 const planetCache = new Map();
+const L = norm3(-0.8, -0.5, 0.3);     // where the light comes from (upper left, towards you)
+const EDGE = 90;                         // extra margin drawn around the screen, so banking never shows a gap
+
+// ---------- small maths ----------
+function norm3(x, y, z) { const l = Math.hypot(x, y, z); return [x / l, y / l, z / l]; }
+const clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v;
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+function rgb(hex) {
+  const h = hex.replace('#', '');
+  const n = parseInt(h.length === 3 ? h.replace(/./g, c => c + c) : h, 16);
+  return [n >> 16 & 255, n >> 8 & 255, n & 255];
+}
+function hexA(hex, a) { const [r, g, b] = rgb(hex); return `rgba(${r},${g},${b},${a})`; }
+const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 
 // ---------- seeded randomness ----------
 function seedOf(x, y, s) {
@@ -38,126 +63,429 @@ function rng(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
+// smooth "value noise": soft hills and valleys, the same everywhere for the same place
+function hash2(x, y) {
+  let h = Math.imul(x, 374761393) + Math.imul(y, 668265263);
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
+}
+function vnoise(x, y) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash2(xi, yi), b = hash2(xi + 1, yi), c = hash2(xi, yi + 1), d = hash2(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+function fbm(x, y, oct) {
+  let s = 0, amp = .5, n = 0;
+  for (let i = 0; i < oct; i++) { s += amp * vnoise(x, y); n += amp; amp *= .5; x = x * 2.03 + 17.1; y = y * 2.03 + 3.7; }
+  return s / n;
+}
 
 // Visit every cell of a layer that is on screen. p is how fast the layer moves (1 = with your finger).
 function eachCell(p, size, fn, pad = 0) {
+  pad += EDGE;
   const lx = cam.x * p - W / 2, ly = cam.y * p - H / 2;
   const x0 = Math.floor((lx - pad) / size), x1 = Math.floor((lx + W + pad) / size);
   const y0 = Math.floor((ly - pad) / size), y1 = Math.floor((ly + H + pad) / size);
   for (let cy = y0; cy <= y1; cy++) for (let cx = x0; cx <= x1; cx++) fn(cx, cy, cx * size - lx, cy * size - ly);
 }
+// big things are drawn a little smaller on phones, so they still fit
+const small = () => clamp(Math.min(W, H) / 760, .6, 1);
+const onScreen = (x, y, m) => x > -EDGE - m && y > -EDGE - m && x < W + EDGE + m && y < H + EDGE + m;
 
 // ---------- pre-drawn sprites ----------
-function sprite(size, draw) {
+function sprite(w, draw, h = w) {
   const c = document.createElement('canvas');
-  c.width = c.height = size;
-  draw(c.getContext('2d'), size);
+  c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
   return c;
 }
-let glow, flare, nebulae = [];
+let glow, flare, bokeh = [], clouds = [], galaxies = [], staticPat = null;
 
 function makeSprites() {
+  const key = palette.join() + bgCol;
+  if (key === paletteKey) return;
+  paletteKey = key;
   glow = sprite(64, (g, s) => {
     const r = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
     r.addColorStop(0, 'rgba(255,248,230,1)'); r.addColorStop(.25, 'rgba(255,235,200,.45)'); r.addColorStop(1, 'rgba(255,220,180,0)');
     g.fillStyle = r; g.fillRect(0, 0, s, s);
   });
-  flare = sprite(96, (g, s) => {
-    g.drawImage(glow, s * .3, s * .3, s * .4, s * .4);
+  flare = sprite(128, (g, s) => {
+    g.drawImage(glow, s * .32, s * .32, s * .36, s * .36);
     g.globalCompositeOperation = 'lighter';
-    for (const [w, h] of [[s, 1.5], [1.5, s]]) {
-      const lg = w > h ? g.createLinearGradient(0, 0, s, 0) : g.createLinearGradient(0, 0, 0, s);
-      lg.addColorStop(0, 'rgba(255,240,210,0)'); lg.addColorStop(.5, 'rgba(255,240,210,.8)'); lg.addColorStop(1, 'rgba(255,240,210,0)');
-      g.fillStyle = lg; g.fillRect((s - w) / 2, (s - h) / 2, w, h);
+    for (const [ang, len, a] of [[0, 1, .8], [Math.PI / 2, 1, .8], [Math.PI / 4, .45, .35], [-Math.PI / 4, .45, .35]]) {
+      g.save(); g.translate(s / 2, s / 2); g.rotate(ang);
+      const lg = g.createLinearGradient(-s / 2 * len, 0, s / 2 * len, 0);
+      lg.addColorStop(0, 'rgba(255,240,210,0)'); lg.addColorStop(.5, `rgba(255,240,210,${a})`); lg.addColorStop(1, 'rgba(255,240,210,0)');
+      g.fillStyle = lg; g.fillRect(-s / 2 * len, -.8, s * len, 1.6);
+      g.restore();
     }
   });
-  nebulae = [0, 1, 2, 3, 4, 5].map(k => sprite(256, (g, s) => {
-    const r = rng(900 + k);
+  // out-of-focus specks, like dust on an old lens: soft discs with a brighter rim
+  bokeh = palette.map(col => sprite(64, (g, s) => {
+    const r = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+    r.addColorStop(0, hexA(col, .35)); r.addColorStop(.78, hexA(col, .5)); r.addColorStop(.9, hexA('#fff1d6', .75)); r.addColorStop(1, hexA(col, 0));
+    g.fillStyle = r; g.fillRect(0, 0, s, s);
+  }));
+  // soft, torn-edged clouds for the layers you fly past
+  clouds = [0, 1, 2, 3, 4].map(k => sprite(160, (g, s) => {
+    const img = g.createImageData(s, s), d = img.data;
+    const c1 = rgb(palette[k]), c2 = rgb(palette[(k + 2) % 5]);
+    for (let y = 0; y < s; y++) for (let x = 0; x < s; x++) {
+      const u = x / s - .5, v = y / s - .5, rr = Math.hypot(u, v) * 2;
+      const q = fbm(u * 3 + k * 7, v * 3, 3);
+      const n = fbm(u * 3.5 + q * 2.2 + k, v * 3.5 + q * 2.2, 4);
+      const a = clamp(smooth(1, .25, rr + (q - .5) * .7) * smooth(.35, .8, n));
+      const c = mix(c1, c2, smooth(.3, .75, q));
+      const i = (y * s + x) * 4;
+      d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = a * 255;
+    }
+    g.putImageData(img, 0, 0);
+  }));
+  // spiral galaxies, very far away
+  galaxies = [0, 1, 2].map(k => sprite(256, (g, s) => {
+    const r = rng(77 + k), arms = 2 + (k % 2), tight = 3.2 + k * .8;
+    g.translate(s / 2, s / 2);
+    const core = g.createRadialGradient(0, 0, 0, 0, 0, s * .2);
+    core.addColorStop(0, 'rgba(255,240,215,.9)'); core.addColorStop(.3, hexA(palette[2], .35)); core.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = core; g.fillRect(-s / 2, -s / 2, s, s);
     g.globalCompositeOperation = 'lighter';
-    for (let i = 0; i < 7; i++) {
-      const x = s * (.3 + r() * .4), y = s * (.3 + r() * .4), rad = Math.min(s * (.12 + r() * .2), x, y, s - x, s - y) - 2;
-      const col = palette[(k + i) % palette.length];
-      const gr = g.createRadialGradient(x, y, 0, x, y, rad);
-      gr.addColorStop(0, hexA(col, .26)); gr.addColorStop(.55, hexA(col, .08)); gr.addColorStop(1, hexA(col, 0));
-      g.fillStyle = gr; g.fillRect(0, 0, s, s);
+    for (let i = 0; i < 1500; i++) {
+      const t = Math.pow(r(), .7), arm = i % arms;
+      const ang = t * tight * Math.PI + arm * Math.PI * 2 / arms + (r() - .5) * (.9 - t * .5);
+      const rad = t * s * .46 + (r() - .5) * 8;
+      const col = t < .25 ? '#fff1d6' : palette[[1, 4, 3][(arm + k) % 3]];
+      g.fillStyle = hexA(col, .25 + r() * .4 * (1 - t));
+      const sz = .6 + r() * 1.4;
+      g.fillRect(Math.cos(ang) * rad, Math.sin(ang) * rad, sz, sz);
     }
   }));
+  const stat = sprite(96, (g, w, h) => {
+    const img = g.createImageData(w, h), d = img.data;
+    for (let i = 0; i < d.length; i += 4) { const v = Math.random() < .5 ? 20 : 200 + Math.random() * 55; d[i] = v; d[i + 1] = v * .96; d[i + 2] = v * .88; d[i + 3] = 255; }
+    g.putImageData(img, 0, 0);
+  });
+  staticPat = ctx.createPattern(stat, 'repeat');
   planetCache.clear();
-  if (neb) neb.stale = true;
-}
-
-function hexA(hex, a) {
-  const h = hex.replace('#', '');
-  const n = parseInt(h.length === 3 ? h.replace(/./g, c => c + c) : h, 16);
-  return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`;
+  sunCache.clear();
+  nebA = null; nebJob = null;
 }
 
 function readPalette() {
   const cs = getComputedStyle(document.documentElement);
   const got = ['--accent', '--psy1', '--psy2', '--psy3', '--accent2'].map(v => cs.getPropertyValue(v).trim()).filter(v => /^#/.test(v));
   if (got.length === 5) palette = got;
+  const bg = cs.getPropertyValue('--bg').trim();
+  if (/^#/.test(bg)) bgCol = bg;
 }
 
-// ---------- layers ----------
-// Nebulae are huge and soft, so they are painted at quarter size into a spare canvas,
-// and only repainted when that canvas has slid too far. Each frame just copies it.
-const NEB_P = 0.06, NEB_M = 240, NEB_Q = 4;
-let neb = null;
-function paintNebulae(lx, ly) {
-  if (!neb) neb = document.createElement('canvas');
+// ---------- the nebula sky ----------
+// A marbled, swirling sky painted dot by dot from noise, at one eighth size (it is soft anyway)
+// into a spare canvas that is a little bigger than the screen. Each frame just slides it.
+// When it has slid far enough, the next one is painted a few rows per frame in the background,
+// so flying never stutters.
+const NEB_P = 0.06, NEB_M = 340, NEB_Q = 8;
+let nebA = null, nebJob = null, nebSpare = null;
+let RAMP = [];
+
+function startNebJob(lx, ly) {
   const w = Math.ceil((W + 2 * NEB_M) / NEB_Q), h = Math.ceil((H + 2 * NEB_M) / NEB_Q);
-  if (neb.width !== w || neb.height !== h) { neb.width = w; neb.height = h; }
-  const g = neb.getContext('2d');
-  g.setTransform(1 / NEB_Q, 0, 0, 1 / NEB_Q, 0, 0);
-  g.clearRect(0, 0, W + 2 * NEB_M, H + 2 * NEB_M);
-  g.globalCompositeOperation = 'screen';
-  const x0 = lx - NEB_M, y0 = ly - NEB_M, size = 900;
-  for (let cy = Math.floor((y0 - size) / size); cy <= Math.floor((y0 + H + 2 * NEB_M + size) / size); cy++) {
-    for (let cx = Math.floor((x0 - size) / size); cx <= Math.floor((x0 + W + 2 * NEB_M + size) / size); cx++) {
-      const r = rng(seedOf(cx, cy, 1));
-      if (r() < .3) continue;                     // leave some space properly dark
-      const n = 1 + Math.floor(r() * 2.2);
-      for (let i = 0; i < n; i++) {
-        const s = 600 + r() * 900;
-        g.globalAlpha = .4 + r() * .45;
-        g.drawImage(nebulae[Math.floor(r() * nebulae.length)], cx * size - x0 + r() * size - s / 2, cy * size - y0 + r() * size - s / 2, s, s);
-      }
+  RAMP = [1, 0, 2, 4, 3, 1].map(i => rgb(palette[i]));
+  nebJob = { lx, ly, w, h, W, H, row: 0, img: new ImageData(w, h) };
+}
+function stepNebJob(budget) {
+  const j = nebJob, d = j.img.data, end = performance.now() + budget;
+  const base0 = [21, 17, 15], base1 = mix(rgb(bgCol), rgb(palette[3]), .4).map(v => v * .7), cream = [255, 236, 205];
+  const S = 1 / 950;
+  while (j.row < j.h) {
+    const y = j.row++;
+    const wy = (j.ly - NEB_M + (y + .5) * NEB_Q) * S;
+    for (let x = 0; x < j.w; x++) {
+      const wx = (j.lx - NEB_M + (x + .5) * NEB_Q) * S;
+      const q1 = fbm(wx, wy, 2), q2 = fbm(wx + 5.2, wy + 1.3, 2);
+      const n = fbm(wx + 2 * q1, wy + 2 * q2, 4);                       // swirled, like marbled paper
+      const zone = clamp((fbm(wx * .55 + 9, wy * .55 + 3, 2) - .32) / .36);  // which colours live here
+      const lane = Math.abs(fbm(wx * 2.4 + 3, wy * 2.4 + q1, 2) * 2 - 1); // dark dust lanes
+      const dens = smooth(.44, .78, n) * (.25 + .75 * smooth(.02, .3, lane));
+      const sky = mix(base0, base1, smooth(.3, .7, fbm(wx * .18 + 1, wy * .18, 2)));
+      const t = clamp(zone + (q2 - .5) * 1.2) * (RAMP.length - 1), k = Math.min(RAMP.length - 2, t | 0);
+      const col = mix(RAMP[k], RAMP[k + 1], t - k);
+      const core = dens * dens * dens;
+      const i = (y * j.w + x) * 4;
+      d[i] = sky[0] + col[0] * dens * .72 + cream[0] * core * .32;
+      d[i + 1] = sky[1] + col[1] * dens * .72 + cream[1] * core * .32;
+      d[i + 2] = sky[2] + col[2] * dens * .72 + cream[2] * core * .32;
+      d[i + 3] = 255;
     }
+    if (performance.now() > end) return false;
   }
-  neb.lx = lx; neb.ly = ly; neb.W = W; neb.H = H; neb.stale = false;
+  const cv = nebSpare && nebSpare.width === j.w && nebSpare.height === j.h ? nebSpare : document.createElement('canvas');
+  cv.width = j.w; cv.height = j.h;
+  cv.getContext('2d').putImageData(j.img, 0, 0);
+  nebSpare = nebA?.cv || null;
+  nebA = { cv, lx: j.lx, ly: j.ly, W: j.W, H: j.H };
+  nebJob = null;
+  return true;
 }
 function drawNebulae() {
   const lx = cam.x * NEB_P - W / 2, ly = cam.y * NEB_P - H / 2;
-  if (!neb || neb.stale || neb.W !== W || neb.H !== H || Math.abs(lx - neb.lx) > NEB_M * .8 || Math.abs(ly - neb.ly) > NEB_M * .8) paintNebulae(lx, ly);
-  ctx.drawImage(neb, -NEB_M - (lx - neb.lx), -NEB_M - (ly - neb.ly), W + 2 * NEB_M, H + 2 * NEB_M);
+  if (!nebA || nebA.W !== W || nebA.H !== H) {
+    if (!nebJob || nebJob.W !== W || nebJob.H !== H) startNebJob(lx, ly);
+    stepNebJob(Infinity);
+  } else {
+    const off = Math.max(Math.abs(lx - nebA.lx), Math.abs(ly - nebA.ly));
+    if (!nebJob && off > NEB_M * .35) {
+      // paint the next one a little ahead, in the direction of travel
+      const lead = clamp(Math.hypot(vel.x, vel.y) * 600, 0, NEB_M * .5) / (Math.hypot(vel.x, vel.y) || 1);
+      startNebJob(lx + vel.x * lead, ly + vel.y * lead);
+    }
+    if (nebJob) {
+      const jOff = Math.max(Math.abs(lx - nebJob.lx), Math.abs(ly - nebJob.ly));
+      if (jOff > NEB_M * .8) startNebJob(lx, ly);                 // went somewhere else: start again
+      stepNebJob(off > NEB_M * .92 ? Infinity : 4);
+    }
+  }
+  ctx.imageSmoothingEnabled = true;
+  ctx.drawImage(nebA.cv, -NEB_M - (lx - nebA.lx), -NEB_M - (ly - nebA.ly), nebA.W + 2 * NEB_M, nebA.H + 2 * NEB_M);
 }
 
+// ---------- stars ----------
 const STAR_TINTS = ['#fff6e6', '#ffe3c2', '#d8ecff', '#ffd0d8', '#fff'];
-function drawStars(p, size, count, seed, maxR, twinkle) {
-  const tw = twinkle && !reducedMotion();
+function drawStars(p, size, count, seed, maxR, near) {
+  const calm = reducedMotion(), tw = near && !calm;
+  // how far a star smears while moving: only the nearer layers, only when going fast
+  const sx = vel.x * p * 26, sy = vel.y * p * 26, smear = !calm && p >= .4 && Math.hypot(sx, sy) > 2.5;
+  const sl = smear ? Math.min(1, 90 / Math.hypot(sx, sy)) : 0;
   eachCell(p, size, (cx, cy, ox, oy) => {
     const r = rng(seedOf(cx, cy, seed));
     for (let i = 0; i < count; i++) {
-      const x = ox + r() * size, y = oy + r() * size, rad = .3 + r() * maxR, a = .25 + r() * .7;
+      const x = ox + r() * size, y = oy + r() * size, rad = .3 + r() * r() * maxR, a = .3 + r() * .7;
       const tint = STAR_TINTS[Math.floor(r() * STAR_TINTS.length)];
       const ph = r() * 6.28, sp = .5 + r() * 2;
-      if (x < -4 || y < -4 || x > W + 4 || y > H + 4) continue;
+      if (!onScreen(x, y, 4)) continue;
       ctx.globalAlpha = tw ? a * (.55 + .45 * Math.sin(T / 1000 * sp + ph)) : a;
+      if (smear) {
+        ctx.strokeStyle = tint; ctx.lineWidth = Math.max(.8, rad * 1.3);
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + sx * sl, y + sy * sl); ctx.stroke();
+        continue;
+      }
       ctx.fillStyle = tint;
       if (rad < 1) ctx.fillRect(x, y, rad * 1.6, rad * 1.6);
       else { ctx.beginPath(); ctx.arc(x, y, rad, 0, 6.283); ctx.fill(); }
-      if (twinkle && rad > maxR * .93) ctx.drawImage(flare, x - 24, y - 24, 48, 48);
+      if (near && rad > maxR * .72) ctx.drawImage(flare, x - 32, y - 32, 64, 64);
     }
   });
   ctx.globalAlpha = 1;
 }
 
-function drawDust() {
+function drawGalaxies() {
   ctx.globalCompositeOperation = 'screen';
+  eachCell(0.09, 1500, (cx, cy, ox, oy) => {
+    const r = rng(seedOf(cx, cy, 21));
+    if (r() > .22) return;
+    const x = ox + 200 + r() * 1100, y = oy + 200 + r() * 1100, s = 90 + r() * 170;
+    if (!onScreen(x, y, s)) return;
+    ctx.save(); ctx.translate(x, y); ctx.rotate(r() * 6.28); ctx.scale(1, .35 + r() * .5);
+    ctx.globalAlpha = .55 + r() * .3;
+    ctx.drawImage(galaxies[Math.floor(r() * 3)], -s, -s, s * 2, s * 2);
+    ctx.restore();
+  }, 300);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
+}
+
+// ---------- old striped suns, like the cover of a 1980s paperback ----------
+const sunCache = new Map();
+function sunCanvas(R) {
+  const k = Math.round(R);
+  if (!sunCache.has(k)) {
+    const c = document.createElement('canvas'); c.width = c.height = k * 2 + 4;
+    // the haze around it, painted once
+    const halo = sprite(Math.ceil(k * 5), (g, s) => {
+      const r = g.createRadialGradient(s / 2, s / 2, k * .8, s / 2, s / 2, s / 2);
+      r.addColorStop(0, hexA(palette[2], .5)); r.addColorStop(.3, hexA(palette[0], .2)); r.addColorStop(1, hexA(palette[1], 0));
+      g.fillStyle = r; g.fillRect(0, 0, s, s);
+    });
+    sunCache.set(k, { c, halo, roll: -1 });
+  }
+  return sunCache.get(k);
+}
+function drawSun(x, y, R, seed) {
+  const S = sunCanvas(R), cv = S.c, s = cv.width, c = s / 2;
+  const roll = reducedMotion() ? 0 : (T / 5200 + seed) % 1;
+  if (Math.abs(roll - S.roll) * R > .4) {          // the stripes move slowly, so only repaint when they have
+    S.roll = roll;
+    const g = cv.getContext('2d');
+    g.globalCompositeOperation = 'source-over';
+    g.clearRect(0, 0, s, s);
+    const grad = g.createLinearGradient(0, c - R, 0, c + R);
+    grad.addColorStop(0, '#fff0c8'); grad.addColorStop(.25, palette[2]); grad.addColorStop(.6, palette[0]); grad.addColorStop(1, palette[1]);
+    g.fillStyle = grad; g.beginPath(); g.arc(c, c, R, 0, 6.283); g.fill();
+    // the gaps get wider towards the bottom and slowly slide down
+    g.globalCompositeOperation = 'destination-out';
+    for (let i = 0; i < 9; i++) {
+      const f = (i + roll) / 9;                    // 0 at the middle, 1 at the bottom
+      g.fillRect(0, c + R * .05 + f * R * .95, s, 1 + f * f * R * .13);
+    }
+  }
+  const hs = S.halo.width;
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.drawImage(S.halo, x - hs / 2, y - hs / 2);
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.globalAlpha = .92;
+  ctx.drawImage(cv, x - c, y - c);
+  ctx.globalAlpha = 1;
+}
+function drawSuns() {
+  const p = .05, lx = cam.x * p, ly = cam.y * p;
+  // one always sits behind home, so the first view is a sunset
+  const R0 = clamp(Math.min(W, H) * .3, 110, 250);
+  const hx = -lx + W / 2, hy = -ly + H / 2 - 20;
+  if (onScreen(hx, hy, R0 * 2)) drawSun(hx, hy, R0, 0);
+  eachCell(p, 2600, (cx, cy, ox, oy) => {
+    if (!cx && !cy) return;
+    const r = rng(seedOf(cx, cy, 31));
+    if (r() > .14) return;
+    const R = 80 + r() * 150, x = ox + 500 + r() * 1600, y = oy + 500 + r() * 1600;
+    if (onScreen(x, y, R * 2)) drawSun(x, y, R, r());
+  }, 500);
+}
+
+// ---------- planets ----------
+// Each planet is painted once, dot by dot: banded gas giants or mottled rock, lit from the
+// upper left, a warm glow along the line where day turns to night, a cool rim of light on the
+// dark edge, and halftone ink dots in the shadows like an old printed magazine.
+function planetSprite(key, r) {
+  if (planetCache.has(key)) return planetCache.get(key);
+  const Rv = 60 + r() * 130, gas = r() < .62, ring = gas && r() < .6, tilt = (r() - .5) * .8;
+  const i1 = Math.floor(r() * 5), i2 = (i1 + 1 + Math.floor(r() * 4)) % 5;
+  const c1 = rgb(palette[i1]), c2 = rgb(palette[i2]), cream = rgb('#f3e2bf'), warm = rgb(palette[0]), cool = rgb(palette[4]);
+  const freq = 3 + r() * 5, warp = .6 + r() * 1.2, ox = r() * 100, oy = r() * 100, hasMoon = r() < .5, moonA = r() * 6.28;
+  const R = Math.min(Rv, 120), sc = Rv / R;           // paint at most 120 px, then scale
+  const pad = ring ? R * 1.05 : R * .35, size = Math.ceil((R + pad) * 2);
+  const ink = [24, 16, 22];
+  const disc = sprite(2 * R + 2, g => {
+    const n = 2 * R + 2, img = g.createImageData(n, n), d = img.data, ct = Math.cos(tilt), st = Math.sin(tilt);
+    for (let py = 0; py < n; py++) for (let px = 0; px < n; px++) {
+      const x = (px - R) / R, y = (py - R) / R, rr = x * x + y * y;
+      if (rr > 1) continue;
+      const z = Math.sqrt(1 - rr), xr = x * ct - y * st, yr = x * st + y * ct;
+      let col;
+      if (gas) {
+        const t = yr * freq + (fbm(xr * 1.6 + ox, yr * 4 + oy, 3) - .5) * warp * 2;
+        const band = .5 + .5 * Math.sin(t * 6.283);
+        col = mix(c1, c2, band);
+        if (band > .88) col = mix(col, cream, (band - .88) * 4);
+      } else {
+        const h = fbm(xr * 2.4 + ox + z, yr * 2.4 + oy, 4);
+        col = mix(mix(c1, ink, .35), c2, smooth(.42, .6, h));
+        col = mix(col, cream, smooth(.74, .92, Math.abs(yr) + (h - .5) * .3) * .75);   // ice caps
+      }
+      const dif = x * L[0] + y * L[1] + z * L[2];
+      const lit = Math.pow(clamp((dif + .12) / 1.12), 1.15);
+      const term = Math.exp(-Math.pow((dif - .02) / .13, 2));        // warm band at dusk
+      const rim = Math.pow(1 - z, 3) * clamp(-(x * L[0] + y * L[1]) * 1.6);
+      let shade = .07 + .93 * lit;
+      let o = [col[0] * shade + warm[0] * term * .45 + cool[0] * rim * .7,
+               col[1] * shade + warm[1] * term * .45 + cool[1] * rim * .7,
+               col[2] * shade + warm[2] * term * .45 + cool[2] * rim * .7];
+      if (shade < .6) {                                                // halftone dots in the shade
+        const u = (px + py) / 4.2, v = (px - py) / 4.2;
+        const du = u - Math.round(u), dv = v - Math.round(v);
+        if (Math.hypot(du, dv) < (1 - shade / .6) * .55) o = mix(o, ink, .55);
+      }
+      const i = (py * n + px) * 4;
+      d[i] = o[0]; d[i + 1] = o[1]; d[i + 2] = o[2];
+      d[i + 3] = clamp((1 - Math.sqrt(rr)) * R) * 255;
+    }
+    g.putImageData(img, 0, 0);
+  });
+  const spr = sprite(size, (g, s) => {
+    const cx = s / 2, cy = s / 2;
+    const atm = g.createRadialGradient(cx, cy, R * .9, cx, cy, R * 1.32);   // thin atmosphere
+    atm.addColorStop(0, hexA(palette[4], .38)); atm.addColorStop(1, hexA(palette[4], 0));
+    g.fillStyle = atm; g.fillRect(0, 0, s, s);
+    const ringPath = front => {
+      const rr = rng(Math.floor(R * 977));
+      g.save(); g.translate(cx, cy); g.rotate(tilt); g.scale(1, .27);
+      for (let k = 0; k < 8; k++) {
+        g.beginPath(); g.arc(0, 0, R * (1.38 + k * .085), front ? 0 : Math.PI, front ? Math.PI : Math.PI * 2);
+        g.lineWidth = R * .075; g.strokeStyle = hexA(k % 3 ? palette[i2] : '#fff1d6', .1 + rr() * .38); g.stroke();
+      }
+      g.restore();
+    };
+    if (ring) ringPath(false);
+    g.drawImage(disc, cx - R - 1, cy - R - 1);
+    if (ring) ringPath(true);
+  });
+  const out = { spr, sc, R: Rv, hasMoon, moonA, moonCol: palette[(i2 + 2) % 5] };
+  if (planetCache.size > 30) planetCache.delete(planetCache.keys().next().value);
+  planetCache.set(key, out);
+  return out;
+}
+
+function drawMoon(x, y, mr, col) {
+  const g = ctx.createRadialGradient(x + L[0] * mr * .6, y + L[1] * mr * .6, mr * .1, x, y, mr);
+  g.addColorStop(0, '#f6e7c8'); g.addColorStop(.5, col); g.addColorStop(1, '#140e12');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, mr, 0, 6.283); ctx.fill();
+}
+
+function drawPlanets() {
+  eachCell(0.22, 1300, (cx, cy, ox, oy) => {
+    const r = rng(seedOf(cx, cy, 3));
+    if (r() > .34) return;
+    const x = ox + 200 + r() * 900, y = oy + 200 + r() * 900;
+    if (!onScreen(x, y, 420)) return;
+    const P = planetSprite(`${cx},${cy}`, r), k = small();
+    const w = P.spr.width * P.sc * k;
+    let mx = 0, my = 0, behind = false, mr = P.R * .14 * k;
+    if (P.hasMoon) {
+      const a = P.moonA + (reducedMotion() ? 0 : T / 26000);
+      mx = x + Math.cos(a) * P.R * 1.9 * k; my = y + Math.sin(a) * P.R * .5 * k; behind = Math.sin(a) < 0;
+      if (behind) drawMoon(mx, my, mr, P.moonCol);
+    }
+    ctx.drawImage(P.spr, x - w / 2, y - w / 2, w, w);
+    if (P.hasMoon && !behind) drawMoon(mx, my, mr, P.moonCol);
+  }, 400);
+}
+
+// ---------- clouds you drift past ----------
+function drawClouds(p, cell, chance, seed, alpha, minS, maxS) {
+  ctx.globalCompositeOperation = 'screen';
+  eachCell(p, cell, (cx, cy, ox, oy) => {
+    const r = rng(seedOf(cx, cy, seed));
+    if (r() > chance) return;
+    const n = 1 + Math.floor(r() * 2.4);
+    for (let i = 0; i < n; i++) {
+      const s = minS + r() * (maxS - minS), x = ox + r() * cell, y = oy + r() * cell, rot = r() * 6.28;
+      const spr = clouds[Math.floor(r() * clouds.length)], a = alpha * (.6 + r() * .4);
+      if (!onScreen(x, y, s * .7)) continue;
+      ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+      ctx.globalAlpha = a; ctx.drawImage(spr, -s / 2, -s / 2, s, s);
+      ctx.restore();
+    }
+  }, maxS * .7);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
+}
+
+function drawBokeh() {
+  ctx.globalCompositeOperation = 'lighter';
+  eachCell(2.4, 560, (cx, cy, ox, oy) => {
+    const r = rng(seedOf(cx, cy, 8));
+    const n = r() < .5 ? 1 : 2;
+    for (let i = 0; i < n; i++) {
+      const x = ox + r() * 560, y = oy + r() * 560, s = 14 + r() * r() * 70;
+      ctx.globalAlpha = .05 + r() * .1;
+      ctx.drawImage(bokeh[Math.floor(r() * bokeh.length)], x - s, y - s, s * 2, s * 2);
+    }
+  }, 80);
+  // and fine motes
   eachCell(1.7, 320, (cx, cy, ox, oy) => {
     const r = rng(seedOf(cx, cy, 7));
     for (let i = 0; i < 5; i++) {
-      const x = ox + r() * 320, y = oy + r() * 320, s = 3 + r() * 9;
+      const x = ox + r() * 320, y = oy + r() * 320, s = 2 + r() * 6;
       ctx.globalAlpha = .08 + r() * .14;
       ctx.drawImage(glow, x - s, y - s, s * 2, s * 2);
     }
@@ -166,65 +494,18 @@ function drawDust() {
   ctx.globalCompositeOperation = 'source-over';
 }
 
-function planetSprite(key, r) {
-  if (planetCache.has(key)) return planetCache.get(key);
-  const R = 50 + r() * 110, ring = r() < .55, tilt = (r() - .5) * .8;
-  const c1 = palette[Math.floor(r() * 5)], c2 = palette[Math.floor(r() * 5)];
-  const pad = ring ? R * 1.2 : R * .3, size = Math.ceil((R + pad) * 2);
-  const spr = sprite(size, (g, s) => {
-    const cx = s / 2, cy = s / 2;
-    const ringPath = (front) => {
-      g.save(); g.translate(cx, cy); g.rotate(tilt); g.scale(1, .28);
-      g.beginPath(); g.arc(0, 0, R * 1.9, front ? 0 : Math.PI, front ? Math.PI : Math.PI * 2);
-      g.lineWidth = R * .32; g.strokeStyle = hexA(c2, .45); g.stroke();
-      g.lineWidth = R * .06; g.strokeStyle = hexA('#fff1d6', .35); g.stroke();
-      g.restore();
-    };
-    if (ring) ringPath(false);
-    g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 6.283); g.clip();
-    g.fillStyle = c1; g.fillRect(0, 0, s, s);
-    const br = rng(Math.floor(R * 1000));
-    for (let i = 0; i < 9; i++) {   // bands
-      g.fillStyle = hexA(i % 2 ? c2 : '#f3e2bf', .12 + br() * .25);
-      g.save(); g.translate(cx, cy); g.rotate(tilt);
-      g.fillRect(-R, -R + (i / 9) * 2 * R + br() * 6, 2 * R, 2 * R / 9 * (.4 + br()));
-      g.restore();
-    }
-    const sh = g.createRadialGradient(cx - R * .4, cy - R * .4, R * .1, cx, cy, R * 1.05);
-    sh.addColorStop(0, 'rgba(255,240,215,.25)'); sh.addColorStop(.6, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(5,3,10,.8)');
-    g.fillStyle = sh; g.fillRect(0, 0, s, s);
-    g.restore();
-    if (ring) ringPath(true);
-  });
-  if (planetCache.size > 30) planetCache.delete(planetCache.keys().next().value);
-  planetCache.set(key, spr);
-  return spr;
-}
-
-function drawPlanets() {
-  eachCell(0.22, 1300, (cx, cy, ox, oy) => {
-    const r = rng(seedOf(cx, cy, 3));
-    if (r() > .32) return;
-    const spr = planetSprite(`${cx},${cy}`, r);
-    const x = ox + 200 + r() * 900, y = oy + 200 + r() * 900;
-    ctx.globalAlpha = .85;
-    ctx.drawImage(spr, x - spr.width / 2, y - spr.height / 2);
-    ctx.globalAlpha = 1;
-  }, 400);
-}
-
 function drawPainted() {
   // Optional painted layers from data/drift.json, drawn on black with a screen blend.
-  for (const L of painted) {
-    const img = image(L.src);
+  for (const Lr of painted) {
+    const img = image(Lr.src);
     if (!img.complete || !img.naturalWidth) continue;
-    const s = L.scale || 1, w = img.naturalWidth * s, h = img.naturalHeight * s;
-    ctx.globalCompositeOperation = L.blend || 'screen';
-    ctx.globalAlpha = L.opacity ?? 1;
-    const p = L.parallax ?? .3;
-    const lx = cam.x * p - W / 2, ly = cam.y * p - H / 2;
+    const s = Lr.scale || 1, w = img.naturalWidth * s, h = img.naturalHeight * s;
+    ctx.globalCompositeOperation = Lr.blend || 'screen';
+    ctx.globalAlpha = Lr.opacity ?? 1;
+    const p = Lr.parallax ?? .3;
+    const lx = cam.x * p - W / 2 - EDGE, ly = cam.y * p - H / 2 - EDGE;
     const x0 = Math.floor(lx / w), y0 = Math.floor(ly / h);
-    for (let y = y0; y * h < ly + H; y++) for (let x = x0; x * w < lx + W; x++) ctx.drawImage(img, x * w - lx, y * h - ly, w, h);
+    for (let y = y0; y * h < ly + H + 2 * EDGE; y++) for (let x = x0; x * w < lx + W + 2 * EDGE; x++) ctx.drawImage(img, x * w - lx - EDGE, y * h - ly - EDGE, w, h);
   }
   ctx.globalAlpha = 1;
   ctx.globalCompositeOperation = 'source-over';
@@ -258,31 +539,41 @@ function pieceAt(cx, cy) {
   return { kind, x, y, r, seed: seedOf(cx, cy, 12) };
 }
 
+// A place name and a line underneath, shown as a caption card as you pass.
 function label(p) {
   const r = rng(p.seed), n = NAMES[Math.floor(r() * NAMES.length)], k = 1 + Math.floor(r() * 900);
   return {
-    fleet: `Fleet skirmish, ${n} Reach. Nobody is winning.`,
-    asteroids: `Asteroid field ${k}. The rocks will move for you.`,
-    station: `Derelict station ${n.toUpperCase()}-${k}. Closed for renovations since forever.`,
-    comet: `Comet ${n}. Passing through, as usual.`,
-    whale: 'A very large whale. It is not bothered by you.',
-    postcards: 'Lost postcards. Tap one to read it.',
-    jellies: `Jellyfish drift, ${n} Shallows.`,
-    billboard: 'A billboard. Even out here.',
+    fleet: [`The ${n} Reach`, 'A fleet skirmish. Nobody is winning.'],
+    asteroids: [`Field ${k}`, 'Asteroids. The rocks will move for you.'],
+    station: [`${n.toUpperCase()}-${k}`, 'Derelict station. Closed for renovations since forever.'],
+    comet: [`Comet ${n}`, 'Passing through, as usual.'],
+    whale: ['The Big Quiet', 'A very large whale. It is not bothered by you.'],
+    postcards: ['Dead Letter Drift', 'Lost postcards. Tap one to read it.'],
+    jellies: [`${n} Shallows`, 'Jellyfish, drifting like you.'],
+    billboard: ['Roadside, Somehow', 'A billboard. Even out here.'],
   }[p.kind];
 }
 
-function ship(x, y, dir, size, col) {
-  ctx.save(); ctx.translate(x, y); ctx.scale(dir * size, size);
-  ctx.fillStyle = col; ctx.strokeStyle = 'rgba(20,10,0,.6)'; ctx.lineWidth = .08;
-  ctx.beginPath(); ctx.moveTo(1.2, 0); ctx.lineTo(-.6, -.45); ctx.lineTo(-.35, 0); ctx.lineTo(-.6, .45); ctx.closePath();
-  ctx.fill(); ctx.stroke();
-  ctx.fillStyle = 'rgba(255,245,220,.7)'; ctx.fillRect(.1, -.08, .45, .16);
-  ctx.restore();
+function ship(x, y, dir, size, col, i) {
+  // engine trail first, so the hull sits on top of it
   ctx.globalCompositeOperation = 'lighter';
-  const f = .7 + .3 * Math.sin(T / 70 + x);
-  ctx.drawImage(glow, x - dir * size * .5 - size * .4 * f, y - size * .4 * f, size * .8 * f, size * .8 * f);
+  const f = .75 + .25 * Math.sin(T / 60 + x + i);
+  const tx = x - dir * size * .45, len = size * (3 + f);
+  const tg = ctx.createLinearGradient(tx, y, tx - dir * len, y);
+  tg.addColorStop(0, hexA('#fff1d6', .7)); tg.addColorStop(.25, hexA(palette[4], .45)); tg.addColorStop(1, hexA(palette[4], 0));
+  ctx.fillStyle = tg;
+  ctx.beginPath(); ctx.moveTo(tx, y - size * .16); ctx.lineTo(tx - dir * len, y); ctx.lineTo(tx, y + size * .16); ctx.fill();
+  ctx.drawImage(glow, tx - size * .45 * f, y - size * .45 * f, size * .9 * f, size * .9 * f);
   ctx.globalCompositeOperation = 'source-over';
+  ctx.save(); ctx.translate(x, y); ctx.scale(dir * size, size);
+  const hull = ctx.createLinearGradient(0, -.45, 0, .45);
+  hull.addColorStop(0, '#f6e5c4'); hull.addColorStop(.35, col); hull.addColorStop(1, '#1d1418');
+  ctx.fillStyle = hull; ctx.strokeStyle = 'rgba(20,10,0,.7)'; ctx.lineWidth = .06;
+  ctx.beginPath(); ctx.moveTo(1.2, 0); ctx.lineTo(.2, -.16); ctx.lineTo(-.6, -.5); ctx.lineTo(-.38, 0); ctx.lineTo(-.6, .5); ctx.lineTo(.2, .16); ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = 'rgba(30,20,20,.55)'; ctx.fillRect(-.3, -.03, 1.2, .06);              // panel line
+  ctx.fillStyle = hexA(palette[2], .9); ctx.fillRect(.35, -.07, .3, .1);                  // cockpit
+  ctx.restore();
 }
 
 function drawFleet(sx, sy, p) {
@@ -296,68 +587,87 @@ function drawFleet(sx, sy, p) {
     }
     sides.push(list);
   }
-  // lasers
+  // bolts: a coloured glow with a bright core
   ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
   for (let side = 0; side < 2; side++) {
     sides[side].forEach((s, i) => {
       const period = 1600 + (i * 377) % 1400, ph = ((T + i * 911 + side * 500) % period) / period;
       if (ph > .35) return;
       const tgt = sides[1 - side][(i * 3 + Math.floor(T / period)) % 6];
-      const a = 1 - ph / .35;
-      ctx.strokeStyle = side ? hexA(palette[1], .8 * a) : hexA(palette[2], .8 * a);
-      ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(s.x, s.y);
-      const k = Math.min(1, ph / .12);
-      ctx.lineTo(s.x + (tgt.x - s.x) * k, s.y + (tgt.y - s.y) * k); ctx.stroke();
-      if (k === 1) { const b = 30 * a + 8; ctx.globalAlpha = a; ctx.drawImage(glow, tgt.x - b, tgt.y - b, b * 2, b * 2); ctx.globalAlpha = 1; }
+      const a = 1 - ph / .35, k = Math.min(1, ph / .12), k0 = Math.max(0, k - .35);
+      const x0 = s.x + (tgt.x - s.x) * k0, y0 = s.y + (tgt.y - s.y) * k0, x1 = s.x + (tgt.x - s.x) * k, y1 = s.y + (tgt.y - s.y) * k;
+      const col = side ? palette[1] : palette[2];
+      ctx.strokeStyle = hexA(col, .35 * a); ctx.lineWidth = 7;
+      ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+      ctx.strokeStyle = hexA('#fff4dc', .85 * a); ctx.lineWidth = 1.6; ctx.stroke();
+      if (k === 1) { const b = 34 * a + 8; ctx.globalAlpha = a; ctx.drawImage(glow, tgt.x - b, tgt.y - b, b * 2, b * 2); ctx.globalAlpha = 1; }
     });
   }
-  // the odd explosion
+  ctx.lineCap = 'butt';
+  // the odd explosion: a flash, a shock ring and sparks
   const boom = (T % 5200) / 5200;
-  if (boom < .25) {
+  if (boom < .28) {
     const s = sides[Math.floor(T / 5200) % 2][Math.floor(T / 10400) % 6];
-    const rad = 10 + boom * 260;
-    ctx.strokeStyle = hexA('#ffd9a0', (1 - boom * 4) * .7); ctx.lineWidth = 3;
+    const e = boom / .28, rad = 10 + e * 240, a = 1 - e;
+    ctx.globalAlpha = a; ctx.drawImage(glow, s.x - rad * .6, s.y - rad * .6, rad * 1.2, rad * 1.2);
+    ctx.strokeStyle = hexA(palette[2], a * .7); ctx.lineWidth = 3 * a + 1;
     ctx.beginPath(); ctx.arc(s.x, s.y, rad, 0, 6.283); ctx.stroke();
-    ctx.globalAlpha = 1 - boom * 4; ctx.drawImage(glow, s.x - rad / 2, s.y - rad / 2, rad, rad); ctx.globalAlpha = 1;
+    const sr = rng(Math.floor(T / 5200));
+    ctx.fillStyle = hexA('#ffe7b8', a);
+    for (let i = 0; i < 18; i++) { const an = sr() * 6.28, d = rad * (.4 + sr() * .7); ctx.fillRect(s.x + Math.cos(an) * d, s.y + Math.sin(an) * d, 2, 2); }
+    ctx.globalAlpha = 1;
   }
   ctx.globalCompositeOperation = 'source-over';
-  sides[0].forEach(s => ship(s.x, s.y, 1, s.size, cA));
-  sides[1].forEach(s => ship(s.x, s.y, -1, s.size, cB));
+  sides[0].forEach((s, i) => ship(s.x, s.y, 1, s.size, cA, i));
+  sides[1].forEach((s, i) => ship(s.x, s.y, -1, s.size, cB, i));
 }
 
 function drawAsteroids(sx, sy, p) {
   const r = rng(p.seed);
-  const n = 46;
+  const n = 46, warm = palette[0], bounce = palette[3];
   for (let i = 0; i < n; i++) {
     const ang = r() * 6.283, dist = Math.sqrt(r()) * 620;
     let x = sx + Math.cos(ang) * dist, y = sy + Math.sin(ang) * dist * .7;
-    const size = 6 + r() * r() * 46, spin = (r() - .5) * .0008, rot = r() * 6.283;
+    const size = 6 + r() * r() * 46, spin = (r() - .5) * .0008, rot = r() * 6.283, cr = r();
     // rocks part around you: the nearer the middle of the screen, the harder they are pushed aside
     const dx = x - W / 2, dy = y - H / 2, d = Math.hypot(dx, dy) || 1;
     const push = 150 * Math.exp(-Math.pow(d / 190, 2));
     x += dx / d * push; y += dy / d * push;
-    if (x < -80 || y < -80 || x > W + 80 || y > H + 80) { for (let k = 0; k < 9; k++) r(); continue; }
-    ctx.save(); ctx.translate(x, y); ctx.rotate(rot + (reducedMotion() ? 0 : T * spin));
+    if (!onScreen(x, y, 80)) { for (let k = 0; k < 9; k++) r(); continue; }
+    const a = rot + (reducedMotion() ? 0 : T * spin);
+    ctx.save(); ctx.translate(x, y); ctx.rotate(a);
     ctx.beginPath();
     for (let k = 0; k < 9; k++) {
-      const a = k / 9 * 6.283, rr = size * (.7 + r() * .45);
-      k ? ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : ctx.moveTo(Math.cos(a) * rr, Math.sin(a) * rr);
+      const t = k / 9 * 6.283, rr = size * (.7 + r() * .45);
+      k ? ctx.lineTo(Math.cos(t) * rr, Math.sin(t) * rr) : ctx.moveTo(Math.cos(t) * rr, Math.sin(t) * rr);
     }
     ctx.closePath();
-    const g = ctx.createLinearGradient(-size, -size, size, size);
-    g.addColorStop(0, '#9c8a74'); g.addColorStop(1, '#2a221d');
+    // light from the same sun as everything else, whichever way the rock has turned
+    const lxr = L[0] * Math.cos(-a) - L[1] * Math.sin(-a), lyr = L[0] * Math.sin(-a) + L[1] * Math.cos(-a);
+    const g = ctx.createLinearGradient(lxr * size, lyr * size, -lxr * size, -lyr * size);
+    g.addColorStop(0, '#d9c4a0'); g.addColorStop(.35, '#8a6f58'); g.addColorStop(.75, '#2e2224'); g.addColorStop(1, hexA(bounce, .9));
     ctx.fillStyle = g; ctx.fill();
-    ctx.strokeStyle = 'rgba(255,230,190,.18)'; ctx.lineWidth = 1; ctx.stroke();
+    ctx.strokeStyle = hexA(warm, .35); ctx.lineWidth = 1; ctx.stroke();
+    if (size > 16) {                                   // a crater or two
+      ctx.fillStyle = 'rgba(30,20,20,.35)';
+      ctx.beginPath(); ctx.ellipse(size * (cr - .5) * .6, size * .15, size * .2, size * .14, 0, 0, 6.283); ctx.fill();
+    }
     ctx.restore();
   }
 }
 
 function drawStation(sx, sy, p) {
   const R = 170, rot = reducedMotion() ? .3 : T / 9000;
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.globalAlpha = .18; ctx.drawImage(glow, sx - R * 1.6, sy - R * 1.6, R * 3.2, R * 3.2); ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
   ctx.save(); ctx.translate(sx, sy); ctx.rotate(rot);
-  ctx.strokeStyle = '#8f8674'; ctx.lineWidth = 22;
+  const ringG = ctx.createLinearGradient(L[0] * R, L[1] * R, -L[0] * R, -L[1] * R);
+  ringG.addColorStop(0, '#d8cbb0'); ringG.addColorStop(.5, '#6f6656'); ringG.addColorStop(1, '#2b2520');
+  ctx.strokeStyle = ringG; ctx.lineWidth = 22;
   ctx.beginPath(); ctx.arc(0, 0, R, .5, 5.6); ctx.stroke();           // the ring, with a broken gap
-  ctx.strokeStyle = '#5d5548'; ctx.lineWidth = 6;
+  ctx.strokeStyle = '#4a4238'; ctx.lineWidth = 6;
   ctx.beginPath(); ctx.arc(0, 0, R - 14, .5, 5.6); ctx.stroke();
   for (let i = 0; i < 6; i++) {                                         // spokes
     ctx.save(); ctx.rotate(i / 6 * 6.283); ctx.fillStyle = '#6f6656'; ctx.fillRect(28, -4, R - 40, 8); ctx.restore();
@@ -369,17 +679,19 @@ function drawStation(sx, sy, p) {
     if (!on) continue;
     const x = Math.cos(a) * R, y = Math.sin(a) * R;
     ctx.globalCompositeOperation = 'lighter';
-    ctx.drawImage(glow, x - 9, y - 9, 18, 18);
+    ctx.drawImage(glow, x - 12, y - 12, 24, 24);
     ctx.globalCompositeOperation = 'source-over';
     ctx.fillStyle = i % 3 ? '#ff6a4d' : '#ffe9a8'; ctx.fillRect(x - 2, y - 2, 4, 4);
   }
   ctx.restore();
   ctx.save(); ctx.translate(sx + R + 30, sy - R * .7); ctx.rotate(-.1);       // the hanging sign
-  ctx.fillStyle = 'rgba(20,14,8,.8)'; ctx.fillRect(-4, -18, 150, 30);
+  ctx.fillStyle = 'rgba(20,14,8,.85)'; ctx.fillRect(-4, -18, 150, 30);
   ctx.font = '700 13px "Courier Prime", monospace';
-  ctx.fillStyle = Math.sin(T / 300) > -.7 ? palette[2] : 'rgba(233,185,73,.25)';
+  const lit = Math.sin(T / 300) > -.7;
+  ctx.shadowColor = palette[2]; ctx.shadowBlur = lit ? 10 : 0;
+  ctx.fillStyle = lit ? palette[2] : hexA(palette[2], .25);
   ctx.fillText('NO VACANCY', 8, 2);
-  ctx.restore();
+  ctx.restore(); ctx.shadowBlur = 0;
 }
 
 function drawComet(sx, sy, p) {
@@ -388,51 +700,65 @@ function drawComet(sx, sy, p) {
   const ph = reducedMotion() ? .5 : ((T + r() * period) % period) / period;
   const dx = Math.cos(ang), dy = Math.sin(ang);
   const x = sx + dx * (ph * 1600 - 800), y = sy + dy * (ph * 1600 - 800);
-  const len = 380;
+  const len = 420;
   const g = ctx.createLinearGradient(x, y, x - dx * len, y - dy * len);
   g.addColorStop(0, 'rgba(255,240,210,.75)'); g.addColorStop(.3, hexA(palette[4], .35)); g.addColorStop(1, 'rgba(0,0,0,0)');
+  const g2 = ctx.createLinearGradient(x, y, x - dx * len * .8, y - dy * len * .8);
+  g2.addColorStop(0, hexA(palette[1], .5)); g2.addColorStop(1, hexA(palette[1], 0));
   ctx.globalCompositeOperation = 'lighter';
-  ctx.strokeStyle = g; ctx.lineCap = 'round';
-  for (const [w, o] of [[22, 0], [10, 8], [6, -10]]) {
-    ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x, y);
+  ctx.lineCap = 'round';
+  for (const [w, o, st] of [[26, 0, g], [10, 10, g], [6, -12, g], [14, 40, g2]]) {
+    ctx.strokeStyle = st; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x, y);
     ctx.quadraticCurveTo(x - dx * len * .5 - dy * o, y - dy * len * .5 + dx * o, x - dx * len, y - dy * len); ctx.stroke();
   }
-  ctx.drawImage(glow, x - 34, y - 34, 68, 68);
-  ctx.drawImage(flare, x - 40, y - 40, 80, 80);
+  ctx.drawImage(glow, x - 40, y - 40, 80, 80);
+  ctx.drawImage(flare, x - 56, y - 56, 112, 112);
   ctx.globalCompositeOperation = 'source-over';
   ctx.lineCap = 'butt';
 }
 
 function drawWhale(sx, sy, p) {
   const t = reducedMotion() ? 0 : T / 1000;
-  const L = 620;
+  const Lw = 620;
   const x = sx + Math.cos(t / 30) * 220, y = sy + Math.sin(t / 22) * 120;
   const dir = Math.sin(t / 30) > 0 ? -1 : 1;
   const sw = Math.sin(t * 1.1) * 0.12;     // tail swish
+  // a wake of glowing plankton behind it
+  ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 26; i++) {
+    const back = (i * 37 + t * 40) % 700, k = back / 700;
+    const px = x - dir * (Lw * .5 + back), py = y + Math.sin(i * 1.9 + t) * 50 * k + (i % 3 - 1) * 20;
+    ctx.globalAlpha = (1 - k) * .55;
+    const s = 4 + (i % 4) * 3;
+    ctx.drawImage(glow, px - s, py - s, s * 2, s * 2);
+  }
+  ctx.globalAlpha = .22; ctx.drawImage(glow, x - Lw * .7, y - Lw * .4, Lw * 1.4, Lw * .8);
+  ctx.globalAlpha = 1;
+  ctx.globalCompositeOperation = 'source-over';
   ctx.save(); ctx.translate(x, y); ctx.scale(dir, 1);
-  const body = ctx.createLinearGradient(0, -90, 0, 90);
-  body.addColorStop(0, hexA(palette[3], .85)); body.addColorStop(1, hexA(palette[4], .55));
+  const body = ctx.createLinearGradient(0, -110, 0, 90);
+  body.addColorStop(0, hexA('#f1dcc0', .9)); body.addColorStop(.25, hexA(palette[3], .92)); body.addColorStop(1, hexA(palette[4], .6));
   ctx.fillStyle = body;
   ctx.beginPath();
-  ctx.moveTo(L * .5, 0);
-  ctx.bezierCurveTo(L * .45, -110, L * .05, -120, -L * .25, -60);
-  ctx.bezierCurveTo(-L * .38, -30, -L * .45, -10 + sw * 200, -L * .55, sw * 260);
-  ctx.lineTo(-L * .68, -70 + sw * 300);
-  ctx.quadraticCurveTo(-L * .6, sw * 260, -L * .7, 60 + sw * 300);
-  ctx.lineTo(-L * .55, sw * 260 + 14);
-  ctx.bezierCurveTo(-L * .4, 40, -L * .2, 80, L * .1, 85);
-  ctx.bezierCurveTo(L * .35, 85, L * .5, 50, L * .5, 0);
+  ctx.moveTo(Lw * .5, 0);
+  ctx.bezierCurveTo(Lw * .45, -110, Lw * .05, -120, -Lw * .25, -60);
+  ctx.bezierCurveTo(-Lw * .38, -30, -Lw * .45, -10 + sw * 200, -Lw * .55, sw * 260);
+  ctx.lineTo(-Lw * .68, -70 + sw * 300);
+  ctx.quadraticCurveTo(-Lw * .6, sw * 260, -Lw * .7, 60 + sw * 300);
+  ctx.lineTo(-Lw * .55, sw * 260 + 14);
+  ctx.bezierCurveTo(-Lw * .4, 40, -Lw * .2, 80, Lw * .1, 85);
+  ctx.bezierCurveTo(Lw * .35, 85, Lw * .5, 50, Lw * .5, 0);
   ctx.fill();
   // belly grooves and a calm eye
-  ctx.strokeStyle = 'rgba(255,240,215,.18)'; ctx.lineWidth = 2;
-  for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(L * .42 - i * 10, 30 + i * 9); ctx.quadraticCurveTo(L * .1, 70 + i * 5, -L * .15, 55 + i * 4); ctx.stroke(); }
-  ctx.fillStyle = 'rgba(255,240,215,.85)'; ctx.beginPath(); ctx.arc(L * .33, -8, 5, 0, 6.283); ctx.fill();
+  ctx.strokeStyle = 'rgba(255,240,215,.2)'; ctx.lineWidth = 2;
+  for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(Lw * .42 - i * 10, 30 + i * 9); ctx.quadraticCurveTo(Lw * .1, 70 + i * 5, -Lw * .15, 55 + i * 4); ctx.stroke(); }
+  ctx.fillStyle = 'rgba(255,240,215,.9)'; ctx.beginPath(); ctx.arc(Lw * .33, -8, 5, 0, 6.283); ctx.fill();
   // glowing spots along its back
   ctx.globalCompositeOperation = 'lighter';
   for (let i = 0; i < 12; i++) {
     const a = .5 + .5 * Math.sin(t * 2 + i);
     ctx.globalAlpha = .3 + .5 * a;
-    ctx.drawImage(glow, L * .35 - i * 45 - 8, -70 + Math.abs(i - 5) * 6 - 8, 16, 16);
+    ctx.drawImage(glow, Lw * .35 - i * 45 - 10, -70 + Math.abs(i - 5) * 6 - 10, 20, 20);
   }
   ctx.globalAlpha = 1;
   ctx.globalCompositeOperation = 'source-over';
@@ -448,14 +774,17 @@ function drawPostcards(sx, sy, p) {
     const w = 150 + r() * 70, h = w * pic.item.h / pic.item.w;
     const rot = (r() - .5) * .5 + (reducedMotion() ? 0 : Math.sin(T / 3000 + i) * .06);
     const bob = reducedMotion() ? 0 : Math.sin(T / 1700 + i * 2) * 8;
-    if (x + w < -40 || x - w > W + 40 || y + h < -40 || y - h > H + 40) continue;
+    if (!onScreen(x, y, w)) continue;
     const img = image(pic.item.thumb || pic.item.src);
     ctx.save(); ctx.translate(x, y + bob); ctx.rotate(rot);
-    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(-w / 2 - 6, -h / 2 - 4, w + 20, h + 32);
+    ctx.fillStyle = 'rgba(0,0,0,.4)'; ctx.fillRect(-w / 2 - 4, -h / 2 - 2, w + 24, h + 36);
     ctx.fillStyle = '#e4d5b3'; ctx.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 34);
     if (img.complete && img.naturalWidth) ctx.drawImage(img, -w / 2, -h / 2, w, h);
     else { ctx.fillStyle = '#2b2a22'; ctx.fillRect(-w / 2, -h / 2, w, h); }
-    ctx.fillStyle = 'rgba(120,80,30,.15)'; ctx.fillRect(-w / 2, -h / 2, w, h);
+    // lit from the upper left like everything else
+    const sh = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2);
+    sh.addColorStop(0, 'rgba(255,236,200,.14)'); sh.addColorStop(1, 'rgba(40,20,10,.28)');
+    ctx.fillStyle = sh; ctx.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 34);
     ctx.font = '700 11px "Courier Prime", monospace'; ctx.fillStyle = '#2b2a22';
     ctx.fillText(pic.post.account, -w / 2, h / 2 + 17);
     ctx.restore();
@@ -471,15 +800,17 @@ function drawJellies(sx, sy, p) {
     const x = sx + (r() - .5) * 700 + Math.sin(t / 4 + i) * 20, y = sy + (r() - .5) * 500 - ((t * 12 + i * 80) % 160);
     const s = 18 + r() * 28, pulse = 1 + .12 * Math.sin(t * 2.4 + i * 1.3);
     const col = palette[i % 5];
-    ctx.fillStyle = hexA(col, .35);
+    ctx.globalAlpha = .35; ctx.drawImage(glow, x - s * 2, y - s * 1.6, s * 4, s * 3.2); ctx.globalAlpha = 1;
+    const bell = ctx.createRadialGradient(x - s * .3, y - s * .4, 0, x, y, s * 1.1);
+    bell.addColorStop(0, hexA('#fff1d6', .55)); bell.addColorStop(.5, hexA(col, .4)); bell.addColorStop(1, hexA(col, .1));
+    ctx.fillStyle = bell;
     ctx.beginPath(); ctx.ellipse(x, y, s * pulse, s * .75 / pulse, 0, Math.PI, 0); ctx.fill();
-    ctx.strokeStyle = hexA(col, .3); ctx.lineWidth = 1.5;
+    ctx.strokeStyle = hexA(col, .35); ctx.lineWidth = 1.5;
     for (let k = -2; k <= 2; k++) {
       ctx.beginPath(); ctx.moveTo(x + k * s * .3, y);
       for (let j = 1; j <= 6; j++) ctx.lineTo(x + k * s * .3 + Math.sin(t * 2 + j + k) * 4, y + j * s * .35);
       ctx.stroke();
     }
-    ctx.globalAlpha = .5; ctx.drawImage(glow, x - s, y - s * .9, s * 2, s * 1.4); ctx.globalAlpha = 1;
   }
   ctx.globalCompositeOperation = 'source-over';
 }
@@ -487,10 +818,15 @@ function drawJellies(sx, sy, p) {
 function drawBillboard(sx, sy, p) {
   const r = rng(p.seed), text = ADS[Math.floor(r() * ADS.length)];
   ctx.save(); ctx.translate(sx, sy); ctx.rotate((r() - .5) * .15);
-  ctx.fillStyle = '#4a4238'; ctx.fillRect(-8, 60, 16, 260); ctx.fillRect(-120, 300, 240, 10);   // truss
-  ctx.fillStyle = 'rgba(15,10,6,.9)'; ctx.fillRect(-230, -60, 460, 120);
-  ctx.strokeStyle = '#8f8674'; ctx.lineWidth = 4; ctx.strokeRect(-230, -60, 460, 120);
   const flick = reducedMotion() || Math.sin(T / 90) > -.92 || Math.sin(T / 1300) > .3;
+  if (flick) {                                             // the sign lights up the space around it
+    ctx.globalCompositeOperation = 'lighter';
+    ctx.globalAlpha = .28; ctx.drawImage(glow, -380, -200, 760, 400); ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = 'source-over';
+  }
+  ctx.fillStyle = '#4a4238'; ctx.fillRect(-8, 60, 16, 260); ctx.fillRect(-120, 300, 240, 10);   // truss
+  ctx.fillStyle = 'rgba(15,10,6,.92)'; ctx.fillRect(-230, -60, 460, 120);
+  ctx.strokeStyle = '#8f8674'; ctx.lineWidth = 4; ctx.strokeRect(-230, -60, 460, 120);
   ctx.font = 'italic 900 30px Fraunces, Georgia, serif'; ctx.textAlign = 'center';
   ctx.shadowColor = palette[1]; ctx.shadowBlur = flick ? 18 : 0;
   ctx.fillStyle = flick ? palette[2] : 'rgba(233,185,73,.2)';
@@ -502,23 +838,85 @@ function drawBillboard(sx, sy, p) {
 
 const DRAW = { fleet: drawFleet, asteroids: drawAsteroids, station: drawStation, comet: drawComet, whale: drawWhale, postcards: drawPostcards, jellies: drawJellies, billboard: drawBillboard };
 
-let nearest = null;
+let nearest = null, cardTimer = 0;
 function drawPieces() {
   hits = [];
-  let best = null, bestD = 700;
+  let best = null, bestD = 620;
   eachCell(PIECE_P, PIECE_CELL, (cx, cy) => {
     const p = pieceAt(cx, cy);
     if (!p) return;
     const sx = p.x - cam.x * PIECE_P + W / 2, sy = p.y - cam.y * PIECE_P + H / 2;
-    if (sx < -1100 || sy < -1100 || sx > W + 1100 || sy > H + 1100) return;
+    if (!onScreen(sx, sy, 1000)) return;
     DRAW[p.kind](sx, sy, p);
     const d = Math.hypot(sx - W / 2, sy - H / 2);
     if (d < bestD) { bestD = d; best = p; }
   }, 1100);
   if (best?.seed !== nearest?.seed) {
     nearest = best;
-    hud.near.textContent = best ? label(best) : '';
+    showCard(best);
   }
+}
+
+// The caption card: fades out, swaps its words, then sets itself in again.
+function showCard(p) {
+  const card = hud.card;
+  clearTimeout(cardTimer);
+  card.classList.remove('in');
+  if (!p) return;
+  const [name, sub] = label(p);
+  cardTimer = setTimeout(() => {
+    hud.kicker.textContent = `Now passing · ${String(p.seed % 1000).padStart(3, '0')}`;
+    hud.name.textContent = name;
+    hud.name.dataset.text = name;
+    hud.sub.textContent = sub;
+    void card.offsetWidth;
+    card.classList.add('in');
+    chime();
+  }, 450);
+}
+
+// ---------- the finish ----------
+function drawFinish() {
+  const calm = reducedMotion();
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  // tuning in: the picture opens from a bright line and the static clears
+  if (tuneT < 1800) {
+    const t = tuneT / 1800;
+    if (calm) {
+      ctx.globalAlpha = 1 - smooth(0, .4, t); ctx.fillStyle = '#0d0a08'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+    } else {
+      const open = smooth(0, .22, t), hh = Math.max(2, H * open);
+      ctx.fillStyle = '#0d0a08';
+      ctx.fillRect(0, 0, W, (H - hh) / 2); ctx.fillRect(0, (H + hh) / 2, W, (H - hh) / 2 + 1);
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.globalAlpha = 1 - smooth(.05, .3, t);
+      const lg = ctx.createLinearGradient(0, H / 2 - hh / 2 - 6, 0, H / 2 + hh / 2 + 6);
+      lg.addColorStop(0, 'rgba(255,240,210,.9)'); lg.addColorStop(.5, 'rgba(255,240,210,.2)'); lg.addColorStop(1, 'rgba(255,240,210,.9)');
+      ctx.fillStyle = lg; ctx.fillRect(0, H / 2 - hh / 2 - 6, W, hh + 12);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.globalAlpha = .85 * (1 - smooth(.1, .75, t));
+      ctx.save(); ctx.translate(-Math.random() * 96, -Math.random() * 96);
+      ctx.fillStyle = staticPat; ctx.fillRect(0, (H - hh) / 2, W + 96, hh + 96);
+      ctx.restore();
+      const by = ((t * 2.2) % 1) * H;                    // a rolling bar
+      ctx.globalAlpha = .18 * (1 - t); ctx.fillStyle = '#fff1d6'; ctx.fillRect(0, by, W, 46);
+      ctx.globalAlpha = 1;
+    }
+  }
+}
+
+// ---------- quality ----------
+// Watches how long frames take. If this device is struggling, it steps down: first the clouds you
+// fly through and the lens dust go and the picture gets a touch softer, then the middle clouds
+// and galaxies. It decides once per visit, so a fast device never loses anything.
+let quality = 2, slowFrames = 0, counted = 0, window0 = 0;
+function governor(dt) {
+  if (tuneT < 2200 || quality === 0 || document.hidden) return;   // ignore the warm-up
+  counted++; window0 += dt;
+  if (dt > 21) slowFrames++;
+  if (window0 < 1500) return;
+  if (slowFrames > counted * .4) { quality--; resize(); }
+  counted = slowFrames = window0 = 0;
 }
 
 // ---------- the loop ----------
@@ -526,8 +924,12 @@ function frame(now) {
   if (!running) return;
   const dt = Math.min(50, now - (lastT || now));
   lastT = now;
-  T += dt;
+  T += dt; tuneT += dt;
+  governor(dt);
   const calm = reducedMotion();
+
+  paletteCheck += dt;
+  if (paletteCheck > 1000) { paletteCheck = 0; readPalette(); makeSprites(); }   // the theme was changed
 
   if (!drag) {
     // keyboard
@@ -554,41 +956,57 @@ function frame(now) {
     vel.x = Math.max(-max, Math.min(max, vel.x)); vel.y = Math.max(-max, Math.min(max, vel.y));
     cam.x += vel.x * dt; cam.y += vel.y * dt;
   }
+  speed = Math.hypot(vel.x, vel.y);
+  // bank into turns and pull back a touch at speed, like a camera on a long lens
+  const ease = Math.min(1, dt / 260);
+  bank += ((calm ? 0 : clamp(vel.x * .014, -.035, .035)) - bank) * ease;
+  zoom += ((calm ? 1 : 1 - Math.min(.04, speed * .012)) - zoom) * ease;
 
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   ctx.globalCompositeOperation = 'source-over';
-  ctx.fillStyle = '#1d1813';     // lifted, warm black: the faded-print wash, drawn into the canvas
-  ctx.fillRect(0, 0, W, H);
+  ctx.globalAlpha = 1;
+  ctx.translate(W / 2, H / 2); ctx.rotate(bank); ctx.scale(zoom, zoom); ctx.translate(-W / 2, -H / 2);
   drawNebulae();
+  drawStars(0.12, 420, quality ? 55 : 35, 2, 1.0, false);
+  if (quality) drawGalaxies();
+  drawSuns();
   drawPainted();
-  drawStars(0.12, 420, 60, 2, 1.0, false);
   drawPlanets();
-  drawStars(0.4, 380, 22, 4, 1.4, false);
+  if (quality) drawClouds(0.3, 1500, .4, 41, .42, 600, 1100);
+  drawStars(0.4, 380, 22, 4, 1.5, false);
   drawPieces();
-  drawStars(1, 460, 10, 5, 2.2, true);
-  drawDust();
-  ctx.globalAlpha = .1; ctx.fillStyle = '#e4d5b3'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;   // sun-faded
+  drawStars(1, 460, 10, 5, 2.4, true);
+  if (quality > 1) { drawClouds(1.35, 1900, .3, 43, .2, 900, 1500); drawBokeh(); }
+  drawFinish();
 
-  hud.coords.textContent = `${(cam.x / 1000).toFixed(3)} / ${(-cam.y / 1000).toFixed(3)}`;
+  hud.coords.textContent = `X ${fmt(cam.x)}  Y ${fmt(-cam.y)}`;
+  hud.speed.textContent = `${(speed * 3).toFixed(2)} c`;
+  if (speed > .02) hud.arrow.style.transform = `rotate(${Math.atan2(vel.y, vel.x)}rad)`;
   saveTimer += dt;
   if (saveTimer > 2000) { saveTimer = 0; save('drift', { x: Math.round(cam.x), y: Math.round(cam.y) }); }
   raf = requestAnimationFrame(frame);
 }
+const fmt = v => (v < 0 ? '−' : '+') + Math.abs(v / 1000).toFixed(3);
 
 function resize() {
   const box = canvas.parentElement.getBoundingClientRect();
   W = Math.max(1, box.width); H = Math.max(1, box.height);
   // sharp on retina screens, but capped so phones keep 60 frames a second
-  DPR = Math.min(window.devicePixelRatio || 1, W < 700 ? 1.5 : 2);
+  DPR = Math.min(window.devicePixelRatio || 1, quality < 2 ? 1 : W < 700 ? 1.5 : 2);
   canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
   canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
 }
 
 // ---------- input ----------
 function hitTest(px, py) {
+  // undo the bank and pull-back first
+  const c0 = Math.cos(-bank), s0 = Math.sin(-bank);
+  let dx = (px - W / 2) / zoom, dy = (py - H / 2) / zoom;
+  px = W / 2 + dx * c0 - dy * s0; py = H / 2 + dx * s0 + dy * c0;
   for (let i = hits.length - 1; i >= 0; i--) {
     const h = hits[i];
-    const dx = px - h.x, dy = py - h.y, c = Math.cos(-h.rot), s = Math.sin(-h.rot);
+    dx = px - h.x; dy = py - h.y;
+    const c = Math.cos(-h.rot), s = Math.sin(-h.rot);
     const lx = dx * c - dy * s, ly = dx * s + dy * c;
     if (Math.abs(lx) < h.w / 2 && Math.abs(ly) < h.h / 2) return h.post;
   }
@@ -640,10 +1058,12 @@ function bindInput() {
   window.addEventListener('blur', () => keys.clear());
   window.addEventListener('resize', () => { if (running) resize(); });
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) pause(); else if (!document.getElementById('view-drift').hidden) startDrift();
+    if (document.hidden) { pause(); stopSound(); document.getElementById('drift-sound').setAttribute('aria-pressed', 'false'); } else if (!document.getElementById('view-drift').hidden) startDrift();
   });
   document.getElementById('drift-home').addEventListener('click', () => { home = { x: 0, y: 0 }; auto = false; syncAuto(); });
   document.getElementById('drift-auto').addEventListener('click', () => { auto = !auto; home = null; syncAuto(); });
+  const snd = document.getElementById('drift-sound');
+  snd.addEventListener('click', () => { toggleSound(); snd.setAttribute('aria-pressed', soundOn()); });
 }
 
 function syncAuto() { document.getElementById('drift-auto').setAttribute('aria-pressed', auto); }
@@ -654,7 +1074,9 @@ export function initDrift(cfg = {}, postList = []) {
   canvas = document.getElementById('drift-canvas');
   if (!canvas) return;
   ctx = canvas.getContext('2d', { alpha: false });
-  hud = { coords: document.getElementById('drift-coords'), near: document.getElementById('drift-near'), hint: document.getElementById('drift-hint') };
+  const $ = id => document.getElementById(id);
+  hud = { coords: $('drift-coords'), speed: $('drift-speed'), arrow: $('drift-arrow'), hint: $('drift-hint'),
+    card: $('drift-card'), kicker: $('drift-kicker'), name: $('drift-name'), sub: $('drift-sub') };
   painted = (cfg.layers || []).filter(l => l.src);
   posts = postList;
   pics = posts.flatMap(p => p.items.filter(it => it.type === 'image').map(item => ({ post: p, item })));
@@ -671,10 +1093,11 @@ export function startDrift() {
   makeSprites();
   resize();
   running = true;
-  lastT = 0;
+  lastT = 0; tuneT = 0;
+  nearest = null; hud.card.classList.remove('in');
   clearTimeout(hintTimer);
   hud.hint.classList.remove('gone');
-  hintTimer = setTimeout(hideHint, 6000);
+  hintTimer = setTimeout(hideHint, 7000);
   raf = requestAnimationFrame(frame);
 }
 
@@ -687,5 +1110,7 @@ export function stopDrift() {
   if (!running) return;
   pause();
   keys.clear();
+  stopSound();
+  document.getElementById('drift-sound')?.setAttribute('aria-pressed', 'false');
   save('drift', { x: Math.round(cam.x), y: Math.round(cam.y) });
 }
