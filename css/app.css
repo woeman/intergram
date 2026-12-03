@@ -399,26 +399,37 @@ legend { font: 700 12px var(--type); text-transform: uppercase; letter-spacing: 
 .cmts .cmts .cmts .cmts > .cmt { --lc: var(--psy1); }
 .cmts .cmts .cmts .cmts .cmts > .cmt { --lc: var(--psy3); }
 .cmts .cmts .cmts .cmts .cmts .cmts > .cmt { --lc: var(--muted); }
-.cmt .rail { position: absolute; left: 0; top: 38px; bottom: 0; width: 16px; padding: 0; border: 0; background: none; cursor: pointer; }
-.cmt .rail::before { content: ""; position: absolute; left: 6px; top: 0; bottom: 4px; width: 2px; background: color-mix(in srgb, var(--lc) 60%, transparent); border-radius: 2px; }
+.cmt .rail { position: absolute; left: -4px; top: 38px; bottom: 0; width: 20px; padding: 0; border: 0; background: none; cursor: pointer; }
+.cmt .rail::before { content: ""; position: absolute; left: 10px; top: 0; bottom: 4px; width: 2px; background: color-mix(in srgb, var(--lc) 60%, transparent); border-radius: 2px; transition: background .15s, width .15s; }
 .cmt .rail:hover::before { background: var(--lc); width: 3px; }
-.cmt-head { display: flex; align-items: center; gap: 7px; font: 13px var(--type); margin-left: -16px; }
-.cmt-head .avatar { width: 24px; height: 24px; font-size: 10px; box-shadow: 0 0 0 2px var(--lc); }
-.cmt-head .by { color: var(--lc); }
+.cmt-head { display: flex; align-items: center; gap: 7px; font: 13px var(--type); margin-left: -16px; min-height: 34px; cursor: pointer; scroll-margin-top: 90px; -webkit-tap-highlight-color: transparent; border-radius: 4px; }
+.cmt-head:hover .by { text-decoration: underline; text-underline-offset: 3px; }
+.cmt-head .avatar { width: 24px; height: 24px; font-size: 10px; box-shadow: 0 0 0 2px var(--lc); flex: none; }
+.cmt-head .by { color: var(--lc); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .op-tag { font: 700 10px var(--type); background: var(--accent); color: var(--paperInk); padding: 0 4px; letter-spacing: .08em; }
-.fold { margin-left: auto; border: 0; background: none; cursor: pointer; font: 700 13px var(--type); color: var(--muted); padding: 2px 8px; border-radius: 3px; }
-.fold:hover { background: color-mix(in srgb, var(--ink) 12%, transparent); }
-.fold .when-shut, .cmt.folded > .cmt-head .fold .when-open { display: none; }
-.cmt.folded > .cmt-head .fold .when-shut { display: inline; color: var(--lc); }
+.shut-note { display: none; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.shut-note .hid { color: var(--lc); font-weight: 700; }
+.fold { margin-left: auto; flex: none; display: grid; place-items: center; width: 34px; height: 34px; border: 0; background: none; cursor: pointer; color: var(--muted); padding: 0; border-radius: 50%; }
+.fold svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.fold .plus { display: none; }
+.fold:hover, .fold:focus-visible { color: var(--lc); background: color-mix(in srgb, var(--ink) 12%, transparent); }
+.cmt.folded > .cmt-head .fold { color: var(--lc); }
+.cmt.folded > .cmt-head .fold .plus { display: inline; }
+.cmt.folded > .cmt-head .shut-note { display: inline; }
+.cmt.folded > .cmt-head { background: color-mix(in srgb, var(--lc) 10%, transparent); padding-right: 0; margin-bottom: 2px;
+  outline: 1px dashed color-mix(in srgb, var(--lc) 45%, transparent); outline-offset: -1px; }
 .cmt.folded > .cmt-body, .cmt.folded > .cmts, .cmt.folded > .rail { display: none; }
-.cmt.folded { opacity: .8; }
+.cmt-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0 2px; }
+.cmt-bar .cmt-count { margin: 0; }
+.fold-all { color: var(--ink); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); padding: 6px 12px; font-size: 11px; }
+.fold-all[aria-pressed="true"] { box-shadow: 0 1px 0 var(--ink); transform: translateY(2px); }
 .cmt-body { padding-left: 15px; }
 .cmt-body p { margin: 3px 0 0; font: 14.5px/1.45 var(--type); white-space: pre-line; overflow-wrap: anywhere; }
 @media (max-width: 520px) {
   .cmt { padding-left: 12px; }
   .cmt-head { margin-left: -12px; }
-  .cmt .rail { width: 12px; }
-  .cmt .rail::before { left: 4px; }
+  .cmt .rail { width: 16px; }
+  .cmt .rail::before { left: 8px; }
   .cmt-body { padding-left: 13px; }
   .thread-full h1 { font-size: 22px; }
 }
