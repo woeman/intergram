@@ -19,7 +19,13 @@ const STOP = new Set(('the and but for not you your yours are was were this that
   'been being some much many more most also only even ever still because because maybe does doesn did didnt dont cant wont ' +
   'its it\'s i\'m im ive i\'ve youre you\'re thats that\'s isnt aren wasnt over under again other another every each such ' +
   'think know thing things stuff yeah okay sure well good great nice anyone someone something everyone everything nothing ' +
-  'make made getting going gonna wanna want need anything hello thanks thank please sorry').split(' '));
+  'make made getting going gonna wanna want need anything hello thanks thank please sorry ' +
+  'look looks looked looking taken take takes took seen seeing best better worst week weeks today yesterday tomorrow ' +
+  'honestly actually literally basically totally probably definitely deserved tired little bigger small large huge ' +
+  'brilliant amazing awesome lovely beautiful gorgeous terrible awful perfect pretty quite rather always never ' +
+  'people person everybody nobody somebody somewhere anywhere everywhere year years time times there\'s where\'s ' +
+  'said says saying tell told asked asking feel feels felt seems seemed reckon guess mean means believe agree ' +
+  'first second last next other same different whole right left wrong true real still enough').split(' '));
 
 let V = { voices: {}, topics: [], awards: [] };   // the writing
 let S = blank();                                   // your saved state
@@ -132,10 +138,11 @@ function fill(line, ctx, voice) {
 
 function lineFor(handle, mood, ctx, used) {
   const v = V.voices[handle] || {};
-  const order = { back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], attack: ['attack'], defend: ['defend'], remove: ['remove'], reply: ['reply'] }[mood] || ['reply'];
+  const order = { back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], attack: ['attack'], defend: ['defend'], remove: ['remove'], heated: ['heated', 'argue'], gawk: ['gawk'], reply: ['reply'] }[mood] || ['reply'];
   for (const m of order) {
-    const options = (v[m] || []).map(l => fill(l, ctx, v)).filter(l => l && !used.has(l));
-    if (options.length) return pick(options);
+    // each written line is used once per thread, however its blanks were filled in
+    const options = (v[m] || []).filter(l => !used.has(l)).map(l => [l, fill(l, ctx, v)]).filter(([, t]) => t && !used.has(t));
+    if (options.length) { const [raw, text] = pick(options); used.add(raw); return text; }
   }
   return null;
 }
@@ -168,7 +175,7 @@ function threadInfo(threadId) {
   const t = world.thread(threadId);
   const local = S.items.filter(i => i.thread === threadId && !i.mine).map(i => i.by);
   const people = [...new Set([...(t?.people || []), ...local])].filter(ordinary);
-  return { op: t?.by, c: t?.c, people, regulars: (world.regulars(t?.c) || []).filter(ordinary) };
+  return { op: t?.by, c: t?.c, kind: t?.kind || 'forum', guests: (t?.guests || []).filter(ordinary), people, regulars: (t?.regulars || world.regulars(t?.c) || []).filter(ordinary) };
 }
 
 function usedLines(threadId) { return new Set(S.items.filter(i => i.thread === threadId).map(i => i.text)); }
@@ -252,21 +259,28 @@ function planAward(x, info) {
 }
 
 // A pile-on: three or four haters (gaslighting, disagreeing, hostile, mocking), someone sticking up for you
-// because you're "only human", a long back-and-forth, then the moderators remove the lot.
-function planPileOn(mine, ctx, used, start) {
+// because you're "only human", a back-and-forth that gets more heated, then the moderators remove the lot.
+// In Crosstalk the fights run long (the second defender joins, onlookers drop in); elsewhere they're short.
+function planPileOn(mine, ctx, used, start, kind) {
+  const big = kind === 'forum';
   const role = r => Object.keys(V.voices).filter(h => V.voices[h].role === r);
-  const haters = role('hater').sort(() => Math.random() - .5).slice(0, chance(.5) ? 4 : 3);
-  const defender = pick(role('defender'));
+  const haters = role('hater').sort(() => Math.random() - .5).slice(0, big || chance(.5) ? 4 : 3);
+  const defenders = role('defender').sort(() => Math.random() - .5);
   const mod = pick(role('moderator'));
-  if (haters.length < 2 || !defender || !mod) return;
+  if (haters.length < 2 || !defenders.length || !mod) return;
   const pileId = newId();
   const fight = [];
-  const say = (by, mood, parent, at, them) => {
-    const text = lineFor(by, mood, { ...ctx, them: them ? callName(them) : undefined }, used);
+  const say = (by, mood, parent, at, heat = 0) => {
+    const them = parent.mine ? undefined : callName(parent.by);
+    let text = lineFor(by, mood, { ...ctx, them }, used);
+    if (!text && mood === 'heated') text = lineFor(by, 'argue', { ...ctx, them }, used);
     if (!text) return null;
+    // really heated: some of them lose control of the caps key
+    if (heat >= 3 && V.voices[by]?.role === 'hater' && chance(.35) && text === text.toLowerCase()) text = text.toUpperCase();
     used.add(text);
     const r = charReply({ thread: mine.thread, parent: parent.id, by, text, at, to: parent.by, mood });
     r.pile = pileId;
+    if (heat) r.heat = heat;
     fight.push(r);
     return r;
   };
@@ -274,37 +288,56 @@ function planPileOn(mine, ctx, used, start) {
   // the haters arrive, some piling onto each other
   const hits = [];
   haters.forEach((h, i) => {
-    if (i) at += rnd(20, 80) * 1e3;
+    if (i) at += rnd(15, 70) * 1e3;
     const onto = i >= 2 && chance(.4) ? pick(hits) : mine;
     const r = say(h, 'attack', onto, at);
     if (r) { hits.push(r); addNote({ at, kind: 'reply', thread: mine.thread, item: r.id, by: h, text: r.text }); }
   });
   if (!hits.length) return;
   // someone steps in, answering the worst of it
-  at += rnd(50, 150) * 1e3;
-  const d = say(defender, 'defend', chance(.5) ? mine : hits.at(-1), at);
-  if (d) addNote({ at, kind: 'defend', thread: mine.thread, item: d.id, by: defender });
+  at += rnd(40, 120) * 1e3;
+  const side = [defenders[0]];
+  const d = say(defenders[0], 'defend', chance(.5) ? mine : hits.at(-1), at);
+  if (d) addNote({ at, kind: 'defend', thread: mine.thread, item: d.id, by: defenders[0] });
   // and it all kicks off
   let last = d || hits.at(-1);
-  const rounds = Math.floor(rnd(4, 8));
+  const rounds = big ? Math.floor(rnd(20, 30)) : Math.floor(rnd(3, 6));
+  const onlookers = Object.keys(V.voices).filter(h => V.voices[h].gawk).sort(() => Math.random() - .5);
   for (let k = 0; k < rounds; k++) {
-    at += rnd(25, 110) * 1e3;
-    const lastIsDefender = last.by === defender;
-    const by = lastIsDefender || chance(.25) ? pick(haters.filter(h => h !== last.by)) : defender;
-    // most replies answer the one before; some go back to the defender's first comment, or to your comment
-    const target = chance(.7) ? last : chance(.5) && d ? d : pick(hits);
-    if (target.by === by) continue;
-    const r = say(by, 'argue', target, at, target.by);
+    at += (big ? rnd(18, 75) : rnd(25, 110)) * 1e3;
+    const heat = !big ? 0 : k < 4 ? 0 : k < 10 ? 1 : k < 17 ? 2 : 3;
+    // halfway through a big fight the other defender piles in
+    if (big && k === 6 && defenders[1]) {
+      side.push(defenders[1]);
+      const r = say(defenders[1], 'defend', pick(hits), at, heat);
+      if (r) { last = r; addNote({ at, kind: 'defend', thread: mine.thread, item: r.id, by: defenders[1] }); }
+      continue;
+    }
+    // now and then someone from the neighbourhood wanders in to watch
+    if (big && onlookers.length && (k === 3 || k === 11 || k === 19 || k === 26)) {
+      const g = onlookers.shift();
+      const text = lineFor(g, 'gawk', ctx, used);
+      if (text) { used.add(text); const r = charReply({ thread: mine.thread, parent: chance(.5) ? mine.id : last.id, by: g, text, at, to: last.by, mood: 'gawk' }); r.pile = pileId; fight.push(r); }
+      continue;
+    }
+    const lastIsDefender = side.includes(last.by);
+    // haters answer the defenders, the defenders answer back, and sometimes the haters turn on each other
+    const by = lastIsDefender || chance(.3) ? pick(haters.filter(h => h !== last.by)) : pick(side);
+    let target = chance(.72) ? last : chance(.5) && d ? d : pick(hits);
+    if (target?.by === by) target = fight.filter(f => f.by !== by && f.mood !== 'gawk').at(-1);
+    if (!target) continue;
+    const r = say(by, heat ? 'heated' : 'argue', target, at, heat);
     if (r) last = r;
     if (k === 2) addNote({ at, kind: 'argue', thread: mine.thread, item: r?.id || last.id, by, other: target.by });
+    if (big && k === 16) addNote({ at, kind: 'heated', thread: mine.thread, item: r?.id || last.id, n: fight.length });
   }
   // the moderators arrive and sweep it all away
-  at += rnd(90, 240) * 1e3;
+  at += (big ? rnd(60, 150) : rnd(90, 240)) * 1e3;
   const n = fight.length;
   const text = lineFor(mod, 'remove', { ...ctx, n }, used);
   const m = charReply({ thread: mine.thread, parent: mine.id, by: mod, text, at, to: mine.by, mood: 'remove' });
   m.removes = fight.map(x => x.id);
-  S.piles[pileId] = { removeAt: at, by: mod, members: [...haters, defender] };
+  S.piles[pileId] = { removeAt: at, by: mod, members: [...haters, ...side] };
   addNote({ at, kind: 'mod', thread: mine.thread, item: m.id, by: mod, n });
 }
 
@@ -350,6 +383,8 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
     if (rounds >= 3 && chance(.4) && V.voices[addressed].bye) add(addressed, lineFor(addressed, 'bye', ctx, used), 'bye');
     else if (chance(p)) add(addressed, lineFor(addressed, parentItem ? 'back' : (question ? 'ask' : 'reply'), ctx, used), 'back');
   }
+  // 1b. anyone who always turns up in a place (Kreel, at the market)
+  for (const g of info.guests || []) if (chance(.85)) add(g, lineFor(g, question ? 'ask' : 'reply', ctx, used), 'reply');
   // 2. topics your comment touched on
   for (const h of hits.sort(() => Math.random() - .5).slice(0, chance(.35) ? 2 : 1)) {
     const options = h.topic.lines.filter(l => !taken.has(l.by) && !isMe(l.by));
@@ -383,7 +418,7 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   });
   // Sometimes the haters find you. Always on your very first comment.
   const firstEver = S.items.filter(i => i.mine).length === 1;
-  if (firstEver || chance(.45)) planPileOn(mine, { ...ctx }, used, mine.at + rnd(25, 50) * 1e3);
+  if (firstEver || chance(info.kind === 'forum' ? .5 : .3)) planPileOn(mine, { ...ctx }, used, mine.at + rnd(25, 50) * 1e3, info.kind);
   const boost = 1 + hits.length * 0.4 + Math.min(mine.text.length / 240, 0.8);
   mine.parentBy = addressed;
   planVotes(mine, boost, false);

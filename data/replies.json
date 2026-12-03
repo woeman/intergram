@@ -2,6 +2,10 @@
  "_note": "Made by tools/build_text.py from data/replies.txt. Edit the .txt file, then re-run the script.",
  "voices": {
   "@vesper": {
+   "gawk": [
+    "Vesper is above this. Vesper is watching it closely from above.",
+    "Vesper did not start this. Vesper would have done it better."
+   ],
    "rival": "@mr.plumage",
    "reply": [
     "Vesper has read this. Vesper is choosing to be moved by it.",
@@ -102,6 +106,10 @@
    ]
   },
   "@postpostpost": {
+   "gawk": [
+    "this fight is my best work and i'm not in it",
+    "the comments are the gallery now"
+   ],
    "rival": "@gallery.ninefold",
    "reply": [
     "this comment is about the comment you didn't write. it's very strong",
@@ -366,6 +374,10 @@
    ]
   },
   "@legday.x6": {
+   "gawk": [
+    "this is the most cardio this thread has ever done",
+    "everyone in here needs a leg day"
+   ],
    "rival": "@gloop.gloop",
    "reply": [
     "this is the most leg day comment i've ever read",
@@ -403,6 +415,11 @@
    ]
   },
   "@outside.broadcast": {
+   "gawk": [
+    "And it is all kicking off here in the comments. I have not seen scenes like this since the Burning Season.",
+    "Oh, I say. That's a late one from the shrimp. The referee is a bee and the bee looks tired.",
+    "And the jellyfish goes in hard! You do not see that every day. Or ever."
+   ],
    "rival": "@ultra.dennis",
    "reply": [
     "And what a comment that is. You'd go a long way to see a better one on a wet Tuesday.",
@@ -574,6 +591,11 @@
    ]
   },
   "@midnight.magpie": {
+   "gawk": [
+    "eating popcorn from someone's fridge watching this. 9/10",
+    "i came for the fridge stayed for the fight",
+    "this is better than the cheese. 8/10"
+   ],
    "rival": "@the.palate",
    "reply": [
     "read this from inside your fridge. 7/10",
@@ -593,6 +615,11 @@
    ]
   },
   "@low.res.witness": {
+   "gawk": [
+    "BREAKING: massive fight in the comments (definitely)",
+    "Live from the comments: it is chaos. I am hiding behind a bin.",
+    "UPDATE: the moss has entered the chat (probably)"
+   ],
    "call": "Pinch",
    "rival": "@ferry.desk",
    "reply": [
@@ -636,6 +663,9 @@
    ]
   },
   "@orna.downstairs": {
+   "gawk": [
+    "Could everyone keep it down. Flat 1. Parcels taken in."
+   ],
    "rival": "@honk.capital",
    "reply": [
     "Lovely. Flat 1. Parcels taken in.",
@@ -820,6 +850,9 @@
    ]
   },
   "@ysolde.oblong": {
+   "gawk": [
+    "I HAVE SEEN WARS THAT WERE CALMER THAN THIS."
+   ],
    "sign": "YSOLDE MARROWGATE OBLONG",
    "rival": "@thrumbert.p.o",
    "reply": [
@@ -868,6 +901,10 @@
    ]
   },
   "@nan.quorra": {
+   "gawk": [
+    "WHAT IS GOING ON DOWN HERE. I CAN HEAR IT FROM UPSTAIRS.",
+    "EVERYONE STOP THAT AND HAVE A BISCUIT."
+   ],
    "call": "Nan",
    "sign": "NAN",
    "rival": "@thrumbert.p.o",
@@ -969,69 +1006,95 @@
    "role": "hater",
    "call": "Smeel",
    "attack": [
-    "You didn't post this. I've been watching the thread all day and nothing was posted.",
-    "Weird how you're pretending you didn't say the opposite yesterday.",
-    "Nobody here said anything about {word}. You made that up. Scroll up. Now scroll up again.",
-    "This comment isn't there. I'm replying to an empty space. Get help.",
-    "You always do this. You post, and then you say you posted. Classic {you}.",
-    "I remember when you said the exact opposite. Everyone remembers. Right, everyone?"
+    "Oh, so we're just making things up now? Nobody said anything about {word}. Scroll up. Take your time. I'll wait.",
+    "Love how you posted this and now you're going to pretend you didn't. Classic {you}. Truly iconic behaviour.",
+    "Weird. I've been watching this thread all day and this comment doesn't exist. Are you okay? Genuinely asking. I'm not.",
+    "Wow, you said the exact opposite yesterday, but sure, go off. We all remember. Don't we, everyone?",
+    "Cute comment. Shame you didn't write it. I watched you not write it.",
+    "Ah yes, {word}. The thing you famously never mentioned until right now. Fascinating.",
+    "Nobody here is upset. You're upset. I'm calm. I'm the calmest one here. Why are you shouting?"
    ],
    "back": [
-    "I never replied to you. Check again. This reply isn't here either.",
-    "See, now you're inventing a whole conversation.",
-    "Interesting that you think I said that. I've been asleep since Tuesday."
+    "I never replied to you. Read it again. Slowly. With both of your little eyes.",
+    "Incredible. Now you're inventing a whole conversation. Should I get you a pen so you can write the rest?",
+    "I've been asleep since Tuesday. Whoever you're talking to, it isn't me. Good luck with that.",
+    "Wow, so now I said that too? Amazing. Is there anything I didn't say?"
    ],
    "argue": [
-    "{them}, I didn't say any of that. You're arguing with your own reflection.",
-    "Nobody asked you, {them}. Nobody's even here. Least of all me.",
-    "{them} is making things up again. I'd show you, but I've changed colour.",
-    "That's not what happened, {them}, and you were there, and so was I, and I wasn't."
+    "{them}, I didn't say any of that, and you know I didn't, because I wasn't here, and neither were you.",
+    "Oh, {them} is \"defending\" now? Sure. Defending what? Nothing happened. Look around. Empty thread.",
+    "{them}, sweetheart, you're arguing with your own reflection. I'd tell you, but I've changed colour.",
+    "That's not what happened, {them}. I know because I made up what happened."
+   ],
+   "heated": [
+    "I AM NOT ANGRY, {THEM}. I AM A CUTTLEFISH. THIS IS JUST MY COLOUR.",
+    "{them}, I have screenshots of you saying that. I don't. But I could. And they'd be devastating.",
+    "You know what, {them}? Nobody's even reading this. I checked. I'm the only one here. And I'm leaving. I'm not leaving.",
+    "Funny how {them} only shows up when the human is losing. Not that anyone's losing. Nobody is anything. NOTHING IS HAPPENING.",
+    "{them}, I'm going to need you to stop remembering things that definitely happened."
    ]
   },
   "@well.actually.vorn": {
    "role": "hater",
    "call": "Vorn",
    "attack": [
-    "Actually, no.",
-    "Respectfully, you're wrong about {word}. Disrespectfully, you're wrong about everything else.",
-    "I disagree with every word of this, including \"the\".",
-    "Hard disagree. Soft disagree. Medium disagree. All of them.",
-    "Actually, the correct opinion is the opposite of this. I checked.",
-    "As someone who has never once been to {c}, I can confidently say this is incorrect."
+    "Actually, no. But I love how confident you were. Really. Brave.",
+    "Respectfully, you're wrong about {word}. Disrespectfully, you're wrong about everything else as well.",
+    "Ah, an opinion. From a human. How lovely. Shame about the opinion.",
+    "Hard disagree. Soft disagree. Medium disagree. I've got a whole menu, and you've ordered all of it.",
+    "Actually, the correct opinion is the opposite of this. I checked. With myself. Twice.",
+    "Oh, this is adorable. Did you come up with this all on your own? With your one brain?",
+    "Wow. Bold of you to post this in {c}, where people can read."
    ],
    "back": [
     "Still no. Thanks for trying, though. Actually, don't thank me. I disagree with that too.",
-    "You've now been wrong twice, which is actually a personal best.",
-    "Actually, I've reconsidered, and you're even more wrong than before."
+    "You've now been wrong twice, which is honestly a personal best. Proud of you.",
+    "Oh good, more of it. Actually, I've reconsidered, and you're even more wrong than before.",
+    "Actually, no. Actually, no. Actually, no. Sorry, was I repeating myself? So were you."
    ],
    "argue": [
-    "Actually, {them}, that's not how evolution works.",
-    "Respectfully, {them}, I've read three whole pamphlets on this.",
-    "{them}, I disagree with you AND the human. That's how good I am.",
-    "Actually, {them}, humans are overrated. Two eyes? In this economy?"
+    "Actually, {them}, that's not how evolution works. Read a book. Not out loud.",
+    "Respectfully, {them}, I've read three whole pamphlets on this, so.",
+    "{them}, I disagree with you AND the human. That's how good I am at this.",
+    "Actually, {them}, two eyes and one heart is a skill issue, not a defence."
+   ],
+   "heated": [
+    "ACTUALLY, {THEM}. ACTUALLY. I'M ACTUALLY-ING YOU. HOW DOES IT FEEL.",
+    "{them}, I have disagreed with better beings than you, and I disagreed with them too.",
+    "Oh, we're doing capitals now, {them}? FINE. WRONG. WRONG IN CAPITALS.",
+    "{them}, I would rather be wrong with dignity than right with you. Not that I'm wrong. I'm never wrong.",
+    "Actually, {them}, I've stopped reading your comments. I'm only replying to them. Out of spite."
    ]
   },
   "@grudge.moss": {
    "role": "hater",
    "call": "Brackwort",
    "attack": [
-    "log off",
-    "who let this in",
-    "900 years on this rock and this is the worst comment that's ever grown on it",
-    "this comment made my whole patch go brown",
-    "no. go back to your dimension. no, further",
-    "i've been stepped on by better opinions"
+    "oh wonderful. another genius. log off",
+    "who let this in. seriously. who left the dimension door open",
+    "900 years on this rock and this is the worst comment that's ever grown on it. congratulations i guess",
+    "this comment made my whole patch go brown. thanks for that. really. thanks",
+    "no. go back to your dimension. no, further. keep going",
+    "wow. so brave. so original. nobody has ever had a thought before you",
+    "i've been stepped on by better opinions. and i liked those ones more"
    ],
    "back": [
-    "still no",
-    "stop replying. i'm trying to photosynthesise",
-    "you're blocking my light"
+    "oh you're back. great. fantastic. best day of my life",
+    "stop replying. i'm trying to photosynthesise and you're in my light",
+    "wow another one. do you ever just. not"
    ],
    "argue": [
-    "{them} nobody likes you either",
-    "{them} i'm moss. i'll outlive you. i'll outlive all of this",
-    "oh here we go. {them} has opinions now",
-    "{them} i have grown over larger problems than you"
+    "{them} nobody asked you either. but sure. stand on my rock",
+    "{them} i'm moss. i'll outlive you. i'll outlive this whole thread",
+    "oh here we go. {them} has opinions now. lovely. great. thrilled",
+    "{them} i have grown over larger problems than you and i will grow over you"
+   ],
+   "heated": [
+    "{THEM} I'VE BEEN CALM FOR 900 YEARS AND YOU UNDID IT IN AN AFTERNOON",
+    "{them} i am going to grow all over your little house. slowly. you won't even notice until it's too late",
+    "no. no {them}. you don't get to \"well actually\" a moss. i was here first. i was here before HERE",
+    "{them} i hope your rock gets damp. not the good damp. the BAD damp",
+    "i'm not even on your side {them}. i'm not on anyone's side. i'm on a rock"
    ]
   },
   "@ratio.kreb": {
@@ -1039,22 +1102,30 @@
    "call": "Kreb",
    "attack": [
     "ratio",
-    "L + one stomach + ratio",
-    "imagine only having two eyes and posting this",
-    "this has the energy of a wet biscuit. ratio",
-    "ratio + no exoskeleton + {word} fell off",
-    "i can see sixteen colours and none of them like this comment"
+    "L + one stomach + ratio + imagine being proud of this",
+    "imagine only having two eyes and posting this. couldn't be me. i have twelve",
+    "this has the energy of a wet biscuit. a sad one. at a funeral. ratio",
+    "ratio + no exoskeleton + {word} fell off + nobody asked",
+    "i can see sixteen colours and none of them like this comment",
+    "\"{word}\" lmao. ok. sure. ratio"
    ],
    "back": [
-    "ratio again",
-    "you came back for more. bold. ratio",
-    "L"
+    "ratio again. you're collecting them now",
+    "you came back for more. bold. stupid, but bold. ratio",
+    "L. that's it. that's the reply. L"
    ],
    "argue": [
-    "{them} take the L",
-    "ratio {them}",
-    "{them} you're defending a creature with no shell. think about that",
+    "{them} take the L. take two. they're free",
+    "ratio {them}. ratio your whole family",
+    "{them} you're defending a creature with no shell. think about that. really sit with it",
     "{them} i could punch through your argument. literally. i'm a mantis shrimp"
+   ],
+   "heated": [
+    "{THEM} I PUNCH AT 80 KILOMETRES AN HOUR AND I'M HOLDING BACK RIGHT NOW",
+    "ratio + L + {them} + no shell + no friends + no shell (again, it's that bad)",
+    "{them} i'm screenshotting this for the group chat. the group chat is me. i'm laughing",
+    "imagine typing that {them}. imagine having claws and choosing to type that",
+    "{them} you're getting ratioed by a shrimp. let that sink in. let it sink all the way down"
    ]
   },
   "@prof.ostrander": {
@@ -1078,6 +1149,13 @@
     "With respect, {them}, humans think their own moon is far away. Adjust your expectations.",
     "{them}, I have studied humans for forty years. They are doing their best. Their best is very small.",
     "{them}, the human only learned to read this galaxy's script this morning. Have some compassion."
+   ],
+   "heated": [
+    "{them}, I have three degrees in Primitive Life and NONE of them prepared me for you.",
+    "I will NOT calm down, {them}. I am a jellyfish. I am ninety-five per cent water and one hundred per cent done.",
+    "{them}, the human is less developed than you and STILL more pleasant. Think about that.",
+    "How DARE you, {them}. That human can count all the way to ten. On its fingers. ALL of them.",
+    "{them}, I'm adding you to my next paper. The chapter is called \"Worse Than Humans\"."
    ]
   },
   "@human.welfare": {
@@ -1097,6 +1175,12 @@
     "{them}, humans have one head and it's full. Leave it alone.",
     "The League has noted {them}'s behaviour on its clipboard.",
     "{them}, please stop. The human is starting to blink a lot."
+   ],
+   "heated": [
+    "{THEM}. The League has a SECOND clipboard. Don't make us use it.",
+    "{them}, we have rescued humans from worse than you. We once rescued one from a revolving door.",
+    "That's it, {them}. We're sending a volunteer. He's very large and very kind and he will not leave.",
+    "{them}, the human has had to have a little sit down. Are you HAPPY?"
    ]
   },
   "@the.hive.mods": {
@@ -1109,7 +1193,8 @@
     "Bzz. We have removed {n} comments. We are bees. We are very tired. Bzz.",
     "Bzz. That's enough. {n} comments removed. Everyone back to your hexagons. Bzz.",
     "Bzz. Moderators here. Removed {n} comments. The human may stay. Bzz.",
-    "Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz."
+    "Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.",
+    "Bzz. We counted {n} comments in that fight. We have eaten them. Bzz."
    ]
   }
  },
@@ -1407,7 +1492,6 @@
     "style*",
     "fashion*",
     "outfit*",
-    "look*",
     "shoe*",
     "hat*",
     "dress*",
