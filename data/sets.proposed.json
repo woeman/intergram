@@ -1,0 +1,1071 @@
+{
+ "_note": "Proposed grouping of artwork into posts. Each set becomes one post you swipe through. Waiting for the owner's review.",
+ "sets": [
+  {
+   "label": "Understudy Weather: big stage spectacle",
+   "items": [
+    "bd54092bec7e",
+    "4efcf854ca11",
+    "a9e63f643014",
+    "e020c8f5012d"
+   ],
+   "review": [
+    0,
+    5,
+    14,
+    12
+   ]
+  },
+  {
+   "label": "Understudy Weather: divas at rest",
+   "items": [
+    "a930f1abc569",
+    "8f68395c6afc",
+    "1d5d024cf9e7"
+   ],
+   "review": [
+    2,
+    9,
+    16
+   ]
+  },
+  {
+   "label": "Understudy Weather: backstage crew",
+   "items": [
+    "c9cce005dd46",
+    "1769c9db2848",
+    "bf1bff0785dc",
+    "c7f3a57928d1"
+   ],
+   "review": [
+    1,
+    8,
+    13,
+    4
+   ]
+  },
+  {
+   "label": "Understudy Weather: trench-coat detectives",
+   "items": [
+    "eae398488546",
+    "bb8d816b754c"
+   ],
+   "review": [
+    3,
+    7
+   ]
+  },
+  {
+   "label": "Understudy Weather: dressing-room lounging",
+   "items": [
+    "06b8b4b068d3",
+    "70a5c30ea2e0"
+   ],
+   "review": [
+    6,
+    15
+   ]
+  },
+  {
+   "label": "Understudy Weather: bad weather, good mood",
+   "items": [
+    "791bb632fd55",
+    "003614815105"
+   ],
+   "review": [
+    10,
+    11
+   ]
+  },
+  {
+   "label": "Dry Clean Only: beauty counter",
+   "items": [
+    "6b0004e5b760",
+    "bc68924a55f5",
+    "b1d84636d2c3"
+   ],
+   "review": [
+    18,
+    21,
+    19
+   ]
+  },
+  {
+   "label": "Dry Clean Only: runway looks",
+   "items": [
+    "3bb050eb5972",
+    "ee90201c2a46",
+    "51d0f692fd5a",
+    "f7ee3fae2bc0"
+   ],
+   "review": [
+    20,
+    26,
+    28,
+    27
+   ]
+  },
+  {
+   "label": "Dry Clean Only: home cooking",
+   "items": [
+    "94a6b22eda48",
+    "7eaa7a6f9f31",
+    "2cf5c01e67e4"
+   ],
+   "review": [
+    22,
+    31,
+    25
+   ]
+  },
+  {
+   "label": "Dry Clean Only: dessert trolley",
+   "items": [
+    "c6c3f7fcb3be",
+    "a2777ccf4a46",
+    "6aa279b43f63"
+   ],
+   "review": [
+    23,
+    24,
+    30
+   ]
+  },
+  {
+   "label": "Dry Clean Only: laundry and tailoring",
+   "items": [
+    "25b4e69bf6c8",
+    "74ad7680105b"
+   ],
+   "review": [
+    17,
+    29
+   ]
+  },
+  {
+   "label": "Dry Clean Only: accessories",
+   "items": [
+    "dc0af255e6eb",
+    "6a16de77ad1d"
+   ],
+   "review": [
+    32,
+    33
+   ]
+  },
+  {
+   "label": "Dressing Moons: glamour shoot",
+   "items": [
+    "37b54db84e94",
+    "a8c023fad0cd"
+   ],
+   "review": [
+    34,
+    35
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: crabs with tools",
+   "items": [
+    "ce18c017f148",
+    "ad14a366181e"
+   ],
+   "review": [
+    39,
+    49
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: space commuters",
+   "items": [
+    "468afbeac46f",
+    "560e418bf281",
+    "2a821d1950b1"
+   ],
+   "review": [
+    43,
+    47,
+    46
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: food incidents",
+   "items": [
+    "bcc31e8cb8d2",
+    "122a2abdd2f3",
+    "517126104aa5"
+   ],
+   "review": [
+    44,
+    48,
+    52
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: very long animals",
+   "items": [
+    "d2433a0a619e",
+    "59017a0d6ba7",
+    "060c91a068dd"
+   ],
+   "review": [
+    36,
+    45,
+    51
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: dinner out",
+   "items": [
+    "04a406cdb5dc",
+    "c156bb4fe2d4"
+   ],
+   "review": [
+    37,
+    40
+   ]
+  },
+  {
+   "label": "Low Resolution Witnesses: events",
+   "items": [
+    "8928f9b9eaa2",
+    "e2782830c228",
+    "34f44772d936",
+    "edd1a0e953cc"
+   ],
+   "review": [
+    38,
+    50,
+    41,
+    42
+   ]
+  },
+  {
+   "label": "Outside Broadcast: court and course",
+   "items": [
+    "121226befd2c",
+    "b9964330dcc2"
+   ],
+   "review": [
+    54,
+    58
+   ]
+  },
+  {
+   "label": "Outside Broadcast: wheels and goals",
+   "items": [
+    "6df296918af7",
+    "5ed3b4aea35b"
+   ],
+   "review": [
+    60,
+    61
+   ]
+  },
+  {
+   "label": "Outside Broadcast: under the water",
+   "items": [
+    "997048c6989a",
+    "8434420ddfa2",
+    "c0c488f24850"
+   ],
+   "review": [
+    56,
+    59,
+    64
+   ]
+  },
+  {
+   "label": "Outside Broadcast: nature segment",
+   "items": [
+    "2740201864e5",
+    "da4de42dabb1"
+   ],
+   "review": [
+    66,
+    67
+   ]
+  },
+  {
+   "label": "Outside Broadcast: on air",
+   "items": [
+    "a6c3023b3256",
+    "0dfc3e93659c",
+    "a80a59a1ac6b"
+   ],
+   "review": [
+    53,
+    57,
+    68
+   ]
+  },
+  {
+   "label": "Outside Broadcast: field kit",
+   "items": [
+    "24812784b722",
+    "c179734191aa"
+   ],
+   "review": [
+    65,
+    69
+   ]
+  },
+  {
+   "label": "The Sponsorship Belt: luxury",
+   "items": [
+    "0cb67eb48fbe",
+    "9815fc46b9a4"
+   ],
+   "review": [
+    70,
+    71
+   ]
+  },
+  {
+   "label": "After the Test Card: the band",
+   "items": [
+    "688ac45e38b4",
+    "7d762a64dbf2",
+    "09af221b8f9c",
+    "c5d1ac685e4a"
+   ],
+   "review": [
+    72,
+    80,
+    77,
+    86
+   ]
+  },
+  {
+   "label": "After the Test Card: workshops",
+   "items": [
+    "8c248be5f94f",
+    "d477de910649"
+   ],
+   "review": [
+    74,
+    87
+   ]
+  },
+  {
+   "label": "After the Test Card: diner and tea",
+   "items": [
+    "2b37011b2b1a",
+    "6543576e4b53"
+   ],
+   "review": [
+    73,
+    75
+   ]
+  },
+  {
+   "label": "After the Test Card: black-and-white hour",
+   "items": [
+    "bf4ac932045c",
+    "f71eaf6c7390",
+    "89e95f090828"
+   ],
+   "review": [
+    76,
+    83,
+    84
+   ]
+  },
+  {
+   "label": "After the Test Card: comic panel",
+   "items": [
+    "9ff675165493",
+    "45c8dc8dbc9e"
+   ],
+   "review": [
+    81,
+    82
+   ]
+  },
+  {
+   "label": "After the Test Card: the late show",
+   "items": [
+    "a43ceadd35e8",
+    "eba3d283b5bd",
+    "1ae71b411ca8"
+   ],
+   "review": [
+    79,
+    85,
+    88
+   ]
+  },
+  {
+   "label": "Repost Archaeology",
+   "items": [
+    "8f220eb6667a"
+   ],
+   "review": [
+    89
+   ]
+  },
+  {
+   "label": "First Ferry: out the window",
+   "items": [
+    "66b0bc508ea7",
+    "6dc8db5bf8d8",
+    "a6f6acf1137b",
+    "51be6cc6b0f2"
+   ],
+   "review": [
+    90,
+    93,
+    101,
+    105
+   ]
+  },
+  {
+   "label": "First Ferry: found objects",
+   "items": [
+    "af22a3398865",
+    "412fd762f602",
+    "a741c5f42138",
+    "a33721b7e280"
+   ],
+   "review": [
+    91,
+    97,
+    94,
+    95
+   ]
+  },
+  {
+   "label": "First Ferry: the commute",
+   "items": [
+    "55fa1d773ea7",
+    "e3f7df23143c",
+    "b425d01b0c11"
+   ],
+   "review": [
+    92,
+    100,
+    99
+   ]
+  },
+  {
+   "label": "First Ferry: sea and sky",
+   "items": [
+    "6487978406de",
+    "d56f395731fc",
+    "4de8ae9c8a86",
+    "5aecef4640a6"
+   ],
+   "review": [
+    102,
+    103,
+    104,
+    106
+   ]
+  },
+  {
+   "label": "First Ferry: regulars",
+   "items": [
+    "60322fdaa7e2",
+    "9c2390f9de1a"
+   ],
+   "review": [
+    96,
+    98
+   ]
+  },
+  {
+   "label": "The Reply Section",
+   "items": [
+    "d0276aa10c41",
+    "e1ec17c80149"
+   ],
+   "review": [
+    107,
+    108
+   ]
+  },
+  {
+   "label": "The Hopeless Exchange: for sale",
+   "items": [
+    "2e990bb44712",
+    "c9bf2c26de83",
+    "7b8b8b542a4d"
+   ],
+   "review": [
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "label": "Dead Air: deep space",
+   "items": [
+    "fe4dad315d7d",
+    "ef8f41b4c305",
+    "dea4df4b9235",
+    "6eaf926b9838"
+   ],
+   "review": [
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "label": "The Funny Pages: strips one and two",
+   "items": [
+    "6766639de429",
+    "4f2b117f8971"
+   ],
+   "review": [
+    116,
+    117
+   ]
+  },
+  {
+   "label": "The Funny Pages: strips three and four",
+   "items": [
+    "367a53e0f215",
+    "d5ffa12de63a"
+   ],
+   "review": [
+    118,
+    119
+   ]
+  },
+  {
+   "label": "The Pet Internet: pampered",
+   "items": [
+    "2346c11290da",
+    "b4b329e76bdb",
+    "a1272280989f"
+   ],
+   "review": [
+    120,
+    122,
+    125
+   ]
+  },
+  {
+   "label": "The Pet Internet: house pets",
+   "items": [
+    "8a268666264e",
+    "2074391a1b04",
+    "ef48d432df74"
+   ],
+   "review": [
+    121,
+    123,
+    124
+   ]
+  },
+  {
+   "label": "The Pet Internet: big naps",
+   "items": [
+    "5e2fb303bde9",
+    "1b67e1accac8"
+   ],
+   "review": [
+    126,
+    127
+   ]
+  },
+  {
+   "label": "The Inner Sleeve",
+   "items": [
+    "f35d8d5a494b"
+   ],
+   "review": [
+    128
+   ]
+  },
+  {
+   "label": "Dial-Up Reliquaries: dancing",
+   "items": [
+    "0cafefa649b9",
+    "7c411faceba7",
+    "168eff4cae41"
+   ],
+   "review": [
+    129,
+    130,
+    132
+   ]
+  },
+  {
+   "label": "Local Colour: @min.after.school",
+   "items": [
+    "073723ebcfbb",
+    "b3d3b2b63428",
+    "55115fcb6251",
+    "ac4a61b59996"
+   ],
+   "review": [
+    133,
+    163,
+    187,
+    212
+   ]
+  },
+  {
+   "label": "Local Colour: @pel.vale",
+   "items": [
+    "642c8baf7beb",
+    "29cee26cf135",
+    "025fc0212c75",
+    "ad24a7ffc1ed"
+   ],
+   "review": [
+    135,
+    169,
+    195,
+    203
+   ]
+  },
+  {
+   "label": "Local Colour: @ferry.desk",
+   "items": [
+    "4aff83a9211d",
+    "433d48814fb3",
+    "11e1f35460d2"
+   ],
+   "review": [
+    137,
+    210,
+    220
+   ]
+  },
+  {
+   "label": "Local Colour: @orna.downstairs",
+   "items": [
+    "eb736093fa4e",
+    "69f0890a4698",
+    "dbd97430c95f",
+    "7413d5b3708f"
+   ],
+   "review": [
+    138,
+    159,
+    189,
+    198
+   ]
+  },
+  {
+   "label": "Local Colour: @quickbasic.pat",
+   "items": [
+    "146f1584469d",
+    "63c5267f4c55",
+    "ea10d154569e",
+    "ee45b0e18a88",
+    "c1691c5af842"
+   ],
+   "review": [
+    139,
+    156,
+    194,
+    205,
+    218
+   ]
+  },
+  {
+   "label": "Local Colour: @vesper.afterdark",
+   "items": [
+    "48a6a2e6a094",
+    "f7472daf2540"
+   ],
+   "review": [
+    148,
+    186
+   ]
+  },
+  {
+   "label": "Local Colour: @salvage.nine",
+   "items": [
+    "57b979e1b5f3",
+    "97ad06bb2ab8"
+   ],
+   "review": [
+    150,
+    223
+   ]
+  },
+  {
+   "label": "Local Colour: @tape_dent",
+   "items": [
+    "21fb10ccb67a",
+    "24f5315e3717"
+   ],
+   "review": [
+    158,
+    221
+   ]
+  },
+  {
+   "label": "Local Colour: @kev.and.io",
+   "items": [
+    "a842d0651cb2",
+    "a18afb014fc3"
+   ],
+   "review": [
+    170,
+    213
+   ]
+  },
+  {
+   "label": "Local Colour: @pigeon.supplement",
+   "items": [
+    "7a97069517e9",
+    "36dc2abab324"
+   ],
+   "review": [
+    171,
+    215
+   ]
+  },
+  {
+   "label": "Local Colour: @cress.upstairs",
+   "items": [
+    "ee167b025c3f",
+    "2ddbab2cabef"
+   ],
+   "review": [
+    172,
+    222
+   ]
+  },
+  {
+   "label": "Local Colour: @len.printroom",
+   "items": [
+    "8d39a744c9d3",
+    "b95798343e27"
+   ],
+   "review": [
+    175,
+    208
+   ]
+  },
+  {
+   "label": "Local Colour: @ru.airfield",
+   "items": [
+    "8d292dda865b",
+    "035cc9fc1600",
+    "b4ae87260c5e"
+   ],
+   "review": [
+    177,
+    185,
+    217
+   ]
+  },
+  {
+   "label": "Local Colour: @medlar.lanes",
+   "items": [
+    "379d1603c7e9",
+    "76320c19ff10",
+    "5cfaeac0a672"
+   ],
+   "review": [
+    178,
+    204,
+    224
+   ]
+  },
+  {
+   "label": "Local Colour: @enda.and.son",
+   "items": [
+    "3bf7fc477345",
+    "ee77b87fe8a1"
+   ],
+   "review": [
+    182,
+    216
+   ]
+  },
+  {
+   "label": "Local Colour: @belltone",
+   "items": [
+    "561cba150ee3",
+    "027ab30ad525"
+   ],
+   "review": [
+    183,
+    214
+   ]
+  },
+  {
+   "label": "Local Colour: @soundings.ivo",
+   "items": [
+    "38875ca02c0a",
+    "15d0681cc18d"
+   ],
+   "review": [
+    188,
+    226
+   ]
+  },
+  {
+   "label": "Local Colour: @channel.eight",
+   "items": [
+    "ce6f52c41275",
+    "0ab9bf7474d0"
+   ],
+   "review": [
+    190,
+    227
+   ]
+  },
+  {
+   "label": "Local Colour: @tin.ear",
+   "items": [
+    "4beb1d31f09e",
+    "e082799a97ff",
+    "73feb910464e"
+   ],
+   "review": [
+    192,
+    199,
+    225
+   ]
+  },
+  {
+   "label": "Local Colour: @tavi.and.lin",
+   "items": [
+    "584577f3cbe0",
+    "178dccace50a"
+   ],
+   "review": [
+    193,
+    209
+   ]
+  },
+  {
+   "label": "Local Colour: @night.caretaker",
+   "items": [
+    "da036c0d8451",
+    "7fdeb19f9a51"
+   ],
+   "review": [
+    196,
+    211
+   ]
+  },
+  {
+   "label": "Local Colour: @val.salon",
+   "items": [
+    "251283d95a3c",
+    "a68270533c48"
+   ],
+   "review": [
+    200,
+    206
+   ]
+  },
+  {
+   "label": "Local Colour: @gob.4",
+   "items": [
+    "8b5abe044cc3",
+    "9f3bd6d41f47"
+   ],
+   "review": [
+    207,
+    219
+   ]
+  },
+  {
+   "label": "Local Colour: Market mix",
+   "items": [
+    "42e89ab1894b",
+    "27fd3e836247",
+    "8e1cefd619bb"
+   ],
+   "review": [
+    134,
+    143,
+    144
+   ]
+  },
+  {
+   "label": "Local Colour: Market mix",
+   "items": [
+    "d95719e0456f",
+    "c8a757c305c6",
+    "94fe511e682a"
+   ],
+   "review": [
+    147,
+    153,
+    162
+   ]
+  },
+  {
+   "label": "Local Colour: Market mix",
+   "items": [
+    "d9d4d5a48287",
+    "25ce89088b8c"
+   ],
+   "review": [
+    165,
+    179
+   ]
+  },
+  {
+   "label": "Local Colour: Drift mix",
+   "items": [
+    "3eb6b405ef18",
+    "3390d9ecf6dd",
+    "251c19fff68d"
+   ],
+   "review": [
+    136,
+    142,
+    145
+   ]
+  },
+  {
+   "label": "Local Colour: Drift mix",
+   "items": [
+    "beb24f7681e9",
+    "ff3009fee915",
+    "5093813fd8bc"
+   ],
+   "review": [
+    155,
+    166,
+    168
+   ]
+  },
+  {
+   "label": "Local Colour: Drift mix",
+   "items": [
+    "394420d1c0ba",
+    "6f05a08994dd",
+    "afc10647499f"
+   ],
+   "review": [
+    174,
+    180,
+    197
+   ]
+  },
+  {
+   "label": "Local Colour: Drift mix",
+   "items": [
+    "726afa3c5d66",
+    "f1b2d5034f82"
+   ],
+   "review": [
+    201,
+    202
+   ]
+  },
+  {
+   "label": "Local Colour: Photos mix",
+   "items": [
+    "4dc57ae95b27",
+    "9032e3751046",
+    "e8eb06f4db1b"
+   ],
+   "review": [
+    140,
+    146,
+    149
+   ]
+  },
+  {
+   "label": "Local Colour: Photos mix",
+   "items": [
+    "713cebe05ade",
+    "582b80d37317",
+    "8f16c18c6b36"
+   ],
+   "review": [
+    152,
+    157,
+    161
+   ]
+  },
+  {
+   "label": "Local Colour: Photos mix",
+   "items": [
+    "90f6b8b96421",
+    "d6b337fa9eec"
+   ],
+   "review": [
+    167,
+    184
+   ]
+  },
+  {
+   "label": "Local Colour: Forums mix",
+   "items": [
+    "6666261a774a",
+    "9732f80c1371",
+    "43ec133a6fa1"
+   ],
+   "review": [
+    141,
+    151,
+    154
+   ]
+  },
+  {
+   "label": "Local Colour: Forums mix",
+   "items": [
+    "47e9fc4e46cd",
+    "2adccae796a2",
+    "070cb1f42f77"
+   ],
+   "review": [
+    160,
+    164,
+    173
+   ]
+  },
+  {
+   "label": "Local Colour: Forums mix",
+   "items": [
+    "67b1819dbeca",
+    "de98fc02c313",
+    "1ab759e15d4d"
+   ],
+   "review": [
+    176,
+    181,
+    191
+   ]
+  }
+ ],
+ "flagged": [
+  {
+   "id": "82f6412d87dd",
+   "n": 55,
+   "why": "pose copies a famous sprinter's victory pose"
+  },
+  {
+   "id": "8ce00064d13b",
+   "n": 62,
+   "why": "the man looks like a real TV naturalist"
+  },
+  {
+   "id": "e5092430b4fd",
+   "n": 63,
+   "why": "the man looks like a real TV wildlife presenter"
+  },
+  {
+   "id": "c069006aae4b",
+   "n": 78,
+   "why": "four identical suited figures read as a real band"
+  },
+  {
+   "id": "fbd4032285dd",
+   "n": 131,
+   "why": "the moustached man looks like a real painter"
+  },
+  {
+   "id": "0c7a2536112f",
+   "n": 228,
+   "why": "a second copy of 174 from the PDF"
+  }
+ ]
+}

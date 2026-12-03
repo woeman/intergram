@@ -36,7 +36,7 @@ function tileEl(post) {
   const media = document.createElement('div');
   media.className = 'media';
   media.style.aspectRatio = `${first.w} / ${first.h}`;   // reserves space before it loads
-  const el = mediaEl(first);
+  const el = mediaEl(first, { tileW: (grid.clientWidth || window.innerWidth) / state.cols.length });
   media.append(el);
   watchVideo(el);
 

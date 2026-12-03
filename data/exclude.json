@@ -1,0 +1,345 @@
+{
+ "_note": "Artwork left out of Intergram. Decided 4 December 2026: no caricatures of real people and no named franchises, shows, channels or brands. To bring one back, delete its line.",
+ "exclude": [
+  {
+   "id": "O1-001",
+   "title": "The good side"
+  },
+  {
+   "id": "O1-002",
+   "title": "Rain check"
+  },
+  {
+   "id": "O1-003",
+   "title": "Two coats"
+  },
+  {
+   "id": "O1-004",
+   "title": "Nine to molt"
+  },
+  {
+   "id": "O1-005",
+   "title": "The half stand"
+  },
+  {
+   "id": "O1-006",
+   "title": "Door clearance"
+  },
+  {
+   "id": "O1-007",
+   "title": "One pair for indoors"
+  },
+  {
+   "id": "O1-008",
+   "title": "Egg check"
+  },
+  {
+   "id": "O1-009",
+   "title": "One more thing"
+  },
+  {
+   "id": "O1-010",
+   "title": "The stunt double"
+  },
+  {
+   "id": "O1-011",
+   "title": "Paint break"
+  },
+  {
+   "id": "O1-012",
+   "title": "Hotel carpet"
+  },
+  {
+   "id": "O1-013",
+   "title": "Pigeon wrangler"
+  },
+  {
+   "id": "O1-014",
+   "title": "The spare whip"
+  },
+  {
+   "id": "O1-015",
+   "title": "Second breakfast unit"
+  },
+  {
+   "id": "O1-016",
+   "title": "The banana peel"
+  },
+  {
+   "id": "O1-018",
+   "title": "Heirloom silhouette"
+  },
+  {
+   "id": "O1-019",
+   "title": "The coat train"
+  },
+  {
+   "id": "O1-020",
+   "title": "The guest list"
+  },
+  {
+   "id": "O1-021",
+   "title": "The other glove"
+  },
+  {
+   "id": "O1-022",
+   "title": "Hair appointment"
+  },
+  {
+   "id": "O1-023",
+   "title": "The correct side"
+  },
+  {
+   "id": "O1-025",
+   "title": "The last box"
+  },
+  {
+   "id": "O1-026",
+   "title": "One grain"
+  },
+  {
+   "id": "O1-027",
+   "title": "Absolute silence"
+  },
+  {
+   "id": "O1-028",
+   "title": "Overnight oats"
+  },
+  {
+   "id": "O1-029",
+   "title": "Service for two"
+  },
+  {
+   "id": "O1-030",
+   "title": "Field notes"
+  },
+  {
+   "id": "O1-033",
+   "title": "Warm office"
+  },
+  {
+   "id": "O1-034",
+   "title": "Two moons at home"
+  },
+  {
+   "id": "O1-035",
+   "title": "Lawn incident"
+  },
+  {
+   "id": "O1-036",
+   "title": "First contact"
+  },
+  {
+   "id": "O1-037",
+   "title": "The dinner hearing"
+  },
+  {
+   "id": "O1-039",
+   "title": "Fine by me"
+  },
+  {
+   "id": "O1-040",
+   "title": "Buffering garden"
+  },
+  {
+   "id": "O1-041",
+   "title": "Conference connection"
+  },
+  {
+   "id": "O1-042",
+   "title": "Weather wheel"
+  },
+  {
+   "id": "O1-043",
+   "title": "Witness sketch"
+  },
+  {
+   "id": "O1-045",
+   "title": "Same picture"
+  },
+  {
+   "id": "O1-046",
+   "title": "Thread resurrected"
+  },
+  {
+   "id": "O1-047",
+   "title": "The council will hear it"
+  },
+  {
+   "id": "O1-049",
+   "title": "Zero-gravity serve"
+  },
+  {
+   "id": "O1-050",
+   "title": "Peloton exemption"
+  },
+  {
+   "id": "O1-051",
+   "title": "Aerodynamics"
+  },
+  {
+   "id": "O1-052",
+   "title": "Last kick"
+  },
+  {
+   "id": "O1-053",
+   "title": "The extra racket"
+  },
+  {
+   "id": "O1-054",
+   "title": "Kickflip moonlet"
+  },
+  {
+   "id": "O1-055",
+   "title": "Production delay"
+  },
+  {
+   "id": "O1-056",
+   "title": "The press conference"
+  },
+  {
+   "id": "O1-058",
+   "title": "The face of the future"
+  },
+  {
+   "id": "O1-059",
+   "title": "Certified by the spoon"
+  },
+  {
+   "id": "O1-061",
+   "title": "Collector’s spoon rest"
+  },
+  {
+   "id": "O1-063",
+   "title": "Genuine tour fog"
+  },
+  {
+   "id": "O1-064",
+   "title": "Experienced telescope"
+  },
+  {
+   "id": "O1-073",
+   "title": "Last dab"
+  },
+  {
+   "id": "O1-074",
+   "title": "How did you know?"
+  },
+  {
+   "id": "O1-075",
+   "title": "The parapet commute"
+  },
+  {
+   "id": "O1-076",
+   "title": "Camera test"
+  },
+  {
+   "id": "O1-077",
+   "title": "Happy accident"
+  },
+  {
+   "id": "O1-078",
+   "title": "The slow take"
+  },
+  {
+   "id": "O1-079",
+   "title": "Pantry acoustics"
+  },
+  {
+   "id": "O1-080",
+   "title": "The lift pitch"
+  },
+  {
+   "id": "O1-089",
+   "title": "Oversized venue"
+  },
+  {
+   "id": "O1-090",
+   "title": "Running up it"
+  },
+  {
+   "id": "O1-091",
+   "title": "Air check"
+  },
+  {
+   "id": "O1-092",
+   "title": "Off duty"
+  },
+  {
+   "id": "O1-093",
+   "title": "High note at customs"
+  },
+  {
+   "id": "O1-094",
+   "title": "The rabbit rider"
+  },
+  {
+   "id": "O1-095",
+   "title": "The satellite hair"
+  },
+  {
+   "id": "O1-096",
+   "title": "The glasses stay"
+  },
+  {
+   "id": "O1-097",
+   "title": "Live at the laundry"
+  },
+  {
+   "id": "O1-099",
+   "title": "Soundcheck in a mirage"
+  },
+  {
+   "id": "O1-100",
+   "title": "Practical effects"
+  },
+  {
+   "id": "O1-102",
+   "title": "Base inspection"
+  },
+  {
+   "id": "O1-106",
+   "title": "Premature arrival"
+  },
+  {
+   "id": "O1-107",
+   "title": "Desk chair anthem"
+  },
+  {
+   "id": "O1-108",
+   "title": "Move away to breathe"
+  },
+  {
+   "id": "O1-109",
+   "title": "Butter telemetry"
+  },
+  {
+   "id": "O1-110",
+   "title": "Below sea level"
+  },
+  {
+   "id": "O1-111",
+   "title": "Accordion case"
+  },
+  {
+   "id": "O1-112",
+   "title": "The bus bench"
+  },
+  {
+   "id": "O1-113",
+   "title": "Big exit"
+  },
+  {
+   "id": "O1-114",
+   "title": "Hold for applause"
+  },
+  {
+   "id": "O1-115",
+   "title": "The fringe check"
+  },
+  {
+   "id": "O1-116",
+   "title": "Gone with the forecast"
+  }
+ ]
+}

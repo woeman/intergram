@@ -1,0 +1,5 @@
+{
+  "_note": "sourceRoot is the folder holding source-art, source-video, design-refs and drift-art, relative to the app folder. outputDir is where processed media goes (never committed to Git).",
+  "sourceRoot": "..",
+  "outputDir": "media"
+}

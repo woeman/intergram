@@ -6,3 +6,8 @@ drift-art/
 media/
 .DS_Store
 node_modules/
+.media-cache/
+media-report.md
+.review/
+data/media.json
+__pycache__/

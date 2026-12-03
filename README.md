@@ -25,3 +25,12 @@ If it doesn't load, your Mac may ask whether to allow incoming connections for P
 - `data/` holds all the content (themes, posts). Edit these to change words without touching code.
 - `assets/logos/` holds one logo per theme.
 - `js/` and `css/` hold the code.
+
+## Adding new artwork
+
+1. Drop new files into `source-art/` (zips with a manifest.csv, PDFs or loose images), `source-video/` or `drift-art/`.
+2. In Terminal, from this folder, run `python3 tools/prepare_media.py`. It only processes new files.
+3. Then run `python3 tools/build_posts.py` to rebuild the feed.
+4. Read `media-report.md` for duplicates and warnings.
+
+One-time setup on a Mac: `pip3 install pillow`, and `brew install ffmpeg poppler` (needs Homebrew).

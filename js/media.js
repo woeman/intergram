@@ -18,12 +18,17 @@ function placeholderSVG(item, label) {
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
-export function mediaEl(item, { large = false, label = 'SIGNAL' } = {}) {
+// Where processed media lives (data/config.json). One setting, so media can move to R2 later.
+let BASE = '';
+export function setMediaBase(b) { BASE = b || ''; }
+const url = p => (p && !/^(https?:|data:|blob:)/.test(p) ? BASE + p : p);
+
+export function mediaEl(item, { large = false, label = 'SIGNAL', tileW = 0 } = {}) {
   if (item.type === 'video') {
     if (item.src) {
       const v = document.createElement('video');
-      v.src = item.src;
-      if (item.poster) v.poster = item.poster;
+      v.src = url(item.src);
+      if (item.poster) v.poster = url(item.poster);
       v.muted = !large; v.loop = true; v.playsInline = true; v.preload = 'metadata';
       if (large) { v.controls = true; v.autoplay = true; }
       v.dataset.autoplay = large ? '' : 'grid';
@@ -42,7 +47,15 @@ export function mediaEl(item, { large = false, label = 'SIGNAL' } = {}) {
   img.decoding = 'async';
   img.loading = 'lazy';
   img.width = item.w; img.height = item.h;
-  img.src = item.src ? (large ? item.src : (item.thumb || item.src)) : placeholderSVG(item, label);
+  if (!item.src) { img.src = placeholderSVG(item, label); return img; }
+  if (large || !item.thumb) {
+    img.src = url(item.src);
+  } else {
+    // grid: the small version normally, the large one for wide tiles or sharp screens
+    img.src = url(item.thumb);
+    img.srcset = `${url(item.thumb)} ${item.thumbW || 480}w, ${url(item.src)} ${item.w}w`;
+    img.sizes = tileW ? `${Math.round(tileW)}px` : '50vw';
+  }
   return img;
 }
 

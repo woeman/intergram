@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""
+Builds data/posts.json for the Signal feed from the prepared media and the sets.
+
+    python3 tools/build_posts.py
+
+Reads:
+  data/media.json          made by prepare_media.py
+  data/sets.json           the approved grouping (falls back to data/sets.proposed.json)
+  data/exclude.json        artwork left out on purpose
+  data/captions.json       titles, captions, accounts and comments per set (stage 3; optional)
+
+Until the real captions are written, each post shows a temporary title so you can
+see the art in place. Nothing here touches the source folders.
+"""
+import json
+from pathlib import Path
+
+APP = Path(__file__).resolve().parent.parent
+DATA = APP / "data"
+
+
+def load(name, default):
+    p = DATA / name
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def main():
+    media = {i["id"]: i for i in load("media.json", {"items": []})["items"]}
+    sets_file = "sets.json" if (DATA / "sets.json").exists() else "sets.proposed.json"
+    sets = load(sets_file, {"sets": []})["sets"]
+    excluded_src = {e["id"] for e in load("exclude.json", {"exclude": []})["exclude"]}
+    flagged = {f["id"] for f in load(sets_file, {}).get("flagged", [])}
+    captions = load("captions.json", {}).get("posts", {})
+
+    def item(m):
+        out = {"type": m["type"], "w": m["w"], "h": m["h"], "src": m["src"],
+               "alt": m.get("alt") or m["notes"].get("alt") or ""}
+        if m.get("thumb"):
+            out["thumb"] = m["thumb"]
+            out["thumbW"] = m.get("thumbW")
+        if m.get("poster"):
+            out["poster"] = m["poster"]
+        return out
+
+    posts, used = [], set()
+    for n, s in enumerate(sets):
+        ms = [media[i] for i in s["items"] if i in media and i not in flagged
+              and media[i]["notes"].get("id") not in excluded_src]
+        if not ms:
+            continue
+        used.update(m["id"] for m in ms)
+        key = f"s{n + 1:03}"
+        c = captions.get(key, {})
+        first = ms[0]["notes"]
+        posts.append({
+            "id": key,
+            "set": s["label"],
+            "account": c.get("account") or first.get("handle") or "@unassigned",
+            "title": c.get("title", first.get("title") or s["label"].split(": ", 1)[-1]),
+            "caption": c.get("caption", ""),
+            "sponsored": c.get("sponsored", False),
+            "comments": c.get("comments", []),
+            "placeholder": "account" not in c,
+            "items": [item(m) for m in ms],
+        })
+
+    for m in media.values():
+        if m["kind"] == "clip" and m["id"] not in used:
+            key = f"v-{m['id'][:6]}"
+            c = captions.get(key, {})
+            posts.append({"id": key, "set": "video", "account": c.get("account", "@channel.static"),
+                          "title": c.get("title", "Signal test"), "caption": c.get("caption", ""),
+                          "sponsored": False, "comments": c.get("comments", []), "placeholder": "account" not in c,
+                          "items": [item(m)]})
+
+    accounts = load("accounts.json", {"accounts": {}})["accounts"]
+    out = {"_note": "Made by tools/build_posts.py from the sets and captions. Edit captions in data/captions.json, "
+                    "then re-run the script.", "accounts": accounts, "posts": posts}
+    (DATA / "posts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    print(f"{len(posts)} posts, {sum(len(p['items']) for p in posts)} pictures and clips (from {sets_file})")
+
+
+if __name__ == "__main__":
+    main()

@@ -3,6 +3,7 @@ import { initThemes, applyTheme, currentTheme } from './theme.js';
 import { initFeed, setFeedOptions } from './feed.js';
 import { initViewer, openPost } from './ui.js';
 import { load, save } from './store.js';
+import { setMediaBase } from './media.js';
 
 const TABS = ['feed', 'forum', 'market', 'drift'];
 
@@ -67,6 +68,7 @@ async function start() {
   route();
   window.addEventListener('hashchange', route);
   initViewer();
+  try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
   const data = await (await fetch('data/posts.json')).json();
   initFeed(data, { phoneCols: prefs.cols, showCaptions: prefs.showCaptions, onOpen: p => openPost(p, data.accounts) });
 }

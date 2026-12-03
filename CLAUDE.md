@@ -51,8 +51,17 @@ Intergram is a parody photo-sharing app from another dimension: the visitor has 
 - Keep texture light on the artwork itself so the art still leads.
 - the owner then asked for "even more retro and psychedelic": a marbled swirl backdrop drawn from the theme colours (js/theme.js), 80s sunset stripes (--stripes), stacked multi-colour drop shadows on headings.
 
+## Artwork left out
+The first edition (O1) has many caricatures of real celebrities and parodies of named franchises. The owner chose to leave all of those out (85 pictures, listed in `data/exclude.json`). Apply the same rule to new batches: flag any picture whose notes name a real person, show, channel, brand or team.
+
 ## Feed names (chosen 4 December 2026)
 Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space scroll). Code and URLs keep the plain ids feed, forum, market and drift.
+
+## Media pipeline
+- `tools/prepare_media.py` makes WebP grid (480 px) and large (1,600 px) versions plus 720p MP4s into `media/` (gitignored) and writes `data/media.json` (gitignored; it holds old notes that name real people). Set `INTERGRAM_CACHE` to put the PDF/zip extraction cache elsewhere.
+- `tools/build_posts.py` turns `data/sets.json` (or `sets.proposed.json` until approved), `data/exclude.json` and `data/captions.json` into `data/posts.json`.
+- `data/config.json` holds `mediaBase`, the one setting to change if media moves to R2.
+- When writing files to the owner's Mac through the project files folder, wait about 15 seconds after copying before committing, or the old version gets copied.
 
 ## Build stages
 1. Skeleton (approved by the owner 3 December 2026)

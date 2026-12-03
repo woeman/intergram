@@ -1,0 +1,4 @@
+{
+  "_note": "mediaBase is where the processed media lives. Today it's the media/ folder deployed alongside the app. If we move media to Cloudflare R2 later, only this line changes.",
+  "mediaBase": "media/"
+}
