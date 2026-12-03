@@ -5,6 +5,7 @@ import { initViewer, openPost, setAccounts } from './ui.js';
 import { load, save } from './store.js';
 import { setMediaBase } from './media.js';
 import { initForum, show as showForum } from './forum.js';
+import { initInbox } from './inbox.js';
 import { initMarket, show as showMarket } from './market.js';
 import { initAds } from './ads.js';
 import { initDrift, startDrift, stopDrift, setDriftOpen } from './drift.js';
@@ -87,12 +88,14 @@ async function start() {
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
   const get = async (f, fallback) => { try { return await (await fetch('data/' + f)).json(); } catch { return fallback; } };
-  const [data, forum, market, ads, drift] = await Promise.all([
+  const [data, forum, market, ads, drift, replies] = await Promise.all([
     get('posts.json', { posts: [], accounts: {} }), get('forum.json', { communities: [], threads: [] }),
     get('market.json', { listings: [] }), get('ads.json', { ads: [] }), get('drift.json', {}),
+    get('replies.json', { voices: {}, topics: [], awards: [] }),
   ]);
   setAccounts(data.accounts);
-  initForum(forum);
+  initForum(forum, replies);
+  initInbox();
   initMarket(market, data.posts);
   initAds(ads.ads);
   initDrift(drift, data.posts);

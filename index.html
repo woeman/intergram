@@ -25,6 +25,10 @@
         <span class="wordmark">Intergram</span>
       </a>
       <span class="issue" aria-hidden="true"><b>Channel 412</b>Sector Nine</span>
+<button class="icon-btn bell" data-open-inbox aria-label="Transmissions">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-5"/><path d="M8.5 15h7"/><path d="M7.8 11.8a6 6 0 0 1 8.4 0"/><path d="M5 9a10 10 0 0 1 14 0"/><circle cx="12" cy="14" r="1.2"/></svg>
+        <span class="count-badge" data-inbox-count hidden></span>
+      </button>
       <button class="icon-btn" id="open-settings" aria-label="Settings">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
       </button>
@@ -51,6 +55,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><ellipse cx="12" cy="12" rx="10" ry="3.2" transform="rotate(-20 12 12)"/></svg>
         <span>Drift</span>
       </a>
+      <button class="rail-only rail-inbox" data-open-inbox aria-label="Transmissions">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-5"/><path d="M8.5 15h7"/><path d="M7.8 11.8a6 6 0 0 1 8.4 0"/><path d="M5 9a10 10 0 0 1 14 0"/><circle cx="12" cy="14" r="1.2"/></svg>
+        <span>Inbox</span>
+        <span class="count-badge" data-inbox-count hidden></span>
+      </button>
       <button class="rail-only rail-settings" data-open-settings>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
         <span>Settings</span>
@@ -149,7 +158,7 @@
     <p>Intergram is a parody. You've tuned into the social feeds of a galaxy that isn't ours.</p>
     <p>It isn't affiliated with, endorsed by or connected to any real company, app or TV show. Every account is invented.</p>
     <p>The artwork is AI-generated.</p>
-    <p>There are no logins and no accounts, and nothing is collected about you. Your likes and settings stay on this device.</p>
+    <p>There are no logins and no accounts, and nothing is collected about you. Your likes, settings and anything you write in Crosstalk stay on this device. The replies you get are written by us ahead of time and picked by the app, not by people.</p>
   </dialog>
 
   <dialog id="ad-viewer" class="sheet ad-sheet paper" aria-label="Advert">
@@ -161,6 +170,55 @@
     </header>
     <div class="ad-box"></div>
   </dialog>
+
+  <dialog id="inbox" class="sheet paper" aria-labelledby="inbox-title">
+    <header class="sheet-head">
+      <h2 id="inbox-title">Transmissions</h2>
+      <button class="icon-btn" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <p class="fine">Replies, likes and awards for what you've written in Crosstalk.</p>
+    <ul class="inbox-list"></ul>
+    <a class="text-btn" href="#/forum/me">Everything you've written</a>
+  </dialog>
+
+  <dialog id="identity" class="sheet paper" aria-labelledby="identity-title">
+    <header class="sheet-head">
+      <h2 id="identity-title">Your name</h2>
+      <button class="icon-btn" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <form>
+      <p>This is what the locals will call you in Crosstalk. It's only saved on this device.</p>
+      <label class="field"><span>Handle</span>
+        <span class="at-input"><b aria-hidden="true">@</b><input name="handle" maxlength="22" autocomplete="off" autocapitalize="none" spellcheck="false" required></span>
+      </label>
+      <small class="fine">Letters, numbers, dots and underscores.</small>
+      <p class="err" role="alert"></p>
+      <fieldset><legend>Badge colour</legend><div class="hues"></div></fieldset>
+      <button class="text-btn" type="submit">Save</button>
+    </form>
+  </dialog>
+
+  <dialog id="new-thread" class="sheet paper" aria-labelledby="new-thread-title">
+    <header class="sheet-head">
+      <h2 id="new-thread-title">Start a thread</h2>
+      <button class="icon-btn" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <form>
+      <p class="fine">Posting as <b class="me-handle"></b>. Only you will see it, but the locals will answer.</p>
+      <label class="field"><span>Community</span><select name="c"></select></label>
+      <label class="field"><span>Title</span><input name="title" maxlength="140" required autocomplete="off"></label>
+      <label class="field"><span>Say more (if you like)</span><textarea name="body" rows="4" maxlength="2000"></textarea></label>
+      <button class="text-btn" type="submit">Transmit</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast paper" role="status" aria-live="polite" hidden></div>
 
   <div class="wash" aria-hidden="true"></div>
   <script type="module" src="js/app.js"></script>

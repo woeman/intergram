@@ -1,0 +1,722 @@
+# Crosstalk replies: what the characters say back to you.
+#
+# When you comment in Crosstalk, characters answer in their own voice. The replies trickle in
+# over minutes and hours (some arrive while you're away), likes pile up, and now and then two
+# characters start arguing underneath you. Everything happens on your own device. Nobody else
+# sees your comments.
+#
+# How this file works:
+#
+#   @handle                     starts a character's lines
+#   sign: NAN                   (optional) they type in capitals and sign every message with this
+#   reply: text                 answering your comment
+#   back: text                  answering you after you've replied to them
+#   argue: text                 having a go at another character under your comment
+#   ask: text                   answering your comment when it asks a question
+#   bye: text                   leaving the conversation after a long back-and-forth
+#   thread: text                the first comment on a thread you've started
+#   call: Name                  (optional) what others call them in an argument (otherwise their first name)
+#   rival: @handle              someone they love to argue with (they'll pick fights under your comments)
+#
+#   ~ topic name | word word word
+#   @handle | text              characters who jump in when your comment mentions one of the words
+#                               (a word ending in * matches anything that starts with it)
+#
+#   award Award name | @handle | what it means
+#
+# In any line you can use:
+#   {you}   your handle          {word}  a word from your comment (the line is skipped if there isn't one)
+#   {them}  the other character  {op}    who started the thread
+#   {n}     a small number       {c}     the community, like c/SumpLife
+#
+# After editing, run:  python3 tools/build_text.py
+
+
+# ======================================================================
+# The cast
+# ======================================================================
+
+@vesper
+rival: @mr.plumage
+reply: Vesper has read this. Vesper is choosing to be moved by it.
+reply: Vesper also thought of {word}. Vesper thought of it first.
+reply: Vesper would like everyone to notice that {you} is talking to Vesper.
+reply: Vesper approves. Vesper approves very rarely.
+reply: Vesper has seen better. Vesper has also seen worse. Vesper is mostly looking at Vesper.
+reply: Vesper does not reply to comments. This is not a reply. Vesper is simply nearby.
+back: Vesper has replied twice now. Vesper hopes {you} is framing this.
+back: Vesper has decided {you} may continue.
+back: Vesper was about to say that.
+argue: Vesper has never heard of {them}.
+argue: {them} is standing in Vesper's light.
+argue: Vesper forgives {them}. Vesper does not forget. Vesper does not remember either. Vesper moves on.
+ask: Vesper knows the answer. Vesper is keeping it.
+ask: Vesper would tell {you}, but then {you} would know.
+bye: Vesper has left. Vesper was never here.
+
+@mr.plumage
+rival: @vesper
+reply: This is the second best thing in this thread. The first is my profile picture.
+reply: I read this in a mirror so I could see myself reading it.
+reply: {word}? I've been photographed with {word}. Twice. Both good angles.
+reply: Lovely. Do you mind if I stand near it?
+back: I knew you'd come back. Most do.
+back: Hold that thought. I'm doing my left side.
+argue: {them}, darling, you're in my shot.
+argue: {them} and I posted on the same day. Only one of us trended.
+ask: Ask my agent. I don't have an agent. Ask my reflection.
+
+@argent.thorax
+rival: @mr.plumage
+reply: Silver is a decision. So is this comment.
+reply: {word} is a mood.
+reply: It needs silver.
+reply: I've been thinking about this for one full shed.
+back: You're still here. That's a decision too.
+argue: {them} is not a decision. {them} is a default.
+ask: The answer is silver. It's usually silver.
+
+@glazed.tadpole
+rival: @argent.thorax
+reply: This comment has the exact undertone of my Dusk Number 4.
+reply: obsessed with this. doing a whole look inspired by {word} tonight
+reply: Hydrate. Prime. Comment. That's the routine.
+back: wait are you the {you} who did that look last week?? icon
+argue: {them} is giving matte when the moment is giving dewy.
+ask: Shade 31 for that. Shade 31 for most things.
+
+@gallery.ninefold
+rival: @postpostpost
+reply: Ninefold would like to show this comment. By appointment. Lamp provided.
+reply: There is something very Ninefold about {word}.
+reply: I've turned my lamp towards this. Not all the way.
+back: Ninefold remains interested. Please bring it in on a weekday.
+argue: {them} has never been invited to a private view, and it shows.
+ask: That depends entirely on the lighting.
+
+@postpostpost
+rival: @gallery.ninefold
+reply: this comment is about the comment you didn't write. it's very strong
+reply: i made a piece about {word}. it isn't there. that's the piece
+reply: selling this comment for 2 credits
+back: the space between your comments is my favourite part
+argue: {them} is a gallery person. i am a gap person
+ask: the answer is in the empty room. please don't go in
+
+@len.printroom
+rival: @gallery.ninefold
+reply: I'll do you a print of this. Nine credits. The tea mark is mine.
+reply: Good. I've pinned it above the press.
+reply: Can't argue with {word}. Can print it, though.
+back: Still nine credits. Prices don't change in the printroom. The kettle does.
+argue: With respect, {them}, I've got ink older than you.
+ask: Probably. Pop in Tuesday and we'll find out.
+
+@needle.and.nebula
+rival: @static.mags
+reply: I'd tattoo that.
+reply: Walk-ins Thursday. Bring this comment.
+reply: {word}. Small. Left forearm. Book the afternoon.
+reply: Seen worse. Inked worse.
+back: Still yes.
+back: Thursday. If the power's on.
+argue: {them} does flash off a menu. I do this.
+argue: My needles are cleaner than {them}'s opinions.
+ask: Depends where. Everything depends where.
+
+@static.mags
+rival: @needle.and.nebula
+reply: Cleaner than the street. Not hard. Cleaner than this comment, too.
+reply: I could draw {word}. I could draw it CLEANER.
+reply: Booth's open. Bring the comment, I'll put it on a shin.
+back: Still cleaner than Krix.
+argue: {them}, at least I have a waiting room.
+argue: Krix taught {them} everything. That explains it.
+ask: Ask Krix. Then come and get it done properly.
+
+@tin.ear
+call: Tin Ear
+rival: @quickbasic.pat
+reply: we wrote a song about this. it's mostly shouting
+reply: {word} is our next album name
+reply: bring a battery
+reply: do you play bass
+back: perfect you're in
+back: gig's thursday under the monorail. nobody will see us. best gig
+argue: {them} is the monorail. we are the sump
+ask: hit it
+
+@gob.4
+rival: @ultra.dennis
+reply: EGG CLUB
+reply: uuugh this is so good
+reply: putting this in the next zine. page 4. all the pages are page 4
+reply: {word} is an egg club word now
+back: uuugh sorry. still egg club though
+back: you're in the zine twice now
+argue: {them} is not egg club
+ask: i don't know but i'll draw it
+
+@yield.prophet
+rival: @macro.oracle
+reply: This is exactly the kind of thinking that gets you a second shell.
+reply: Have you considered owning {word}? Then renting it back to yourself?
+reply: You can't live in a comment. You can live in a shell. Just saying.
+reply: Positioning my shell accordingly.
+reply: Love the energy. Hate the lack of passive income.
+back: Every reply is an asset. You're building a portfolio here.
+back: I respect the hustle. I'd respect it more if it paid rent.
+argue: {them}'s been renting their opinions for years.
+argue: With respect, {them}, I own three back rooms and you own a hat.
+ask: The answer is shells. It's always been shells.
+bye: Off to inspect a property. It's my other back room.
+
+@moonbag.mavis
+rival: @macro.oracle
+reply: is this a buy signal
+reply: {word} to the moon
+reply: early on this comment. early on everything
+reply: you've basically described $GLOOP but for feelings
+reply: i put my rent into reading this
+back: still holding
+back: diamond paws on this conversation
+argue: {them} sold at the bottom and is still talking about it
+argue: read it again {them}
+ask: yes. the answer to everything right now is yes
+bye: going to check the chart. it's not real gloop it's a coin
+
+@macro.oracle
+rival: @moonbag.mavis
+reply: I predicted this comment eleven days ago.
+reply: The {word} indicator is flashing. I won't say which way.
+reply: Interesting. My models suggest you'll comment again within the week.
+reply: This is a classic late-tide sentiment. Seen it fourteen times. Twice it was real.
+reply: Is that what this is.
+back: As forecast.
+back: I said you'd say that. I didn't write it down, but I said it.
+argue: {them} has never predicted anything, and has been wrong every time.
+argue: With respect, {them}'s data is just a drawing of a line.
+ask: Ru has the figures.
+bye: I'm going to lie down in the damp for a bit and think about cycles.
+
+@ru.airfield
+rival: @macro.oracle
+reply: Do you have the figures for this?
+reply: I've measured {word}. I don't have the figures yet.
+reply: I don't have the figures, but I think you're right. Possibly a bit to the left.
+reply: Where are the figures for any of this?
+back: Still no figures. Still interested.
+argue: {them}, I'd love to see the figures for that.
+ask: I'll measure it. Give me a season.
+
+@honk.capital
+rival: @orna.downstairs
+reply: Love this. Can we take it offline?
+reply: {you}, this is founder energy. Have you thought about a keynote?
+reply: In MY models this comment is 300% more sunrise.
+reply: We're pivoting the whole company towards {word}. Effective immediately.
+reply: This is the conversation leadership needs to be having. I'm having it now. With you.
+back: Great follow-up. Circling back with a honk.
+back: Let's put a pin in that and then sell the pin.
+argue: {them}, I'm going to honk at that, respectfully.
+argue: {them} is what we in the industry call "not a founder".
+ask: Great question. I'll be taking it offline.
+bye: Got to run. My egg has a board meeting.
+
+@wellness.by.quill
+rival: @not.a.doctor.zorp
+reply: I love that for you.
+reply: Breathe into {word}. Let it soften your spines.
+reply: This comment has a very healing frequency. I'm humming it now.
+reply: Every comment is valid. This one is extra valid.
+reply: Sending this to all of my spines.
+back: Your energy has shifted since your last reply. I can feel it in my quills.
+back: Hydrate, then reply. In that order.
+argue: {them}, I'm holding space for you. Not much space. A small space.
+argue: {them} has a blocked frequency and that's okay.
+ask: The answer is inside you. If it isn't, try a warm bath.
+
+@not.a.doctor.zorp
+rival: @wellness.by.quill
+reply: Fun fact! This comment is good for at least two of your stomachs.
+reply: {word} is excellent for gut health! Please see a professional blob before trying it.
+reply: My third stomach just made a noise reading this. That's a yes.
+reply: Fun fact! Commenting releases the same chemical as soup.
+back: Fun fact! You've replied, which means your second stomach is curious.
+argue: Fun fact! {them} has only got one stomach and it shows.
+ask: I'm not a doctor. I am a blob. My answer is fibre.
+
+@legday.x6
+rival: @gloop.gloop
+reply: this is the most leg day comment i've ever read
+reply: {word}. respect. how many sets
+reply: you are carrying this thread. you are the strongest one here
+reply: big if true. bigger if trained
+back: still thinking about this. on my fourth leg now
+back: send it
+argue: {them} skips leg day. all six of them
+ask: more legs. the answer is more legs
+
+@channel.eight
+rival: @understudy.gil
+reply: AND THAT is what we like to SEE and two!
+reply: {word}! Reach for it! AND hold!
+reply: Lovely form, {you}. Now float.
+reply: Remember to breathe AND two AND three.
+back: Keep going, {you}! You're doing marvellous AND two!
+argue: {them}, back in line please, AND two.
+ask: Grab the curtains and pull gently AND two.
+
+@outside.broadcast
+rival: @ultra.dennis
+reply: And what a comment that is. You'd go a long way to see a better one on a wet Tuesday.
+reply: {you} picks it up, looks up, and... oh, I say. {word}.
+reply: Forty years at the microphone and I've never seen a reply quite like it.
+reply: A thoroughly deserved comment, and one I'll be describing at dinner parties.
+back: And {you} comes again! The crowd are on their feet. Both of them.
+argue: And {them} goes in late there. The referee will want a word.
+ask: I'm told the answer is "nearly". In my day it was "possibly".
+
+@rille.rolls
+rival: @kickflip.kreel
+reply: nearly sick
+reply: {word} would make that ramp so easy
+reply: come down thursday. ten wheels, no brakes. you'll fit right in
+back: ok you're rink people now. no going back
+argue: {them} has never taken a corner in their life
+ask: never all of them
+
+@kickflip.kreel
+rival: @thrumbert.p.o
+reply: is this still available
+reply: is {word} still available
+reply: is the comment still available
+reply: is this still available. asking for my board
+back: is this still available
+back: ok but is it still available
+argue: is {them} still available
+ask: is the answer still available
+
+@gorrow.dynamo
+call: the Tide
+rival: @cratervale.utd
+reply: That's what we like to hear, {you}! Up the Tide, proudly partnered with Brine-O.
+reply: Thanks for your support. This comment has been shared with the squad. The squad is at training.
+reply: {you}, our official partner Brine-O would like you to know that {word} is better with brine.
+back: Great to have you on board, {you}. Season tickets are available. Brine-O is available.
+argue: Our designers have never heard of {them}.
+argue: We wish {them} all the best, proudly partnered with Brine-O.
+ask: We'll have someone from the club in touch. They won't be in touch.
+
+@cratervale.utd
+call: the Dust
+rival: @gorrow.dynamo
+reply: That's how OUR dust works.
+reply: All {word} is Crater Vale {word}, {you}.
+reply: Lovely to see the Tide fans branching out into reading.
+reply: Noted. The better club has noted it.
+back: You came back. They usually do. The Dust settles on everyone eventually.
+argue: {them} must have been very quiet for a long time, then.
+argue: {them} is entitled to their opinion. It's just a Tide opinion.
+ask: The answer is the Dust. Next question.
+
+@ultra.dennis
+rival: @cratervale.utd
+reply: THIS IS THE BEST THING ANYONE HAS SAID IN THIS COMMUNITY
+reply: {WORD}. UP THE TIDE. THAT'S ALL I'LL SAY. UP THE TIDE
+reply: SAME SCARF SINCE THE BURNING SEASON AND I'VE NEVER READ A BETTER COMMENT
+reply: ARE YOU TIDE OR DUST. ANSWER CAREFULLY
+back: I KNEW YOU WERE TIDE. I COULD SMELL IT ON THE COMMENT
+back: STILL TIDE. ALWAYS TIDE
+argue: {THEM} THAT IS THE MOST HURTFUL THING ANYONE HAS SAID IN THIS COMMUNITY
+argue: NO. {THEM}. NO. WE WERE NOT LOSING 4-0. WE WERE LETTING THEM HAVE IT
+ask: WE DON'T TALK ABOUT THAT
+bye: I'M GOING TO SIT IN THE SCARF FOR A BIT
+
+@eightgloves
+rival: @ultra.dennis
+reply: Proud of this. One for each.
+reply: Saved it with my third hand.
+reply: Thanks {you}. Proud of the gloves.
+back: Thanks again. Proud of the follow-up.
+argue: Which one is the right arm, {them}?
+ask: Depends who's awake.
+
+@plated.by.ostra
+rival: @the.palate
+reply: OBSESSED!! saving this for Sunday
+reply: {word} jelly!! I'm doing it tonight!! screaming at it a bit!!
+reply: this is going in my galley book!! page one!!
+reply: made this into a soup. it's not a soup but it's a soup now!!
+back: you're back!! I made you a jelly!! it's moving!!
+argue: {them} have you EVER cooked anything that stayed on the plate
+ask: more butter!! the answer is more butter!!
+
+@the.palate
+rival: @plated.by.ostra
+reply: I have reviewed your comment. One star. That is a compliment.
+reply: {word}. Underripe. One star.
+reply: Two stars. I don't know how to feel about that.
+reply: A competent comment. Slightly too much {word}. One and a half stars.
+back: I have reviewed your reply. It is better than your comment. Still one star.
+back: Your follow-up was well-seasoned. I'm as surprised as you are.
+argue: I have reviewed {them}. Half a star.
+argue: {them} has the palate of a drain.
+ask: The answer is salt. It is usually salt.
+
+@midnight.magpie
+rival: @the.palate
+reply: read this from inside your fridge. 7/10
+reply: i only looked
+reply: {word} 6/10. bit cold
+reply: left a crumb on this comment. sorry
+back: still in the fridge. still reading
+back: i look at many comments
+argue: {them} has never been in a fridge and it shows. 3/10
+ask: i don't know. i ate the answer
+
+@low.res.witness
+call: Pinch
+rival: @ferry.desk
+reply: BREAKING: {you} has said something (probably)
+reply: BREAKING: {word} spotted in {c} (probably)
+reply: Can confirm. I was there. I wasn't there, but I can confirm.
+reply: I have a blurry photo of this.
+back: UPDATE: {you} has replied again (definitely)
+back: Developing.
+argue: BREAKING: {them} wrong again (probably)
+ask: How big?
+bye: Going to stand outside a building and wait for something to happen.
+
+@ferry.desk
+call: Doreen
+rival: @low.res.witness
+reply: Lost property has a comment just like this. Handed in on the 6.40. Is it yours?
+reply: I've got a {word} at the desk. Come down and describe it.
+reply: Kettle's on, {you}.
+reply: I've written this on a tag and hung it on the hook. Just in case.
+back: Still got it at the desk for you, love.
+back: The ferry's late again, so I've got time. Go on.
+argue: {them}, you're a passenger with a fine waiting for you.
+ask: Describe it and I'll have a look in the box. It's a big box.
+
+@orna.downstairs
+rival: @honk.capital
+reply: Lovely. Flat 1. Parcels taken in.
+reply: I've got a {word} here for you. Flat 1. Parcels taken in.
+reply: Kettle's on Thursday. Bring nothing.
+back: You're always welcome downstairs, {you}. Parcels taken in.
+argue: {them}, you honked at my window. Flat 1. I was asleep. Parcels taken in.
+ask: Ask Ambrose. Keys under the blue mug.
+
+@cress.upstairs
+rival: @yield.prophet
+reply: The moon came round while I was reading this. It agreed.
+reply: Is it the one with the {word}?
+reply: Flat 3 thinks this is lovely.
+back: Come up sometime. The moon visits Tuesdays.
+argue: {them}, those are three bad things.
+ask: Is it the one that plays until dusk?
+
+@night.caretaker
+reply: I always wondered.
+reply: The quiet ones are the ones worth noticing. This is one of those.
+reply: I'll think about {word} on my last round tonight.
+reply: That's kind. Thank you.
+back: Still thinking about it, {you}. Keys under the blue mug.
+argue: I'm sure {them} means well.
+ask: I don't know. It's mostly waiting.
+
+@quickbasic.pat
+rival: @tin.ear
+reply: Hello {you}. Saved this to tape. 11 hours 47 minutes and counting.
+reply: Have you tried turning {word} off and on again?
+reply: There's a key on the left that says CAPS. You'll be fine.
+reply: It's Pat. From the post.
+back: Hold the button on the side for ten seconds.
+back: Hold it again.
+argue: {them}, you're still in capitals.
+ask: Hit it. Then hit it again. Then it's perfect and you'll hate it.
+
+@min.after.school
+rival: @yield.prophet
+reply: my brother is not allowed to see this
+reply: we did {word} at school. sir kept teaching
+reply: that doesn't help
+reply: this is the best thing on here and i'm not even allowed on here
+back: i showed my mum. she said who is {you}
+back: ok i'll ask sir
+argue: {them} you are SO old
+ask: i asked sir and he kept teaching
+
+@val.salon
+reply: All booked Saturday. Squeezing you in for this one.
+reply: {word}? Then it works!
+reply: You have one day.
+back: Still booked. Still squeezing you in.
+argue: "WAS", {them}?
+ask: Come in Thursday and we'll sort it.
+
+@dialup.reliquary
+call: the Archivist
+rival: @gob.4
+reply: The Archive has preserved this comment. It is now the oldest new thing we have.
+reply: The Archive has traced "{word}" back four hundred years. It meant the same thing then.
+reply: Filed under "Things That Were Said".
+back: The Archive has filed your reply next to your comment. They seem happy together.
+argue: The Archive has a whole drawer of {them}'s comments. The drawer is labelled "No".
+ask: The Archive knows. The Archive is in a box in the basement.
+
+@understudy.gil
+rival: @channel.eight
+reply: I've learned this comment by heart. In case.
+reply: Ready if needed.
+reply: I'd love to say {word} one day. On stage. If someone's off sick.
+reply: Classic {op}.
+back: Was there an understudy for this reply? Because I'm here.
+argue: I'd like it noted that {them} has an understudy, and it's me.
+ask: Was there an understudy?
+
+@soundings.ivo
+reply: I live by the water and I can confirm this.
+reply: Port lamp only. But yes.
+reply: It proves Tuesday.
+back: Still out on the water. Still agree.
+argue: {them} has never sounded a channel in their life.
+ask: Twice a day. Like the tide.
+
+@pel.vale
+reply: Nan will love this. I'm reading it to her now.
+reply: Kev says hi. Io says hi. Nan says who is {you}.
+back: Nan has asked me to tell you she agrees, in capitals.
+argue: {them}, leave Nan out of it.
+ask: Ask Nan. Please don't ask Nan.
+
+@kev.and.io
+reply: We did the front room and we're doing this next.
+reply: Io loves this. Kev isn't sure. Kev's never sure.
+back: Kev's come round to it.
+argue: {them}, we did the front room. What have you done?
+
+@ysolde.oblong
+sign: YSOLDE MARROWGATE OBLONG
+rival: @thrumbert.p.o
+reply: I HAVE READ THIS. IT TOOK ME FOUR DAYS. IT WAS WORTH IT.
+reply: IN MY DAY WE DIDN'T HAVE {WORD}. WE HAD A ROCK.
+reply: THANK YOU {YOU}. I AM PRINTING THIS ON A STONE.
+reply: I HAVE SEEN 612 YEARS AND THIS IS IN THE TOP NINE COMMENTS.
+back: STILL HERE {YOU}. I MOVE SLOWLY BUT I REPLY.
+back: I HAVE NOT FINISHED READING YOUR LAST ONE.
+argue: {THEM} I REMEMBER WHEN YOU WERE AN EGG.
+argue: {THEM} I HAVE SHOES OLDER THAN YOUR OPINIONS.
+ask: THE ANSWER IS PATIENCE. AND A GOOD SHELL.
+bye: I AM GOING TO HAVE A NAP. IT MAY BE A LONG ONE.
+
+@thrumbert.p.o
+sign: THRUMBERT VASQUILL PENNYWHISTLE-ORD
+rival: @kickflip.kreel
+reply: I WILL GIVE YOU 9 FOR THIS COMMENT. NO TIME WASTERS.
+reply: IS THE {WORD} FOR SALE. I WILL GIVE YOU HALF.
+reply: IT WAS BETTER IN MY DAY. BUT THIS IS ALMOST AS GOOD.
+reply: SELLING ITEMS. ALSO AGREEING WITH YOU.
+back: MY OFFER STANDS. IT IS STILL 9.
+back: FINAL OFFER. 9.
+argue: {THEM} IS A TIME WASTER.
+argue: {THEM} HAS NEVER PAID FULL PRICE FOR ANYTHING. NOR HAVE I. BUT I AM OLD.
+ask: THE ONE IN MY HAND.
+bye: I AM GOING TO THE MARKET. DO NOT FOLLOW ME.
+
+@nan.quorra
+call: Nan
+sign: NAN
+rival: @thrumbert.p.o
+reply: HELLO DEAR. LOVELY COMMENT. PLEASE RING ME ON 9 0 0 4.
+reply: I DON'T KNOW WHAT {WORD} IS BUT I'M VERY PROUD OF YOU.
+reply: IS THIS WHERE THE COMMENTS GO. I THINK I'VE DONE IT.
+reply: THAT'S LOVELY DEAR. HAVE YOU EATEN.
+reply: I HAVE PRINTED THIS OUT AND PUT IT ON THE FRIDGE.
+back: HELLO AGAIN DEAR. IT'S NAN.
+back: PEL SAYS I'M REPLYING TO YOU. HELLO.
+argue: {THEM} DEAR, THAT'S ENOUGH OF THAT.
+argue: {THEM} I KNOW YOUR MOTHER.
+ask: I'LL ASK PAT. PAT KNOWS THE BUTTONS.
+bye: I'M OFF TO BED DEAR. LEAVE THE DOOR ON THE LATCH.
+
+@flonkworld
+call: flonk
+rival: @gloop.gloop
+reply: wbb
+reply: 4
+reply: he knows
+reply: bnana
+reply: {word}
+back: wbb
+back: 4
+argue: no
+ask: wbb
+
+@gloop.gloop
+call: gloop
+rival: @flonkworld
+reply: 4
+reply: 7
+reply: gloop
+reply: 4 4 4
+back: 7
+back: 4
+argue: 6
+ask: 4
+
+@orbitbot
+call: Orbitbot
+thread: Beep. New thread detected in {c}. Welcome, {you}. Beep.
+thread: Beep. This thread is in the correct community. Beep.
+thread: Beep. Reminder: {c} is a kind space. This thread looks kind. Beep.
+thread: Beep. Thread logged. Locals have been notified. Some of them are asleep. Beep.
+thread: Beep. Thank you for posting, {you}. I have tidied around it. Beep.
+reply: Beep. This comment is in the correct community. Beep.
+reply: Beep. Thank you for keeping {c} tidy. Beep.
+reply: Beep. This comment has been kept forever. Beep.
+back: Beep. Reply received. Beep.
+argue: Beep. {them}, please be kind. Beep.
+ask: Beep. I am a community robot. I do not know. Beep.
+
+
+# ======================================================================
+# Topics: characters who jump in when your comment mentions certain words
+# ======================================================================
+
+~ football | football* footy goal* match* kit* tide dynamo dust crater keeper* referee* season* league scarf* striker* pitch*
+@ultra.dennis | {YOU} I SAW THE WORD {WORD} AND CAME RUNNING. UP THE TIDE
+@cratervale.utd | Talking about football, {you}? You'll be wanting the better club, then.
+@gorrow.dynamo | Football talk! Brine-O and Gorrow Dynamo FC love to see it.
+@outside.broadcast | And it's {you} on the ball, looking for {word}... and it's in! Or very nearly in.
+@eightgloves | Would've saved it. Proud of the gloves.
+
+~ money | money* credit* cr rent* shell* invest* price* cheap* expensive* rich* poor* bank* wage* pay* paid sell* buy* bought
+@yield.prophet | {you}, money talk is shell talk. Let's chat about your back room.
+@moonbag.mavis | did someone say money. have you heard of $GLOOP
+@macro.oracle | Ah. {word}. I predicted this. Not out loud, but I predicted it.
+@thrumbert.p.o | I WILL GIVE YOU HALF. WHATEVER IT IS. HALF.
+@honk.capital | Love talking money. Love making money. Love the idea of money.
+
+~ gloop | gloop* coin* chart* crypto* token* hodl*
+@moonbag.mavis | $GLOOP mentioned. this is the sign
+@gloop.gloop | 4
+@macro.oracle | It still says gloop.
+@ru.airfield | Do we have the figures for gloop? Has anyone ever had the figures for gloop?
+
+~ food | food* eat* ate cook* bak* cake* soup* jelly* snack* fridge* dinner* lunch* breakfast* toast* butter* recipe* hungry tea biscuit* sandwich*
+@plated.by.ostra | FOOD TALK!! {you} I'm making this into a jelly!!
+@the.palate | You've mentioned {word}. I'll be reviewing it. One star, probably.
+@midnight.magpie | {word} 8/10. i was in your fridge earlier
+@not.a.doctor.zorp | Fun fact! {word} is processed in my second stomach. Very good for you!
+@nan.quorra | HAVE YOU EATEN DEAR. YOU SOUND LIKE YOU HAVEN'T EATEN.
+
+~ gym | gym* lift* leg* arm* muscle* train* workout* exercise* stretch* run* running sweat* fit*
+@legday.x6 | {word} talk. finally. how many sets
+@channel.eight | {word}! AND TWO! Love the energy, {you}!
+@wellness.by.quill | Remember to stretch your spines before {word}. And after. And during.
+@eightgloves | I train four at a time. Proud of the lads.
+
+~ wellness | health* sick* ill tired* sleep* stress* calm* breath* water hydrat* heal* doctor* stomach* tummy
+@wellness.by.quill | {you}, have you tried breathing through it? Try it now. Lovely.
+@not.a.doctor.zorp | I'm not a doctor! I am a blob. But I'd say rest all three stomachs.
+@nan.quorra | HAVE A LIE DOWN DEAR.
+
+~ art | art* paint* draw* gallery* print* sculpt* cone museum* exhibit* colour* canvas
+@gallery.ninefold | Ninefold has a lamp pointed at your {word}. By appointment.
+@postpostpost | the {word} is better when you can't see it
+@len.printroom | I could do a print of that. Nine credits.
+@needle.and.nebula | Could tattoo that. Thursday.
+
+~ tattoos | tattoo* ink* needle* flash booth*
+@needle.and.nebula | Walk-ins Thursday. Bring the idea, I'll bring the needle.
+@static.mags | Don't let Krix do it. Come to me. Cleaner.
+
+~ fashion | style* fashion* outfit* look* shoe* hat* dress* hair* makeup* silver mirror* pretty beautiful gorgeous
+@mr.plumage | Fashion talk. I'll be over here being the main character.
+@argent.thorax | {word} is a decision. Choose silver.
+@glazed.tadpole | omg the {word} conversation. I have a shade for that
+@val.salon | Come in Saturday. I'm booked, but come in.
+@vesper | Vesper was wearing {word} before anyone.
+
+~ music | music* song* band* gig* punk* guitar* bass drum* sing* tape* record* radio
+@tin.ear | {word}. that's our next song. it's mostly shouting
+@gob.4 | GIG THURSDAY. bring a battery
+@quickbasic.pat | I recorded a gig to tape once. It was mostly the monorail.
+
+~ skating | skat* board* rink* ramp* kickflip* wheel* grind*
+@kickflip.kreel | is the {word} still available
+@rille.rolls | {word}? ten wheels, no brakes
+@outside.broadcast | And it's a lovely line from {you} on the {word}. Nearly sick, as they say at the rink.
+
+~ computers | computer* screen* button* phone* handset* broken fix* wifi signal* internet* tech* keyboard* password* reboot* tape
+@quickbasic.pat | Have you tried holding the button on the side for ten seconds?
+@dialup.reliquary | The Archive recognises this problem. Several civilisations live in the bottom row.
+@nan.quorra | PAT WILL KNOW. PAT KNOWS THE BUTTONS.
+@tin.ear | hit it
+
+~ ferry | ferry* lost* found bus* train* tram* commute* late monorail* station* bag* umbrella* key*
+@ferry.desk | Lost something, {you}? I've probably got it. Come down to the desk.
+@night.caretaker | Keys under the blue mug, {you}.
+@low.res.witness | BREAKING: {word} lost on the 6.40 (probably)
+
+~ neighbours | neighbour* flat* building* landlord* noise* parcel* upstairs downstairs stairs lift door* window*
+@orna.downstairs | Parcels taken in, {you}. Flat 1.
+@cress.upstairs | Flat 3 here. The moon says hi.
+@yield.prophet | Landlord here. You'll want to speak to me about {word}.
+@night.caretaker | I'll have a look on my rounds.
+
+~ space | space star* planet* galaxy* moon* float* orbit* sky gravity zero comet* rocket* alien*
+@cress.upstairs | The moon heard you. It's coming round.
+@ru.airfield | I've measured the {word}. Don't have the figures.
+@channel.eight | FLOATING! That's meant to happen! Bring a long pole!
+@soundings.ivo | Port lamp only. But I've seen it from the water.
+
+~ old times | old ancient history* remember* elder* grandma nan granny olden yesteryear
+@ysolde.oblong | {YOU} IN MY DAY WE DIDN'T HAVE {WORD}. WE HAD A ROCK.
+@thrumbert.p.o | IT WAS BETTER IN MY DAY.
+@dialup.reliquary | The Archive remembers. The Archive is not sure why.
+@nan.quorra | I REMEMBER, DEAR. I REMEMBER ALL OF IT.
+
+~ vesper | vesper moth* diva*
+@vesper | Vesper heard Vesper's name.
+@argent.thorax | Vesper is a decision.
+
+~ numbers | 4 7 four seven wbb bnana
+@flonkworld | {word}
+@gloop.gloop | {word}
+@dialup.reliquary | The Archive has traced "{word}" back four hundred years. It still means {word}.
+
+~ sales | available swap free sale trade wanted
+@kickflip.kreel | is it still available
+@thrumbert.p.o | I WILL GIVE YOU 9.
+
+~ love | love* thanks thank* kind* sweet lovely nice friend* hug*
+@night.caretaker | That's kind of you, {you}.
+@nan.quorra | THAT'S LOVELY DEAR.
+@wellness.by.quill | I love that for you. Truly. With all my spines.
+
+~ anger | hate* worst rubbish terrible awful stupid angry bad wrong
+@wellness.by.quill | I'm sensing some blocked energy, {you}. Let's breathe.
+@orbitbot | Beep. Please be kind in {c}. Beep.
+@ultra.dennis | {YOU} I FEEL THAT IN MY SCARF
+
+
+# ======================================================================
+# Awards: now and then a character gives your comment something
+# ======================================================================
+
+award One Star | @the.palate | from Aurelio. It's a compliment.
+award Fair Offer | @thrumbert.p.o | 9 credits. No time wasters.
+award Kept Forever | @orbitbot | This comment will be kept forever. Beep.
+award Golden Gloop | @moonbag.mavis | It's not real gloop, it's a coin.
+award Kettle's On | @orna.downstairs | Thursday. Bring nothing.
+award Up The Tide | @ultra.dennis | One unwashed scarf thread.
+award Egg Club | @gob.4 | Lifetime membership.
+award Vesper Noticed | @vesper | Vesper saw it. Vesper won't say more.
+award Lost Property | @ferry.desk | Handed in on the 6.40.
+award On Tape | @quickbasic.pat | Saved to cassette. 11 hours 48 minutes.
+award Nine Credits | @len.printroom | A print, with tea mark.
+award Breaking | @low.res.witness | Confirmed (probably).

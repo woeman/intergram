@@ -7,6 +7,7 @@ Turns the plain-text writing files into the data the app reads.
   data/forum.txt   ->  data/forum.json    (Crosstalk: communities, threads, nested comments)
   data/market.txt  ->  data/market.json   (Swap Orbit: listings and their message threads)
   data/ads.txt     ->  data/ads.json      (ads in the Signal feed)
+  data/replies.txt ->  data/replies.json  (how characters answer your own Crosstalk comments)
 
 The text files are meant to be edited by hand. The format is explained at the top of each one.
 Lines starting with "#" are notes and are ignored.
@@ -175,9 +176,56 @@ def build_ads():
     return {"_note": "Made by tools/build_text.py from data/ads.txt.", "ads": ads}
 
 
+# ---------- replies to the visitor's own comments ----------
+MOODS = ("reply", "back", "argue", "ask", "bye", "thread")
+
+
+def build_replies():
+    lines = lines_of("replies.txt")
+    voices, topics, awards = {}, [], []
+    cur, topic = None, None
+    for n, raw in enumerate(lines, 1):
+        l = raw.strip()
+        if not l:
+            continue
+        where = f"replies.txt line {n}"
+        if l.startswith("~ "):
+            name, _, words = l[2:].partition("|")
+            topic = {"name": name.strip(), "words": words.split(), "lines": []}
+            topics.append(topic)
+            cur = None
+        elif l.startswith("award "):
+            parts = [x.strip() for x in l[6:].split("|")]
+            if len(parts) != 3:
+                problems.append(f"{where}: award needs Name | @handle | what it means")
+                continue
+            awards.append({"name": parts[0], "by": parts[1], "note": parts[2]})
+        elif l.startswith("@") and "|" in l and topic is not None:
+            by, _, text = l.partition("|")
+            topic["lines"].append({"by": by.strip(), "text": text.strip()})
+        elif re.fullmatch(r"@[\w.]+", l):
+            cur, topic = voices.setdefault(l, {}), None
+        elif cur is not None and ":" in l:
+            k, _, text = l.partition(":")
+            k = k.strip()
+            if k in ("sign", "rival", "call"):
+                cur[k] = text.strip()
+            elif k in MOODS:
+                cur.setdefault(k, []).append(text.strip())
+            else:
+                problems.append(f"{where}: '{k}' should be one of sign, call, rival, " + ", ".join(MOODS))
+        else:
+            problems.append(f"{where}: can't read '{l[:50]}'")
+    for h, v in voices.items():
+        if not v.get("reply"):
+            problems.append(f"replies.txt: {h} has no reply: lines")
+    return {"_note": "Made by tools/build_text.py from data/replies.txt. Edit the .txt file, then re-run the script.",
+            "voices": voices, "topics": topics, "awards": awards}
+
+
 def main():
     accounts = set(json.loads((DATA / "accounts.json").read_text())["accounts"]) if (DATA / "accounts.json").exists() else set()
-    forum, market, ads = build_forum(), build_market(), build_ads()
+    forum, market, ads, replies = build_forum(), build_market(), build_ads(), build_replies()
 
     def walk(cs):
         for c in cs:
@@ -186,11 +234,13 @@ def main():
     used = {t["by"] for t in forum["threads"]} | {h for t in forum["threads"] for h in walk(t["comments"])}
     used |= {a["by"] for a in ads["ads"] if a.get("by")}
     used |= {l["seller"] for l in market["listings"]} | {m["by"] for l in market["listings"] for c in l["chats"] for m in c["messages"]}
+    used |= {v["rival"] for v in replies["voices"].values() if v.get("rival")}
+    used |= set(replies["voices"]) | {x["by"] for t in replies["topics"] for x in t["lines"]} | {a["by"] for a in replies["awards"]}
     unknown = sorted(h for h in used - accounts if h)
     if unknown:
         problems.append("handles not in data/accounts.json: " + ", ".join(unknown))
 
-    for name, d in (("forum.json", forum), ("market.json", market), ("ads.json", ads)):
+    for name, d in (("forum.json", forum), ("market.json", market), ("ads.json", ads), ("replies.json", replies)):
         (DATA / name).write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
     depth = lambda cs: 1 + max((depth(c["replies"]) for c in cs), default=0) if cs else 0
     ncom = lambda cs: sum(1 + ncom(c["replies"]) for c in cs)
@@ -199,6 +249,8 @@ def main():
     print(f"Swap Orbit: {len(market['listings'])} listings, {sum(len(l['chats']) for l in market['listings'])} chats, "
           f"{sum(len(c['messages']) for l in market['listings'] for c in l['chats'])} messages")
     print(f"Ads: {len(ads['ads'])}")
+    print(f"Replies: {len(replies['voices'])} voices, {sum(len(x) for v in replies['voices'].values() for k, x in v.items() if k not in ('sign', 'rival', 'call'))} lines, "
+          f"{len(replies['topics'])} topics, {len(replies['awards'])} awards")
     for p in problems:
         print("warning:", p)
     return 1 if problems else 0
