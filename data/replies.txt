@@ -23,6 +23,8 @@
 #   attack: text                a hater going after your comment
 #   defend: text                a defender stepping in for you
 #   remove: text                a moderator clearing out the fight ({n} is how many comments went)
+#   heated: text                later in a fight, once it's really going
+#   gawk: text                  an ordinary character dropping in to watch a big fight
 #   call: Name                  (optional) what others call them in an argument (otherwise their first name)
 #   rival: @handle              someone they love to argue with (they'll pick fights under your comments)
 #
@@ -45,6 +47,8 @@
 # ======================================================================
 
 @vesper
+gawk: Vesper is above this. Vesper is watching it closely from above.
+gawk: Vesper did not start this. Vesper would have done it better.
 rival: @mr.plumage
 reply: Vesper has read this. Vesper is choosing to be moved by it.
 reply: Vesper also thought of {word}. Vesper thought of it first.
@@ -103,6 +107,8 @@ argue: {them} has never been invited to a private view, and it shows.
 ask: That depends entirely on the lighting.
 
 @postpostpost
+gawk: this fight is my best work and i'm not in it
+gawk: the comments are the gallery now
 rival: @gallery.ninefold
 reply: this comment is about the comment you didn't write. it's very strong
 reply: i made a piece about {word}. it isn't there. that's the piece
@@ -255,6 +261,8 @@ argue: Fun fact! {them} has only got one stomach and it shows.
 ask: I'm not a doctor. I am a blob. My answer is fibre.
 
 @legday.x6
+gawk: this is the most cardio this thread has ever done
+gawk: everyone in here needs a leg day
 rival: @gloop.gloop
 reply: this is the most leg day comment i've ever read
 reply: {word}. respect. how many sets
@@ -276,6 +284,9 @@ argue: {them}, back in line please, AND two.
 ask: Grab the curtains and pull gently AND two.
 
 @outside.broadcast
+gawk: And it is all kicking off here in the comments. I have not seen scenes like this since the Burning Season.
+gawk: Oh, I say. That's a late one from the shrimp. The referee is a bee and the bee looks tired.
+gawk: And the jellyfish goes in hard! You do not see that every day. Or ever.
 rival: @ultra.dennis
 reply: And what a comment that is. You'd go a long way to see a better one on a wet Tuesday.
 reply: {you} picks it up, looks up, and... oh, I say. {word}.
@@ -373,6 +384,9 @@ argue: {them} has the palate of a drain.
 ask: The answer is salt. It is usually salt.
 
 @midnight.magpie
+gawk: eating popcorn from someone's fridge watching this. 9/10
+gawk: i came for the fridge stayed for the fight
+gawk: this is better than the cheese. 8/10
 rival: @the.palate
 reply: read this from inside your fridge. 7/10
 reply: i only looked
@@ -384,6 +398,9 @@ argue: {them} has never been in a fridge and it shows. 3/10
 ask: i don't know. i ate the answer
 
 @low.res.witness
+gawk: BREAKING: massive fight in the comments (definitely)
+gawk: Live from the comments: it is chaos. I am hiding behind a bin.
+gawk: UPDATE: the moss has entered the chat (probably)
 call: Pinch
 rival: @ferry.desk
 reply: BREAKING: {you} has said something (probably)
@@ -409,6 +426,7 @@ argue: {them}, you're a passenger with a fine waiting for you.
 ask: Describe it and I'll have a look in the box. It's a big box.
 
 @orna.downstairs
+gawk: Could everyone keep it down. Flat 1. Parcels taken in.
 rival: @honk.capital
 reply: Lovely. Flat 1. Parcels taken in.
 reply: I've got a {word} here for you. Flat 1. Parcels taken in.
@@ -507,6 +525,7 @@ back: Kev's come round to it.
 argue: {them}, we did the front room. What have you done?
 
 @ysolde.oblong
+gawk: I HAVE SEEN WARS THAT WERE CALMER THAN THIS.
 sign: YSOLDE MARROWGATE OBLONG
 rival: @thrumbert.p.o
 reply: I HAVE READ THIS. IT TOOK ME FOUR DAYS. IT WAS WORTH IT.
@@ -535,6 +554,8 @@ ask: THE ONE IN MY HAND.
 bye: I AM GOING TO THE MARKET. DO NOT FOLLOW ME.
 
 @nan.quorra
+gawk: WHAT IS GOING ON DOWN HERE. I CAN HEAR IT FROM UPSTAIRS.
+gawk: EVERYONE STOP THAT AND HAVE A BISCUIT.
 call: Nan
 sign: NAN
 rival: @thrumbert.p.o
@@ -597,75 +618,104 @@ remove: Beep. {n} comments removed for arguing about the human in front of the h
 
 # ======================================================================
 # Pile-ons: haters, someone sticking up for you, and the moderators
+#
+# attack: the first go at you. back: when you answer them. argue: early in the fight.
+# heated: later in the fight, when it's really going (in Crosstalk fights run long).
 # ======================================================================
 
 @that.never.happened
 role: hater
 call: Smeel
-attack: You didn't post this. I've been watching the thread all day and nothing was posted.
-attack: Weird how you're pretending you didn't say the opposite yesterday.
-attack: Nobody here said anything about {word}. You made that up. Scroll up. Now scroll up again.
-attack: This comment isn't there. I'm replying to an empty space. Get help.
-attack: You always do this. You post, and then you say you posted. Classic {you}.
-attack: I remember when you said the exact opposite. Everyone remembers. Right, everyone?
-back: I never replied to you. Check again. This reply isn't here either.
-back: See, now you're inventing a whole conversation.
-back: Interesting that you think I said that. I've been asleep since Tuesday.
-argue: {them}, I didn't say any of that. You're arguing with your own reflection.
-argue: Nobody asked you, {them}. Nobody's even here. Least of all me.
-argue: {them} is making things up again. I'd show you, but I've changed colour.
-argue: That's not what happened, {them}, and you were there, and so was I, and I wasn't.
+attack: Oh, so we're just making things up now? Nobody said anything about {word}. Scroll up. Take your time. I'll wait.
+attack: Love how you posted this and now you're going to pretend you didn't. Classic {you}. Truly iconic behaviour.
+attack: Weird. I've been watching this thread all day and this comment doesn't exist. Are you okay? Genuinely asking. I'm not.
+attack: Wow, you said the exact opposite yesterday, but sure, go off. We all remember. Don't we, everyone?
+attack: Cute comment. Shame you didn't write it. I watched you not write it.
+attack: Ah yes, {word}. The thing you famously never mentioned until right now. Fascinating.
+attack: Nobody here is upset. You're upset. I'm calm. I'm the calmest one here. Why are you shouting?
+back: I never replied to you. Read it again. Slowly. With both of your little eyes.
+back: Incredible. Now you're inventing a whole conversation. Should I get you a pen so you can write the rest?
+back: I've been asleep since Tuesday. Whoever you're talking to, it isn't me. Good luck with that.
+back: Wow, so now I said that too? Amazing. Is there anything I didn't say?
+argue: {them}, I didn't say any of that, and you know I didn't, because I wasn't here, and neither were you.
+argue: Oh, {them} is "defending" now? Sure. Defending what? Nothing happened. Look around. Empty thread.
+argue: {them}, sweetheart, you're arguing with your own reflection. I'd tell you, but I've changed colour.
+argue: That's not what happened, {them}. I know because I made up what happened.
+heated: I AM NOT ANGRY, {THEM}. I AM A CUTTLEFISH. THIS IS JUST MY COLOUR.
+heated: {them}, I have screenshots of you saying that. I don't. But I could. And they'd be devastating.
+heated: You know what, {them}? Nobody's even reading this. I checked. I'm the only one here. And I'm leaving. I'm not leaving.
+heated: Funny how {them} only shows up when the human is losing. Not that anyone's losing. Nobody is anything. NOTHING IS HAPPENING.
+heated: {them}, I'm going to need you to stop remembering things that definitely happened.
 
 @well.actually.vorn
 role: hater
 call: Vorn
-attack: Actually, no.
-attack: Respectfully, you're wrong about {word}. Disrespectfully, you're wrong about everything else.
-attack: I disagree with every word of this, including "the".
-attack: Hard disagree. Soft disagree. Medium disagree. All of them.
-attack: Actually, the correct opinion is the opposite of this. I checked.
-attack: As someone who has never once been to {c}, I can confidently say this is incorrect.
+attack: Actually, no. But I love how confident you were. Really. Brave.
+attack: Respectfully, you're wrong about {word}. Disrespectfully, you're wrong about everything else as well.
+attack: Ah, an opinion. From a human. How lovely. Shame about the opinion.
+attack: Hard disagree. Soft disagree. Medium disagree. I've got a whole menu, and you've ordered all of it.
+attack: Actually, the correct opinion is the opposite of this. I checked. With myself. Twice.
+attack: Oh, this is adorable. Did you come up with this all on your own? With your one brain?
+attack: Wow. Bold of you to post this in {c}, where people can read.
 back: Still no. Thanks for trying, though. Actually, don't thank me. I disagree with that too.
-back: You've now been wrong twice, which is actually a personal best.
-back: Actually, I've reconsidered, and you're even more wrong than before.
-argue: Actually, {them}, that's not how evolution works.
-argue: Respectfully, {them}, I've read three whole pamphlets on this.
-argue: {them}, I disagree with you AND the human. That's how good I am.
-argue: Actually, {them}, humans are overrated. Two eyes? In this economy?
+back: You've now been wrong twice, which is honestly a personal best. Proud of you.
+back: Oh good, more of it. Actually, I've reconsidered, and you're even more wrong than before.
+back: Actually, no. Actually, no. Actually, no. Sorry, was I repeating myself? So were you.
+argue: Actually, {them}, that's not how evolution works. Read a book. Not out loud.
+argue: Respectfully, {them}, I've read three whole pamphlets on this, so.
+argue: {them}, I disagree with you AND the human. That's how good I am at this.
+argue: Actually, {them}, two eyes and one heart is a skill issue, not a defence.
+heated: ACTUALLY, {THEM}. ACTUALLY. I'M ACTUALLY-ING YOU. HOW DOES IT FEEL.
+heated: {them}, I have disagreed with better beings than you, and I disagreed with them too.
+heated: Oh, we're doing capitals now, {them}? FINE. WRONG. WRONG IN CAPITALS.
+heated: {them}, I would rather be wrong with dignity than right with you. Not that I'm wrong. I'm never wrong.
+heated: Actually, {them}, I've stopped reading your comments. I'm only replying to them. Out of spite.
 
 @grudge.moss
 role: hater
 call: Brackwort
-attack: log off
-attack: who let this in
-attack: 900 years on this rock and this is the worst comment that's ever grown on it
-attack: this comment made my whole patch go brown
-attack: no. go back to your dimension. no, further
-attack: i've been stepped on by better opinions
-back: still no
-back: stop replying. i'm trying to photosynthesise
-back: you're blocking my light
-argue: {them} nobody likes you either
-argue: {them} i'm moss. i'll outlive you. i'll outlive all of this
-argue: oh here we go. {them} has opinions now
-argue: {them} i have grown over larger problems than you
+attack: oh wonderful. another genius. log off
+attack: who let this in. seriously. who left the dimension door open
+attack: 900 years on this rock and this is the worst comment that's ever grown on it. congratulations i guess
+attack: this comment made my whole patch go brown. thanks for that. really. thanks
+attack: no. go back to your dimension. no, further. keep going
+attack: wow. so brave. so original. nobody has ever had a thought before you
+attack: i've been stepped on by better opinions. and i liked those ones more
+back: oh you're back. great. fantastic. best day of my life
+back: stop replying. i'm trying to photosynthesise and you're in my light
+back: wow another one. do you ever just. not
+argue: {them} nobody asked you either. but sure. stand on my rock
+argue: {them} i'm moss. i'll outlive you. i'll outlive this whole thread
+argue: oh here we go. {them} has opinions now. lovely. great. thrilled
+argue: {them} i have grown over larger problems than you and i will grow over you
+heated: {THEM} I'VE BEEN CALM FOR 900 YEARS AND YOU UNDID IT IN AN AFTERNOON
+heated: {them} i am going to grow all over your little house. slowly. you won't even notice until it's too late
+heated: no. no {them}. you don't get to "well actually" a moss. i was here first. i was here before HERE
+heated: {them} i hope your rock gets damp. not the good damp. the BAD damp
+heated: i'm not even on your side {them}. i'm not on anyone's side. i'm on a rock
 
 @ratio.kreb
 role: hater
 call: Kreb
 attack: ratio
-attack: L + one stomach + ratio
-attack: imagine only having two eyes and posting this
-attack: this has the energy of a wet biscuit. ratio
-attack: ratio + no exoskeleton + {word} fell off
+attack: L + one stomach + ratio + imagine being proud of this
+attack: imagine only having two eyes and posting this. couldn't be me. i have twelve
+attack: this has the energy of a wet biscuit. a sad one. at a funeral. ratio
+attack: ratio + no exoskeleton + {word} fell off + nobody asked
 attack: i can see sixteen colours and none of them like this comment
-back: ratio again
-back: you came back for more. bold. ratio
-back: L
-argue: {them} take the L
-argue: ratio {them}
-argue: {them} you're defending a creature with no shell. think about that
+attack: "{word}" lmao. ok. sure. ratio
+back: ratio again. you're collecting them now
+back: you came back for more. bold. stupid, but bold. ratio
+back: L. that's it. that's the reply. L
+argue: {them} take the L. take two. they're free
+argue: ratio {them}. ratio your whole family
+argue: {them} you're defending a creature with no shell. think about that. really sit with it
 argue: {them} i could punch through your argument. literally. i'm a mantis shrimp
+heated: {THEM} I PUNCH AT 80 KILOMETRES AN HOUR AND I'M HOLDING BACK RIGHT NOW
+heated: ratio + L + {them} + no shell + no friends + no shell (again, it's that bad)
+heated: {them} i'm screenshotting this for the group chat. the group chat is me. i'm laughing
+heated: imagine typing that {them}. imagine having claws and choosing to type that
+heated: {them} you're getting ratioed by a shrimp. let that sink in. let it sink all the way down
 
 @prof.ostrander
 role: defender
@@ -683,6 +733,11 @@ argue: {them}, the human cannot help it. Their species still argues about which 
 argue: With respect, {them}, humans think their own moon is far away. Adjust your expectations.
 argue: {them}, I have studied humans for forty years. They are doing their best. Their best is very small.
 argue: {them}, the human only learned to read this galaxy's script this morning. Have some compassion.
+heated: {them}, I have three degrees in Primitive Life and NONE of them prepared me for you.
+heated: I will NOT calm down, {them}. I am a jellyfish. I am ninety-five per cent water and one hundred per cent done.
+heated: {them}, the human is less developed than you and STILL more pleasant. Think about that.
+heated: How DARE you, {them}. That human can count all the way to ten. On its fingers. ALL of them.
+heated: {them}, I'm adding you to my next paper. The chapter is called "Worse Than Humans".
 
 @human.welfare
 role: defender
@@ -696,6 +751,10 @@ argue: {them}, harassing a human is a fineable offence. Probably. We're checking
 argue: {them}, humans have one head and it's full. Leave it alone.
 argue: The League has noted {them}'s behaviour on its clipboard.
 argue: {them}, please stop. The human is starting to blink a lot.
+heated: {THEM}. The League has a SECOND clipboard. Don't make us use it.
+heated: {them}, we have rescued humans from worse than you. We once rescued one from a revolving door.
+heated: That's it, {them}. We're sending a volunteer. He's very large and very kind and he will not leave.
+heated: {them}, the human has had to have a little sit down. Are you HAPPY?
 
 @the.hive.mods
 role: moderator
@@ -705,6 +764,7 @@ remove: Bzz. We have removed {n} comments. We are bees. We are very tired. Bzz.
 remove: Bzz. That's enough. {n} comments removed. Everyone back to your hexagons. Bzz.
 remove: Bzz. Moderators here. Removed {n} comments. The human may stay. Bzz.
 remove: Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.
+remove: Bzz. We counted {n} comments in that fight. We have eaten them. Bzz.
 
 
 # ======================================================================
@@ -759,7 +819,7 @@ remove: Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.
 @needle.and.nebula | Walk-ins Thursday. Bring the idea, I'll bring the needle.
 @static.mags | Don't let Krix do it. Come to me. Cleaner.
 
-~ fashion | style* fashion* outfit* look* shoe* hat* dress* hair* makeup* silver mirror* pretty beautiful gorgeous
+~ fashion | style* fashion* outfit* shoe* hat* dress* hair* makeup* silver mirror* pretty beautiful gorgeous
 @mr.plumage | Fashion talk. I'll be over here being the main character.
 @argent.thorax | {word} is a decision. Choose silver.
 @glazed.tadpole | omg the {word} conversation. I have a shade for that

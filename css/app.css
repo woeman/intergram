@@ -740,3 +740,17 @@ body[data-tab="drift"] .topbar { background: transparent; backdrop-filter: none;
 .cmt-body p.mod-note { border: 1px dashed color-mix(in srgb, var(--psy3) 70%, var(--ink)); padding: 6px 9px; border-radius: 3px; background: color-mix(in srgb, var(--psy3) 18%, transparent); }
 .cmt.removed > .cmt-head .by { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
 .cmt.removed > .cmt-head .avatar { filter: grayscale(1) opacity(.5); }
+
+/* comment sections outside Crosstalk: under a Signal post and on a Swap Orbit listing */
+.viewer-talk { margin-top: 6px; border-top: 1px dashed var(--line); }
+.viewer-talk .cmt-bar { margin-top: 14px; }
+.viewer-talk .cmt-count { font-size: 18px; }
+.lf-talk { margin-top: 18px; }
+.lf-talk .talk > .cmt-bar { margin-top: 6px; }
+
+/* a fight warming up: the later it gets, the hotter the ink */
+.cmt.heat-1 > .cmt-body p:first-child { color: color-mix(in srgb, var(--ink) 85%, var(--accent)); }
+.cmt.heat-2 > .cmt-body p:first-child { color: color-mix(in srgb, var(--ink) 70%, var(--accent)); font-weight: 700; }
+.cmt.heat-3 > .cmt-body p:first-child { color: color-mix(in srgb, var(--ink) 55%, var(--psy1)); font-weight: 700; text-shadow: 0 0 10px color-mix(in srgb, var(--psy1) 45%, transparent); }
+.cmt.heat-3.arrived > .cmt-body p:first-child { animation: seethe .5s 2; }
+@keyframes seethe { 25% { transform: translateX(-1.5px) rotate(-.3deg); } 75% { transform: translateX(1.5px) rotate(.3deg); } }

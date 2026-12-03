@@ -1,11 +1,13 @@
 // Intergram: starts the app, switches tabs and wires up settings.
 import { initThemes, applyTheme, currentTheme } from './theme.js';
 import { initFeed, setFeedOptions, feedShown } from './feed.js';
-import { initViewer, openPost, setAccounts } from './ui.js';
+import { initViewer, openPost, setAccounts, setPostComments } from './ui.js';
 import { load, save } from './store.js';
 import { setMediaBase } from './media.js';
 import { initForum, show as showForum } from './forum.js';
 import { initInbox } from './inbox.js';
+import { initTalk, registerSpace, talkHTML, fillAvatars, focusComment } from './talk.js';
+import { hash } from './util.js';
 import { initMarket, show as showMarket } from './market.js';
 import { initAds } from './ads.js';
 import { initDrift, startDrift, stopDrift, setDriftOpen } from './drift.js';
@@ -30,7 +32,7 @@ function route() {
   if (!ready) return;
   if (active === 'forum') showForum(rest);
   if (active === 'market') showMarket(rest);
-  if (active === 'feed') { document.title = 'Intergram'; feedShown(); }
+  if (active === 'feed') { document.title = 'Intergram'; feedShown(); if (rest[0] === 'p') openFromLink(rest); }
   if (active === 'drift') { document.title = 'Drift · Intergram'; startDrift(); } else stopDrift();
   window.scrollTo(0, scrolls[lastHash] || 0);
 }
@@ -80,6 +82,36 @@ function initSettings(themes) {
   return { cols, showCaptions };
 }
 
+// Signal posts are a place you can comment too. The written comments become the first comments in the section.
+let postsById = {};
+function initPostTalk(data) {
+  for (const p of data.posts) postsById[p.id] = p;
+  const cast = Object.keys(data.accounts || {});
+  const baseOf = p => (p.comments || []).map((c, i) => ({ by: c.account, text: c.text, votes: 2 + hash(p.id + i) % 240, replies: [] }));
+  registerSpace(id => id.startsWith('p:'), id => {
+    const p = postsById[id.slice(2)];
+    if (!p) return null;
+    const commenters = (p.comments || []).map(c => c.account);
+    // a few passers-by, the same ones for the same post
+    const passers = cast.filter((h, i) => (hash(p.id + h) % 9) === 0).slice(0, 8);
+    return { by: p.account, c: 'Signal', where: 'Signal', kind: 'post', title: p.title || `${p.account}'s post`,
+      base: baseOf(p), people: [p.account, ...commenters], regulars: passers, link: item => `#/feed/p/${p.id}${item ? '/' + item : ''}` };
+  });
+  setPostComments((box, p) => {
+    box.innerHTML = talkHTML(`p:${p.id}`, { by: p.account, base: baseOf(p), placeholder: 'Say something about this post…' });
+    fillAvatars(box);
+  });
+}
+
+// #/feed/p/<post>/<comment>: open a post straight at one comment (from a notification)
+function openFromLink(rest) {
+  const p = postsById[rest[1]];
+  history.replaceState(null, '', '#/feed');
+  if (!p) return;
+  openPost(p);
+  if (rest[2]) focusComment(document.getElementById('viewer'), rest[2]);
+}
+
 async function start() {
   const themes = await initThemes();
   const prefs = initSettings(themes);
@@ -94,7 +126,9 @@ async function start() {
     get('replies.json', { voices: {}, topics: [], awards: [] }),
   ]);
   setAccounts(data.accounts);
-  initForum(forum, replies);
+  initForum(forum);
+  initTalk(replies);
+  initPostTalk(data);
   initInbox();
   initMarket(market, data.posts);
   initAds(ads.ads);

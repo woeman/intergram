@@ -2,7 +2,7 @@
 // things you've written in Crosstalk, and pops up a slip of paper when something new lands.
 import * as you from './chatter.js';
 import { esc, fmtCount } from './util.js';
-import { fillAvatars, threadById } from './forum.js';
+import { fillAvatars, linkFor, titleFor, whereFor } from './talk.js';
 
 const $ = id => document.getElementById(id);
 let queue = [], showing = false;
@@ -28,7 +28,7 @@ function badge() {
   for (const b of document.querySelectorAll('[data-open-inbox]')) b.setAttribute('aria-label', n ? `Transmissions, ${n} new` : 'Transmissions');
 }
 
-const link = n => `#/forum/t/${encodeURIComponent(n.thread)}/${encodeURIComponent(n.item)}`;
+const link = n => linkFor(n.thread, n.item);
 const short = (s, n = 90) => (s = String(s || '')).length > n ? s.slice(0, n - 1).trimEnd() + '…' : s;
 
 function words(n) {
@@ -37,7 +37,7 @@ function words(n) {
   switch (n.kind) {
     case 'reply': return n.onThread ? `<b>${esc(n.by)}</b> commented on your thread: “${esc(short(n.text))}”` : `<b>${esc(n.by)}</b> replied: “${esc(short(n.text))}”`;
     case 'argue': return `<b>${esc(n.by)}</b> and <b>${esc(n.other)}</b> are arguing under your comment. Grab a seat.`;
-    case 'votes': return n.isThread ? `Your thread reached <b>${fmtCount(n.n)} points</b>.${n.n >= 100 ? ' It’s on the front of ' + esc(threadById(n.thread)?.c || 'Crosstalk') + '.' : ''}`
+    case 'votes': return n.isThread ? `Your thread reached <b>${fmtCount(n.n)} points</b>.${n.n >= 100 ? ' It’s on the front of ' + esc(whereFor(n.thread) || 'Crosstalk') + '.' : ''}`
       : `Your comment reached <b>${fmtCount(n.n)} points</b>. ${esc(yours)}`;
     case 'ratio': return `Your comment is being voted down. Bold. ${esc(yours)}`;
     case 'like': {
@@ -46,6 +46,7 @@ function words(n) {
       return `${who} liked your comment. ${esc(yours)}`;
     }
     case 'defend': return `<b>${esc(n.by)}</b> stepped in to defend you. Apparently it’s because you’re human.`;
+    case 'heated': return `The fight under your comment is getting <b>really</b> heated. ${n.n} comments and counting.`;
     case 'mod': return `<b>${esc(n.by)}</b> removed ${n.n} comments from the fight under your comment.`;
     case 'award': return `<b>${esc(n.by)}</b> gave your comment the <b>✦ ${esc(n.award)}</b> award.`;
     default: return '';
@@ -78,8 +79,8 @@ function openInbox() {
   const seen = you.seenAt();
   box.innerHTML = list.length
     ? list.slice(0, 150).map(n => `<li class="${n.kind}${n.at > seen ? ' new' : ''}"><a href="${link(n)}">
-        ${n.by ? `<span class="av-slot" data-av="${esc(n.by)}"></span>` : `<span class="glyph" aria-hidden="true">${n.kind === 'ratio' ? '▼' : '▲'}</span>`}
-        <span class="txt">${words(n)}<small>${esc(when(n.at))} · ${esc(short(threadById(n.thread)?.title || '', 50))}</small></span>
+        ${n.by ? `<span class="av-slot" data-av="${esc(n.by)}"></span>` : `<span class="glyph" aria-hidden="true">${n.kind === 'ratio' ? '▼' : n.kind === 'heated' ? '!' : '▲'}</span>`}
+        <span class="txt">${words(n)}<small>${esc(when(n.at))} · ${esc(short(titleFor(n.thread), 50))}</small></span>
       </a></li>`).join('')
     : `<li class="none">Nothing yet. Comment in any Crosstalk thread and the locals will get back to you. Some are quick. Some are 612 years old.</li>`;
   fillAvatars(box);
@@ -97,13 +98,14 @@ function announce({ notes, away }) {
     const l = c('like'); if (l) bits.push(`${l} ${l === 1 ? 'like' : 'likes'}`);
     const a = c('award'); if (a) bits.push(`${a === 1 ? 'an award' : a + ' awards'}`);
     const g = c('argue'); if (g) bits.push(`${g === 1 ? 'an argument' : g + ' arguments'}`);
+    const m = c('mod'); if (m) bits.push(`${m === 1 ? 'a moderator clean-up' : m + ' moderator clean-ups'}`);
     const v = c('votes'); if (v) bits.push('more points');
     const list = bits.length > 1 ? bits.slice(0, -1).join(', ') + ' and ' + bits.at(-1) : bits[0] || 'news';
     queue.push({ html: `${away ? 'While you were away: ' : ''}${esc(list)}.`, href: null });
   } else {
     // don't interrupt with a reply you can already see arriving on the page
     for (const n of notes) {
-      if (n.kind === 'reply' && document.body.dataset.tab === 'forum' && location.hash.startsWith(`#/forum/t/${n.thread}`)) continue;
+      if (n.kind === 'reply' && [...document.querySelectorAll('.talk')].some(t => t.dataset.talk === n.thread && (t.offsetParent || t.closest('dialog[open]')))) continue;
       queue.push({ html: words(n), by: n.by, href: link(n) });
     }
   }
