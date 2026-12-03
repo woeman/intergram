@@ -11,6 +11,8 @@ import { hash } from './util.js';
 const KEY = 'crosstalk';
 const MIN = 60e3, HOUR = 60 * MIN;
 const MILESTONES = [10, 25, 50, 100, 250, 500, 1000, 2500];
+// Haters, defenders and the bee moderators only turn up in pile-ons, never as ordinary replies.
+const ordinary = h => !!V.voices[h] && (!V.voices[h].role || h === '@orbitbot');
 const CAMEOS = ['@kickflip.kreel', '@flonkworld', '@gloop.gloop', '@orbitbot', '@low.res.witness', '@vesper'];
 const STOP = new Set(('the and but for not you your yours are was were this that with have has had they them their there here ' +
   'what when where which who why how just like really very about would could should will shall from into onto than then ' +
@@ -25,7 +27,7 @@ let world = null;                                  // helpers from forum.js: thr
 const listeners = new Set();
 let lastTick = Date.now();
 
-function blank() { return { me: null, items: [], threads: [], notes: [], seen: 0, seq: 0 }; }
+function blank() { return { me: null, items: [], threads: [], notes: [], piles: {}, seen: 0, seq: 0 }; }
 const persist = () => save(KEY, S);
 const now = () => Date.now();
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -87,6 +89,12 @@ export const myThreads = () => S.threads.slice();
 export const myThread = id => S.threads.find(t => t.id === id);
 export const myItems = () => S.items.filter(i => i.mine);
 
+// A comment swept away by the moderators at the end of a pile-on.
+export function removed(x) {
+  const p = x?.pile && S.piles[x.pile];
+  return p && p.removeAt <= now() && x.at <= p.removeAt ? p : null;
+}
+
 export function score(x) {
   if (!x.score) return 0;
   const t = Math.max(0, now() - x.at);
@@ -113,18 +121,18 @@ function bestWord(text) {
 function fill(line, ctx, voice) {
   if (/\{word\}/i.test(line) && !ctx.word) return null;
   let t = line.replace(/\{(you|word|them|op|n|c)\}/gi, (m, k) => {
-    const v = { you: ctx.you, word: ctx.word, them: ctx.them || 'you', op: ctx.op || 'the OP', n: String(Math.floor(rnd(2, 10))), c: ctx.c || 'Crosstalk' }[k.toLowerCase()];
+    const v = { you: ctx.you, word: ctx.word, them: ctx.them || 'you', op: ctx.op || 'the OP', n: String(ctx.n ?? Math.floor(rnd(2, 10))), c: ctx.c || 'Crosstalk' }[k.toLowerCase()];
     return k === k.toUpperCase() ? String(v).toUpperCase() : v;
   });
   // a line that opens with your word gets a capital, unless that voice never uses them
-  if (/^\{word\}/.test(line) && /[A-Z]/.test(line.slice(6))) t = t.charAt(0).toUpperCase() + t.slice(1);
+  if (/^\{(word|them)\}/.test(line) && /[A-Z]/.test(line.replace(/^\{\w+\}/, ""))) t = t.charAt(0).toUpperCase() + t.slice(1);
   if (voice?.sign) t = `${t.toUpperCase()} ${voice.sign}`;
   return t;
 }
 
 function lineFor(handle, mood, ctx, used) {
   const v = V.voices[handle] || {};
-  const order = { back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], reply: ['reply'] }[mood] || ['reply'];
+  const order = { back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], attack: ['attack'], defend: ['defend'], remove: ['remove'], reply: ['reply'] }[mood] || ['reply'];
   for (const m of order) {
     const options = (v[m] || []).map(l => fill(l, ctx, v)).filter(l => l && !used.has(l));
     if (options.length) return pick(options);
@@ -159,8 +167,8 @@ function charReply({ thread, parent, by, text, at, to, mood }) {
 function threadInfo(threadId) {
   const t = world.thread(threadId);
   const local = S.items.filter(i => i.thread === threadId && !i.mine).map(i => i.by);
-  const people = [...new Set([...(t?.people || []), ...local])].filter(h => V.voices[h]);
-  return { op: t?.by, c: t?.c, people, regulars: (world.regulars(t?.c) || []).filter(h => V.voices[h]) };
+  const people = [...new Set([...(t?.people || []), ...local])].filter(ordinary);
+  return { op: t?.by, c: t?.c, people, regulars: (world.regulars(t?.c) || []).filter(ordinary) };
 }
 
 function usedLines(threadId) { return new Set(S.items.filter(i => i.thread === threadId).map(i => i.text)); }
@@ -243,6 +251,63 @@ function planAward(x, info) {
   addNote({ at, kind: 'award', thread: x.thread || x.id, item: x.id, by: a.by, award: a.name });
 }
 
+// A pile-on: three or four haters (gaslighting, disagreeing, hostile, mocking), someone sticking up for you
+// because you're "only human", a long back-and-forth, then the moderators remove the lot.
+function planPileOn(mine, ctx, used, start) {
+  const role = r => Object.keys(V.voices).filter(h => V.voices[h].role === r);
+  const haters = role('hater').sort(() => Math.random() - .5).slice(0, chance(.5) ? 4 : 3);
+  const defender = pick(role('defender'));
+  const mod = pick(role('moderator'));
+  if (haters.length < 2 || !defender || !mod) return;
+  const pileId = newId();
+  const fight = [];
+  const say = (by, mood, parent, at, them) => {
+    const text = lineFor(by, mood, { ...ctx, them: them ? callName(them) : undefined }, used);
+    if (!text) return null;
+    used.add(text);
+    const r = charReply({ thread: mine.thread, parent: parent.id, by, text, at, to: parent.by, mood });
+    r.pile = pileId;
+    fight.push(r);
+    return r;
+  };
+  let at = start;
+  // the haters arrive, some piling onto each other
+  const hits = [];
+  haters.forEach((h, i) => {
+    if (i) at += rnd(20, 80) * 1e3;
+    const onto = i >= 2 && chance(.4) ? pick(hits) : mine;
+    const r = say(h, 'attack', onto, at);
+    if (r) { hits.push(r); addNote({ at, kind: 'reply', thread: mine.thread, item: r.id, by: h, text: r.text }); }
+  });
+  if (!hits.length) return;
+  // someone steps in, answering the worst of it
+  at += rnd(50, 150) * 1e3;
+  const d = say(defender, 'defend', chance(.5) ? mine : hits.at(-1), at);
+  if (d) addNote({ at, kind: 'defend', thread: mine.thread, item: d.id, by: defender });
+  // and it all kicks off
+  let last = d || hits.at(-1);
+  const rounds = Math.floor(rnd(4, 8));
+  for (let k = 0; k < rounds; k++) {
+    at += rnd(25, 110) * 1e3;
+    const lastIsDefender = last.by === defender;
+    const by = lastIsDefender || chance(.25) ? pick(haters.filter(h => h !== last.by)) : defender;
+    // most replies answer the one before; some go back to the defender's first comment, or to your comment
+    const target = chance(.7) ? last : chance(.5) && d ? d : pick(hits);
+    if (target.by === by) continue;
+    const r = say(by, 'argue', target, at, target.by);
+    if (r) last = r;
+    if (k === 2) addNote({ at, kind: 'argue', thread: mine.thread, item: r?.id || last.id, by, other: target.by });
+  }
+  // the moderators arrive and sweep it all away
+  at += rnd(90, 240) * 1e3;
+  const n = fight.length;
+  const text = lineFor(mod, 'remove', { ...ctx, n }, used);
+  const m = charReply({ thread: mine.thread, parent: mine.id, by: mod, text, at, to: mine.by, mood: 'remove' });
+  m.removes = fight.map(x => x.id);
+  S.piles[pileId] = { removeAt: at, by: mod, members: [...haters, defender] };
+  addNote({ at, kind: 'mod', thread: mine.thread, item: m.id, by: mod, n });
+}
+
 // Who answers a comment of yours, and what they say.
 function planResponses(mine, { parentItem, parentBase, rootish }) {
   const info = threadInfo(mine.thread);
@@ -255,8 +320,28 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   const taken = new Set();
   const add = (by, text, mood) => { if (by && text && !taken.has(by) && !isMe(by)) { taken.add(by); used.add(text); chosen.push({ by, text, mood }); } };
 
-  // 1. the one you answered
+  // Answering a hater or a defender mid-fight: they come back at you (if the moderators haven't got there first).
   const addressed = parentItem && !parentItem.mine ? parentItem.by : parentBase?.by;
+  const pile = parentItem?.pile && S.piles[parentItem.pile];
+  if (pile) {
+    let at = mine.at + rnd(12, 40) * 1e3;
+    const allies = pile.members.filter(h => h !== addressed && V.voices[h]?.role === V.voices[addressed]?.role);
+    for (const [h, mood] of [[addressed, 'back'], chance(.5) && allies.length ? [pick(allies), 'attack'] : null].filter(Boolean)) {
+      if (at >= pile.removeAt) break;
+      const text = lineFor(h, mood, ctx, used);
+      if (!text) continue;
+      used.add(text);
+      const r = charReply({ thread: mine.thread, parent: mine.id, by: h, text, at, to: mine.by, mood });
+      r.pile = parentItem.pile;
+      addNote({ at, kind: 'reply', thread: mine.thread, item: r.id, by: h, text });
+      at += rnd(30, 120) * 1e3;
+    }
+    mine.parentBy = addressed;
+    planVotes(mine, 1.3, false);
+    return;
+  }
+
+  // 1. the one you answered
   if (addressed && V.voices[addressed]) {
     // how many times have you two gone back and forth already?
     let rounds = 0;
@@ -284,7 +369,7 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   if (chance(.14) && chosen.length < 4) { const h = pick(CAMEOS); add(h, lineFor(h, 'reply', ctx, used), 'cameo'); }
   // nobody at all? someone always turns up eventually
   if (!chosen.length) {
-    const h = pick(crowd.length ? crowd : Object.keys(V.voices));
+    const h = pick(crowd.length ? crowd : Object.keys(V.voices).filter(ordinary));
     add(h, lineFor(h, 'reply', ctx, used), 'reply');
   }
 
@@ -296,6 +381,9 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
     addNote({ at, kind: 'reply', thread: mine.thread, item: r.id, by: c.by, text: c.text });
     if (c.mood !== 'bye' && c.mood !== 'cameo' && argued < 1 && chance(.32)) argued += planArgument(r, info, used) ? 1 : 0;
   });
+  // Sometimes the haters find you. Always on your very first comment.
+  const firstEver = S.items.filter(i => i.mine).length === 1;
+  if (firstEver || chance(.45)) planPileOn(mine, { ...ctx }, used, mine.at + rnd(25, 50) * 1e3);
   const boost = 1 + hits.length * 0.4 + Math.min(mine.text.length / 240, 0.8);
   mine.parentBy = addressed;
   planVotes(mine, boost, false);
@@ -336,7 +424,7 @@ export function postThread({ c, title, body }) {
   const crowd = info.regulars.filter(h => h !== '@orbitbot').sort(() => Math.random() - .5);
   const want = Math.floor(rnd(3, 7));
   for (const h of crowd) { if (who.length >= want) break; if (!who.some(w => w.by === h)) who.push({ by: h }); }
-  while (who.length < want) { const h = pick(Object.keys(V.voices)); if (!who.some(w => w.by === h) && h !== '@orbitbot') who.push({ by: h }); }
+  while (who.length < want) { const h = pick(Object.keys(V.voices).filter(ordinary)); if (!who.some(w => w.by === h) && h !== '@orbitbot') who.push({ by: h }); }
   let at = t.at + 4e3;
   who.forEach((w, i) => {
     at += gapAfter(i);

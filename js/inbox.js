@@ -45,6 +45,8 @@ function words(n) {
       const who = k === 0 ? `<b>${esc(n.by)}</b>` : k === 1 ? `<b>${esc(n.by)}</b> and <b>${esc(n.others[0])}</b>` : `<b>${esc(n.by)}</b> and ${k} others`;
       return `${who} liked your comment. ${esc(yours)}`;
     }
+    case 'defend': return `<b>${esc(n.by)}</b> stepped in to defend you. Apparently it’s because you’re human.`;
+    case 'mod': return `<b>${esc(n.by)}</b> removed ${n.n} comments from the fight under your comment.`;
     case 'award': return `<b>${esc(n.by)}</b> gave your comment the <b>✦ ${esc(n.award)}</b> award.`;
     default: return '';
   }

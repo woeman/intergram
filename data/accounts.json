@@ -410,6 +410,41 @@
    "name": "Orbitbot",
    "species": "community robot",
    "bio": "I keep Crosstalk tidy. Beep."
+  },
+  "@that.never.happened": {
+   "name": "Smeel",
+   "species": "cuttlefish",
+   "bio": "I've been here the whole time. Nothing happened."
+  },
+  "@well.actually.vorn": {
+   "name": "Vorn Pettibluff",
+   "species": "lamprey",
+   "bio": "Respectfully, no."
+  },
+  "@grudge.moss": {
+   "name": "Brackwort",
+   "species": "a patch of very old moss",
+   "bio": "been on this rock 900 years. hated every minute"
+  },
+  "@ratio.kreb": {
+   "name": "Kreb",
+   "species": "mantis shrimp",
+   "bio": "Sees sixteen colours. None of them are you."
+  },
+  "@prof.ostrander": {
+   "name": "Professor Ostrander Wyle",
+   "species": "jellyfish, studies lesser species",
+   "bio": "Chair of Primitive Life, Gorrowmere Institute. Author of 'Two Hands and Other Limitations'."
+  },
+  "@human.welfare": {
+   "name": "The Human Welfare League",
+   "species": "charity",
+   "bio": "Humans are a protected species in Sector Nine. Please don't tap the glass."
+  },
+  "@the.hive.mods": {
+   "name": "The Moderators",
+   "species": "a hive of very tired bees",
+   "bio": "We keep Crosstalk tidy. We would like a nap."
   }
  }
 }

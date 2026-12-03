@@ -177,7 +177,7 @@ def build_ads():
 
 
 # ---------- replies to the visitor's own comments ----------
-MOODS = ("reply", "back", "argue", "ask", "bye", "thread")
+MOODS = ("reply", "back", "argue", "ask", "bye", "thread", "attack", "defend", "remove")
 
 
 def build_replies():
@@ -208,16 +208,16 @@ def build_replies():
         elif cur is not None and ":" in l:
             k, _, text = l.partition(":")
             k = k.strip()
-            if k in ("sign", "rival", "call"):
+            if k in ("sign", "rival", "call", "role"):
                 cur[k] = text.strip()
             elif k in MOODS:
                 cur.setdefault(k, []).append(text.strip())
             else:
-                problems.append(f"{where}: '{k}' should be one of sign, call, rival, " + ", ".join(MOODS))
+                problems.append(f"{where}: '{k}' should be one of sign, call, rival, role, " + ", ".join(MOODS))
         else:
             problems.append(f"{where}: can't read '{l[:50]}'")
     for h, v in voices.items():
-        if not v.get("reply"):
+        if not v.get("reply") and not v.get("role"):
             problems.append(f"replies.txt: {h} has no reply: lines")
     return {"_note": "Made by tools/build_text.py from data/replies.txt. Edit the .txt file, then re-run the script.",
             "voices": voices, "topics": topics, "awards": awards}
@@ -249,7 +249,7 @@ def main():
     print(f"Swap Orbit: {len(market['listings'])} listings, {sum(len(l['chats']) for l in market['listings'])} chats, "
           f"{sum(len(c['messages']) for l in market['listings'] for c in l['chats'])} messages")
     print(f"Ads: {len(ads['ads'])}")
-    print(f"Replies: {len(replies['voices'])} voices, {sum(len(x) for v in replies['voices'].values() for k, x in v.items() if k not in ('sign', 'rival', 'call'))} lines, "
+    print(f"Replies: {len(replies['voices'])} voices, {sum(len(x) for v in replies['voices'].values() for k, x in v.items() if k not in ('sign', 'rival', 'call', 'role'))} lines, "
           f"{len(replies['topics'])} topics, {len(replies['awards'])} awards")
     for p in problems:
         print("warning:", p)

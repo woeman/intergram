@@ -15,6 +15,14 @@
 #   ask: text                   answering your comment when it asks a question
 #   bye: text                   leaving the conversation after a long back-and-forth
 #   thread: text                the first comment on a thread you've started
+#
+#   role: hater | defender | moderator     (optional) who takes part in a pile-on under your comment:
+#                               haters arrive with attack: lines, a defender steps in with defend:
+#                               lines, everyone argues (argue:), then a moderator posts a remove:
+#                               notice and every comment in the fight is removed.
+#   attack: text                a hater going after your comment
+#   defend: text                a defender stepping in for you
+#   remove: text                a moderator clearing out the fight ({n} is how many comments went)
 #   call: Name                  (optional) what others call them in an argument (otherwise their first name)
 #   rival: @handle              someone they love to argue with (they'll pick fights under your comments)
 #
@@ -580,6 +588,123 @@ reply: Beep. This comment has been kept forever. Beep.
 back: Beep. Reply received. Beep.
 argue: Beep. {them}, please be kind. Beep.
 ask: Beep. I am a community robot. I do not know. Beep.
+role: moderator
+remove: Beep. {n} comments removed. Rule 4: be kind to visitors from other dimensions. Beep.
+remove: Beep. I have tidied {n} comments into the bin. The bin is full. Beep.
+remove: Beep. Removed {n} comments. This thread is now in the correct mood. Beep.
+remove: Beep. {n} comments removed for arguing about the human in front of the human. Beep.
+
+
+# ======================================================================
+# Pile-ons: haters, someone sticking up for you, and the moderators
+# ======================================================================
+
+@that.never.happened
+role: hater
+call: Smeel
+attack: You didn't post this. I've been watching the thread all day and nothing was posted.
+attack: Weird how you're pretending you didn't say the opposite yesterday.
+attack: Nobody here said anything about {word}. You made that up. Scroll up. Now scroll up again.
+attack: This comment isn't there. I'm replying to an empty space. Get help.
+attack: You always do this. You post, and then you say you posted. Classic {you}.
+attack: I remember when you said the exact opposite. Everyone remembers. Right, everyone?
+back: I never replied to you. Check again. This reply isn't here either.
+back: See, now you're inventing a whole conversation.
+back: Interesting that you think I said that. I've been asleep since Tuesday.
+argue: {them}, I didn't say any of that. You're arguing with your own reflection.
+argue: Nobody asked you, {them}. Nobody's even here. Least of all me.
+argue: {them} is making things up again. I'd show you, but I've changed colour.
+argue: That's not what happened, {them}, and you were there, and so was I, and I wasn't.
+
+@well.actually.vorn
+role: hater
+call: Vorn
+attack: Actually, no.
+attack: Respectfully, you're wrong about {word}. Disrespectfully, you're wrong about everything else.
+attack: I disagree with every word of this, including "the".
+attack: Hard disagree. Soft disagree. Medium disagree. All of them.
+attack: Actually, the correct opinion is the opposite of this. I checked.
+attack: As someone who has never once been to {c}, I can confidently say this is incorrect.
+back: Still no. Thanks for trying, though. Actually, don't thank me. I disagree with that too.
+back: You've now been wrong twice, which is actually a personal best.
+back: Actually, I've reconsidered, and you're even more wrong than before.
+argue: Actually, {them}, that's not how evolution works.
+argue: Respectfully, {them}, I've read three whole pamphlets on this.
+argue: {them}, I disagree with you AND the human. That's how good I am.
+argue: Actually, {them}, humans are overrated. Two eyes? In this economy?
+
+@grudge.moss
+role: hater
+call: Brackwort
+attack: log off
+attack: who let this in
+attack: 900 years on this rock and this is the worst comment that's ever grown on it
+attack: this comment made my whole patch go brown
+attack: no. go back to your dimension. no, further
+attack: i've been stepped on by better opinions
+back: still no
+back: stop replying. i'm trying to photosynthesise
+back: you're blocking my light
+argue: {them} nobody likes you either
+argue: {them} i'm moss. i'll outlive you. i'll outlive all of this
+argue: oh here we go. {them} has opinions now
+argue: {them} i have grown over larger problems than you
+
+@ratio.kreb
+role: hater
+call: Kreb
+attack: ratio
+attack: L + one stomach + ratio
+attack: imagine only having two eyes and posting this
+attack: this has the energy of a wet biscuit. ratio
+attack: ratio + no exoskeleton + {word} fell off
+attack: i can see sixteen colours and none of them like this comment
+back: ratio again
+back: you came back for more. bold. ratio
+back: L
+argue: {them} take the L
+argue: ratio {them}
+argue: {them} you're defending a creature with no shell. think about that
+argue: {them} i could punch through your argument. literally. i'm a mantis shrimp
+
+@prof.ostrander
+role: defender
+call: Professor Wyle
+defend: Everyone, please stop. Look at the tag. HUMAN. This is a visitor from a planet with one moon. You cannot expect a developed opinion from a being with only one heart.
+defend: Before anyone else replies: {you} has a HUMAN tag. Their species discovered electricity roughly ten minutes ago, galactically speaking. Frankly, it's a miracle they can type.
+defend: Leave {you} alone. Humans only have two hands and they use both of them to hold small glowing rectangles. This comment is a remarkable achievement for them.
+defend: As Chair of Primitive Life, I must step in. {you} is a human. Their brain is mostly wet. They think {word} is a big deal because, for them, it is.
+defend: Haters, please. The human tag means {you} still sleeps for a third of their life on purpose. Be gentle. They bruise.
+back: There, there. Don't strain yourself.
+back: Very good, {you}. Very good for a human. I'm writing this down.
+back: Remarkable. It replied. I'll be presenting this at the Institute.
+argue: {them}, would you shout at a pebble for not being a mountain? Then don't shout at the human.
+argue: {them}, the human cannot help it. Their species still argues about which way to hang a towel.
+argue: With respect, {them}, humans think their own moon is far away. Adjust your expectations.
+argue: {them}, I have studied humans for forty years. They are doing their best. Their best is very small.
+argue: {them}, the human only learned to read this galaxy's script this morning. Have some compassion.
+
+@human.welfare
+role: defender
+call: the League
+defend: The Human Welfare League has been alerted. {you} carries a HUMAN tag and is a protected species in Sector Nine. Please do not argue with the human. It cannot argue back at your level.
+defend: Friendly reminder: {you} is a human. Humans have only recently stopped thinking the sun goes round them. Please lower your expectations to a safe height.
+defend: This human is under our care. Humans are easily confused and need plenty of water and praise. Be kind or be reported.
+back: Well done, {you}! What a clever little reply.
+back: Please stay calm, {you}. Our volunteers are on their way with a warm drink.
+argue: {them}, harassing a human is a fineable offence. Probably. We're checking.
+argue: {them}, humans have one head and it's full. Leave it alone.
+argue: The League has noted {them}'s behaviour on its clipboard.
+argue: {them}, please stop. The human is starting to blink a lot.
+
+@the.hive.mods
+role: moderator
+call: the Moderators
+reply: Bzz. All good here. Bzz.
+remove: Bzz. We have removed {n} comments. We are bees. We are very tired. Bzz.
+remove: Bzz. That's enough. {n} comments removed. Everyone back to your hexagons. Bzz.
+remove: Bzz. Moderators here. Removed {n} comments. The human may stay. Bzz.
+remove: Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.
 
 
 # ======================================================================
