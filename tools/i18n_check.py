@@ -71,9 +71,7 @@ def ui_strings():
     found = {}
     lit = r"""(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\$]|\\.)*)`)"""
     for f in sorted((ROOT / 'js').glob('*.js')):
-        if f.name == 'i18n.js':
-            continue
-        src = f.read_text()
+        src = re.sub(r'^\s*//.*$', '', f.read_text(), flags=re.M)
         for m in re.finditer(r'\b(?:t|tr|N)\(\s*' + lit, src):
             found.setdefault(unq(m), f.name)
         for m in re.finditer(r'\btn\([^,]+?,\s*' + lit + r'\s*,\s*' + lit, src):

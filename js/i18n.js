@@ -67,7 +67,8 @@ export const N = s => s;
 export function ageShort(age) {
   const m = String(age).match(/^(\d+)\s*([mhdwy])$/);
   if (!m || lang === 'en') return age;
-  return t({ m: '{n}m', h: '{n}h', d: '{n}d', w: '{n}w', y: '{n}y' }[m[2]], { n: m[1] });
+  const v = { n: m[1] };
+  return { m: () => t('{n}m', v), h: () => t('{n}h', v), d: () => t('{n}d', v), w: () => t('{n}w', v), y: () => t('{n}y', v) }[m[2]]();
 }
 
 // "2d" -> "2 days ago"

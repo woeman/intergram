@@ -812,6 +812,7 @@ body[data-tab="drift"] .topbar { background: transparent; backdrop-filter: none;
   --sans: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
 }
 :root:lang(vi) { --type: "Space Mono", "Courier New", monospace; }
-:root:lang(zh) body, :root:lang(ja) body { font-synthesis-style: none; line-break: strict; overflow-wrap: anywhere; }
+:root:lang(zh) body, :root:lang(ja) body { font-synthesis-style: none; line-break: strict; }
+:root:lang(zh) .wordmark, :root:lang(ja) .wordmark, :root:lang(zh) .issue > *, :root:lang(ja) .issue > * { white-space: nowrap; }
 /* wide letter-spacing suits capitals, not characters */
 :root:lang(zh) .tabs a, :root:lang(ja) .tabs a, :root:lang(zh) .issue, :root:lang(ja) .issue { letter-spacing: .02em; }
