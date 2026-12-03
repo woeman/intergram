@@ -1,0 +1,63 @@
+# Intergram: lasting decisions
+
+Intergram is a parody photo-sharing app from another dimension: the visitor has tuned into the social feeds of a galaxy that isn't ours. It is a free comedy and art project. There are no logins, no accounts, no analytics and no tracking.
+
+## Working with the project owner
+- the owner is not a developer. Explain decisions in plain English. For anything he must do by hand, give exact steps one at a time.
+- Ask before anything that costs money, publishes the site or deletes files.
+- If part of the brief is a bad idea, say so before building it.
+- Stop and show the owner after each build stage.
+- Test what you build: run it, check phone and desktop widths, and say what you checked.
+
+## Content rules
+- Australian English in everything a visitor reads (colour, favourite, organise).
+- Every character is an original alien or anthropomorphised animal parodying a type of account. No real people, brands, teams, company logos or trademarks.
+- Nothing from Rick and Morty: no characters, names, jokes or art. Don't mention the show in anything visitors see.
+- Don't copy a real app's look too closely. Intergram has its own logo, icons, colours and layout details.
+- PG and tasteful. Glamour accounts are about vanity and style, never sexual.
+- The About screen must say that Intergram is a parody, isn't affiliated with any real company or show, and that the artwork is AI-generated.
+- Old captions in the PDFs and notes in manifests are background only. Write new ones in each account's voice.
+- Every image needs a short plain description for screen readers.
+
+## Tech
+- Plain HTML, CSS and JavaScript (ES modules). No framework and no build step for the app.
+- All content lives in plain data files in `data/`, separate from code.
+- Themes are defined in `data/themes.json` as a few colours plus a logo in `assets/logos/`. Adding a theme means adding one block and one SVG.
+- Settings and likes are saved on the device with localStorage, always wrapped in try/catch (see `js/store.js`).
+- Phones get a bottom tab bar. Screens 900px and wider get a side rail.
+- The Feed is a masonry grid. Phones use 1, 2 or 3 columns, chosen by the visitor (2 by default). Wider screens fit as many columns as are comfortable (about 260px each). Each item's shape is reserved with `aspect-ratio` before it loads.
+- The Feed shuffles on every visit and reshuffles at the end instead of stopping.
+- Respect `prefers-reduced-motion`.
+
+## Media and hosting
+- The source folders live on the owner's Mac at `~/Documents/Intergram/`: `source-art/`, `source-video/`, `design-refs/` and `drift-art/`. Never change anything inside them.
+- Set metadata is JSON (`source-art/Production/manifests/*.json` and `Posts.json`), not `manifest.csv` as the brief says.
+- Media and the source folders stay out of Git. Media is deployed to Cloudflare from the owner's computer. The media location is one setting, so it can move to Cloudflare R2 later.
+- Hosting: Cloudflare Workers static assets. Check the current free-plan limits before relying on them.
+- Remind the owner to keep a backup of the source folders.
+
+## Themes chosen (3 December 2026)
+- `tidal` (Tidal Compact): dark green-teal with the serpent-ring emblem. This is the default.
+- `folded` (Folded Sun): dark blue with the folded-triangle emblem.
+- The painted emblems in design-refs are for the splash and About screens. Header and icon logos are simplified flat SVGs.
+
+## Look (the owner asked for "more dusty, retro", 3 December 2026)
+- Sun-faded 1980s magazine: cream paper card stock with foxing and grain (`.paper`), fine dust and a soft vignette over the page, misregistered two-colour ink on headings.
+- Tabs are cassette-deck keys; the active one is pressed in, with a small lamp.
+- Feed posts are weathered 80s sci-fi console panels (cut corners, sun-bleached rainbow frame, scanlines, scratches, HUD corner marks, TX code), NOT paper polaroids. the owner disliked the polaroid look.
+- A `.wash` layer (screen blend, warm grey) over the whole app lifts blacks for a faded-print look; the owner asked for "even more faded and dusty". It also fades the artwork: check with real art in stage 2.
+- The marbled backdrop is sun-faded (low saturation, sepia, lifted blacks) with fold creases. the owner found the full-colour version too strong.
+- Type: Fraunces (display, 700 and 900 italic) and Courier Prime (typewriter text), self-hosted in `assets/fonts/` under the SIL Open Font License. No font CDNs.
+- Keep texture light on the artwork itself so the art still leads.
+- the owner then asked for "even more retro and psychedelic": a marbled swirl backdrop drawn from the theme colours (js/theme.js), 80s sunset stripes (--stripes), stacked multi-colour drop shadows on headings.
+
+## Feed names (chosen 4 December 2026)
+Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space scroll). Code and URLs keep the plain ids feed, forum, market and drift.
+
+## Build stages
+1. Skeleton (approved by the owner 3 December 2026)
+2. Media: preparation script, run on the real artwork
+3. Cast and captions: cast list and ten samples for approval first
+4. Forum, Marketplace and ads
+5. Drift
+6. Polish and publish

@@ -1,0 +1,48 @@
+{
+  "_note": "Each theme is a few colours plus a logo. To add a theme, copy one block, change the id, name, colours and logo file, and drop the logo SVG into assets/logos/. 'paper' and 'paperInk' are the sun-faded card stock and the ink printed on it. 'psy1' to 'psy3' are the extra psychedelic colours used for the marbled backdrop and sunset stripes.",
+  "default": "tidal",
+  "themes": [
+    {
+      "id": "tidal",
+      "name": "Tidal Compact",
+      "description": "Dark green-teal, like a deep-sea broadcast",
+      "logo": "assets/logos/tidal.svg",
+      "colors": {
+        "bg": "#14231f",
+        "surface": "#1d302b",
+        "surface2": "#284039",
+        "line": "#3e5a50",
+        "ink": "#eadcbc",
+        "muted": "#a8b19c",
+        "accent": "#d9824a",
+        "accent2": "#79b3a0",
+        "paper": "#e4d5b3",
+        "paperInk": "#2b2a22",
+        "psy1": "#c4457e",
+        "psy2": "#e9b949",
+        "psy3": "#6b4fa0"
+      }
+    },
+    {
+      "id": "folded",
+      "name": "Folded Sun",
+      "description": "Dark blue, like a late-night test pattern",
+      "logo": "assets/logos/folded.svg",
+      "colors": {
+        "bg": "#161a26",
+        "surface": "#1f2434",
+        "surface2": "#2a3147",
+        "line": "#454c66",
+        "ink": "#ecdab4",
+        "muted": "#aeb0bd",
+        "accent": "#e2a63e",
+        "accent2": "#cf5f43",
+        "paper": "#e8d6ae",
+        "paperInk": "#272533",
+        "psy1": "#3fa7a0",
+        "psy2": "#b84a8c",
+        "psy3": "#6d5bb5"
+      }
+    }
+  ]
+}

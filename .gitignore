@@ -1,0 +1,8 @@
+# Source folders and processed media never go in Git
+source-art/
+source-video/
+design-refs/
+drift-art/
+media/
+.DS_Store
+node_modules/
