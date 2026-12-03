@@ -15,107 +15,114 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="preload" href="assets/fonts/fraunces-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/uplink.css">
 </head>
 <body>
   <div class="psy" aria-hidden="true"></div>
   <div class="app">
     <header class="topbar">
-      <a class="brand" href="#/feed" aria-label="Intergram home">
+      <a class="brand" href="#/feed" aria-label="Intergram home" data-i18n-attr="aria-label">
         <img class="brand-logo" src="assets/logos/tidal.svg" alt="" width="36" height="36">
         <span class="wordmark">Intergram</span>
       </a>
-      <span class="issue" aria-hidden="true"><b>Channel 412</b>Sector Nine</span>
-<button class="icon-btn bell" data-open-inbox aria-label="Transmissions">
+      <span class="issue" aria-hidden="true"><b data-i18n>Channel 412</b><span data-i18n>Sector Nine</span></span>
+<button class="icon-btn bell" data-open-inbox aria-label="Transmissions" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-5"/><path d="M8.5 15h7"/><path d="M7.8 11.8a6 6 0 0 1 8.4 0"/><path d="M5 9a10 10 0 0 1 14 0"/><circle cx="12" cy="14" r="1.2"/></svg>
         <span class="count-badge" data-inbox-count hidden></span>
       </button>
-      <button class="icon-btn" id="open-settings" aria-label="Settings">
+      <button class="icon-btn" id="open-settings" aria-label="Settings" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
       </button>
     </header>
 
-    <nav class="tabs paper" aria-label="Feeds">
-      <a class="brand rail-only" href="#/feed" aria-label="Intergram home">
+    <nav class="tabs paper" aria-label="Feeds" data-i18n-attr="aria-label">
+      <a class="brand rail-only" href="#/feed" aria-label="Intergram home" data-i18n-attr="aria-label">
         <img class="brand-logo" src="assets/logos/tidal.svg" alt="" width="44" height="44">
         <span class="wordmark">Intergram</span>
       </a>
       <a href="#/feed" data-tab="feed">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="1.5"/><rect x="13" y="3" width="8" height="6" rx="1.5"/><rect x="3" y="16" width="8" height="5" rx="1.5"/><rect x="13" y="11" width="8" height="10" rx="1.5"/></svg>
-        <span>Signal</span>
+        <span data-i18n>Signal</span>
       </a>
       <a href="#/forum" data-tab="forum">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H10l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg>
-        <span>Crosstalk</span>
+        <span data-i18n>Crosstalk</span>
       </a>
       <a href="#/market" data-tab="market">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v10l-8 4-8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>
-        <span>Swap Orbit</span>
+        <span data-i18n>Swap Orbit</span>
+      </a>
+      <a href="#/work" data-tab="work">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V8"/><path d="M12 17v-5M9.8 14.2L12 12l2.2 2.2"/></svg>
+        <span data-i18n>Uplink</span>
       </a>
       <a href="#/drift" data-tab="drift">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><ellipse cx="12" cy="12" rx="10" ry="3.2" transform="rotate(-20 12 12)"/></svg>
-        <span>Drift</span>
+        <span data-i18n>Drift</span>
       </a>
-      <button class="rail-only rail-inbox" data-open-inbox aria-label="Transmissions">
+      <button class="rail-only rail-inbox" data-open-inbox aria-label="Transmissions" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-5"/><path d="M8.5 15h7"/><path d="M7.8 11.8a6 6 0 0 1 8.4 0"/><path d="M5 9a10 10 0 0 1 14 0"/><circle cx="12" cy="14" r="1.2"/></svg>
-        <span>Inbox</span>
+        <span data-i18n>Inbox</span>
         <span class="count-badge" data-inbox-count hidden></span>
       </button>
       <button class="rail-only rail-settings" data-open-settings>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
-        <span>Settings</span>
+        <span data-i18n>Settings</span>
       </button>
     </nav>
 
     <main>
-      <section id="view-feed" class="view" aria-label="Signal">
+      <section id="view-feed" class="view" aria-label="Signal" data-i18n-attr="aria-label">
         <div class="grid-stack" id="grid"></div>
         <div class="sentinel" id="sentinel" aria-hidden="true"></div>
       </section>
 
-      <section id="view-forum" class="view" hidden aria-label="Crosstalk"></section>
+      <section id="view-forum" class="view" hidden aria-label="Crosstalk" data-i18n-attr="aria-label"></section>
 
-      <section id="view-market" class="view" hidden aria-label="Swap Orbit"></section>
+      <section id="view-market" class="view" hidden aria-label="Swap Orbit" data-i18n-attr="aria-label"></section>
 
-      <section id="view-drift" class="view drift-view" hidden aria-label="Drift">
+      <section id="view-work" class="view" hidden aria-label="Uplink" data-i18n-attr="aria-label"></section>
+
+      <section id="view-drift" class="view drift-view" hidden aria-label="Drift" data-i18n-attr="aria-label">
         <canvas id="drift-canvas" aria-hidden="true"></canvas>
         <div class="drift-hud">
-          <span class="dh-title" data-text="Drift">Drift</span>
+          <span data-i18n class="dh-title" data-text="Drift">Drift</span>
           <span class="dh-read"><i class="dh-arrow" id="drift-arrow" aria-hidden="true"></i><span id="drift-coords">X +0.000  Y +0.000</span></span>
-          <span class="dh-read dh-speed">Drift speed <span id="drift-speed">0.00 c</span></span>
+          <span class="dh-read dh-speed"><span data-i18n>Drift speed</span> <span id="drift-speed">0.00 c</span></span>
         </div>
         <div class="drift-card" id="drift-card" aria-live="polite">
           <span class="dc-kicker" id="drift-kicker"></span>
           <strong class="dc-name" id="drift-name"></strong>
           <span class="dc-sub" id="drift-sub"></span>
         </div>
-        <p class="drift-hint" id="drift-hint">Drag to drift. Flick to glide. Arrow keys work too.</p>
+        <p data-i18n class="drift-hint" id="drift-hint">Drag to drift. Flick to glide. Arrow keys work too.</p>
         <div class="drift-ctrl">
-          <button class="text-btn" id="drift-home">Home</button>
-          <button class="text-btn" id="drift-auto" aria-pressed="false">Autopilot</button>
-          <button class="text-btn" id="drift-sound" aria-pressed="false">Sound</button>
+          <button data-i18n class="text-btn" id="drift-home">Home</button>
+          <button data-i18n class="text-btn" id="drift-auto" aria-pressed="false">Autopilot</button>
+          <button data-i18n class="text-btn" id="drift-sound" aria-pressed="false">Sound</button>
         </div>
-        <p class="sr-only">Drift is a calm, endless flight through painted space. It is decoration only: there is nothing to win or miss.</p>
+        <p data-i18n class="sr-only">Drift is a calm, endless flight through painted space. It is decoration only: there is nothing to win or miss.</p>
       </section>
     </main>
   </div>
 
-  <dialog id="viewer" class="viewer" aria-label="Post">
+  <dialog id="viewer" class="viewer" aria-label="Post" data-i18n-attr="aria-label">
     <div class="viewer-inner">
       <header class="viewer-head paper">
         <span class="avatar" id="v-avatar"></span>
         <span class="who-line"><span class="handle" id="v-handle"></span><span class="who-name" id="v-name"></span></span>
-        <span class="sponsored-tag" id="v-sponsored" hidden>Sponsored</span>
-        <button class="icon-btn" data-close aria-label="Close">
+        <span data-i18n class="sponsored-tag" id="v-sponsored" hidden>Sponsored</span>
+        <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </header>
-      <div class="carousel" id="v-carousel" tabindex="0" aria-roledescription="carousel"></div>
+      <div class="carousel" id="v-carousel" tabindex="0" aria-roledescription="carousel" data-i18n-attr="aria-roledescription"></div>
       <div class="dots" id="v-dots" aria-hidden="true"></div>
       <div class="viewer-body">
         <div class="viewer-actions">
           <button class="like-btn" id="v-like" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-            <span>Like</span>
+            <span data-i18n>Like</span>
           </button>
           <span class="count" id="v-count"></span>
         </div>
@@ -128,17 +135,21 @@
 
   <dialog id="settings" class="sheet paper" aria-labelledby="settings-title">
     <header class="sheet-head">
-      <h2 id="settings-title">Settings</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n id="settings-title">Settings</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
     <fieldset>
-      <legend>Interface look</legend>
+      <legend data-i18n>Language</legend>
+      <div class="seg lang-seg" id="lang-seg"></div>
+    </fieldset>
+    <fieldset>
+      <legend data-i18n>Interface look</legend>
       <div class="theme-list" id="theme-list"></div>
     </fieldset>
     <fieldset class="phone-only">
-      <legend>Columns on this phone</legend>
+      <legend data-i18n>Columns on this phone</legend>
       <div class="seg" id="col-seg">
         <label><input type="radio" name="cols" value="1"><span>1</span></label>
         <label><input type="radio" name="cols" value="2"><span>2</span></label>
@@ -146,31 +157,32 @@
       </div>
     </fieldset>
     <fieldset>
-      <legend>Grid</legend>
-      <label class="switch"><input type="checkbox" id="show-captions"><span>Show titles and captions in the grid</span></label>
+      <legend data-i18n>Grid</legend>
+      <label class="switch"><input type="checkbox" id="show-captions"><span data-i18n>Show titles and captions in the grid</span></label>
     </fieldset>
-    <p class="fine">Your choices are saved on this device only.</p>
-    <button class="text-btn" id="open-about">About Intergram</button>
+    <p data-i18n class="fine">Your choices are saved on this device only.</p>
+    <button data-i18n class="text-btn" id="open-about">About Intergram</button>
   </dialog>
 
   <dialog id="about" class="sheet paper" aria-labelledby="about-title">
     <header class="sheet-head">
-      <h2 id="about-title">About</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n id="about-title">About</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
     <img class="about-logo brand-logo" src="assets/logos/tidal.svg" alt="" width="96" height="96">
-    <p>Intergram is a parody. You've tuned into the social feeds of a galaxy that isn't ours.</p>
-    <p>It isn't affiliated with, endorsed by or connected to any real company, app or TV show. Every account is invented.</p>
-    <p>The artwork is AI-generated.</p>
-    <p>There are no logins and no accounts, and nothing is collected about you. Your likes, settings and anything you write in Crosstalk stay on this device. The replies you get are written by us ahead of time and picked by the app, not by people.</p>
+    <p data-i18n>Intergram is a parody. You've tuned into the social feeds of a galaxy that isn't ours.</p>
+    <p data-i18n>It isn't affiliated with, endorsed by or connected to any real company, app or TV show. Every account is invented.</p>
+    <p data-i18n>The artwork is AI-generated.</p>
+    <p data-i18n>There are no logins and no accounts, and nothing is collected about you. Your likes, settings and anything you write in Crosstalk stay on this device. The replies you get are written by us ahead of time and picked by the app, not by people.</p>
+    <p data-i18n class="translated-note" hidden>This translation was written with the help of AI, so a few jokes may have landed sideways.</p>
   </dialog>
 
-  <dialog id="ad-viewer" class="sheet ad-sheet paper" aria-label="Advert">
+  <dialog id="ad-viewer" class="sheet ad-sheet paper" aria-label="Advert" data-i18n-attr="aria-label">
     <header class="sheet-head">
-      <h2>Sponsored</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n>Sponsored</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
@@ -179,48 +191,48 @@
 
   <dialog id="inbox" class="sheet paper" aria-labelledby="inbox-title">
     <header class="sheet-head">
-      <h2 id="inbox-title">Transmissions</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n id="inbox-title">Transmissions</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
-    <p class="fine">Replies, likes and awards for what you've written in Crosstalk.</p>
+    <p data-i18n class="fine">Replies, likes and awards for what you've written in Crosstalk.</p>
     <ul class="inbox-list"></ul>
-    <a class="text-btn" href="#/forum/me">Everything you've written</a>
+    <a data-i18n class="text-btn" href="#/forum/me">Everything you've written</a>
   </dialog>
 
   <dialog id="identity" class="sheet paper" aria-labelledby="identity-title">
     <header class="sheet-head">
-      <h2 id="identity-title">Your name</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n id="identity-title">Your name</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
     <form>
-      <p>This is what the locals will call you in Crosstalk. It's only saved on this device.</p>
-      <label class="field"><span>Handle</span>
+      <p data-i18n>This is what the locals will call you in Crosstalk. It's only saved on this device.</p>
+      <label class="field"><span data-i18n>Handle</span>
         <span class="at-input"><b aria-hidden="true">@</b><input name="handle" maxlength="22" autocomplete="off" autocapitalize="none" spellcheck="false" required></span>
       </label>
-      <small class="fine">Letters, numbers, dots and underscores.</small>
+      <small data-i18n class="fine">Letters, numbers, dots and underscores.</small>
       <p class="err" role="alert"></p>
-      <fieldset><legend>Badge colour</legend><div class="hues"></div></fieldset>
-      <button class="text-btn" type="submit">Save</button>
+      <fieldset><legend data-i18n>Badge colour</legend><div class="hues"></div></fieldset>
+      <button data-i18n class="text-btn" type="submit">Save</button>
     </form>
   </dialog>
 
   <dialog id="new-thread" class="sheet paper" aria-labelledby="new-thread-title">
     <header class="sheet-head">
-      <h2 id="new-thread-title">Start a thread</h2>
-      <button class="icon-btn" data-close aria-label="Close">
+      <h2 data-i18n id="new-thread-title">Start a thread</h2>
+      <button class="icon-btn" data-close aria-label="Close" data-i18n-attr="aria-label">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
     <form>
-      <p class="fine">Posting as <b class="me-handle"></b>. Only you will see it, but the locals will answer.</p>
-      <label class="field"><span>Community</span><select name="c"></select></label>
-      <label class="field"><span>Title</span><input name="title" maxlength="140" required autocomplete="off"></label>
-      <label class="field"><span>Say more (if you like)</span><textarea name="body" rows="4" maxlength="2000"></textarea></label>
-      <button class="text-btn" type="submit">Transmit</button>
+      <p class="fine posting-as">Posting as <b class="me-handle"></b>. Only you will see it, but the locals will answer.</p>
+      <label class="field"><span data-i18n>Community</span><select name="c"></select></label>
+      <label class="field"><span data-i18n>Title</span><input name="title" maxlength="140" required autocomplete="off"></label>
+      <label class="field"><span data-i18n>Say more (if you like)</span><textarea name="body" rows="4" maxlength="2000"></textarea></label>
+      <button data-i18n class="text-btn" type="submit">Transmit</button>
     </form>
   </dialog>
 

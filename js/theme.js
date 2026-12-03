@@ -1,11 +1,12 @@
 // Themes are defined in data/themes.json: a few colours plus a logo.
 import { load, save } from './store.js';
+import { translateData } from './i18n.js';
 
 let themes = [];
 
 export async function initThemes() {
   const res = await fetch('data/themes.json');
-  const data = await res.json();
+  const data = await translateData('themes.json', await res.json());
   themes = data.themes;
   const saved = load('theme', data.default);
   applyTheme(themes.some(t => t.id === saved) ? saved : data.default);

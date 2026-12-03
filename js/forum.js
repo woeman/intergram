@@ -3,9 +3,10 @@
 // Routes:  #/forum   #/forum/c/<community>   #/forum/t/<thread id>[/<comment id>]   #/forum/me
 import { accountName } from './ui.js';
 import { load, save } from './store.js';
-import { esc, fmtCount, ageMinutes, ageWords, hash } from './util.js';
+import { esc, fmtCount, ageMinutes, ageWords, ageShort, hash } from './util.js';
+import { t as tr, tn } from './i18n.js';
 import * as you from './chatter.js';
-import { registerSpace, talkHTML, voteBox, ownScore, fillAvatars, focusComment, linkFor, titleFor, whereFor, ageOf, ageText, plural } from './talk.js';
+import { registerSpace, talkHTML, voteBox, ownScore, fillAvatars, focusComment, linkFor, titleFor, whereFor, ageOf, ageText } from './talk.js';
 
 let data = { communities: [], threads: [] };
 let view, joined = load('joined', {});
@@ -72,7 +73,7 @@ function onClick(e) {
     if (joined[id]) delete joined[id]; else joined[id] = true;
     save('joined', joined);
     j.setAttribute('aria-pressed', !!joined[id]);
-    j.textContent = joined[id] ? 'Tuned in' : 'Tune in';
+    j.textContent = joined[id] ? tr('Tuned in') : tr('Tune in');
   }
 }
 
@@ -92,10 +93,10 @@ export function threadCardHTML(t, { teaser = false } = {}) {
   return `<article class="thread-card paper${teaser ? ' teaser' : ''}${t.mine ? ' yours' : ''}">
     ${teaser ? '' : t.mine ? ownScore(t.id, t.votes) : voteBox(t.id, t.votes)}
     <${teaser ? 'div' : 'a'} class="thread-link"${teaser ? '' : ` href="#/forum/t/${t.id}"`}>
-      <small class="kicker"><b>${esc(t.c)}</b> · ${esc(t.by)}${t.mine ? ' <span class="you-tag">You</span>' : ''} · ${esc(t.age)}</small>
+      <small class="kicker"><b>${esc(t.c)}</b> · ${esc(t.by)}${t.mine ? ` <span class="you-tag">${tr('You')}</span>` : ''} · ${esc(t.age === 'now' ? tr('now') : ageShort(t.age))}</small>
       <h2>${esc(t.title)}</h2>
       ${t.body ? `<p class="excerpt">${esc(t.body)}</p>` : ''}
-      <span class="tmeta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H10l-4 4v-4H4z"/></svg>${n} ${n === 1 ? 'comment' : 'comments'}${teaser ? ` · ▲ ${fmtCount(t.votes)}` : ''}${c && !teaser ? ` <span class="cname">${esc(c.name)}</span>` : ''}</span>
+      <span class="tmeta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H10l-4 4v-4H4z"/></svg>${tn(n, '{n} comment', '{n} comments')}${teaser ? ` · ▲ ${fmtCount(t.votes)}` : ''}${c && !teaser ? ` <span class="cname">${esc(c.name)}</span>` : ''}</span>
     </${teaser ? 'div' : 'a'}>
   </article>`;
 }
@@ -104,25 +105,25 @@ function listHTML(cid) {
   const c = cid && comm(cid);
   const all = [...data.threads, ...you.myThreads().map(t => localThread(t.id))];
   const threads = sorted(c ? all.filter(t => t.c === cid) : all);
-  const chips = `<nav class="chips" aria-label="Communities">
-    <a href="#/forum" class="chip"${!c ? ' aria-current="page"' : ''}>All channels</a>
+  const chips = `<nav class="chips" aria-label="${tr('Communities')}">
+    <a href="#/forum" class="chip"${!c ? ' aria-current="page"' : ''}>${tr('All channels')}</a>
     ${data.communities.map(x => `<a href="#/forum/${x.id}" class="chip"${c && c.id === x.id ? ' aria-current="page"' : ''}>${esc(x.id)}</a>`).join('')}
   </nav>`;
   const head = c
     ? `<header class="comm-head paper">
         <div><h2>${esc(c.id)}</h2><p>${esc(c.blurb)}</p>
-        <small>${fmtCount(800 + hash(c.id) % 90000)} listeners · ${threads.length} threads</small></div>
-        <button class="text-btn" data-join="${esc(c.id)}" aria-pressed="${!!joined[c.id]}">${joined[c.id] ? 'Tuned in' : 'Tune in'}</button>
+        <small>${tr('{n} listeners', { n: fmtCount(800 + hash(c.id) % 90000) })} · ${tn(threads.length, '{n} thread', '{n} threads')}</small></div>
+        <button class="text-btn" data-join="${esc(c.id)}" aria-pressed="${!!joined[c.id]}">${joined[c.id] ? tr('Tuned in') : tr('Tune in')}</button>
       </header>`
     : '';
-  const sorts = `<div class="sorts" role="group" aria-label="Sort threads">
-    ${[['hot', 'Hot'], ['new', 'New'], ['top', 'Top']].map(([k, l]) => `<button data-sort="${k}" aria-pressed="${sort === k}">${l}</button>`).join('')}
+  const sorts = `<div class="sorts" role="group" aria-label="${tr('Sort threads')}">
+    ${[['hot', tr('Hot')], ['new', tr('New')], ['top', tr('Top')]].map(([k, l]) => `<button data-sort="${k}" aria-pressed="${sort === k}">${l}</button>`).join('')}
   </div>`;
   const joinIn = `<div class="join-bar">
-      <button class="text-btn ink" data-new-thread="${esc(c ? c.id : '')}">Start a thread</button>
-      <a class="text-btn ink" href="#/forum/me">Your posts</a>
+      <button class="text-btn ink" data-new-thread="${esc(c ? c.id : '')}">${tr('Start a thread')}</button>
+      <a class="text-btn ink" href="#/forum/me">${tr('Your posts')}</a>
     </div>`;
-  return `<div class="feed-head"><h1>Crosstalk</h1><p class="lede">Overheard on the galaxy's message boards. Join in: comment, reply or start a thread, and the locals will answer in their own time. Everything you write stays on this device.</p></div>
+  return `<div class="feed-head"><h1>${tr('Crosstalk')}</h1><p class="lede">${tr("Overheard on the galaxy's message boards. Join in: comment, reply or start a thread, and the locals will answer in their own time. Everything you write stays on this device.")}</p></div>
     ${chips}${head}${joinIn}${sorts}
     <div class="thread-list">${threads.map(t => threadCardHTML(t)).join('')}</div>`;
 }
@@ -131,7 +132,7 @@ function listHTML(cid) {
 function threadHTML(t) {
   const c = comm(t.c);
   const n = commentCount(t);
-  const who = t.mine ? 'you' : (accountName(t.by) === 'unknown' ? '' : accountName(t.by));
+  const who = t.mine ? tr('you') : (accountName(t.by) === 'unknown' ? '' : accountName(t.by));
   return `<a class="back" href="#/forum/${esc(t.c)}">‹ ${esc(t.c)}</a>
     <article class="thread-full paper">
       ${t.mine ? ownScore(t.id, t.votes) : voteBox(t.id, t.votes)}
@@ -143,11 +144,14 @@ function threadHTML(t) {
       </div>
     </article>
     ${talkHTML(t.id, { by: t.by, base: t.comments, foldAll: true,
-      note: 'Tap a name, or the line beside a comment, to fold it and its replies away. Tap again to open it.',
-      empty: t.mine ? 'Your thread is out there. The locals usually turn up within a minute or so.' : '' })}`;
+      note: tr('Tap a name, or the line beside a comment, to fold it and its replies away. Tap again to open it.'),
+      empty: t.mine ? tr('Your thread is out there. The locals usually turn up within a minute or so.') : '' })}`;
 }
 
 // ---------- your transmissions: everything you've written ----------
+// "<b>12</b> comments"; the labels are fixed words, so they're listed for the translation tables
+const STAT = () => ({ comments: tr('comments'), threads: tr('threads'), points: tr('points'), 'replies to you': tr('replies to you'), awards: tr('awards') });
+const stat = (n, label) => `<b>${fmtCount(n)}</b> ${STAT()[label]}`;
 function meHTML() {
   const m = you.me();
   const items = you.myItems().slice().reverse();
@@ -155,44 +159,45 @@ function meHTML() {
   const pts = items.reduce((n, x) => n + you.score(x), 0) + threads.reduce((n, t) => n + you.score(t), 0);
   const answers = items.reduce((n, x) => n + you.childrenOf(x.id).filter(k => !k.mine).length, 0);
   const awards = items.filter(x => x.award && x.award.at <= Date.now());
-  return `<a class="back" href="#/forum">‹ Crosstalk</a>
+  return `<a class="back" href="#/forum">‹ ${tr('Crosstalk')}</a>
     <header class="me-card paper">
       <span class="av-slot big" data-av="${esc(m.handle)}"></span>
-      <div><h1>${esc(m.handle)}</h1><p><span class="human-tag">Human</span> Visitor from Earth, a planet with one moon. Tuned in on this device.</p>
-      <button class="text-btn" data-identity>Change name</button></div>
+      <div><h1>${esc(m.handle)}</h1><p><span class="human-tag">${tr('Human')}</span> ${tr('Visitor from Earth, a planet with one moon. Tuned in on this device.')}</p>
+      <button class="text-btn" data-identity>${tr('Change name')}</button></div>
     </header>
     <div class="me-stats">
-      <span><b>${fmtCount(items.filter(x => !x.gone).length)}</b> comments</span>
-      <span><b>${fmtCount(threads.length)}</b> threads</span>
-      <span><b>${fmtCount(pts)}</b> points</span>
-      <span><b>${fmtCount(answers)}</b> replies to you</span>
-      <span><b>${awards.length}</b> awards</span>
+      <span>${stat(items.filter(x => !x.gone).length, 'comments')}</span>
+      <span>${stat(threads.length, 'threads')}</span>
+      <span>${stat(pts, 'points')}</span>
+      <span>${stat(answers, 'replies to you')}</span>
+      <span>${stat(awards.length, 'awards')}</span>
     </div>
-    ${awards.length ? `<h2 class="cmt-count">Awards</h2><ul class="award-shelf">${awards.map(x => `<li><a href="${esc(linkFor(x.thread, x.id))}"><b>✦ ${esc(x.award.name)}</b><small>from ${esc(x.award.by)}</small></a></li>`).join('')}</ul>` : ''}
-    ${threads.length ? `<h2 class="cmt-count">Your threads</h2><div class="thread-list">${threads.map(t => threadCardHTML(localThread(t.id))).join('')}</div>` : ''}
-    <h2 class="cmt-count">Your comments</h2>
+    ${awards.length ? `<h2 class="cmt-count">${tr('Awards')}</h2><ul class="award-shelf">${awards.map(x => `<li><a href="${esc(linkFor(x.thread, x.id))}"><b>✦ ${esc(x.award.name)}</b><small>${esc(tr('from {name}', { name: x.award.by }))}</small></a></li>`).join('')}</ul>` : ''}
+    ${threads.length ? `<h2 class="cmt-count">${tr('Your threads')}</h2><div class="thread-list">${threads.map(t => threadCardHTML(localThread(t.id))).join('')}</div>` : ''}
+    <h2 class="cmt-count">${tr('Your comments')}</h2>
     ${items.length ? `<ul class="my-cmts">${items.map(x => {
       const k = you.childrenOf(x.id).length;
       return `<li class="paper"><a href="${esc(linkFor(x.thread, x.id))}">
         <small class="kicker"><b>${esc(whereFor(x.thread))}</b> · ${esc(titleFor(x.thread))}</small>
-        <p>${x.gone ? '<i>[withdrawn]</i>' : esc(x.text)}</p>
-        <span class="tmeta"><span data-own="${esc(x.id)}" class="own-inline">▲ <span class="n">${fmtCount(you.score(x))}</span></span> · ${plural(k, 'reply', 'replies')} · ${esc(ageText(x.at))}</span>
+        <p>${x.gone ? `<i>${tr('[withdrawn]')}</i>` : esc(x.text)}</p>
+        <span class="tmeta"><span data-own="${esc(x.id)}" class="own-inline">▲ <span class="n">${fmtCount(you.score(x))}</span></span> · ${tn(k, '{n} reply', '{n} replies')} · ${esc(ageText(x.at))}</span>
       </a></li>`;
-    }).join('')}</ul>` : `<p class="empty paper">Nothing yet. Comment on any thread, post or listing, or start a thread of your own.</p>`}
-    <p class="fine-ink forget">Everything here is saved in this browser only. <button class="link-btn" data-forget>Forget all my comments</button></p>`;
+    }).join('')}</ul>` : `<p class="empty paper">${tr('Nothing yet. Comment on any thread, post or listing, or start a thread of your own.')}</p>`}
+    <p class="fine-ink forget">${tr('Everything here is saved in this browser only.')} <button class="link-btn" data-forget>${tr('Forget all my comments')}</button></p>`;
 }
 
 function askForget(btn) {
   if (btn.dataset.sure) { you.forgetAll(); show(currentRest); return; }
   btn.dataset.sure = '1';
-  btn.textContent = 'Tap again to forget everything you wrote';
-  setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = 'Forget all my comments'; } }, 5000);
+  btn.textContent = tr('Tap again to forget everything you wrote');
+  setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = tr('Forget all my comments'); } }, 5000);
 }
 
 // ---------- starting a thread ----------
 function initDialogs() {
   const nt = document.getElementById('new-thread');
   if (!nt) return;
+  nt.querySelector('.posting-as').innerHTML = tr('Posting as {me}. Only you will see it, but the locals will answer.', { me: '<b class="me-handle"></b>' });
   nt.querySelector('select').innerHTML = data.communities.map(c => `<option value="${esc(c.id)}">${esc(c.id)}: ${esc(c.name)}</option>`).join('');
   nt.querySelector('form').addEventListener('submit', e => {
     e.preventDefault();
@@ -221,14 +226,14 @@ export function show(rest = []) {
   if (rest[0] === 't' && threadById(rest[1])) {
     const t = threadById(rest[1]);
     html = threadHTML(t);
-    document.title = `${t.title} · Crosstalk · Intergram`;
+    document.title = `${t.title} · ${tr('Crosstalk')} · Intergram`;
   } else if (rest[0] === 'me') {
     html = meHTML();
-    document.title = 'Your transmissions · Crosstalk · Intergram';
+    document.title = `${tr('Your transmissions')} · ${tr('Crosstalk')} · Intergram`;
   } else {
     const cid = rest[0] === 'c' && rest[1] ? 'c/' + rest[1] : null;
     html = listHTML(cid && comm(cid) ? cid : null);
-    document.title = 'Crosstalk · Intergram';
+    document.title = `${tr('Crosstalk')} · Intergram`;
   }
   view.innerHTML = `<div class="forum-wrap">${html}</div>`;
   fillAvatars(view);

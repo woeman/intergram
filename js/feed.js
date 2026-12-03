@@ -8,6 +8,7 @@ import { threadCardHTML } from './forum.js';
 import { lotPicHTML, priceText } from './market.js';
 import { adEl } from './ads.js';
 import { esc, reducedMotion } from './util.js';
+import { t as tr } from './i18n.js';
 
 const BATCH = 24;
 const PHONE_MAX = 700;      // below this width the visitor chooses 1, 2 or 3 columns
@@ -48,7 +49,7 @@ function postTile(post) {
   tile.type = 'button';
   const n = state.accounts[post.account]?.name;
   const who = n && n !== 'unknown' ? n : post.account;
-  tile.setAttribute('aria-label', `${post.title || 'Post'} by ${who}${post.items.length > 1 ? `, ${post.items.length} items` : ''}`);
+  tile.setAttribute('aria-label', tr('{title} by {who}', { title: post.title || tr('Post'), who }) + (post.items.length > 1 ? tr(', {n} items', { n: post.items.length }) : ''));
 
   const media = document.createElement('div');
   media.className = 'media';
@@ -72,7 +73,7 @@ function postTile(post) {
   if (post.sponsored) {
     const s = document.createElement('span');
     s.className = 'badge left';
-    s.textContent = 'Sponsored';
+    s.textContent = tr('Sponsored');
     media.append(s);
   }
   tile.append(media);
@@ -112,7 +113,7 @@ function forumTile(t) {
   const a = document.createElement('a');
   a.className = 'woven woven-forum';
   a.href = `#/forum/t/${t.id}`;
-  a.innerHTML = `<span class="woven-label">Crosstalk</span>${threadCardHTML(t, { teaser: true })}`;
+  a.innerHTML = `<span class="woven-label">${tr('Crosstalk')}</span>${threadCardHTML(t, { teaser: true })}`;
   return a;
 }
 
@@ -120,7 +121,7 @@ function marketTile(l) {
   const a = document.createElement('a');
   a.className = 'woven woven-market';
   a.href = `#/market/m/${l.id}`;
-  a.innerHTML = `<span class="woven-label">Swap Orbit</span>
+  a.innerHTML = `<span class="woven-label">${tr('Swap Orbit')}</span>
     <div class="lot-pic">${lotPicHTML(l)}</div>
     <div class="wm-text paper"><span class="price-tag">${esc(priceText(l))}</span><b>${esc(l.title)}</b><small>${esc(l.seller)} · ${esc(l.where)}</small></div>`;
   return a;
@@ -132,9 +133,9 @@ function glitchTile() {
   b.type = 'button';
   b.className = 'glitch';
   const ch = CHANNELS[Math.floor(Math.random() * CHANNELS.length)];
-  b.setAttribute('aria-label', 'Signal lost. Tap to retune.');
+  b.setAttribute('aria-label', tr('Signal lost. Tap to retune.'));
   b.innerHTML = `<span class="g-snow" aria-hidden="true"></span><span class="g-bars" aria-hidden="true"></span>
-    <span class="g-text"><b>Signal lost</b><span>Channel ${ch} · retuning…</span><small>Tap to retune</small></span>`;
+    <span class="g-text"><b>${tr('Signal lost')}</b><span>${tr('Channel {ch} · retuning…', { ch })}</span><small>${tr('Tap to retune')}</small></span>`;
   b.addEventListener('click', () => {
     // swap the lost signal for a real post
     const p = state.posts[Math.floor(Math.random() * state.posts.length)];

@@ -3,7 +3,8 @@
 import { avatarEl, accountName } from './ui.js';
 import { url } from './media.js';
 import { load, save } from './store.js';
-import { esc, ageWords, hash } from './util.js';
+import { esc, ageWords, ageShort, hash } from './util.js';
+import { t, N, tn, fmtNum } from './i18n.js';
 import { registerSpace, talkHTML, fillAvatars, focusComment } from './talk.js';
 
 let data = { listings: [] }, posts = {}, view;
@@ -11,11 +12,11 @@ let filter = load('marketFilter', 'all');
 let saved = load('saved', {});
 
 const FILTERS = [
-  ['all', 'Everything'],
-  ['free', 'Free and swaps'],
-  ['cheap', 'Under 20 cr'],
-  ['fancy', '100 cr and up'],
-  ['saved', 'Saved'],
+  ['all', N('Everything')],
+  ['free', N('Free and swaps')],
+  ['cheap', N('Under 20 cr')],
+  ['fancy', N('100 cr and up')],
+  ['saved', N('Saved')],
 ];
 
 export function initMarket(market, postList) {
@@ -26,7 +27,7 @@ export function initMarket(market, postList) {
   // Listings are a place you can comment: haggle, ask, or just judge it.
   registerSpace(id => id.startsWith('m:'), id => {
     const l = listingById(id.slice(2));
-    return l && { by: l.seller, c: 'Swap Orbit', where: 'Swap Orbit', kind: 'market', title: l.title, base: [],
+    return l && { by: l.seller, c: 'Swap Orbit', where: t('Swap Orbit'), kind: 'market', title: l.title, base: [],
       people: [l.seller, ...l.chats.map(c => c.with)], regulars: MARKET_REGULARS, guests: ['@kickflip.kreel'],
       link: item => `#/market/m/${l.id}${item ? '/' + item : ''}` };
   });
@@ -47,15 +48,16 @@ export function picOf(l) {
 }
 
 export function priceText(l) {
-  if (l.label) return l.label === 'not for sale' ? 'Not for sale' : l.label[0].toUpperCase() + l.label.slice(1);
-  return l.price ? `${l.price.toLocaleString('en-AU')} cr` : 'Free';
+  const words = { free: N('Free'), swap: N('Swap'), wanted: N('Wanted'), taken: N('Taken'), 'not for sale': N('Not for sale') };
+  if (l.label) return words[l.label] ? t(words[l.label]) : l.label[0].toUpperCase() + l.label.slice(1);
+  return l.price ? t('{n} cr', { n: fmtNum(l.price) }) : t('Free');
 }
 
 // A listing with no photo gets a typed index card instead.
 function noPhotoHTML(l) {
   const tilt = (hash(l.id) % 7) - 3;
   return `<div class="no-photo paper" style="--tilt:${tilt}deg" aria-hidden="true">
-    <span>NO PHOTO</span><small>${esc(['ASK THE SELLER', 'SELLER SAYS IT LOOKS NORMAL', 'CAMERA IN ORBIT', 'PHOTO LOST IN TRANSIT', 'TRUST ME'][hash(l.id) % 5])}</small>
+    <span>${t('NO PHOTO')}</span><small>${esc(t([N('ASK THE SELLER'), N('SELLER SAYS IT LOOKS NORMAL'), N('CAMERA IN ORBIT'), N('PHOTO LOST IN TRANSIT'), N('TRUST ME')][hash(l.id) % 5]))}</small>
   </div>`;
 }
 
@@ -67,10 +69,10 @@ export function lotPicHTML(l, { large = false } = {}) {
 }
 
 function stamp(l) {
-  if (l.label === 'taken') return '<span class="stamp">Taken</span>';
-  if (l.label === 'wanted') return '<span class="stamp blue">Wanted</span>';
-  if (l.was && l.was < l.price) return '<span class="stamp">Price up</span>';
-  if (l.was && l.was > l.price) return '<span class="stamp blue">Reduced</span>';
+  if (l.label === 'taken') return `<span class="stamp">${t('Taken')}</span>`;
+  if (l.label === 'wanted') return `<span class="stamp blue">${t('Wanted')}</span>`;
+  if (l.was && l.was < l.price) return `<span class="stamp">${t('Price up')}</span>`;
+  if (l.was && l.was > l.price) return `<span class="stamp blue">${t('Reduced')}</span>`;
   return '';
 }
 
@@ -80,7 +82,7 @@ export function lotCardHTML(l) {
     <div class="lot-text">
       <span class="price-tag">${esc(priceText(l))}</span>
       <h3>${esc(l.title)}</h3>
-      <small>${esc(l.where)} · ${esc(l.posted)}</small>
+      <small>${esc(l.where)} · ${esc(ageShort(l.posted))}</small>
     </div>
   </a>`;
 }
@@ -95,12 +97,12 @@ function pass(l) {
 
 function listHTML() {
   const shown = data.listings.filter(pass);
-  return `<div class="feed-head"><h1>Swap Orbit</h1><p class="lede">Second-hand bits from across the sector. Prices are in galaxy credits. Haggling is expected and, in some cases, endless.</p></div>
-    <nav class="chips" aria-label="Show">
-      ${FILTERS.map(([k, label]) => `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${label}</button>`).join('')}
+  return `<div class="feed-head"><h1>${t('Swap Orbit')}</h1><p class="lede">${t('Second-hand bits from across the sector. Prices are in galaxy credits. Haggling is expected and, in some cases, endless.')}</p></div>
+    <nav class="chips" aria-label="${t('Show')}">
+      ${FILTERS.map(([k, label]) => `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t(label)}</button>`).join('')}
     </nav>
     ${shown.length ? `<div class="lots">${shown.map(lotCardHTML).join('')}</div>`
-      : `<p class="empty paper">${filter === 'saved' ? 'Nothing saved yet. Tap the star on a listing to keep it here.' : 'Nothing here right now.'}</p>`}`;
+      : `<p class="empty paper">${filter === 'saved' ? t('Nothing saved yet. Tap the star on a listing to keep it here.') : t('Nothing here right now.')}</p>`}`;
 }
 
 function chatHTML(l, chat) {
@@ -112,39 +114,39 @@ function chatHTML(l, chat) {
       ${showWho ? `<span class="b-who">${esc(m.by)}</span>` : ''}<span class="b-text">${esc(m.text)}</span></li>`;
   }).join('');
   return `<section class="chat">
-    <h3><span class="av-slot" data-av="${esc(chat.with)}"></span>${esc(chat.with)} <small>and ${esc(l.seller)}</small></h3>
+    <h3><span class="av-slot" data-av="${esc(chat.with)}"></span>${esc(chat.with)} <small>${t('and {seller}', { seller: esc(l.seller) })}</small></h3>
     <ul class="bubbles">${msgs}</ul>
   </section>`;
 }
 
 function listingHTML(l) {
   const seller = accountName(l.seller);
-  return `<a class="back" href="#/market">‹ Swap Orbit</a>
+  return `<a class="back" href="#/market">‹ ${t('Swap Orbit')}</a>
     <article class="listing-full">
       <div class="lf-pic">${lotPicHTML(l, { large: true })}${stamp(l)}</div>
       <div class="lf-card paper">
         <div class="lf-top">
           <span class="price-tag big">${esc(priceText(l))}</span>
-          ${l.was ? `<s class="was">${l.was} cr</s>` : ''}
-          <button class="save-btn" data-save="${l.id}" aria-pressed="${!!saved[l.id]}" aria-label="Save this listing">
+          ${l.was ? `<s class="was">${t('{n} cr', { n: fmtNum(l.was) })}</s>` : ''}
+          <button class="save-btn" data-save="${l.id}" aria-pressed="${!!saved[l.id]}" aria-label="${t('Save this listing')}">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></button>
         </div>
         <h1>${esc(l.title)}</h1>
         <dl class="facts">
-          <div><dt>Condition</dt><dd>${esc(l.condition || 'Unknown')}</dd></div>
-          <div><dt>Pick up</dt><dd>${esc(l.where)}</dd></div>
-          <div><dt>Listed</dt><dd>${esc(ageWords(l.posted))}</dd></div>
+          <div><dt>${t('Condition')}</dt><dd>${esc(l.condition || t('Unknown'))}</dd></div>
+          <div><dt>${t('Pick up')}</dt><dd>${esc(l.where)}</dd></div>
+          <div><dt>${t('Listed')}</dt><dd>${esc(ageWords(l.posted))}</dd></div>
         </dl>
         <div class="lf-seller"><span class="av-slot" data-av="${esc(l.seller)}"></span>
           <span><b>${esc(l.seller)}</b><small>${esc(seller === 'unknown' ? '' : seller)}</small></span></div>
         <p class="lf-body">${esc(l.body)}</p>
-        <button class="text-btn" data-message>Message the seller</button>
-        <p class="msg-note" hidden>Messages can't cross between dimensions, sorry. You can still read everyone else's below.</p>
+        <button class="text-btn" data-message>${t('Message the seller')}</button>
+        <p class="msg-note" hidden>${t("Messages can't cross between dimensions, sorry. You can still read everyone else's below.")}</p>
       </div>
-      ${l.chats.length ? `<div class="lf-chats"><h2 class="cmt-count">${l.chats.length === 1 ? 'One conversation' : `${l.chats.length} conversations`} about this</h2>
+      ${l.chats.length ? `<div class="lf-chats"><h2 class="cmt-count">${tn(l.chats.length, 'One conversation about this', '{n} conversations about this')}</h2>
         ${l.chats.map(c => chatHTML(l, c)).join('')}</div>` : ''}
-      <div class="lf-talk">${talkHTML(`m:${l.id}`, { by: l.seller, placeholder: 'Ask about it, haggle, or judge it out loud…',
-        empty: 'No public comments yet. Someone will ask if it’s still available.' })}</div>
+      <div class="lf-talk">${talkHTML(`m:${l.id}`, { by: l.seller, placeholder: t('Ask about it, haggle, or judge it out loud…'),
+        empty: t('No public comments yet. Someone will ask if it’s still available.') })}</div>
     </article>`;
 }
 
@@ -165,7 +167,7 @@ function onClick(e) {
 export function show(rest = []) {
   const l = rest[0] === 'm' && listingById(rest[1]);
   view.innerHTML = `<div class="market-wrap">${l ? listingHTML(l) : listHTML()}</div>`;
-  document.title = l ? `${l.title} · Swap Orbit · Intergram` : 'Swap Orbit · Intergram';
+  document.title = l ? `${l.title} · ${t('Swap Orbit')} · Intergram` : `${t('Swap Orbit')} · Intergram`;
   fillAvatars(view);
   if (l && rest[2]) focusComment(view, rest[2]);
 }

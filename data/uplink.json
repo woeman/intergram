@@ -1,0 +1,2099 @@
+{
+ "_note": "Built from data/uplink.txt by tools/build_uplink.py. Edit the .txt file, not this one.",
+ "profiles": {
+  "@gravewell.marrow": {
+   "name": "Ulric Marrow",
+   "species": "vampire squid",
+   "headline": "Managing Partner at Gravewell Capital | We find beloved family moons and unlock their value | Board member, 31 moons (formerly)",
+   "degree": "3rd+",
+   "followers": "88,410",
+   "services": [
+    {
+     "name": "Exit planning for your grandparents' moon",
+     "price": "0 cr upfront, 94% after"
+    },
+    {
+     "name": "Turnaround (we turn it around, then sell it)",
+     "price": "40,000 cr"
+    },
+    {
+     "name": "Value creation workshop",
+     "price": "9,000 cr per tentacle"
+    }
+   ],
+   "look": {
+    "head": "dome",
+    "skin": "#7b3552",
+    "eyes": "2",
+    "eyesize": "1.2",
+    "tentacles": "1",
+    "suit": "#1b1d26",
+    "shirt": "#d9d2c3",
+    "tie": "#7d1f2a",
+    "mouth": "flat",
+    "brow": "1"
+   }
+  },
+  "@dax.vell": {
+   "name": "Daxon Vell",
+   "species": "sand lizard",
+   "headline": "Principal at Gravewell Capital | Deal flow | Ex-consultant | Ivory Spire Academy, super summa cum laude",
+   "degree": "2nd",
+   "followers": "12,903",
+   "look": {
+    "head": "tall",
+    "skin": "#c99a5c",
+    "eyes": "2",
+    "cap": "#efe6d2",
+    "mouth": "grin",
+    "suit": "#a98a5a",
+    "shirt": "#232a3a",
+    "frill": "1"
+   }
+  },
+  "@kael.intern": {
+   "name": "Kael",
+   "species": "mealworm larva",
+   "headline": "Investment Intern at Gravewell Capital (unpaid, third year) | Hungry to learn | Hungry generally",
+   "degree": "2nd",
+   "followers": "214",
+   "look": {
+    "head": "tall",
+    "skin": "#e6cf96",
+    "eyes": "2",
+    "eyesize": ".8",
+    "mouth": "smile",
+    "suit": "#3a3f52",
+    "shirt": "#f0ece0",
+    "tie": "#4a6fa5",
+    "segments": "1",
+    "glasses": "1"
+   }
+  },
+  "@nyxa": {
+   "name": "Nyxa Vantorr",
+   "species": "praying mantis",
+   "headline": "Founder and Chairwoman of Devour.co | Author of 'Eat What You Kill' | I build leaders (and then I absorb them)",
+   "degree": "Following",
+   "followers": "2,904,551",
+   "services": [
+    {
+     "name": "Mindset intensive, 3 days, no sleep",
+     "price": "9,999 cr"
+    },
+    {
+     "name": "One-to-one mentorship (you will not survive it)",
+     "price": "price on asking"
+    },
+    {
+     "name": "Keynote: Empathy Is a Cost Centre",
+     "price": "60,000 cr"
+    }
+   ],
+   "look": {
+    "head": "tri",
+    "skin": "#8fbf6a",
+    "eyes": "2",
+    "eyesize": "1.5",
+    "hair": "long",
+    "haircol": "#1c1816",
+    "suit": "#141414",
+    "shirt": "#141414",
+    "pearls": "1",
+    "mouth": "smirk",
+    "antennae": "2"
+   }
+  },
+  "@queen.sabline": {
+   "name": "Sabline Hex",
+   "species": "queen wasp",
+   "headline": "CEO of The Nest | 40,000 direct reports, all of them my children | Founder of the 5am Club (it was 3am)",
+   "degree": "2nd",
+   "followers": "640,112",
+   "look": {
+    "head": "tri",
+    "skin": "#e2b437",
+    "eyes": "2",
+    "eyesize": "1.3",
+    "hair": "bob",
+    "haircol": "#24201a",
+    "stripes": "1",
+    "antennae": "2",
+    "suit": "#e8e1d0",
+    "shirt": "#1d1d1d",
+    "mouth": "smirk"
+   }
+  },
+  "@pim.talent": {
+   "name": "Pim Harrowgate",
+   "species": "tree frog",
+   "headline": "Early Careers Talent Partner at Countless & Co. 🌱 Helping the next two billion graduates find their place (it is a desk)",
+   "degree": "3rd+",
+   "followers": "31,044",
+   "ring": "HIRING",
+   "look": {
+    "head": "round",
+    "skin": "#5fb36f",
+    "eyes": "2",
+    "eyesize": "1.3",
+    "mouth": "smile",
+    "suit": "#f2c6a0",
+    "shirt": "#ffffff",
+    "lanyard": "1"
+   }
+  },
+  "@we.ledger9": {
+   "name": "We of Ledger Hive Nine",
+   "species": "hivemind, about five billion",
+   "headline": "Senior Associate (all of us) at Countless & Co. | Chartered Accountants x 5,000,000,000 | Our views are our own (we share one)",
+   "degree": "1st (all of them)",
+   "followers": "5,000,000,412",
+   "look": {
+    "head": "hex",
+    "skin": "#cfa94c",
+    "eyes": "5",
+    "eyesize": ".7",
+    "mouth": "flat",
+    "suit": "#30364a",
+    "shirt": "#e9e4d6",
+    "tie": "#2e5e4e",
+    "hive": "1"
+   }
+  },
+  "@countless.co": {
+   "name": "Countless & Co.",
+   "species": "company",
+   "headline": "Interdimensional audit and assurance | 5,000,000,000 colleagues | One opinion | Est. before numbers",
+   "degree": "Company",
+   "followers": "9.2B",
+   "look": {
+    "logo": "C&C",
+    "logocol": "#2e5e4e"
+   }
+  },
+  "@halcyon.vex": {
+   "name": "Halcyon-Vex Multigalactic",
+   "species": "company",
+   "headline": "We make 61% of everything. You're welcome.",
+   "degree": "Company",
+   "followers": "61B",
+   "look": {
+    "logo": "HV",
+    "logocol": "#3a3f8f"
+   }
+  },
+  "@tobble.gleam": {
+   "name": "Tobble Gleam",
+   "species": "moon jellyfish",
+   "headline": "Senior Vice Associate Director of Synergy at Halcyon-Vex Multigalactic | 40 rotations and counting | Proud Vexer | Opinions are Halcyon-Vex's",
+   "degree": "2nd",
+   "followers": "3,118",
+   "look": {
+    "head": "dome",
+    "skin": "#b9c9e6",
+    "eyes": "2",
+    "glasses": "1",
+    "mouth": "smile",
+    "suit": "#3a3f8f",
+    "shirt": "#ffffff",
+    "tie": "#e2b437",
+    "tentacles": "1",
+    "glow": "1"
+   }
+  },
+  "@quentin.spool": {
+   "name": "Quentin Spool",
+   "species": "barnacle",
+   "headline": "📊 Helping frustrated investors beat their benchmark | Compounding since I attached to this rock",
+   "degree": "3rd+",
+   "followers": "7,601",
+   "services": [
+    {
+     "name": "Portfolio review",
+     "price": "300 cr"
+    },
+    {
+     "name": "Patience coaching (12 years minimum)",
+     "price": "40 cr a year"
+    },
+    {
+     "name": "Benchmark beating, guaranteed or your benchmark back",
+     "price": "900 cr"
+    }
+   ],
+   "look": {
+    "head": "round",
+    "skin": "#bdb29e",
+    "eyes": "1",
+    "eyesize": "1.4",
+    "glasses": "1",
+    "mouth": "flat",
+    "suit": "#2a3a4a",
+    "shirt": "#dfe6ee",
+    "tie": "#9a2f2f",
+    "crust": "1"
+   }
+  },
+  "@seraph.prism": {
+   "name": "Seraph Lumenwright",
+   "species": "crystalline entity",
+   "headline": "Chief Visionary Officer | I don't have a CV, I have a trajectory | Speaker | Disruptor of disruptors",
+   "degree": "3rd+",
+   "followers": "205,000",
+   "look": {
+    "head": "hex",
+    "skin": "#9fd8e8",
+    "eyes": "3",
+    "mouth": "smirk",
+    "suit": "#ffffff",
+    "shirt": "#ffffff",
+    "glow": "1",
+    "turtleneck": "1"
+   }
+  },
+  "@coach.saffi": {
+   "name": "Saffi Lumen",
+   "species": "nudibranch",
+   "headline": "Executive coach | I help leaders find their 'why' (it's money) | Breathwork for the boardroom",
+   "degree": "2nd",
+   "followers": "18,230",
+   "services": [
+    {
+     "name": "Discovery call",
+     "price": "400 cr"
+    },
+    {
+     "name": "Finding your why (3 sessions)",
+     "price": "4,000 cr"
+    },
+    {
+     "name": "Boardroom breathwork, per lung",
+     "price": "250 cr"
+    }
+   ],
+   "look": {
+    "head": "round",
+    "skin": "#c86fb4",
+    "eyes": "2",
+    "mouth": "smile",
+    "hair": "frills",
+    "haircol": "#f29a3c",
+    "suit": "#f5efe3",
+    "shirt": "#f5efe3",
+    "earring": "1"
+   }
+  },
+  "@people.at.devour": {
+   "name": "Glenda Prawle",
+   "species": "hagfish",
+   "headline": "Chief People Officer at Devour.co | Building a culture of belonging (to Nyxa)",
+   "degree": "3rd+",
+   "followers": "9,887",
+   "look": {
+    "head": "tall",
+    "skin": "#c9909a",
+    "eyes": "2",
+    "eyesize": ".9",
+    "mouth": "smile",
+    "suit": "#5b2a3a",
+    "shirt": "#f2e6e6",
+    "hair": "bun",
+    "haircol": "#6b4a3a",
+    "glasses": "1"
+   }
+  },
+  "@zib.founds": {
+   "name": "Zib",
+   "species": "slime mould",
+   "headline": "Founder (11 times, 0 exits) | Ex-ex-founder | Building in public, failing in public, sleeping in the office",
+   "degree": "2nd",
+   "followers": "4,402",
+   "look": {
+    "head": "blob",
+    "skin": "#b6c43e",
+    "eyes": "3",
+    "mouth": "grin",
+    "suit": "#4a4a4a",
+    "shirt": "#4a4a4a",
+    "hoodie": "1"
+   }
+  },
+  "@argus.recruits": {
+   "name": "Argus Fennick",
+   "species": "forty-eyed scallop",
+   "headline": "Senior Talent Acquisition Lead | I have seen your profile (with all 40 eyes) | Let's jump on a quick call",
+   "degree": "3rd+",
+   "followers": "52,000",
+   "ring": "HIRING",
+   "look": {
+    "head": "round",
+    "skin": "#e0a77a",
+    "eyes": "9",
+    "eyesize": ".5",
+    "mouth": "smile",
+    "suit": "#24324a",
+    "shirt": "#ffffff",
+    "tie": "#d9824a",
+    "shell": "1"
+   }
+  },
+  "@brine.o": {
+   "name": "Brine-O",
+   "species": "company",
+   "headline": "The official hydration of Gorrow Dynamo FC and, now, your C-suite",
+   "degree": "Company",
+   "followers": "4.4M",
+   "look": {
+    "logo": "B-O",
+    "logocol": "#1f6f8b"
+   }
+  },
+  "@honk.capital": {
+   "headline": "Founder and CEO, Honk Capital | Father of one egg | Thought leader (self-appointed) | Ex-pond",
+   "degree": "2nd",
+   "followers": "1,902",
+   "look": {
+    "head": "tall",
+    "skin": "#f1ede2",
+    "eyes": "2",
+    "eyesize": ".9",
+    "beak": "#e9a13a",
+    "mouth": "flat",
+    "brow": "1",
+    "suit": "#2a3a5a",
+    "shirt": "#ffffff",
+    "tie": "#d9824a"
+   }
+  },
+  "@yield.prophet": {
+   "headline": "Landlord | Passive income educator | I teach you to rent out the back of your shell",
+   "degree": "3rd+",
+   "followers": "14,770",
+   "services": [
+    {
+     "name": "Back Room Billionaire (the course)",
+     "price": "499 cr"
+    },
+    {
+     "name": "One-to-one shell audit",
+     "price": "120 cr"
+    },
+    {
+     "name": "Lodger matching",
+     "price": "10% of rent, forever"
+    }
+   ]
+  },
+  "@macro.oracle": {
+   "headline": "Chief Economist (independent) | Predicted 14 of the last 2 tide reversals | Views my own, sadly",
+   "degree": "3rd+",
+   "followers": "61,300"
+  },
+  "@wellness.by.quill": {
+   "headline": "Corporate wellness facilitator | Hydrate through your spines | Available for offsites",
+   "degree": "2nd",
+   "followers": "8,040"
+  },
+  "@understudy.gil": {
+   "headline": "Understudy | Ready if needed | Open to work",
+   "degree": "1st",
+   "followers": "77",
+   "ring": "READY IF NEEDED"
+  },
+  "@thrumbert.p.o": {
+   "headline": "RETIRED. 480 YEARS IN SNAIL MAIL. NO TIME WASTERS.",
+   "degree": "2nd",
+   "followers": "12"
+  },
+  "@ysolde.oblong": {
+   "headline": "ELDER. INVESTOR. OWNER OF A SPARE SHELL.",
+   "degree": "3rd+",
+   "followers": "40"
+  },
+  "@prof.ostrander": {
+   "headline": "Chair of Primitive Life, Gorrowmere Institute | Author | Keynotes on 'Why Humans Can't Scale'",
+   "degree": "3rd+",
+   "followers": "33,000"
+  },
+  "@moonbag.mavis": {
+   "headline": "Web 9 founder | Early on $GLOOP | Open to investment (please)",
+   "degree": "2nd",
+   "followers": "2,011"
+  },
+  "@nan.quorra": {
+   "headline": "RETIRED. GRANDMOTHER OF 212. PLEASE RING.",
+   "degree": "3rd+",
+   "followers": "212"
+  },
+  "@human.welfare": {
+   "headline": "Humans are a protected species in Sector Nine. Please don't tap the glass.",
+   "degree": "Company",
+   "followers": "300,000"
+  },
+  "@kickflip.kreel": {
+   "headline": "Skater | is this still available",
+   "degree": "3rd+",
+   "followers": "900"
+  },
+  "@gob.4": {
+   "headline": "egg club since forever. not looking for work",
+   "degree": "3rd+",
+   "followers": "61"
+  },
+  "@vesper": {
+   "headline": "Vesper.",
+   "degree": "Following",
+   "followers": "1,100,000"
+  }
+ },
+ "posts": [
+  {
+   "id": "u001",
+   "by": "@dax.vell",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "Living the dream Dax!! 🙌 Can I carry the skin?"
+    },
+    {
+     "by": "@dax.vell",
+     "text": "Kael you're not on this trip"
+    },
+    {
+     "by": "@kael.intern",
+     "text": "I know. I'm in your carry-on. I'm doing diligence."
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "YOUNG MAN PUT SOME SHOES ON. QUORRA FITCH-UNWIN"
+    }
+   ],
+   "age": "8h",
+   "kind": "selfie",
+   "backdrop": "gate",
+   "stats": [
+    4210,
+    388,
+    61
+   ],
+   "reacts": [
+    "endorse",
+    "applaud",
+    "love"
+   ],
+   "text": "SMILING WITH ALL THREE MOUTHS BROTHA!\nFor those asking, I'm headed to Tarn Major for deal flow purposes.\n\nSpaceports always take me back to my consulting days. Every Monday I'd fly out to a little family moon and explain that their 300-year-old bakery was \"sub-scale\". By Friday it was a dashboard. By the next Monday the dashboard was sub-scale too.\n\nFor those asking about the luggage: it's my old skin. I shed on the shuttle. I don't check it in because I like to keep my past self close, and also it's carry-on size.\n\nAnyway, if you're on Tarn Major and your family business has \"heart\", message me. I can have that removed by Thursday."
+  },
+  {
+   "id": "u002",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We remember our assessment centre. We remember all five billion of them, at once. It was lovely."
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "Is there an understudy programme?"
+    },
+    {
+     "by": "@pim.talent",
+     "text": "Hi Gil! Everyone at Countless is an understudy for everyone else 🌱"
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "So I'd finally go on?"
+    },
+    {
+     "by": "@pim.talent",
+     "text": "You'd go on as about one five-billionth of the show!"
+    }
+   ],
+   "age": "5h",
+   "kind": "pic",
+   "pic": "s066:0",
+   "stats": [
+    1288,
+    97,
+    44
+   ],
+   "reacts": [
+    "endorse",
+    "celebrate",
+    "insight"
+   ],
+   "tags": [
+    "#CountlessCareers",
+    "#GraduateIntake",
+    "#OneOfUs",
+    "#EarlyCareers"
+   ],
+   "text": "Consider this your final call to stop leaving that Countless & Co. application open in another dimension! 🚨\n\nA number of 3027 graduate intakes are still open, but some cohorts fill faster than others (the Tuesday cohort is already 400 million deep), so if you've found a role that genuinely fits your interests, I really wouldn't leave it much longer.\n\nMy advice is still the same though: don't apply just because something is open. Have a proper look at the work, the team and what the role actually asks for. Then ask yourself whether you can clearly explain why you want to become a very small part of a very large mind.\n\nIf the answer is yes, apply ✅\nIf the answer is no, apply anyway. You will be gently absorbed into the yes.\n\nAnd if you'd like a second opinion on fit, interviews, assessment centres or the merging process in general, feel free to message me. Always happy to help where I can! 🌱"
+  },
+  {
+   "id": "u003",
+   "by": "@we.ledger9",
+   "comments": [
+    {
+     "by": "@pim.talent",
+     "text": "So proud of you all!! 🌱 Each of you. All of you."
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "Thank you Pim. We felt that."
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Congratulations!! At Halcyon-Vex we also have a team. It is nine people. We are very close."
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I HAVE AUDITED MY OWN SHELL FOR 480 YEARS WITHOUT SITTING ANY EXAM. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+    }
+   ],
+   "age": "1d",
+   "kind": "cert",
+   "title": "Chartered Accountant (x5,000,000,000)",
+   "at": "Institute of Interdimensional Accountants",
+   "stats": [
+    5000000000,
+    12,
+    4
+   ],
+   "reacts": [
+    "celebrate",
+    "endorse",
+    "synergy"
+   ],
+   "tags": [
+    "#Grateful",
+    "#Teamwork",
+    "#CharteredAccountant",
+    "#CountlessAndCo"
+   ],
+   "text": "We are thrilled to share that we have passed our final exams! 🎉\n\nAll five billion of us sat the paper at the same time and we all got exactly the same mark, which our examiners described as \"statistically upsetting\" and \"please stop looking at us\".\n\nPeople ask what it's like to work in a team of five billion. Honestly? It's the most rewarding thing we've ever done. There's no office politics, because there is only one opinion. There's no \"reply all\", because we are all. When one of us finishes a reconciliation, we all feel it, like a warm bath, or a ledger that balances first time.\n\nHuge thanks to our managers, who are also us, and to our mentor, who is us from slightly earlier.\n\nOn to the next chapter. (We have already read it.)"
+  },
+  {
+   "id": "u004",
+   "by": "@nyxa",
+   "comments": [
+    {
+     "by": "@queen.sabline",
+     "text": "Love this. I haven't had lunch in twelve years. 🐝"
+    },
+    {
+     "by": "@nyxa",
+     "text": "Thirteen for me, Sabline. I lied in the video. Growth."
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "Such powerful energy Nyxa 💛 What's your \"why\"?"
+    },
+    {
+     "by": "@nyxa",
+     "text": "Who."
+    }
+   ],
+   "age": "1d",
+   "kind": "video",
+   "says": [
+    [
+     "The biggest lie",
+     "lie"
+    ],
+    [
+     "people tell themselves",
+     "themselves"
+    ],
+    [
+     "is that they need",
+     "need"
+    ],
+    [
+     "a lunch break",
+     "lunch"
+    ],
+    [
+     "I haven't had lunch",
+     "lunch"
+    ],
+    [
+     "in eleven years",
+     "eleven"
+    ],
+    [
+     "I eat my competitors",
+     "competitors"
+    ],
+    [
+     "metaphorically",
+     "metaphorically"
+    ],
+    [
+     "mostly",
+     "mostly"
+    ]
+   ],
+   "stats": [
+    6021,
+    640,
+    270
+   ],
+   "reacts": [
+    "endorse",
+    "love",
+    "insight"
+   ],
+   "text": "The biggest lie people tell themselves 🎥\n\nWatch to the end. Then watch it again. Then ask yourself who you'd be if you never stopped. 🔥\n\nMy masterclass \"Eat What You Kill\" opens to forty new founders this week. Last cohort, forty went in and eleven came out stronger. The other twenty-nine are in a better place (our Chorlax office, it has no windows)."
+  },
+  {
+   "id": "u005",
+   "by": "@gravewell.marrow",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "So inspiring to watch this deal close from the inside 🙌 (I was inside the dumpling steamer. Doing diligence.)"
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Congratulations Ulric! Halcyon-Vex owns the other 61% of the Mire Belt so we're neighbours!!"
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "MY GRANDSON TOOK ME TO PORRICK'S FOR MY 500TH. WHAT HAVE YOU DONE. QUORRA FITCH-UNWIN"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Thank you for your feedback, Quorra. We've passed it to the value team."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    2240,
+    913,
+    120
+   ],
+   "reacts": [
+    "endorse",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#PrivateEquity",
+    "#ValueCreation",
+    "#FamilyBusiness"
+   ],
+   "text": "Delighted to announce that Gravewell Capital has completed its acquisition of Nana Porrick's Dumpling House, a beloved family moon in the Mire Belt, est. 2711. 🥟\n\nNana built something truly special: forty generations of loyal customers, recipes passed down by hand, a dining room where everyone knows your name.\n\nWe see enormous potential to unlock value.\n\nOver the next quarter we'll be streamlining the menu (to one dumpling), modernising the dining room (removing it) and moving the recipes into the cloud (selling them). Nana will stay on as Chief Heritage Officer for six weeks, after which she will be a much-loved story we tell on our website.\n\nExcited for this next chapter. 🙏"
+  },
+  {
+   "id": "u006",
+   "by": "@quentin.spool",
+   "comments": [
+    {
+     "by": "@ysolde.oblong",
+     "text": "WHICH ELDER IS THIS. I WANT A CUT. YSOLDE MARROWGATE OBLONG"
+    },
+    {
+     "by": "@moonbag.mavis",
+     "text": "bought more $GLOOP to show i'm not scared"
+    },
+    {
+     "by": "@quentin.spool",
+     "text": "Mavis, that's the opposite of what the post says"
+    },
+    {
+     "by": "@moonbag.mavis",
+     "text": "bought more again"
+    }
+   ],
+   "age": "6h",
+   "kind": "meme",
+   "panels": [
+    [
+     "THE ELDERS",
+     "2826: 100 cr",
+     "3026: 160 billion cr",
+     "head=round skin=#9b8f6e eyes=2 eyesize=.7 glasses=1 mouth=flat suit=#5a4a3a shirt=#d8ccb0 wrinkles=1"
+    ],
+    [
+     "$GLOOP TRADERS",
+     "19:50: 100 cr",
+     "20:26: 1.60 cr",
+     "head=blob skin=#a7b98a eyes=3 mouth=grin suit=#3a3a3a shirt=#3a3a3a hoodie=1"
+    ]
+   ],
+   "stats": [
+    512,
+    25,
+    6
+   ],
+   "reacts": [
+    "endorse",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#Investing",
+    "#Compounding",
+    "#Patience"
+   ],
+   "text": "The Elder Tortoises of Gorrowmere spent two centuries demonstrating the power of compounding. 📊📊📊📊\n\nMeanwhile some of you bought $GLOOP at 19:50 and checked it at 20:26.\n\nPatience isn't a strategy. It's THE strategy. If you're a frustrated investor who'd like to beat their benchmark (and live to 600), my services are linked above."
+  },
+  {
+   "id": "u007",
+   "by": "@tobble.gleam",
+   "comments": [
+    {
+     "by": "@halcyon.vex",
+     "text": "Thank you for your service, Employee 0000000000000000041. 💙"
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "THEY KNOW MY NUMBER!!!!"
+    },
+    {
+     "by": "@seraph.prism",
+     "text": "Loyalty is just ambition that forgot to leave."
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Thank you Seraph!! Saving this."
+    }
+   ],
+   "age": "3d",
+   "kind": "milestone",
+   "title": "40 rotations",
+   "at": "Halcyon-Vex Multigalactic",
+   "stats": [
+    961,
+    140,
+    12
+   ],
+   "reacts": [
+    "celebrate",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#ProudVexer",
+    "#Gratitude",
+    "#Loyalty",
+    "#61PercentOfEverything"
+   ],
+   "text": "40 rotations at Halcyon-Vex Multigalactic today! 🥹\n\nWhen I joined, I was a polyp. Literally. I was stuck to the underside of the Halcyon-Vex loading dock and someone gave me a lanyard by mistake. I never looked back (I don't have a back).\n\nHalcyon-Vex has given me everything. My desk. My lanyard. My tank. My personality. When people ask what I'd be without Halcyon-Vex, I genuinely can't picture it, and I've been asked not to try.\n\nThank you to the leadership team for 40 rotations of vision, and for the commemorative paperweight, which I am also the shape of.\n\nHere's to 40 more!"
+  },
+  {
+   "id": "u008",
+   "by": "@halcyon.vex",
+   "comments": [
+    {
+     "by": "@tobble.gleam",
+     "text": "So proud to be part of the 61%!!!"
+    },
+    {
+     "by": "@macro.oracle",
+     "text": "My models predicted 58%. I was wrong, which means the tide is turning."
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Could you confirm Humans are in the other 39%?"
+    },
+    {
+     "by": "@halcyon.vex",
+     "text": "We'll get back to you. 💙"
+    }
+   ],
+   "age": "4d",
+   "kind": "chart",
+   "chart": [
+    "12,19,33,47,61",
+    "2626,2726,2826,2926,3026",
+    "Share of everything (%)"
+   ],
+   "stats": [
+    88104,
+    4001,
+    1200
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "synergy"
+   ],
+   "tags": [
+    "#AnnualReport",
+    "#Humility"
+   ],
+   "text": "Our annual report is out, and the theme this year is Humility. 🌱\n\nThis year Halcyon-Vex made 61% of everything: 61% of the soap, 61% of the moons, 61% of the weather and, as of last Tuesday, 61% of Tuesday.\n\nWe couldn't have done it without our 900 trillion Vexers, our partners and you, the customer, of whom we also own 61%.\n\nRead the full report (it is also 61% of all reports)."
+  },
+  {
+   "id": "u009",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "Love this energy Sabline!! What's your \"why\"?"
+    },
+    {
+     "by": "@queen.sabline",
+     "text": "Fear."
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "My morning routine is waiting by the phone in case the lead is ill. Eleven years now. Open to work."
+    },
+    {
+     "by": "@queen.sabline",
+     "text": "Noted on your file, Gil."
+    }
+   ],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    3877,
+    1022,
+    302
+   ],
+   "reacts": [
+    "endorse",
+    "ascend",
+    "insight"
+   ],
+   "tags": [
+    "#MorningRoutine",
+    "#Leadership",
+    "#Hustle"
+   ],
+   "text": "My 3am routine, since a few of you asked: 🐝\n\n3:00 Wake up. Don't stretch. Stretching is for people who plan to relax.\n3:05 Cold plunge (liquid nitrogen).\n3:20 Gratitude journal. Today I'm grateful for my 40,000 direct reports, who are all my children, and who are all, as of this morning, on a performance plan.\n3:30 Lay 200 eggs. Hire them.\n4:00 Sting one thing I'm afraid of.\n4:05 Breakfast: a vision board.\n\nPeople say I'm \"intense\". I say I'm a queen in a world of drones. Literally. Most of my staff are drones. It's on their name tags.\n\nWhat's YOUR morning routine? Comment below. I'll be reading them all and making notes on your file."
+  },
+  {
+   "id": "u010",
+   "by": "@kael.intern",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "Proud of you, Karl."
+    },
+    {
+     "by": "@kael.intern",
+     "text": "It's Kael 🙏 but thank you so much!!"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Noted, Karl."
+    }
+   ],
+   "age": "12h",
+   "kind": "text",
+   "stats": [
+    402,
+    61,
+    3
+   ],
+   "reacts": [
+    "celebrate",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#Grateful",
+    "#Internship",
+    "#HungryToLearn"
+   ],
+   "text": "I'm thrilled to share that I've been invited back for a third unpaid year as an Investment Intern at Gravewell Capital! 🎉\n\nWhen I started, I was a larva. I'm still a larva, but now I'm a larva with a lanyard.\n\nThings I've learned:\n1. Your network is your net worth (my net worth is 2 cr and a lanyard).\n2. Never eat at your desk. Ulric will want some.\n3. Deal flow never sleeps, so neither do I. I pupate in the stationery cupboard on weekends.\n\nHuge thanks to Ulric Marrow for believing in me, and for letting me keep my desk, which is the box the printer came in."
+  },
+  {
+   "id": "u011",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I HAVE RECEIVED THIS FOUR HUNDRED TIMES. I AM 480. I DO NOT WANT TO BE HEAD OF EVERYTHING. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+    },
+    {
+     "by": "@argus.recruits",
+     "text": "Hi Thrumbert! Great to hear you're interested. Are you free in nine minutes?"
+    }
+   ],
+   "age": "4m",
+   "kind": "text",
+   "stats": [
+    39,
+    2,
+    0
+   ],
+   "reacts": [
+    "endorse"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Recruitment",
+    "#Opportunity"
+   ],
+   "text": "I've looked at your profile. With all 40 eyes. 👀\n\nHi {FirstName}, I came across your background and I think you'd be a GREAT fit for an exciting opportunity with my client, a fast-growing Series Z conglomerate (you've heard of them, they made your shoes).\n\nThe role: Head of Everything (Interim)\nLocation: on site, in all locations at once\nSalary: competitive (they'll compete to give you less)\nBenefits: a lanyard, unlimited leave (unenforceable), a pod\n\nPlease note this message was not sent to just you. It was sent to every being in Sector Nine, including the sun.\n\nLet's jump on a quick nine-hour call!"
+  },
+  {
+   "id": "u012",
+   "by": "@understudy.gil",
+   "comments": [
+    {
+     "by": "@vesper",
+     "text": "Vesper has never been ill. Vesper does not intend to start."
+    },
+    {
+     "by": "@pim.talent",
+     "text": "Hi Gil! Countless & Co. has two billion openings. Would you like to be one five-billionth of something? 🌱"
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "Only if the other 4,999,999,999 are ill."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    18,
+    9,
+    0
+   ],
+   "reacts": [
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#ReadyIfNeeded",
+    "#OpenToWork",
+    "#Theatre"
+   ],
+   "text": "After eleven years as understudy to the lead in \"The Whale of Gorrowmere\", I'm excited to share that I am still ready if needed. 🎭\n\nIn that time I have learned every line, every cue and every rope. I have warmed up 4,019 times. I have not gone on once. The lead has never been ill. I have, privately, been ill a lot.\n\nI'm now open to new opportunities: understudy, stand-by, emergency cover or \"just in case\". I bring reliability, discretion and a costume that fits nobody.\n\nI'm happy to start immediately, or not, as required."
+  },
+  {
+   "id": "u013",
+   "by": "@honk.capital",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "Love the vulnerability here Gander 💛"
+    },
+    {
+     "by": "@honk.capital",
+     "text": "It's not vulnerability. It's leadership."
+    },
+    {
+     "by": "@quentin.spool",
+     "text": "Slide 2 is basically my whole philosophy"
+    },
+    {
+     "by": "@honk.capital",
+     "text": "Please don't steal slide 2, Quentin."
+    }
+   ],
+   "age": "1d",
+   "kind": "doc",
+   "slides": [
+    [
+     "7 things my egg taught me about B2B sales",
+     "A thread for founders. Swipe →"
+    ],
+    [
+     "1. Sit on it",
+     "The best deals need warmth and patience. I have been sitting on this one for 41 days."
+    ],
+    [
+     "2. Don't count your eggs",
+     "Count your pipeline instead. My pipeline is also one egg."
+    ],
+    [
+     "3. Every egg is a \"no\"",
+     "Until it's a \"yes\". Or an omelette. Pivot accordingly."
+    ],
+    [
+     "4. It's not about you",
+     "It's about the egg. (It's about me.)"
+    ],
+    [
+     "5. Protect your downside",
+     "Hiss at anyone who comes near your downside."
+    ],
+    [
+     "6. Nobody else gets it",
+     "My wife says \"that's just an egg, Gander\". She's not a founder."
+    ],
+    [
+     "7. Follow for more",
+     "I post every day. The egg posts on Tuesdays."
+    ]
+   ],
+   "stats": [
+    711,
+    88,
+    34
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#Founders",
+    "#Sales",
+    "#Fatherhood",
+    "#Honk"
+   ],
+   "text": "I didn't expect fatherhood to make me a better closer. But here we are. 👇"
+  },
+  {
+   "id": "u014",
+   "by": "@coach.saffi",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "Life-changing session. Bought two moons on the way home."
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "So proud of you Ulric!! 💛"
+    }
+   ],
+   "age": "7h",
+   "kind": "quote",
+   "quote": "You are not stuck. You are pre-unstuck.",
+   "stats": [
+    1630,
+    140,
+    211
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Coaching",
+    "#Leadership",
+    "#Breathwork"
+   ],
+   "text": "Had a breakthrough with a client this morning. He's a senior partner at a firm that owns several moons, and he came to me feeling \"empty\".\n\nWe sat with that. We breathed into it. After forty minutes I asked him: \"What would you do if money didn't matter?\"\n\nHe said, \"I would buy more moons.\"\n\nThat's when I knew he'd found his why. 💛\n\nBreathwork for the boardroom: three spots left this quarter. Services linked above."
+  },
+  {
+   "id": "u015",
+   "by": "@zib.founds",
+   "comments": [
+    {
+     "by": "@understudy.gil",
+     "text": "This is me. That's my harp. That's my van."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "Grateful for the reminder that we're all the same story 🙏"
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "No, it's literally me. It's my photo."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "Love this energy Gil. Let's connect."
+    }
+   ],
+   "age": "3d",
+   "kind": "pic",
+   "pic": "s032:0",
+   "stats": [
+    2201,
+    301,
+    77
+   ],
+   "reacts": [
+    "endorse",
+    "ascend",
+    "love"
+   ],
+   "tags": [
+    "#Grit",
+    "#Founders",
+    "#BuildInPublic"
+   ],
+   "text": "This is a picture of me in year one. Living in a van. Carrying a harp I couldn't play. Pitching investors from the roof.\n\nEveryone said I was mad. They were right. Eleven start-ups later I have 0 exits, 0 credits and 1 harp.\n\nBut here's what nobody tells you about failure: it's a lot of failing. Every day. Sometimes twice.\n\nPeople ask if I'd do it all again. I'm doing it all again right now. Start-up number twelve is a subscription service for harps.\n\nGrit isn't something you have. It's something you can't get rid of. 🚐🎵"
+  },
+  {
+   "id": "u016",
+   "by": "@nyxa",
+   "comments": [
+    {
+     "by": "@people.at.devour",
+     "text": "Love this Nyxa! Empathy is so important to us at Devour.co (it came last, so we've let it go)."
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "We all voted Vision. We are a bit embarrassed."
+    }
+   ],
+   "age": "3d",
+   "kind": "poll",
+   "options": [
+    [
+     "Empathy",
+     "3"
+    ],
+    [
+     "Vision",
+     "9"
+    ],
+    [
+     "Hunger",
+     "81"
+    ],
+    [
+     "Having a lot of arms",
+     "7"
+    ]
+   ],
+   "stats": [
+    5530,
+    812,
+    60
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "text": "Quick poll for my network. Which leadership quality matters most in 3027? Be honest. I'll know if you're not. 🔮"
+  },
+  {
+   "id": "u017",
+   "by": "@people.at.devour",
+   "comments": [
+    {
+     "by": "@argus.recruits",
+     "text": "Hi everyone affected! I have a great opportunity for all 900 of you. It is one job."
+    },
+    {
+     "by": "@nyxa",
+     "text": "Proud of how we handled this, Glenda. Please see me at 4."
+    },
+    {
+     "by": "@people.at.devour",
+     "text": "Of course! What's it about? 💛"
+    },
+    {
+     "by": "@nyxa",
+     "text": "Rightsizing."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    640,
+    1904,
+    22
+   ],
+   "reacts": [
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#Rightsizing",
+    "#Culture",
+    "#Family"
+   ],
+   "text": "Today we said goodbye to some incredible members of the Devour.co family. 💛\n\nAs part of our next phase of growth, we've made the difficult decision to rightsize. This means 900 team members will be transitioning to opportunities outside Devour.co, and in some cases outside the atmosphere.\n\nTo those leaving: you are not a number. You were a number, and now you're not anything we're able to comment on.\n\nTo those staying: we see you, and we have reduced the number of people who can see you.\n\nIf you've been affected and you're looking for your next role, drop a comment below so this post gets more reach. 🙏"
+  },
+  {
+   "id": "u018",
+   "by": "@seraph.prism",
+   "comments": [
+    {
+     "by": "@prof.ostrander",
+     "text": "Black holes do not have leadership. They have mass. Humans make this mistake too."
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Agree!!"
+    },
+    {
+     "by": "@seraph.prism",
+     "text": "Thanks Tobble. You get it."
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "I don't, but I agree!!"
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    9022,
+    612,
+    1400
+   ],
+   "reacts": [
+    "insight",
+    "ascend",
+    "endorse"
+   ],
+   "tags": [
+    "#Leadership",
+    "#Mindset",
+    "#Gravity"
+   ],
+   "text": "I was floating past a black hole this morning when it hit me. 🕳️\n\nThe black hole doesn't apologise for its mass. It doesn't ask permission to bend light. It simply pulls everything towards it and lets the universe adjust.\n\nThat's leadership.\n\nSome people will call that \"consuming everything nearby\". I call it \"gravity\".\n\nBe the black hole. Agree? 👇"
+  },
+  {
+   "id": "u019",
+   "by": "@prof.ostrander",
+   "comments": [
+    {
+     "by": "@human.welfare",
+     "text": "Professor, the League would like to remind attendees that Humans are protected in Sector Nine and are doing their best."
+    },
+    {
+     "by": "@prof.ostrander",
+     "text": "Noted. Their best is the subject of my second talk."
+    }
+   ],
+   "age": "5d",
+   "kind": "text",
+   "stats": [
+    2104,
+    451,
+    88
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Keynote",
+    "#Ascend3027",
+    "#PrimitiveLife"
+   ],
+   "text": "Delighted to be speaking at Ascend 3027 next week on \"Why Humans Can't Scale\". 🪼\n\nKey takeaways:\n• Two hands is not a strategy.\n• Eight hours of sleep is a single point of failure.\n• Their meetings \"could have been an email\". Their emails could have been nothing.\n\nHumans are a fascinating, protected species and I say this with great respect, from a safe distance. Tickets linked. Please don't tap the glass during the talk."
+  },
+  {
+   "id": "u020",
+   "by": "@countless.co",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "Best decision we ever made. We remember making it, all of us, together, in a big warm room."
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "Do you need anyone ready if needed?"
+    },
+    {
+     "by": "@countless.co",
+     "text": "Everyone here is ready if needed, Gil. That's the point."
+    }
+   ],
+   "age": "2d",
+   "kind": "job",
+   "job": [
+    "Graduate Auditor (Merged)",
+    "Countless & Co.",
+    "Every dimension at once",
+    "2,000,000,000 openings"
+   ],
+   "stats": [
+    40211,
+    2003,
+    980
+   ],
+   "reacts": [
+    "endorse",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring",
+    "#GraduateCareers",
+    "#OneOfUs"
+   ],
+   "text": "We're hiring! 🌐 Join the biggest team anywhere. Literally. We checked. We audited it.\n\nAt Countless & Co. you'll bring your whole self to work, and then you'll leave it there, with ours. Graduates join one of our 9,000 Ledger Hives, where you'll learn from five billion colleagues at once.\n\nWhat we offer:\n✅ A shared sense of purpose (shared)\n✅ Flexible working (anywhere you like, as long as it's in the Hive)\n✅ A competitive salary, split five billion ways\n✅ Hot desks (all of them, at once)\n\nApply today. Your future self already has. 🌱"
+  },
+  {
+   "id": "u021",
+   "by": "@we.ledger9",
+   "comments": [
+    {
+     "by": "@gob.4",
+     "text": "thats my photo"
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "We know. We're grateful to you. We have audited your photo and it is fine."
+    },
+    {
+     "by": "@gob.4",
+     "text": "please stop auditing my photo"
+    }
+   ],
+   "age": "4d",
+   "kind": "pic",
+   "pic": "s039:0",
+   "stats": [
+    5000000000,
+    31,
+    9
+   ],
+   "reacts": [
+    "synergy",
+    "celebrate",
+    "endorse"
+   ],
+   "tags": [
+    "#TeamCulture",
+    "#Offsite",
+    "#WorkHardAuditHard"
+   ],
+   "text": "Team offsite! 🙌\n\nNothing beats getting the whole team in one room. Unfortunately there's no room that big, so we got the whole team into one thought.\n\nToday's agenda:\n• Icebreaker: everyone said their name. It was the same name.\n• Trust exercise: we fell backwards into ourselves.\n• Brainstorm: one idea, instantly unanimous, already actioned.\n• Team dinner: we all ordered the soup.\n\nSomeone at the café asked if we were a cult. We laughed (in unison) and explained we're chartered accountants. They left very quickly. 💼"
+  },
+  {
+   "id": "u022",
+   "by": "@yield.prophet",
+   "comments": [
+    {
+     "by": "@kickflip.kreel",
+     "text": "is this still available"
+    },
+    {
+     "by": "@yield.prophet",
+     "text": "The back room? Yes. 40 cr. Bring your own light."
+    },
+    {
+     "by": "@kickflip.kreel",
+     "text": "cool just checking"
+    }
+   ],
+   "age": "6d",
+   "kind": "pic",
+   "pic": "s026:0",
+   "stats": [
+    880,
+    77,
+    19
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#PassiveIncome",
+    "#Property",
+    "#BackRoomBillionaire"
+   ],
+   "text": "POV: you rent out the back of your shell and suddenly your shell is renting out you. 🐚\n\nThree years ago I was a crab with one shell and a dream. Today I'm a crab with one shell, a dream and a lodger in the back room paying 40 cr a week to look at the inside of my spine.\n\nPassive income isn't passive. It's aggressive income that's learned to sit still.\n\nWant to learn how I did it? My course \"Back Room Billionaire\" is open (it's in the back room)."
+  },
+  {
+   "id": "u023",
+   "by": "@dax.vell",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "So deserved!!! 🏆🏆🏆"
+    },
+    {
+     "by": "@dax.vell",
+     "text": "Thanks Kael. Did you print the 400 copies?"
+    },
+    {
+     "by": "@kael.intern",
+     "text": "Yes. I'm sleeping on them."
+    }
+   ],
+   "age": "2d",
+   "kind": "cert",
+   "title": "Alumnus of the Decade",
+   "at": "Ivory Spire Academy",
+   "stats": [
+    1503,
+    230,
+    8
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#Humbled",
+    "#Grateful",
+    "#Alumni"
+   ],
+   "text": "Just been named \"Ivory Spire Academy Alumnus of the Decade\". 🏆\n\nHumbling. Truly. I'm very humble about it. I'm so humble that I'd like to thank myself for staying humble through this difficult time of winning.\n\nNot posting this for attention. I've also posted it on Signal, on Crosstalk and on the side of my shuttle.\n\nBack to work. (I never left.)"
+  },
+  {
+   "id": "u024",
+   "by": "@macro.oracle",
+   "comments": [
+    {
+     "by": "@moonbag.mavis",
+     "text": "this is bullish for $GLOOP"
+    },
+    {
+     "by": "@macro.oracle",
+     "text": "Everything is bullish for $GLOOP, Mavis. That's what worries me."
+    }
+   ],
+   "age": "1w",
+   "kind": "chart",
+   "chart": [
+    "4,6,5,7,6,9,8,12",
+    "Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8",
+    "Tide-reversal signals (my own index)"
+   ],
+   "stats": [
+    640,
+    302,
+    41
+   ],
+   "reacts": [
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Markets",
+    "#Outlook",
+    "#TheTideIsTurning"
+   ],
+   "text": "I have been saying this for fourteen quarters: the tide is about to turn. 📈\n\nLook at this chart. Don't ask what the numbers are. Feel them.\n\nWhen I'm right, remember you heard it here. When I'm wrong, remember that being wrong is just being right early.\n\nMy full outlook is 400 pages long and has one sentence in it."
+  },
+  {
+   "id": "u025",
+   "by": "@moonbag.mavis",
+   "comments": [
+    {
+     "by": "@zib.founds",
+     "text": "I'm in. I've never had an exit and you've never had a product. Synergy."
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "NO TIME WASTERS IS MY LINE. I WILL BE IN TOUCH WITH MY LAWYER, WHO IS ALSO A SNAIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+    }
+   ],
+   "age": "11h",
+   "kind": "text",
+   "stats": [
+    44,
+    31,
+    1
+   ],
+   "reacts": [
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#Founders",
+    "#Web9",
+    "#Hiring"
+   ],
+   "text": "Looking for a technical co-founder for my Web 9 start-up! 🚀\n\nThe idea: like $GLOOP, but more.\n\nI bring vision, passion and 2,000 followers on Signal. You bring the code, the money, the office, the product, the customers and the other things.\n\nEquity: 0.5% (vesting over 80 years).\n\nMessage me. Serious builders only. No time wasters."
+  },
+  {
+   "id": "u026",
+   "by": "@thrumbert.p.o",
+   "comments": [
+    {
+     "by": "@ysolde.oblong",
+     "text": "I HAVE ENDORSED YOU AGAIN. YSOLDE MARROWGATE OBLONG"
+    },
+    {
+     "by": "@argus.recruits",
+     "text": "Hi Thrumbert! Your skills in Time Wasting would be a GREAT fit for a role I'm recruiting for."
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I HAVE REPORTED YOU BOTH TO THE COUNCIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    31,
+    12,
+    0
+   ],
+   "reacts": [
+    "endorse"
+   ],
+   "text": "I HAVE BEEN ENDORSED FOR \"TIME WASTING\" BY 31 OF MY CONNECTIONS. I AM NOT A TIME WASTER. I AM THE OPPOSITE OF A TIME WASTER. I HAVE BEEN ALIVE FOR 480 YEARS AND I HAVE NOT WASTED ONE OF THEM. PLEASE REMOVE YOUR ENDORSEMENTS. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+  },
+  {
+   "id": "u027",
+   "by": "@brine.o",
+   "comments": [],
+   "age": "Promoted",
+   "kind": "promo",
+   "cta": [
+    "Click through to learn more about Brine-O Executive",
+    "brine-o.gorrow",
+    "Learn more"
+   ],
+   "stats": [
+    1,
+    0,
+    0
+   ],
+   "reacts": [
+    "endorse"
+   ],
+   "text": "Executives lose up to 40% of their brine before 9am. 💧 Brine-O Executive restores it, so you can keep making the hard calls (cutting the brine budget). The official hydration of Gorrow Dynamo FC and, now, your C-suite."
+  },
+  {
+   "id": "u028",
+   "by": "@nyxa",
+   "comments": [
+    {
+     "by": "@queen.sabline",
+     "text": "Iconic. 🐝"
+    },
+    {
+     "by": "@zib.founds",
+     "text": "How do you sell a company? Asking for eleven friends."
+    },
+    {
+     "by": "@nyxa",
+     "text": "You don't, Zib."
+    }
+   ],
+   "age": "5d",
+   "kind": "selfie",
+   "backdrop": "studio",
+   "stats": [
+    8870,
+    1203,
+    330
+   ],
+   "reacts": [
+    "endorse",
+    "love",
+    "ascend"
+   ],
+   "tags": [
+    "#Founder",
+    "#Exit",
+    "#Hustle"
+   ],
+   "text": "Sold my third company this morning. Celebrated by firing myself as CEO, rehiring myself as Chairwoman and giving myself a glowing reference. 🖤\n\nPeople ask me how I \"have it all\". Simple. I took it.\n\nHustle is a decision. Burnout is a different decision, made by people who sleep."
+  },
+  {
+   "id": "u029",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@people.at.devour",
+     "text": "Congratulations Sabline! We were shortlisted, but we let the shortlist go."
+    }
+   ],
+   "age": "1w",
+   "kind": "cert",
+   "title": "Best Place to Work in Sector Nine, fourth year running",
+   "at": "The Nest Awards Committee (me)",
+   "stats": [
+    2900,
+    410,
+    61
+   ],
+   "reacts": [
+    "celebrate",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#BestPlaceToWork",
+    "#Culture",
+    "#TheNest"
+   ],
+   "text": "The Nest has been named one of the Best Places to Work in Sector Nine for the fourth year running! 🏆\n\nThis award means so much because it was voted for by our people. Every one of our 40,000 drones voted, and every one of them voted yes, and nobody even had to be asked twice, because nobody was given the option.\n\nThank you, team. You make the Nest what it is: a hexagonal structure built from your own chewed-up wood pulp. 💛"
+  },
+  {
+   "id": "u030",
+   "by": "@tobble.gleam",
+   "comments": [
+    {
+     "by": "@halcyon.vex",
+     "text": "Employee 0000000000000000041, please do not describe the CEO's movements online. 💙"
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "SHE KNOWS I EXIST"
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    288,
+    40,
+    2
+   ],
+   "reacts": [
+    "endorse",
+    "love",
+    "insight"
+   ],
+   "tags": [
+    "#Leadership",
+    "#Inspired",
+    "#ProudVexer"
+   ],
+   "text": "Just had the honour of sharing a lift with the Halcyon-Vex CEO. 🥹\n\nShe didn't say anything. She didn't look at me. She got out at floor 900. I got out at 901 so it wouldn't be weird, then walked back down a floor to my desk.\n\nBest day of my career.\n\nLessons in leadership from 40 seconds in a lift:\n1. Silence is power.\n2. Floor 900 has much nicer carpet.\n3. I should get a lift pass."
+  },
+  {
+   "id": "u031",
+   "by": "@countless.co",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "That's us!! And us. And us."
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "Hi Morwen. We'll see you soon. 💛"
+    }
+   ],
+   "age": "6d",
+   "kind": "doc",
+   "slides": [
+    [
+     "Meet our people 👋",
+     "Swipe to meet the team →"
+    ],
+    [
+     "This is Ledger Hive Nine",
+     "Senior Associates. 5,000,000,000 of them. Favourite food: soup."
+    ],
+    [
+     "This is also Ledger Hive Nine",
+     "They're very versatile."
+    ],
+    [
+     "This is Morwen",
+     "Morwen applied as a single being. We're working through it together."
+    ],
+    [
+     "Want to be part of it?",
+     "You already are, a little. Apply at Countless & Co."
+    ]
+   ],
+   "stats": [
+    12001,
+    340,
+    210
+   ],
+   "reacts": [
+    "synergy",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#MeetTheTeam",
+    "#OneOfUs",
+    "#CountlessCareers"
+   ],
+   "text": "Ever wondered who's behind your audit? 🌐 Everyone. Everyone is behind your audit."
+  },
+  {
+   "id": "u032",
+   "by": "@quentin.spool",
+   "comments": [
+    {
+     "by": "@macro.oracle",
+     "text": "A benchmark is whatever you beat afterwards. Took me 30 years."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    230,
+    44,
+    3
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#Investing",
+    "#Lessons"
+   ],
+   "text": "My nephew asked me what I do for work. 📊\n\nI said: \"I help frustrated investors beat their benchmark.\"\nHe said: \"What's a benchmark?\"\nI said: \"It's like a bench, but for marking.\"\nHe said: \"You don't know, do you.\"\n\nKids are the best teachers.\n\nAnyway, my services are linked above. Spaces are limited (to people who don't ask questions)."
+  },
+  {
+   "id": "u033",
+   "by": "@wellness.by.quill",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "The sandwich was life-changing. Thank you Quill 🙏"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Please return the sandwich, Karl."
+    }
+   ],
+   "age": "4d",
+   "kind": "text",
+   "stats": [
+    320,
+    51,
+    8
+   ],
+   "reacts": [
+    "love",
+    "endorse",
+    "insight"
+   ],
+   "tags": [
+    "#CorporateWellness",
+    "#Offsite",
+    "#Rest"
+   ],
+   "text": "Ran a wellness offsite for the leadership team at Gravewell Capital today. 🦔\n\nWe did breathwork, a silent walk and a gratitude circle. Ulric was grateful for \"leverage\". Dax was grateful for \"all three mouths\". The intern was grateful for the sandwich, which he had been told he could not have.\n\nWellness isn't a luxury. It's a line item, and I invoice it."
+  },
+  {
+   "id": "u034",
+   "by": "@seraph.prism",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "Chills 💛"
+    },
+    {
+     "by": "@prof.ostrander",
+     "text": "The document is still forged."
+    },
+    {
+     "by": "@seraph.prism",
+     "text": "That's the point, Professor."
+    }
+   ],
+   "age": "1d",
+   "kind": "video",
+   "says": [
+    [
+     "Most people",
+     "people"
+    ],
+    [
+     "are waiting",
+     "waiting"
+    ],
+    [
+     "for permission",
+     "permission"
+    ],
+    [
+     "I gave myself permission",
+     "myself"
+    ],
+    [
+     "in 3011",
+     "3011"
+    ],
+    [
+     "it was a forged document",
+     "forged"
+    ],
+    [
+     "it still counts",
+     "counts"
+    ]
+   ],
+   "stats": [
+    15024,
+    902,
+    2330
+   ],
+   "reacts": [
+    "insight",
+    "ascend",
+    "love"
+   ],
+   "tags": [
+    "#Mindset",
+    "#Permission",
+    "#Visionary"
+   ],
+   "text": "I'm not here to motivate you. I'm here to activate you. 🔺"
+  },
+  {
+   "id": "u035",
+   "by": "@zib.founds",
+   "comments": [
+    {
+     "by": "@nyxa",
+     "text": "You should stop."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "Noted Nyxa! Adding a fifth option."
+    }
+   ],
+   "age": "1w",
+   "kind": "poll",
+   "options": [
+    [
+     "Subscription harps",
+     "12"
+    ],
+    [
+     "A start-up that helps start-ups start up",
+     "41"
+    ],
+    [
+     "Moons, but on demand",
+     "1"
+    ],
+    [
+     "I should stop",
+     "46"
+    ]
+   ],
+   "stats": [
+    403,
+    210,
+    9
+   ],
+   "reacts": [
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#BuildInPublic",
+    "#Founders"
+   ],
+   "text": "What should start-up number twelve be? 🚀 Building in public, so you choose."
+  },
+  {
+   "id": "u036",
+   "by": "@coach.saffi",
+   "comments": [
+    {
+     "by": "@wellness.by.quill",
+     "text": "That's my picture. And my philosophy."
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "We're all on the same journey, Quill 💛"
+    },
+    {
+     "by": "@wellness.by.quill",
+     "text": "You are on my journey, Saffi."
+    }
+   ],
+   "age": "3d",
+   "kind": "pic",
+   "pic": "s046:0",
+   "stats": [
+    940,
+    61,
+    120
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Rest",
+    "#Boundaries",
+    "#Leadership"
+   ],
+   "text": "This is what rest looks like when you have the right systems in place. 🌿\n\nThe box is your boundaries. The crane is your leadership team. The cat is you.\n\nBe the cat. Book a discovery call."
+  },
+  {
+   "id": "u037",
+   "by": "@we.ledger9",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "was it my sandwich"
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "It was your sandwich, Kael."
+    }
+   ],
+   "age": "6d",
+   "kind": "text",
+   "stats": [
+    5000000000,
+    6,
+    1
+   ],
+   "reacts": [
+    "love",
+    "synergy",
+    "endorse"
+   ],
+   "tags": [
+    "#MentalHealthAtWork",
+    "#OneMind",
+    "#Vulnerability"
+   ],
+   "text": "Sometimes the job is hard. 💛\n\nLast week one of us had a different thought. Just for a second. We all felt it. It was about a sandwich.\n\nWe talked it through as a team, and we're all agreed it won't happen again.\n\nGrateful to work somewhere we can be vulnerable together."
+  },
+  {
+   "id": "u038",
+   "by": "@honk.capital",
+   "comments": [
+    {
+     "by": "@dax.vell",
+     "text": "Respect brotha. I got into the Spire, but I respect it."
+    },
+    {
+     "by": "@honk.capital",
+     "text": "Thank you Daxon. Please stop mentioning the Spire."
+    }
+   ],
+   "age": "5d",
+   "kind": "selfie",
+   "backdrop": "office",
+   "stats": [
+    1201,
+    99,
+    42
+   ],
+   "reacts": [
+    "endorse",
+    "ascend",
+    "love"
+   ],
+   "tags": [
+    "#Rejection",
+    "#Founders",
+    "#Honk"
+   ],
+   "text": "Didn't get into the Ivory Spire Academy. Didn't get into the Gorrowmere Institute. Didn't get into the pond (they said I was \"too loud\").\n\nToday I'm Founder and CEO of a company with one employee. The employee is me, and I have never been prouder of him.\n\nRejection is just redirection. Honk. 🪿"
+  },
+  {
+   "id": "u039",
+   "by": "@kael.intern",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "It was a good lunch, Karl."
+    }
+   ],
+   "age": "4d",
+   "kind": "quote",
+   "quote": "\"You remind me of me when I was young.\" — Ulric Marrow, before eating my lunch",
+   "stats": [
+    610,
+    72,
+    30
+   ],
+   "reacts": [
+    "love",
+    "endorse",
+    "celebrate"
+   ],
+   "tags": [
+    "#Mentorship",
+    "#Grateful"
+   ],
+   "text": "Mentorship moment today. Hungry for growth! 🙏"
+  },
+  {
+   "id": "u040",
+   "by": "@halcyon.vex",
+   "comments": [],
+   "age": "Promoted",
+   "kind": "promo",
+   "quote": "Whatever you're holding right now, we probably made it.",
+   "cta": [
+    "Halcyon-Vex Multigalactic. We made that.",
+    "halcyon-vex.multi",
+    "Learn more"
+   ],
+   "stats": [
+    61,
+    6,
+    1
+   ],
+   "reacts": [
+    "endorse",
+    "synergy"
+   ],
+   "text": "Look down. Look at your hands. Now look at what's in them. 💙 Halcyon-Vex."
+  },
+  {
+   "id": "u041",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We asked the same questions. Then we had the answers. All of them. At once."
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Pim, the League would like to see the floor plan of the assessment centre."
+    },
+    {
+     "by": "@pim.talent",
+     "text": "Of course! Here is the floor plan: it's all floor 🌱"
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    760,
+    101,
+    14
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#EarlyCareers",
+    "#Graduates",
+    "#CountlessCareers"
+   ],
+   "text": "The most common question at our graduate fair this week: \"Will I still be me after I join the Hive?\" 🌱\n\nGreat question! The honest answer is that you'll be you, plus everyone else, which is kind of like being more you?\n\nThe second most common question was \"Where is the exit?\" Also a great question! Our assessment centres are designed without one, because we want you to stay. 💛"
+  }
+ ],
+ "news": [
+  {
+   "title": "Halcyon-Vex buys the concept of Tuesday",
+   "age": "4h",
+   "readers": "18,204 readers"
+  },
+  {
+   "title": "Hiveminds report record staff engagement (100%)",
+   "age": "7h",
+   "readers": "5,000,000,000 readers"
+  },
+  {
+   "title": "Is the four-day week coming to the six-day planet?",
+   "age": "1d",
+   "readers": "9,301 readers"
+  },
+  {
+   "title": "Gravewell eyes another family moon",
+   "age": "3h",
+   "readers": "2,477 readers"
+  },
+  {
+   "title": "Countless & Co. opens its two billion graduate places",
+   "age": "2d",
+   "readers": "40,118 readers"
+  },
+  {
+   "title": "Brine-O named official drink of \"being in a meeting\"",
+   "age": "5h",
+   "readers": "3,882 readers"
+  },
+  {
+   "title": "Elders refuse to be \"disrupted\", file complaint in capitals",
+   "age": "6h",
+   "readers": "612 readers"
+  }
+ ]
+}

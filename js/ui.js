@@ -1,6 +1,7 @@
 // Shared bits: avatars and the post viewer.
 import { mediaEl, url } from './media.js';
 import { load, save } from './store.js';
+import { t, tn } from './i18n.js';
 
 function hash(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
 
@@ -40,9 +41,9 @@ const $ = id => document.getElementById(id);
 function renderLike() {
   const on = !!likes[current.id];
   $('v-like').setAttribute('aria-pressed', on);
-  $('v-like').querySelector('span').textContent = on ? 'Liked' : 'Like';
+  $('v-like').querySelector('span').textContent = on ? t('Liked') : t('Like');
   const base = 3 + (hash(current.id) % 4000);
-  $('v-count').textContent = `${(base + (on ? 1 : 0)).toLocaleString('en-AU')} likes`;
+  $('v-count').textContent = tn(base + (on ? 1 : 0), '{n} like', '{n} likes');
 }
 
 function updateDots() {
@@ -78,7 +79,7 @@ export function openPost(post, accounts) {
   $('v-avatar').replaceWith(Object.assign(avatarEl(post.account), { id: 'v-avatar' }));
   $('v-handle').textContent = post.account;
   const acc = ACCOUNTS[post.account];
-  $('v-name').textContent = acc && acc.name !== 'unknown' ? `${acc.name}, ${acc.species}` : '';
+  $('v-name').textContent = acc && acc.name !== 'unknown' ? t('{name}, {species}', { name: acc.name, species: acc.species }) : '';
   $('v-sponsored').hidden = !post.sponsored;
   $('v-title').textContent = post.title || '';
   $('v-title').hidden = !post.title;
@@ -89,7 +90,7 @@ export function openPost(post, accounts) {
   car.replaceChildren(...post.items.map((item, i) => {
     const s = document.createElement('div');
     s.className = 'slide';
-    s.setAttribute('aria-label', `${i + 1} of ${post.items.length}`);
+    s.setAttribute('aria-label', t('{i} of {n}', { i: i + 1, n: post.items.length }));
     const f = document.createElement('div');
     f.className = 'frame';
     // keep the item's own shape, capped so tall images still fit on screen
