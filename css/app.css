@@ -732,3 +732,11 @@ body[data-tab="drift"] .topbar { background: transparent; backdrop-filter: none;
 .toast .avatar { width: 30px; height: 30px; font-size: 12px; flex: none; }
 .toast .icon-btn { color: var(--paperInk); flex: none; }
 @media (min-width: 900px) { .toast { bottom: 24px; left: calc(50% + var(--rail-w) / 2); } }
+
+/* pile-ons: the Human tag, moderator notes and comments swept away */
+.human-tag { font: 700 10px var(--type); background: var(--accent2); color: var(--paperInk); padding: 0 4px; letter-spacing: .08em; text-transform: uppercase; margin-left: 3px; }
+.me-card .human-tag { margin: 0 4px 0 0; }
+.mod-tag { font: 700 10px var(--type); background: var(--psy3); color: #fff6e0; padding: 0 4px; letter-spacing: .08em; text-transform: uppercase; }
+.cmt-body p.mod-note { border: 1px dashed color-mix(in srgb, var(--psy3) 70%, var(--ink)); padding: 6px 9px; border-radius: 3px; background: color-mix(in srgb, var(--psy3) 18%, transparent); }
+.cmt.removed > .cmt-head .by { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.cmt.removed > .cmt-head .avatar { filter: grayscale(1) opacity(.5); }

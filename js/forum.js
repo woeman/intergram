@@ -255,11 +255,12 @@ function localHTML(x, depth) {
   const mine = !!x.mine;
   const pts = you.score(x) + (votes[x.id] || 0);
   const awarded = x.award && x.award.at <= Date.now();
-  return `<li class="cmt local${mine ? ' mine' : ''}${depth >= 5 ? ' deep' : ''}" style="--d:${depth}" data-key="${esc(x.id)}">
+  const gone = you.removed(x);
+  return `<li class="cmt local${mine ? ' mine' : ''}${gone ? ' removed' : ''}${depth >= 5 ? ' deep' : ''}" style="--d:${depth}" data-key="${esc(x.id)}">
     <button class="rail" data-fold tabindex="-1" aria-hidden="true"></button>
     <div class="cmt-head">
       <span class="av-slot" data-av="${esc(x.by)}"></span>
-      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? '<span class="you-tag">You</span>' : ''}${op ? '<span class="op-tag">OP</span>' : ''}
+      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? '<span class="you-tag">You</span><span class="human-tag" title="Visitor from Earth">Human</span>' : ''}${op ? '<span class="op-tag">OP</span>' : ''}${x.mood === 'remove' ? '<span class="mod-tag">Mod</span>' : ''}
       ${awarded ? `<span class="award" title="${esc(x.award.note)}">✦ ${esc(x.award.name)}</span>` : ''}
       <small class="when">${esc(ageOf(x.at))}</small>
       <span class="shut-note"><span class="pts">${fmtCount(pts)} pts</span>${n ? ` · <span class="hid">${plural(n, 'reply', 'replies')} hidden</span>` : ''}</span>
@@ -268,11 +269,12 @@ function localHTML(x, depth) {
       </button>
     </div>
     <div class="cmt-body">
-      ${x.gone ? '<p class="gone">[withdrawn: the signal was pulled back before it reached Gorrowmere]</p>' : `<p>${esc(x.text)}</p>`}
+      ${x.gone ? '<p class="gone">[withdrawn: the signal was pulled back before it reached Gorrowmere]</p>'
+        : gone ? `<p class="gone">[removed by ${esc(gone.by)}]</p>` : `<p${x.mood === 'remove' ? ' class="mod-note"' : ''}>${esc(x.text)}</p>`}
       ${awarded ? `<p class="award-note">${esc(x.award.by)} gave this the <b>${esc(x.award.name)}</b> award: ${esc(x.award.note)}</p>` : ''}
       <div class="cmt-acts">
-        ${mine ? ownScore(x.id, pts) : voteBox(x.id, you.score(x), true, true)}
-        ${x.gone ? '' : replyBtn(x.by)}
+        ${gone ? '' : mine ? ownScore(x.id, pts) : voteBox(x.id, you.score(x), true, true)}
+        ${x.gone || gone ? '' : replyBtn(x.by)}
         ${mine && !x.gone ? `<button class="reply-btn quiet" data-withdraw="${esc(x.id)}">Withdraw</button>` : ''}
       </div>
     </div>
@@ -402,12 +404,13 @@ function onChatter(type, d) {
     li.classList.add('arrived');
     fillAvatars(li);
   }
-  // awards can land on comments already on screen
+  // awards can land on comments already on screen, and the moderators can sweep a whole fight away
   for (const n of d.notes) if (n.kind === 'award' && n.thread === currentThread) refreshItem(n.item);
+  for (const x of d.items) if (x.removes && x.thread === currentThread) for (const id of x.removes) refreshItem(id, false);
   updateCount();
 }
 
-function refreshItem(id) {
+function refreshItem(id, glow = true) {
   const li = view.querySelector(`.cmt.local[data-key="${CSS.escape(id)}"]`);
   const x = you.item(id);
   if (!li || !x) return;
@@ -422,7 +425,7 @@ function refreshItem(id) {
   if (li.classList.contains('folded')) el.classList.add('folded');
   li.replaceWith(el);
   fillAvatars(el.querySelector(':scope > .cmt-head'));
-  el.classList.add('arrived');
+  if (glow) el.classList.add('arrived');
 }
 
 function liveScores() {
@@ -498,7 +501,7 @@ function meHTML() {
   return `<a class="back" href="#/forum">‹ Crosstalk</a>
     <header class="me-card paper">
       <span class="av-slot big" data-av="${esc(m.handle)}"></span>
-      <div><h1>${esc(m.handle)}</h1><p>Visitor from another dimension. Tuned in on this device.</p>
+      <div><h1>${esc(m.handle)}</h1><p><span class="human-tag">Human</span> Visitor from Earth, a planet with one moon. Tuned in on this device.</p>
       <button class="text-btn" data-identity>Change name</button></div>
     </header>
     <div class="me-stats">
