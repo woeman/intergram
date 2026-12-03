@@ -27,7 +27,7 @@ export function initMarket(market, postList) {
   // Listings are a place you can comment: haggle, ask, or just judge it.
   registerSpace(id => id.startsWith('m:'), id => {
     const l = listingById(id.slice(2));
-    return l && { by: l.seller, c: 'Swap Orbit', where: 'Swap Orbit', kind: 'market', title: l.title, base: [],
+    return l && { by: l.seller, c: 'Swap Orbit', where: t('Swap Orbit'), kind: 'market', title: l.title, base: [],
       people: [l.seller, ...l.chats.map(c => c.with)], regulars: MARKET_REGULARS, guests: ['@kickflip.kreel'],
       link: item => `#/market/m/${l.id}${item ? '/' + item : ''}` };
   });
@@ -145,8 +145,8 @@ function listingHTML(l) {
       </div>
       ${l.chats.length ? `<div class="lf-chats"><h2 class="cmt-count">${tn(l.chats.length, 'One conversation about this', '{n} conversations about this')}</h2>
         ${l.chats.map(c => chatHTML(l, c)).join('')}</div>` : ''}
-      <div class="lf-talk">${talkHTML(`m:${l.id}`, { by: l.seller, placeholder: 'Ask about it, haggle, or judge it out loud…',
-        empty: 'No public comments yet. Someone will ask if it’s still available.' })}</div>
+      <div class="lf-talk">${talkHTML(`m:${l.id}`, { by: l.seller, placeholder: t('Ask about it, haggle, or judge it out loud…'),
+        empty: t('No public comments yet. Someone will ask if it’s still available.') })}</div>
     </article>`;
 }
 

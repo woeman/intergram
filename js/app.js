@@ -110,11 +110,11 @@ function initPostTalk(data) {
     const commenters = (p.comments || []).map(c => c.account);
     // a few passers-by, the same ones for the same post
     const passers = cast.filter((h, i) => (hash(p.id + h) % 9) === 0).slice(0, 8);
-    return { by: p.account, c: 'Signal', where: 'Signal', kind: 'post', title: p.title || `${p.account}'s post`,
+    return { by: p.account, c: 'Signal', where: t('Signal'), kind: 'post', title: p.title || t("{name}'s post", { name: p.account }),
       base: baseOf(p), people: [p.account, ...commenters], regulars: passers, link: item => `#/feed/p/${p.id}${item ? '/' + item : ''}` };
   });
   setPostComments((box, p) => {
-    box.innerHTML = talkHTML(`p:${p.id}`, { by: p.account, base: baseOf(p), placeholder: 'Say something about this post…' });
+    box.innerHTML = talkHTML(`p:${p.id}`, { by: p.account, base: baseOf(p), placeholder: t('Say something about this post…') });
     fillAvatars(box);
   });
 }

@@ -2,6 +2,7 @@
 // things you've written in Crosstalk, and pops up a slip of paper when something new lands.
 import * as you from './chatter.js';
 import { esc, fmtCount } from './util.js';
+import { t as tr, tn, locale } from './i18n.js';
 import { fillAvatars, linkFor, titleFor, whereFor } from './talk.js';
 
 const $ = id => document.getElementById(id);
@@ -25,40 +26,46 @@ function badge() {
     b.textContent = n > 99 ? '99+' : String(n);
     b.hidden = !n;
   }
-  for (const b of document.querySelectorAll('[data-open-inbox]')) b.setAttribute('aria-label', n ? `Transmissions, ${n} new` : 'Transmissions');
+  for (const b of document.querySelectorAll('[data-open-inbox]')) b.setAttribute('aria-label', n ? tr('Transmissions, {n} new', { n }) : tr('Transmissions'));
 }
 
 const link = n => linkFor(n.thread, n.item);
 const short = (s, n = 90) => (s = String(s || '')).length > n ? s.slice(0, n - 1).trimEnd() + '…' : s;
 
+const B = h => `<b>${esc(h)}</b>`;
 function words(n) {
   const x = you.item(n.item);
-  const yours = x?.mine ? `“${short(x.text, 60)}”` : '';
+  const yours = x?.mine ? esc(`“${short(x.text, 60)}”`) : '';
   switch (n.kind) {
-    case 'reply': return n.onThread ? `<b>${esc(n.by)}</b> commented on your thread: “${esc(short(n.text))}”` : `<b>${esc(n.by)}</b> replied: “${esc(short(n.text))}”`;
-    case 'argue': return `<b>${esc(n.by)}</b> and <b>${esc(n.other)}</b> are arguing under your comment. Grab a seat.`;
-    case 'votes': return n.isThread ? `Your thread reached <b>${fmtCount(n.n)} points</b>.${n.n >= 100 ? ' It’s on the front of ' + esc(whereFor(n.thread) || 'Crosstalk') + '.' : ''}`
-      : `Your comment reached <b>${fmtCount(n.n)} points</b>. ${esc(yours)}`;
-    case 'ratio': return `Your comment is being voted down. Bold. ${esc(yours)}`;
+    case 'reply': return n.onThread ? tr('{name} commented on your thread: “{text}”', { name: B(n.by), text: esc(short(n.text)) })
+      : tr('{name} replied: “{text}”', { name: B(n.by), text: esc(short(n.text)) });
+    case 'argue': return tr('{name} and {other} are arguing under your comment. Grab a seat.', { name: B(n.by), other: B(n.other) });
+    case 'votes': return n.isThread
+      ? tr('Your thread reached {points}.', { points: `<b>${tr('{n} points', { n: fmtCount(n.n) })}</b>` })
+        + (n.n >= 100 ? ' ' + tr('It’s on the front of {place}.', { place: esc(whereFor(n.thread) || tr('Crosstalk')) }) : '')
+      : tr('Your comment reached {points}.', { points: `<b>${tr('{n} points', { n: fmtCount(n.n) })}</b>` }) + ' ' + yours;
+    case 'ratio': return tr('Your comment is being voted down. Bold.') + ' ' + yours;
     case 'like': {
       const k = n.others?.length || 0;
-      const who = k === 0 ? `<b>${esc(n.by)}</b>` : k === 1 ? `<b>${esc(n.by)}</b> and <b>${esc(n.others[0])}</b>` : `<b>${esc(n.by)}</b> and ${k} others`;
-      return `${who} liked your comment. ${esc(yours)}`;
+      const who = k === 0 ? tr('{name} liked your comment.', { name: B(n.by) })
+        : k === 1 ? tr('{name} and {other} liked your comment.', { name: B(n.by), other: B(n.others[0]) })
+        : tr('{name} and {n} others liked your comment.', { name: B(n.by), n: k });
+      return `${who} ${yours}`;
     }
-    case 'defend': return `<b>${esc(n.by)}</b> stepped in to defend you. Apparently it’s because you’re human.`;
-    case 'heated': return `The fight under your comment is getting <b>really</b> heated. ${n.n} comments and counting.`;
-    case 'mod': return `<b>${esc(n.by)}</b> removed ${n.n} comments from the fight under your comment.`;
-    case 'award': return `<b>${esc(n.by)}</b> gave your comment the <b>✦ ${esc(n.award)}</b> award.`;
+    case 'defend': return tr('{name} stepped in to defend you. Apparently it’s because you’re human.', { name: B(n.by) });
+    case 'heated': return tr('The fight under your comment is getting really heated. {n} comments and counting.', { n: n.n });
+    case 'mod': return tn(n.n, '{name} removed {n} comment from the fight under your comment.', '{name} removed {n} comments from the fight under your comment.', { name: B(n.by) });
+    case 'award': return tr('{name} gave your comment the {award} award.', { name: B(n.by), award: `<b>✦ ${esc(n.award)}</b>` });
     default: return '';
   }
 }
 
 function when(at) {
   const m = (Date.now() - at) / 60e3;
-  if (m < 1) return 'just now';
-  if (m < 60) return `${Math.floor(m)} min ago`;
-  if (m < 1440) return `${Math.floor(m / 60)} h ago`;
-  return new Date(at).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
+  if (m < 1) return tr('just now');
+  if (m < 60) return tr('{n} min ago', { n: Math.floor(m) });
+  if (m < 1440) return tr('{n} h ago', { n: Math.floor(m / 60) });
+  return new Date(at).toLocaleDateString(locale(), { day: 'numeric', month: 'short' });
 }
 
 // Likes on the same comment are gathered into one line: "@vesper and 3 others liked your comment".
@@ -82,7 +89,7 @@ function openInbox() {
         ${n.by ? `<span class="av-slot" data-av="${esc(n.by)}"></span>` : `<span class="glyph" aria-hidden="true">${n.kind === 'ratio' ? '▼' : n.kind === 'heated' ? '!' : '▲'}</span>`}
         <span class="txt">${words(n)}<small>${esc(when(n.at))} · ${esc(short(titleFor(n.thread), 50))}</small></span>
       </a></li>`).join('')
-    : `<li class="none">Nothing yet. Comment in any Crosstalk thread and the locals will get back to you. Some are quick. Some are 612 years old.</li>`;
+    : `<li class="none">${tr('Nothing yet. Comment in any Crosstalk thread and the locals will get back to you. Some are quick. Some are 612 years old.')}</li>`;
   fillAvatars(box);
   $('inbox').showModal();
   you.markSeen();   // opening the list counts as reading everything in it
@@ -94,14 +101,16 @@ function announce({ notes, away }) {
   if (away || notes.length > 3) {
     const c = k => notes.filter(n => n.kind === k).length;
     const bits = [];
-    const r = c('reply'); if (r) bits.push(`${r} ${r === 1 ? 'reply' : 'replies'}`);
-    const l = c('like'); if (l) bits.push(`${l} ${l === 1 ? 'like' : 'likes'}`);
-    const a = c('award'); if (a) bits.push(`${a === 1 ? 'an award' : a + ' awards'}`);
-    const g = c('argue'); if (g) bits.push(`${g === 1 ? 'an argument' : g + ' arguments'}`);
-    const m = c('mod'); if (m) bits.push(`${m === 1 ? 'a moderator clean-up' : m + ' moderator clean-ups'}`);
-    const v = c('votes'); if (v) bits.push('more points');
-    const list = bits.length > 1 ? bits.slice(0, -1).join(', ') + ' and ' + bits.at(-1) : bits[0] || 'news';
-    queue.push({ html: `${away ? 'While you were away: ' : ''}${esc(list)}.`, href: null });
+    const r = c('reply'); if (r) bits.push(tn(r, '{n} reply', '{n} replies'));
+    const l = c('like'); if (l) bits.push(tn(l, '{n} like', '{n} likes'));
+    const a = c('award'); if (a) bits.push(tn(a, 'an award', '{n} awards'));
+    const g = c('argue'); if (g) bits.push(tn(g, 'an argument', '{n} arguments'));
+    const m = c('mod'); if (m) bits.push(tn(m, 'a moderator clean-up', '{n} moderator clean-ups'));
+    const v = c('votes'); if (v) bits.push(tr('more points'));
+    let list = bits[0] || tr('news');
+    try { if (bits.length > 1) list = new Intl.ListFormat(locale(), { type: 'conjunction' }).format(bits); } catch { list = bits.join(', '); }
+    const msg = away ? tr('While you were away: {list}.', { list }) : tr('{list}.', { list });
+    queue.push({ html: esc(msg), href: null });
   } else {
     // don't interrupt with a reply you can already see arriving on the page
     for (const n of notes) {
@@ -119,7 +128,7 @@ function next() {
   el.innerHTML = `<a class="toast-body" ${t.href ? `href="${t.href}"` : 'href="#" data-open-inbox-toast'}>
       ${t.by ? `<span class="av-slot" data-av="${esc(t.by)}"></span>` : '<span class="glyph" aria-hidden="true">✦</span>'}
       <span>${t.html}</span></a>
-    <button class="icon-btn" data-dismiss aria-label="Dismiss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+    <button class="icon-btn" data-dismiss aria-label="${tr('Dismiss')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
   fillAvatars(el);
   el.querySelector('[data-open-inbox-toast]')?.addEventListener('click', e => { e.preventDefault(); hideToast(); openInbox(); });
   el.querySelector('.toast-body').addEventListener('click', () => hideToast());

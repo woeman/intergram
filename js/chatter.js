@@ -7,6 +7,7 @@
 // trickle in while you watch and keep arriving while you're away. Nothing leaves the device.
 import { load, save } from './store.js';
 import { hash } from './util.js';
+import { t as tr, currentLang } from './i18n.js';
 
 const KEY = 'crosstalk';
 const MIN = 60e3, HOUR = 60 * MIN;
@@ -118,7 +119,12 @@ function wordsOf(text) {
 }
 
 function bestWord(text) {
-  const ws = wordsOf(text).filter(w => w.length >= 4 && w.length <= 16 && !STOP.has(w.toLowerCase()) && !/^\d+$/.test(w));
+  // Picking out an interesting word only works in English; in other languages the {word} lines
+  // wait for a topic word (see topicHits).
+  if (currentLang() !== 'en') return null;
+  // Chinese and Japanese don't put spaces between words, so a run of their characters is a whole
+  // phrase, not a word: leave those out, and lines that need {word} wait for a topic word instead.
+  const ws = wordsOf(text).filter(w => w.length >= 4 && w.length <= 16 && !STOP.has(w.toLowerCase()) && !/^\d+$/.test(w) && !CJK.test(w));
   if (!ws.length) return null;
   // favour longer, rarer-looking words, with a little luck so it isn't always the same one
   return ws.map(w => [w, w.length + Math.random() * 4]).sort((a, b) => b[1] - a[1])[0][0];
@@ -127,7 +133,7 @@ function bestWord(text) {
 function fill(line, ctx, voice) {
   if (/\{word\}/i.test(line) && !ctx.word) return null;
   let t = line.replace(/\{(you|word|them|op|n|c)\}/gi, (m, k) => {
-    const v = { you: ctx.you, word: ctx.word, them: ctx.them || 'you', op: ctx.op || 'the OP', n: String(ctx.n ?? Math.floor(rnd(2, 10))), c: ctx.c || 'Crosstalk' }[k.toLowerCase()];
+    const v = { you: ctx.you, word: ctx.word, them: ctx.them || tr('you'), op: ctx.op || tr('the OP'), n: String(ctx.n ?? Math.floor(rnd(2, 10))), c: ctx.c || tr('Crosstalk') }[k.toLowerCase()];
     return k === k.toUpperCase() ? String(v).toUpperCase() : v;
   });
   // a line that opens with your word gets a capital, unless that voice never uses them
@@ -147,14 +153,25 @@ function lineFor(handle, mood, ctx, used) {
   return null;
 }
 
+// A topic word is "goal*" (any word starting goal), "tide" (just that word), or, in a translation,
+// several choices split by | ("足球|球迷", "bóng đá|cầu thủ"). Choices in Chinese or Japanese
+// characters, or with a space in them, are looked for anywhere in the text.
+const CJK = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;
 function topicHits(text) {
   const ws = wordsOf(text);
+  const low = String(text).toLowerCase();
   const hits = [];
   for (const t of V.topics) {
-    for (const w of ws) {
-      const lw = w.toLowerCase();
-      if (t.words.some(p => p.endsWith('*') ? lw.startsWith(p.slice(0, -1)) && lw.length > 2 : lw === p)) { hits.push({ topic: t, word: w }); break; }
+    const pats = t.words.flatMap(p => String(p).split('|')).map(p => p.trim().toLowerCase()).filter(Boolean);
+    let word = null;
+    for (const p of pats) {
+      if (CJK.test(p) || p.includes(' ')) { const q = p.replace(/\*$/, ''); if (low.includes(q)) { word = String(text).substr(low.indexOf(q), q.length); break; } }
     }
+    if (!word) for (const w of ws) {
+      const lw = w.toLowerCase();
+      if (pats.some(p => p.endsWith('*') ? lw.startsWith(p.slice(0, -1)) && lw.length > 2 : lw === p)) { word = w; break; }
+    }
+    if (word) hits.push({ topic: t, word });
   }
   return hits;
 }

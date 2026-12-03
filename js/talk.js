@@ -5,7 +5,8 @@
 // A comment section is <section class="talk" data-talk="<thread id>" data-author="@op">.
 import { avatarEl, accountName } from './ui.js';
 import { load, save } from './store.js';
-import { esc, fmtCount, ageWords, reducedMotion } from './util.js';
+import { esc, fmtCount, ageWords, ageShort, reducedMotion } from './util.js';
+import { t as tr, tn } from './i18n.js';
 import * as you from './chatter.js';
 
 let votes = load('votes', {});
@@ -62,16 +63,17 @@ export function ageOf(at) {
   if (m < 10080) return `${Math.floor(m / 1440)}d`;
   return `${Math.floor(m / 10080)}w`;
 }
-export const ageText = at => { const a = ageOf(at); return a === 'now' ? 'just now' : ageWords(a); };
+export const ageText = at => { const a = ageOf(at); return a === 'now' ? tr('just now') : ageWords(a); };
+const ageTag = at => { const a = ageOf(at); return a === 'now' ? tr('now') : ageShort(a); };
 export const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 // ---------- votes (saved on this device) ----------
 export function voteBox(key, base, small = false, live = false) {
   const mine = votes[key] || 0;
   return `<div class="vote${small ? ' small' : ''}" data-key="${esc(key)}" data-base="${base}"${live ? ` data-live="${esc(key)}"` : ''}>
-    <button class="up" data-dir="1" aria-pressed="${mine === 1}" aria-label="Vote up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 9h-4v5H9v-5H5z"/></svg></button>
+    <button class="up" data-dir="1" aria-pressed="${mine === 1}" aria-label="${tr('Vote up')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 9h-4v5H9v-5H5z"/></svg></button>
     <span class="n" aria-live="polite">${fmtCount(base + mine)}</span>
-    <button class="down" data-dir="-1" aria-pressed="${mine === -1}" aria-label="Vote down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l-7-9h4V5h6v5h4z"/></svg></button>
+    <button class="down" data-dir="-1" aria-pressed="${mine === -1}" aria-label="${tr('Vote down')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l-7-9h4V5h6v5h4z"/></svg></button>
   </div>`;
 }
 
@@ -84,16 +86,16 @@ function castVote(box, dir) {
   box.querySelector('.down').setAttribute('aria-pressed', next === -1);
   box.querySelector('.n').textContent = fmtCount(Number(box.dataset.base) + next);
   const pts = box.closest('.cmt')?.querySelector(':scope > .cmt-head .pts');
-  if (pts) pts.textContent = `${fmtCount(Number(box.dataset.base) + next)} pts`;
+  if (pts) pts.textContent = tr('{n} pts', { n: fmtCount(Number(box.dataset.base) + next) });
   box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
 }
 
-export const ownScore = (id, n) => `<div class="vote own" data-own="${esc(id)}" aria-label="Points"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 9h-4v5H9v-5H5z"/></svg><span class="n" aria-live="off">${fmtCount(n)}</span></div>`;
+export const ownScore = (id, n) => `<div class="vote own" data-own="${esc(id)}" aria-label="${tr('Points')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 9h-4v5H9v-5H5z"/></svg><span class="n" aria-live="off">${fmtCount(n)}</span></div>`;
 
 // ---------- drawing comments ----------
 let author = '';   // who posted the thing being commented on, for the OP tag
-const replyBtn = by => `<button class="reply-btn" data-reply aria-label="Reply to ${esc(by)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7L4 12l6 5v-3c4 0 7 1 10 5-1-5-4-9-10-9z"/></svg>Reply</button>`;
-const foldBtn = (by, n) => `<button class="fold" data-fold aria-expanded="true" aria-label="Fold ${esc(by)}'s comment${n ? ` and ${plural(n, 'reply', 'replies')}` : ''}">
+const replyBtn = by => `<button class="reply-btn" data-reply aria-label="${esc(tr('Reply to {name}', { name: by }))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7L4 12l6 5v-3c4 0 7 1 10 5-1-5-4-9-10-9z"/></svg>${tr('Reply')}</button>`;
+const foldBtn = (by, n) => `<button class="fold" data-fold aria-expanded="true" aria-label="${esc(n ? tn(n, "Fold {name}'s comment and {n} reply", "Fold {name}'s comment and {n} replies", { name: by }) : tr("Fold {name}'s comment", { name: by }))}">
         <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><path d="M6 10h8"/><path class="plus" d="M10 6v8"/></svg>
       </button>`;
 
@@ -108,7 +110,7 @@ function commentHTML(c, key, depth) {
     <div class="cmt-head">
       <span class="av-slot" data-av="${esc(c.by)}"></span>
       <b class="by${op ? ' op' : ''}">${esc(c.by)}</b>${op ? '<span class="op-tag">OP</span>' : ''}
-      <span class="shut-note"><span class="pts">${fmtCount(votesBase + (votes[key] || 0))} pts</span>${n ? ` · <span class="hid">${plural(n, 'reply', 'replies')} hidden</span>` : ''}</span>
+      <span class="shut-note"><span class="pts">${tr('{n} pts', { n: fmtCount(votesBase + (votes[key] || 0)) })}</span>${n ? ` · <span class="hid">${tn(n, '{n} reply hidden', '{n} replies hidden')}</span>` : ''}</span>
       ${foldBtn(c.by, n)}
     </div>
     <div class="cmt-body">
@@ -133,39 +135,39 @@ function localHTML(x, depth) {
     <button class="rail" data-fold tabindex="-1" aria-hidden="true"></button>
     <div class="cmt-head">
       <span class="av-slot" data-av="${esc(x.by)}"></span>
-      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? '<span class="you-tag">You</span><span class="human-tag" title="Visitor from Earth">Human</span>' : ''}${op ? '<span class="op-tag">OP</span>' : ''}${x.mood === 'remove' ? '<span class="mod-tag">Mod</span>' : ''}
+      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? `<span class="you-tag">${tr('You')}</span><span class="human-tag" title="${tr('Visitor from Earth')}">${tr('Human')}</span>` : ''}${op ? '<span class="op-tag">OP</span>' : ''}${x.mood === 'remove' ? `<span class="mod-tag">${tr('Mod')}</span>` : ''}
       ${awarded ? `<span class="award" title="${esc(x.award.note)}">✦ ${esc(x.award.name)}</span>` : ''}
-      <small class="when">${esc(ageOf(x.at))}</small>
-      <span class="shut-note"><span class="pts">${fmtCount(pts)} pts</span>${n ? ` · <span class="hid">${plural(n, 'reply', 'replies')} hidden</span>` : ''}</span>
+      <small class="when">${esc(ageTag(x.at))}</small>
+      <span class="shut-note"><span class="pts">${tr('{n} pts', { n: fmtCount(pts) })}</span>${n ? ` · <span class="hid">${tn(n, '{n} reply hidden', '{n} replies hidden')}</span>` : ''}</span>
       ${foldBtn(x.by, n)}
     </div>
     <div class="cmt-body">
-      ${x.gone ? '<p class="gone">[withdrawn: the signal was pulled back before it reached Gorrowmere]</p>'
-        : gone ? `<p class="gone">[removed by ${esc(gone.by)}]</p>` : `<p${x.mood === 'remove' ? ' class="mod-note"' : ''}>${esc(x.text)}</p>`}
-      ${awarded ? `<p class="award-note">${esc(x.award.by)} gave this the <b>${esc(x.award.name)}</b> award: ${esc(x.award.note)}</p>` : ''}
+      ${x.gone ? `<p class="gone">${tr('[withdrawn: the signal was pulled back before it reached Gorrowmere]')}</p>`
+        : gone ? `<p class="gone">${esc(tr('[removed by {name}]', { name: gone.by }))}</p>` : `<p${x.mood === 'remove' ? ' class="mod-note"' : ''}>${esc(x.text)}</p>`}
+      ${awarded ? `<p class="award-note">${tr('{name} gave this the {award} award: {note}', { name: esc(x.award.by), award: `<b>${esc(x.award.name)}</b>`, note: esc(x.award.note) })}</p>` : ''}
       <div class="cmt-acts">
         ${gone ? '' : mine ? ownScore(x.id, pts) : voteBox(x.id, you.score(x), true, true)}
         ${x.gone || gone ? '' : replyBtn(x.by)}
-        ${mine && !x.gone ? `<button class="reply-btn quiet" data-withdraw="${esc(x.id)}">Withdraw</button>` : ''}
+        ${mine && !x.gone ? `<button class="reply-btn quiet" data-withdraw="${esc(x.id)}">${tr('Withdraw')}</button>` : ''}
       </div>
     </div>
     <ul class="cmts">${kids.map(k => localHTML(k, depth + 1)).join('')}</ul>
   </li>`;
 }
 
-function composerHTML(parent, { reply = false, label = '', placeholder = 'Add to the crosstalk…' } = {}) {
+function composerHTML(parent, { reply = false, label = '', placeholder = tr('Add to the crosstalk…') } = {}) {
   const who = you.me().handle;
   return `<form class="composer paper${reply ? ' reply' : ''}" data-parent="${esc(parent)}">
     <label class="as">
       <span class="av-slot" data-av="${esc(who)}"></span>
-      <span>${reply ? `Replying to <b>${esc(label)}</b> as` : 'Transmitting as'} <b class="me-handle">${esc(who)}</b></span>
-      <button type="button" class="link-btn" data-identity>Change</button>
+      <span>${reply ? tr('Replying to {name} as {me}', { name: `<b>${esc(label)}</b>`, me: `<b class="me-handle">${esc(who)}</b>` }) : tr('Transmitting as {me}', { me: `<b class="me-handle">${esc(who)}</b>` })}</span>
+      <button type="button" class="link-btn" data-identity>${tr('Change')}</button>
     </label>
-    <textarea name="text" rows="${reply ? 2 : 3}" maxlength="600" required placeholder="${reply ? 'Say something back…' : esc(placeholder)}" aria-label="${reply ? `Your reply to ${esc(label)}` : 'Your comment'}"></textarea>
+    <textarea name="text" rows="${reply ? 2 : 3}" maxlength="600" required placeholder="${reply ? tr('Say something back…') : esc(placeholder)}" aria-label="${esc(reply ? tr('Your reply to {name}', { name: label }) : tr('Your comment'))}"></textarea>
     <div class="composer-row">
-      <small class="hint">Stays on this device. Replies arrive over time.</small>
-      ${reply ? '<button type="button" class="text-btn" data-cancel>Cancel</button>' : ''}
-      <button type="submit" class="text-btn send">Transmit</button>
+      <small class="hint">${tr('Stays on this device. Replies arrive over time.')}</small>
+      ${reply ? `<button type="button" class="text-btn" data-cancel>${tr('Cancel')}</button>` : ''}
+      <button type="submit" class="text-btn send">${tr('Transmit')}</button>
     </div>
   </form>`;
 }
@@ -179,8 +181,8 @@ export function talkHTML(threadId, { by = '', base = [], heading = true, foldAll
   const n = countFor(threadId, base);
   return `<section class="talk" data-talk="${esc(threadId)}" data-author="${esc(by)}">
     ${heading ? `<div class="cmt-bar">
-      <h2 class="cmt-count">${plural(n, 'comment', 'comments')}</h2>
-      ${foldAll && base.length > 1 ? '<button class="text-btn fold-all" data-fold-all aria-pressed="false">Fold all</button>' : ''}
+      <h2 class="cmt-count">${tn(n, '{n} comment', '{n} comments')}</h2>
+      ${foldAll && base.length > 1 ? `<button class="text-btn fold-all" data-fold-all aria-pressed="false">${tr('Fold all')}</button>` : ''}
     </div>` : ''}
     ${composerHTML(threadId, { placeholder })}
     ${note ? `<p class="fine-ink">${note}</p>` : ''}
@@ -262,7 +264,7 @@ function updateFoldAll(talk) {
   const tops = [...talk.querySelectorAll('.cmts.top > .cmt')];
   const allShut = tops.length > 0 && tops.every(li => li.classList.contains('folded'));
   btn.setAttribute('aria-pressed', allShut);
-  btn.textContent = allShut ? 'Unfold all' : 'Fold all';
+  btn.textContent = allShut ? tr('Unfold all') : tr('Fold all');
 }
 
 function grow(ta) { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight + 2, 320) + 'px'; }
@@ -279,8 +281,8 @@ function openReply(btn) {
   f.querySelector('textarea').focus();
 }
 
-const SENT = ['Signal sent. 0.8 light-seconds to Gorrowmere.', 'Transmitted. The Sump has picked it up.', 'Sent. Somewhere a speaker crackles.',
-  'Signal away. Locals are tuning in.', 'Transmitted on Channel 412.'];
+const SENT = () => [tr('Signal sent. 0.8 light-seconds to Gorrowmere.'), tr('Transmitted. The Sump has picked it up.'), tr('Sent. Somewhere a speaker crackles.'),
+  tr('Signal away. Locals are tuning in.'), tr('Transmitted on Channel 412.')];
 
 function onSubmit(e) {
   const f = e.target.closest('.talk form.composer');
@@ -301,7 +303,7 @@ function onSubmit(e) {
     ul = talk.querySelector('.cmts.top');
     ul.insertAdjacentHTML('afterbegin', html);
     ta.value = ''; grow(ta);
-    flash(f.querySelector('.hint'), SENT[Math.floor(Math.random() * SENT.length)]);
+    { const sent = SENT(); flash(f.querySelector('.hint'), sent[Math.floor(Math.random() * sent.length)]); }
   } else {
     ul = listUnder(talk, parent);
     ul.insertAdjacentHTML('beforeend', html);
@@ -345,8 +347,8 @@ function askWithdraw(btn, talk) {
     return;
   }
   btn.dataset.sure = '1';
-  btn.textContent = 'Tap again to withdraw';
-  setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = 'Withdraw'; } }, 4000);
+  btn.textContent = tr('Tap again to withdraw');
+  setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = tr('Withdraw'); } }, 4000);
 }
 
 // Draw a section again from scratch, keeping its settings.
@@ -364,7 +366,7 @@ function redraw(talk) {
 
 function updateCount(talk) {
   const h = talk.querySelector(':scope > .cmt-bar .cmt-count');
-  if (h) h.textContent = plural(countFor(talk.dataset.talk), 'comment', 'comments');
+  if (h) h.textContent = tn(countFor(talk.dataset.talk), '{n} comment', '{n} comments');
   document.dispatchEvent(new CustomEvent('talk-count', { detail: { thread: talk.dataset.talk } }));
 }
 
@@ -440,7 +442,7 @@ function typing(talk) {
     if (talk.querySelector(`[data-typing="${CSS.escape(x.id)}"]`)) continue;
     const ul = listUnder(talk, x.parent);
     if (!ul) continue;
-    ul.insertAdjacentHTML('beforeend', `<li class="typing" data-typing="${esc(x.id)}" aria-hidden="true"><i></i><i></i><i></i> ${esc(x.by)} is transmitting…</li>`);
+    ul.insertAdjacentHTML('beforeend', `<li class="typing" data-typing="${esc(x.id)}" aria-hidden="true"><i></i><i></i><i></i> ${esc(tr('{name} is transmitting…', { name: x.by }))}</li>`);
   }
 }
 
@@ -449,12 +451,12 @@ const HUES = [12, 35, 52, 95, 150, 180, 205, 250, 285, 320];
 function initIdentity() {
   const idd = document.getElementById('identity');
   if (!idd) return;
-  idd.querySelector('.hues').innerHTML = HUES.map(h => `<label><input type="radio" name="hue" value="${h}"><i style="--h:${h}"></i><span class="sr-only">Colour ${h}</span></label>`).join('');
+  idd.querySelector('.hues').innerHTML = HUES.map(h => `<label><input type="radio" name="hue" value="${h}"><i style="--h:${h}"></i><span class="sr-only">${tr('Colour {n}', { n: h })}</span></label>`).join('');
   idd.querySelector('form').addEventListener('submit', e => {
     e.preventDefault();
     const f = e.target;
     const h = you.cleanHandle(f.handle.value);
-    if (!h) { f.querySelector('.err').textContent = 'Use at least three letters or numbers.'; f.handle.focus(); return; }
+    if (!h) { f.querySelector('.err').textContent = tr('Use at least three letters or numbers.'); f.handle.focus(); return; }
     you.setMe(h, Number(f.hue.value || you.me().hue));
     idd.close();
   });
