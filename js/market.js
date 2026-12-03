@@ -5,6 +5,7 @@ import { url } from './media.js';
 import { load, save } from './store.js';
 import { esc, ageWords, ageShort, hash } from './util.js';
 import { t, N, tn, fmtNum } from './i18n.js';
+import { registerSpace, talkHTML, fillAvatars, focusComment } from './talk.js';
 
 let data = { listings: [] }, posts = {}, view;
 let filter = load('marketFilter', 'all');
@@ -23,7 +24,18 @@ export function initMarket(market, postList) {
   for (const p of postList) posts[p.id] = p;
   view = document.getElementById('view-market');
   view.addEventListener('click', onClick);
+  // Listings are a place you can comment: haggle, ask, or just judge it.
+  registerSpace(id => id.startsWith('m:'), id => {
+    const l = listingById(id.slice(2));
+    return l && { by: l.seller, c: 'Swap Orbit', where: 'Swap Orbit', kind: 'market', title: l.title, base: [],
+      people: [l.seller, ...l.chats.map(c => c.with)], regulars: MARKET_REGULARS, guests: ['@kickflip.kreel'],
+      link: item => `#/market/m/${l.id}${item ? '/' + item : ''}` };
+  });
 }
+
+// the locals who hang around the market
+const MARKET_REGULARS = ['@thrumbert.p.o', '@moonbag.mavis', '@yield.prophet', '@ferry.desk', '@low.res.witness', '@the.palate',
+  '@midnight.magpie', '@postpostpost', '@honk.capital', '@nan.quorra', '@orna.downstairs', '@quickbasic.pat'];
 
 export const listingById = id => data.listings.find(l => l.id === id);
 export const listings = () => data.listings;
@@ -133,6 +145,8 @@ function listingHTML(l) {
       </div>
       ${l.chats.length ? `<div class="lf-chats"><h2 class="cmt-count">${tn(l.chats.length, 'One conversation about this', '{n} conversations about this')}</h2>
         ${l.chats.map(c => chatHTML(l, c)).join('')}</div>` : ''}
+      <div class="lf-talk">${talkHTML(`m:${l.id}`, { by: l.seller, placeholder: 'Ask about it, haggle, or judge it out loud…',
+        empty: 'No public comments yet. Someone will ask if it’s still available.' })}</div>
     </article>`;
 }
 
@@ -154,5 +168,6 @@ export function show(rest = []) {
   const l = rest[0] === 'm' && listingById(rest[1]);
   view.innerHTML = `<div class="market-wrap">${l ? listingHTML(l) : listHTML()}</div>`;
   document.title = l ? `${l.title} · ${t('Swap Orbit')} · Intergram` : `${t('Swap Orbit')} · Intergram`;
-  for (const s of view.querySelectorAll('.av-slot')) s.replaceWith(avatarEl(s.dataset.av));
+  fillAvatars(view);
+  if (l && rest[2]) focusComment(view, rest[2]);
 }

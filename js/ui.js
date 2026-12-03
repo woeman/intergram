@@ -33,6 +33,8 @@ export function avatarEl(handle) {
 }
 
 let likes = load('likes', {});
+let drawComments = null;
+export function setPostComments(fn) { drawComments = fn; }
 let current = null;
 const $ = id => document.getElementById(id);
 
@@ -103,16 +105,8 @@ export function openPost(post, accounts) {
   updateDots();
   renderLike();
 
-  $('v-comments').replaceChildren(...(post.comments || []).map(c => {
-    const li = document.createElement('li');
-    const body = document.createElement('div');
-    const b = document.createElement('b');
-    b.textContent = c.account;
-    body.append(b, document.createTextNode(c.text));
-    li.append(avatarEl(c.account), body);
-    return li;
-  }));
-  $('v-comments').hidden = !(post.comments || []).length;
+  // The comments: a section you can join in (drawn by js/talk.js, handed over by app.js)
+  drawComments?.($('v-talk'), post);
 
   if (!dlg.open) {
     history.pushState({ viewer: true }, '');

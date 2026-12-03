@@ -177,7 +177,7 @@ def build_ads():
 
 
 # ---------- replies to the visitor's own comments ----------
-MOODS = ("reply", "back", "argue", "ask", "bye", "thread", "attack", "defend", "remove")
+MOODS = ("reply", "back", "argue", "ask", "bye", "thread", "attack", "defend", "remove", "heated", "gawk")
 
 
 def build_replies():
