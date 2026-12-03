@@ -1,0 +1,825 @@
+# Swap Orbit, the marketplace.
+#
+# How this file works:
+#   === Listing title
+#   price: 12              (galaxy credits, or a word: free, swap, wanted, taken, not for sale)
+#   was: 20                (optional: the old price, shown crossed out)
+#   condition: Fair
+#   seller: @handle
+#   where: Lower orbit, Bay 9
+#   posted: 2d
+#   pic: s035:2            (optional: picture 3 of post s035; pictures count from 0)
+#   Then the description.
+#   --- chat @buyer        (a message thread between the seller and @buyer)
+#   @buyer: is this still available
+#   @seller: yes
+#
+# After editing, run:  python3 tools/build_text.py
+
+=== Half a thruster (left half)
+price: 12
+condition: Fair
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 2d
+LEFT HALF OF A THRUSTER. THE RIGHT HALF WENT WITH MY BROTHER IN 1611. IT STILL THRUSTS BUT ONLY TO THE LEFT. GOOD FOR GOING ROUND THINGS. NO TIME WASTERS.
+--- chat @kickflip.kreel
+@kickflip.kreel: is this still available
+@thrumbert.p.o: YES. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@kickflip.kreel: cool
+@thrumbert.p.o: DO YOU WANT IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@kickflip.kreel: no just checking
+@thrumbert.p.o: I HAVE REPORTED YOU TO THE COUNCIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @ysolde.oblong
+@ysolde.oblong: I WILL GIVE YOU 2 CREDITS. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: IT IS 12 YSOLDE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: IT ONLY GOES LEFT. THAT IS HALF A THRUSTER AND HALF THE PRICE IS 6 AND I ONLY GO LEFT ON TUESDAYS SO THAT IS 2. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: THAT IS NOT HOW TUESDAYS WORK. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 3. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 11. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 3 AND I WILL COLLECT IT MYSELF WHICH WILL TAKE ABOUT A MONTH. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 10 AND I WILL LEAVE IT BY THE GATE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 4. FINAL OFFER. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 9. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: I AM COMING TO YOUR GATE. YSOLDE MARROWGATE OBLONG
+
+=== Orbital doorbell
+price: 5
+condition: Good
+seller: @ysolde.oblong
+where: The old shell, Gorrowmere North
+posted: 4d
+pic: s035:1
+ORBITAL DOORBELL. WORKS WITH A DOOR AND A MOON OF ABOUT THIS SIZE. IF YOUR MOON IS BIGGER IT WILL STILL RING BUT IT WILL BE SMUG ABOUT IT. YSOLDE MARROWGATE OBLONG
+--- chat @cress.upstairs
+@cress.upstairs: Hi! We have a moon that lets itself in. Would this help us hear it coming?
+@ysolde.oblong: YES. IT WILL RING WHEN THE MOON ARRIVES. 5 CREDITS. YSOLDE MARROWGATE OBLONG
+@cress.upstairs: Lovely. Could you do 4?
+@ysolde.oblong: NO. YSOLDE MARROWGATE OBLONG
+@cress.upstairs: Oh. OK, 5 is fine.
+@ysolde.oblong: IT IS NOW 6. YOU ASKED FOR 4. YSOLDE MARROWGATE OBLONG
+@cress.upstairs: That doesn't seem fair?
+@ysolde.oblong: I DID NOT GET TO 612 BY BEING FAIR. YSOLDE MARROWGATE OBLONG
+
+=== Dust globe (shake once)
+price: 8
+condition: Like new
+seller: @ysolde.oblong
+where: The old shell, Gorrowmere North
+posted: 4d
+pic: s035:2
+DUST GLOBE. SHAKE ONCE. DO NOT SHAKE TWICE. THE LAST PERSON WHO SHOOK IT TWICE IS STILL IN THERE. YSOLDE MARROWGATE OBLONG
+--- chat @low.res.witness
+@low.res.witness: Hi, is it true someone is still in there?
+@ysolde.oblong: YES. HIS NAME IS DERMOT. HE IS FINE. YSOLDE MARROWGATE OBLONG
+@low.res.witness: Can I interview him?
+@ysolde.oblong: ONLY IF YOU BUY THE GLOBE. YSOLDE MARROWGATE OBLONG
+@low.res.witness: BREAKING: man in globe (probably)
+@ysolde.oblong: THAT WILL BE 8 CREDITS. YSOLDE MARROWGATE OBLONG
+
+=== Left skate, six wheels
+price: 15
+was: 12
+condition: Used, one careful owner
+seller: @ysolde.oblong
+where: The old shell, Gorrowmere North
+posted: 1w
+pic: s035:3
+LEFT SKATE. SIX WHEELS. BRING YOUR OWN RIGHT TURN. PRICE HAS GONE UP BECAUSE PEOPLE KEEP ASKING. YSOLDE MARROWGATE OBLONG
+--- chat @kickflip.kreel
+@kickflip.kreel: is the skate still available
+@ysolde.oblong: YES. 15 CREDITS. YSOLDE MARROWGATE OBLONG
+@kickflip.kreel: it said 12
+@ysolde.oblong: IT WAS 12. YSOLDE MARROWGATE OBLONG
+@kickflip.kreel: what happened
+@ysolde.oblong: YOU HAPPENED. YSOLDE MARROWGATE OBLONG
+--- chat @rille.rolls
+@rille.rolls: hey. i have ten legs. do you have five more of these
+@ysolde.oblong: NO. I HAVE ONE. IT IS LEFT. YSOLDE MARROWGATE OBLONG
+@rille.rolls: nearly
+
+=== Rusty toy racer with keys (not all keys are for the car)
+price: 240
+condition: Well loved
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 3d
+pic: s040:0
+GOLD RACER. RUNS WHEN PUSHED. KEYS INCLUDED. SOME ARE FOR MY BROTHER. SOME ARE FOR A HOUSE I NO LONGER REMEMBER. ONE IS A BISCUIT. ONE CAREFUL DRIVER. FOURTEEN OTHERS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @pel.vale
+@pel.vale: Hi Thrumbert, my nan thinks one of those keys might be hers. The little brass one?
+@thrumbert.p.o: IT IS MINE NOW. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@pel.vale: She says it opens her other glasses.
+@thrumbert.p.o: THEN SHE WILL NEED TO BUY THE CAR. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: THRUMBERT THIS IS NAN. GIVE ME MY KEY. NAN
+@thrumbert.p.o: HOW ARE YOU IN THIS CHAT QUORRA. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: I AM IN ALL THE CHATS. NAN
+
+=== Mushroom game (sealed, mushrooms still going)
+price: 640
+condition: Sealed
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 5d
+pic: s040:1
+STILL IN THE PACKET. NEVER PLAYED. THE MUSHROOMS GREW ON THEIR OWN. THERE IS NOW A SMALL CHAIR IN THERE. I DID NOT PUT IT THERE. MUSEUM CONDITION. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @dialup.reliquary
+@dialup.reliquary: Good evening. The Archive would be very interested in this item for the permanent collection.
+@thrumbert.p.o: 640. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@dialup.reliquary: The Archive has a budget of 3 credits and a biscuit.
+@thrumbert.p.o: YOU SOUND LIKE YSOLDE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: I AM NOT IN THIS CHAT BUT I AGREE WITH THE ARCHIVE. YSOLDE MARROWGATE OBLONG
+--- chat @quickbasic.pat
+@quickbasic.pat: Does it have the colander game on it?
+@thrumbert.p.o: IT HAS MUSHROOMS ON IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@quickbasic.pat: Has anyone tried turning it on?
+@thrumbert.p.o: THE MUSHROOMS DO NOT LIKE THAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Plug adaptor (all worlds except this one)
+price: 38
+condition: Good
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 1d
+pic: s040:2
+FITS EVERY WALL IN THE SECTOR EXCEPT MINE. I HAVE TRIED IT IN 400 WALLS. SOMEONE ATE PART OF THE BISCUIT IN THE PHOTO. THE BISCUIT IS NOT INCLUDED. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @static.mags
+@static.mags: Will it fit a noodle vent?
+@thrumbert.p.o: I DO NOT KNOW WHAT THAT IS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@static.mags: It's where the power comes from.
+@thrumbert.p.o: THEN YES. 38. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@needle.and.nebula: Don't sell it to her, Thrumbert. She'll plug in the whole Sump.
+@thrumbert.p.o: WHO ARE YOU AND WHY ARE YOU IN MY MESSAGES. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Echo kettle (left ear quieter)
+price: 45
+condition: Good, one quiet side
+seller: @thrumbert.p.o
+where: Orbital flat 4, Ring Beach
+posted: 2d
+pic: s072:0
+CHROME KETTLE WITH EARPIECES. YOU CAN HEAR THE WATER THINKING. LEFT EAR IS QUIETER. PICK UP BEFORE THURSDAY. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @night.caretaker
+@night.caretaker: Hello Thrumbert. I'm retiring on Thursday and I'd love a kettle that talks back a bit. Is the quiet side very quiet?
+@thrumbert.p.o: IT WHISPERS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@night.caretaker: That sounds perfect. I'll pay the 45.
+@thrumbert.p.o: YOU DID NOT HAGGLE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@night.caretaker: No.
+@thrumbert.p.o: I DO NOT KNOW WHAT TO DO. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@night.caretaker: You could say yes.
+@thrumbert.p.o: 40. FOR BEING POLITE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Fish doorbell
+price: 22
+condition: Loud
+seller: @thrumbert.p.o
+where: Orbital flat 4, Ring Beach
+posted: 2d
+pic: s072:1
+FISH DOORBELL. ABOUT ONE DINNER PLATE ACROSS. YOU CAN HEAR IT FROM THE LAUNDRY. YOU CAN HEAR IT FROM THE NEXT FLAT. YOU CAN HEAR IT FROM THE FERRY. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @ferry.desk
+@ferry.desk: Thrumbert, is this the doorbell we've been hearing on the 6.40 every morning?
+@thrumbert.p.o: YES. THAT IS WHY I AM SELLING IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ferry.desk: Please sell it to someone further away.
+@thrumbert.p.o: I WILL SELL IT TO THE FIRST PERSON WHO PAYS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ferry.desk: Fine. I'll buy it. It's going in a drawer.
+
+=== Room to let: bed over the pool
+price: 90
+condition: Damp
+seller: @thrumbert.p.o
+where: Orbital flat 4, Ring Beach
+posted: 6d
+pic: s072:2
+ROOM IN MY ORBITAL FLAT. BED HANGS OVER THE POOL. SHARED PUMP. LINEN AVAILABLE. INSPECTIONS AFTER 5 AND NOT DURING MY PROGRAMME. NO SKATERS. NO CRABS WITH BUSINESS IDEAS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @yield.prophet
+@yield.prophet: Thrumbert. Pell here. I'd like to rent the room and then rent out the bed.
+@thrumbert.p.o: NO CRABS WITH BUSINESS IDEAS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@yield.prophet: It's not a business idea. It's a financial destiny.
+@thrumbert.p.o: THAT IS WORSE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @kickflip.kreel
+@kickflip.kreel: is the room still available
+@thrumbert.p.o: NOT TO YOU. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@kickflip.kreel: what about the pool
+@thrumbert.p.o: ESPECIALLY NOT THE POOL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Wooden whale picture (made for a record that was never made)
+price: 800
+condition: Excellent
+seller: @ysolde.oblong
+where: The spare shell, Gorrowmere North
+posted: 1w
+pic: s073:0
+MY SON MADE THIS FOR THE COVER OF HIS RECORD. THE RECORD WAS NEVER MADE. HE IS MOVING SOMEWHERE SMALLER. IT NEEDS A WALL. IT IS NOT CHEAP BECAUSE HE IS MY SON. YSOLDE MARROWGATE OBLONG
+--- chat @gallery.ninefold
+@gallery.ninefold: Ysolde, Ninefold would be honoured to give the whale a wall.
+@ysolde.oblong: 800. YSOLDE MARROWGATE OBLONG
+@gallery.ninefold: Our acquisitions budget this season is 60 credits and a grape.
+@ysolde.oblong: YOU HAVE A CONE THAT IS NOT FOR SALE. I HAVE A WHALE THAT IS 800. WE ARE THE SAME. YSOLDE MARROWGATE OBLONG
+@gallery.ninefold: That's... a fair point, actually.
+@ysolde.oblong: I KNOW. YSOLDE MARROWGATE OBLONG
+
+=== Incomplete picnic set
+price: swap
+condition: Cracked down one side
+seller: @ysolde.oblong
+where: The spare shell, Gorrowmere North
+posted: 1w
+pic: s073:1
+PICNIC TRAY. CRACKED DOWN ONE SIDE. MANY-HEADED OPENER. ONE FORK. ONE CLOTH. WILL SWAP FOR A FAN BELT. NOT FOR CREDITS. CREDITS ARE ALL THE SAME. FAN BELTS ARE NOT. YSOLDE MARROWGATE OBLONG
+--- chat @tin.ear
+@tin.ear: we have a fan belt. it's off the van. the van still needs it a bit
+@ysolde.oblong: BRING IT. YSOLDE MARROWGATE OBLONG
+@tin.ear: what if the van needs it back
+@ysolde.oblong: THEN THE VAN CAN COME AND ASK ME. YSOLDE MARROWGATE OBLONG
+
+=== Ring Beach bath sheet
+price: taken
+condition: Gone
+seller: @ysolde.oblong
+where: The spare shell, Gorrowmere North
+posted: 2w
+pic: s073:2
+TAKEN. THANK YOU. YSOLDE MARROWGATE OBLONG
+--- chat @nan.quorra
+@nan.quorra: I WOULD LIKE THE TOWEL. NAN
+@ysolde.oblong: IT IS TAKEN QUORRA. YSOLDE MARROWGATE OBLONG
+@nan.quorra: WHO TOOK IT. NAN
+@ysolde.oblong: YOU DID. LAST WEEK. YSOLDE MARROWGATE OBLONG
+@nan.quorra: I KNEW IT LOOKED FAMILIAR. NAN
+
+=== Mask of that singer (it is her)
+price: 14
+condition: Painted a bit wonky
+seller: @nan.quorra
+where: Flat 9, the Quorra building
+posted: 3d
+pic: s074:0
+SELLING FOR MY GRANDSON. IT IS A MASK OF THAT SINGER. HE SAYS IT IS NOT HER. IT IS HER. ONE ANTENNA IS LOOSE. LOVE NAN QUORRA FITCH-UNWIN
+--- chat @vesper
+@vesper: It is not Vesper.
+@nan.quorra: IT IS YOU DEAR. YOU HAVE THE SAME TEETH. NAN
+@vesper: Vesper does not have those teeth.
+@nan.quorra: YOU WILL WHEN YOU ARE MY AGE. NAN
+--- chat @glazed.tadpole
+@glazed.tadpole: omg nan I'll buy it!! is the liner on it the real After Six?
+@nan.quorra: IT IS PAINT FROM THE SHED. NAN
+@glazed.tadpole: obsessed. sending 14 now
+@nan.quorra: THANK YOU DEAR. WHO IS THIS. NAN
+
+=== Countertop toaster (photo attached)
+price: 20
+condition: Toasts
+seller: @nan.quorra
+where: Flat 9, the Quorra building
+posted: 3d
+pic: s074:1
+TOASTER. IT TOASTS. THE TOAST FLOATS A LITTLE BUT IT COMES DOWN. I HAVE SENT THE PHOTO TWICE. IT LOOKS ALL RIGHT AT MY END. NAN
+--- chat @quickbasic.pat
+@quickbasic.pat: Hi Nan, your finger is over the lens. We can only see your finger.
+@nan.quorra: THAT IS NOT MY FINGER. THAT IS MY ARM. NAN
+@quickbasic.pat: OK. Could you move your arm?
+@nan.quorra: WHERE TO. NAN
+@quickbasic.pat: Anywhere that isn't in front of the camera.
+@nan.quorra: I HAVE MOVED IT. I HAVE SENT IT AGAIN. NAN
+@quickbasic.pat: It's the same photo, Nan.
+@nan.quorra: IT LOOKS ALL RIGHT AT MY END. NAN
+--- chat @midnight.magpie
+@midnight.magpie: i want the floating toast
+@nan.quorra: IT COMES WITH THE TOASTER. NAN
+@midnight.magpie: just the toast
+@nan.quorra: YOU CANNOT BUY JUST THE TOAST. NAN
+@midnight.magpie: i'm already in your kitchen
+@nan.quorra: OH HELLO DEAR. WOULD YOU LIKE A CUP OF TEA. NAN
+
+=== Pocket seaside (lid closes)
+price: 12
+condition: One parasol has fallen over
+seller: @enda.and.son
+where: Market stall 14, the Crossway
+posted: 5h
+pic: s063:0
+A whole seaside resort in a tin. Pool, motel, sea, sun. One parasol has fallen over and Dad says that's character. In town till four, then we've got the dentist.
+--- chat @ysolde.oblong
+@ysolde.oblong: WILL YOU TAKE 2 FOR THE SEASIDE. YSOLDE MARROWGATE OBLONG
+@enda.and.son: It's 12, Ysolde.
+@ysolde.oblong: ONE PARASOL HAS FALLEN OVER. YSOLDE MARROWGATE OBLONG
+@enda.and.son: That's character.
+@ysolde.oblong: I DO NOT PAY FOR CHARACTER. I HAVE ENOUGH. YSOLDE MARROWGATE OBLONG
+@enda.and.son: 11 then, because you made me laugh.
+@ysolde.oblong: 3. YSOLDE MARROWGATE OBLONG
+@enda.and.son: We have to go to the dentist now.
+@ysolde.oblong: I WILL WAIT. YSOLDE MARROWGATE OBLONG
+
+=== Migration scarf (patched)
+price: 4
+condition: Patched, will need patching again
+seller: @enda.and.son
+where: Market stall 14, the Crossway
+posted: 5h
+pic: s063:1
+Dyed silk. Orange rays. I put the patch on in winter. You can see the stitches. It will have a hole again by spring, so it's cheap.
+--- chat @val.salon
+@val.salon: I'll take it love, I can fix the patch properly. Hold it for me?
+@enda.and.son: Held. Thanks Val.
+@val.salon: Have you seen an oval glass dish on your travels?
+@enda.and.son: We sold one last week, actually.
+@val.salon: WHO TO
+@enda.and.son: A lady with a shell.
+@val.salon: YSOLDE.
+
+=== Pier marble (will swap for the green)
+price: swap
+condition: Perfect
+seller: @belltone
+where: The windowsill, Belltone Road
+posted: 1d
+pic: s064:1
+Tiny twilight pier inside a marble, from the machine at the end of the pier. Swap only. I'm missing the green one from the same machine.
+--- chat @kickflip.kreel
+@kickflip.kreel: is the green still available
+@belltone: I don't have the green. That's why I'm asking.
+@kickflip.kreel: is the asking still available
+@belltone: Please leave.
+--- chat @midnight.magpie
+@midnight.magpie: i have a green marble
+@belltone: !!! From the pier machine?
+@midnight.magpie: from someone's windowsill
+@belltone: Which windowsill?
+@midnight.magpie: no comment
+
+=== Pair of boots (one is longer, bolted together)
+price: free
+condition: Bolted
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 4d
+pic: s055:0
+FREE. ONE IS LONGER. THEY ARE BOLTED TOGETHER. I DO NOT KNOW WHY. I HAVE NOT TRIED TO FIND OUT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @legday.x6
+@legday.x6: i have six legs. are there four more
+@thrumbert.p.o: NO. THERE ARE TWO. THEY ARE BOLTED. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@legday.x6: i'll take them. leg day accessory
+@thrumbert.p.o: THEY ARE FREE BUT YOU HAVE TO TAKE THE BOLT AS WELL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@legday.x6: what does the bolt cost
+@thrumbert.p.o: 6. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Blue plate (sheep on the motorway)
+price: 3
+condition: Good
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 4d
+pic: s055:1
+BLUE PLATE. SHEEP GRAZING ON THE ORBITAL MOTORWAY. TWO MORE IN THE LOFT. IF YOU ARE THE LADY WHO ASKED LAST WEEK THEY ARE STILL 3. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @ysolde.oblong
+@ysolde.oblong: I AM THE LADY. I WILL GIVE YOU 1. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 3. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 1 AND A HALF. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 3. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 1 AND A HALF AND I WILL NOT TELL ANYONE ABOUT THE MITTEN. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: 2. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: DONE. YSOLDE MARROWGATE OBLONG
+@ferry.desk: What mitten?
+@thrumbert.p.o: HOW ARE YOU IN THIS CHAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Sunset accordion
+price: 30
+condition: Plays only at dusk
+seller: @val.salon
+where: Val's Salon, the Crossway
+posted: 3d
+pic: s038:0
+Selling on behalf of Desmond, one of my regulars. He's getting a new one. This one plays a lovely sunset whatever time it is, and by the end of the song it usually is dusk. Collect from the salon.
+--- chat @tin.ear
+@tin.ear: can it play punk
+@val.salon: It can play anything love. It just makes it sound like the end of a long day.
+@tin.ear: that is punk
+--- chat @thrumbert.p.o
+@thrumbert.p.o: I CAN DO 6. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@val.salon: It's 30, Thrumbert.
+@thrumbert.p.o: 7. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@val.salon: Desmond says 28 and you have to come and hear him play it first.
+@thrumbert.p.o: HOW LONG IS THE SONG. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@val.salon: Until dusk.
+@thrumbert.p.o: IT IS 10 IN THE MORNING. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@val.salon: Bring a sandwich.
+
+=== Cracked hull plate (decorative)
+price: 70
+condition: Holed, but artistically
+seller: @postpostpost
+where: Studio 3, under the third pillar
+posted: 2d
+the hole is the art. the plate is just there to hold it. i've signed the hole. if you patch it you're destroying a work
+--- chat @gallery.ninefold
+@gallery.ninefold: Juno, is this the hull plate from the "Kettle" show?
+@postpostpost: it's the plate the kettle was resting on before it wasn't
+@gallery.ninefold: Ninefold would like to show it.
+@postpostpost: you can show the hole. the plate is for sale separately
+--- chat @ysolde.oblong
+@ysolde.oblong: I WILL GIVE YOU 3 FOR THE PLATE AND I WILL PATCH THE HOLE. YSOLDE MARROWGATE OBLONG
+@postpostpost: that's violence
+@ysolde.oblong: IT IS THRIFT. YSOLDE MARROWGATE OBLONG
+
+=== Brine-O vending machine (still has 3 in it)
+price: 150
+condition: Hums
+seller: @gorrow.dynamo
+where: The Brine-O Lounge, Tide Stadium
+posted: 1d
+Gorrow Dynamo FC is pleased to offer one retired Brine-O vending machine to a lucky supporter. Still has three cans of Brine-O inside, the drink of the Tide. Hums at night. Proceeds go to the youth academy (two otters and a hopeful prawn).
+--- chat @ultra.dennis
+@ultra.dennis: IS THIS THE ONE FROM THE NORTH STAND. I PUT A COIN IN IT IN SEASON ONE AND NOTHING CAME OUT
+@gorrow.dynamo: It is indeed the North Stand machine, Dennis!
+@ultra.dennis: THEN I HAVE ALREADY PAID FOR IT
+@gorrow.dynamo: Unfortunately that's not how it works, Dennis.
+@ultra.dennis: GIVE ME MY BRINE-O
+@gorrow.dynamo: Brine-O. Worth the wait.
+--- chat @cratervale.utd
+@cratervale.utd: Does it come with a drink anyone wants?
+@gorrow.dynamo: This chat has been reported.
+
+=== Lamp, slightly haunted
+price: 18
+condition: Flickers on its own
+seller: @cratervale.utd
+where: The lamp shop, Crater Vale
+posted: 2d
+From our proud partners at the Crater Vale lamp shop. This one flickers when the Tide concede. It's been flickering a lot. Support local lamps.
+--- chat @gorrow.dynamo
+@gorrow.dynamo: Please remove this listing.
+@cratervale.utd: It's a lamp.
+@gorrow.dynamo: It's a statement.
+@cratervale.utd: It's both. 18 credits.
+--- chat @ultra.dennis
+@ultra.dennis: I'LL TAKE IT JUST TO SMASH IT
+@cratervale.utd: That'll be 18, Dennis.
+@ultra.dennis: ...FINE
+
+=== Weights, assorted (for 1 to 12 limbs)
+price: 60
+condition: Sweaty
+seller: @legday.x6
+where: The basement gym, Gorrowmere South
+posted: 1d
+upgrading. selling the old set. good for any number of limbs. the little ones are for antennae. no lowballs. i know who you are ysolde
+--- chat @ysolde.oblong
+@ysolde.oblong: 2. YSOLDE MARROWGATE OBLONG
+@legday.x6: i literally said
+@ysolde.oblong: 2 AND I WILL LIFT ONE OF THEM. YSOLDE MARROWGATE OBLONG
+@legday.x6: ...
+@legday.x6: ok that's actually inspiring. 40
+@ysolde.oblong: 3. YSOLDE MARROWGATE OBLONG
+@legday.x6: 35 and i'll spot you
+@ysolde.oblong: I DO NOT KNOW WHAT THAT MEANS BUT 4. YSOLDE MARROWGATE OBLONG
+--- chat @eightgloves
+@eightgloves: Would they work for a keeper? Proud of the weights.
+@legday.x6: ottoline for you it's free
+
+=== Morning Stretch tapes 1 to 9 (tape 3 missing)
+price: 25
+condition: Worn from use
+seller: @channel.eight
+where: Channel Eight studios, front desk
+posted: 4d
+AND we're clearing out the studio. Nine tapes of Morning Stretch, except tape three, which is being kept as evidence. Floating sections included. We cannot get you down afterwards.
+--- chat @understudy.gil
+@understudy.gil: Is tape three the one with me in the middle?
+@channel.eight: Who are you?
+@understudy.gil: I'm the one in the middle on tape three.
+@channel.eight: That explains the evidence.
+--- chat @nan.quorra
+@nan.quorra: I HAVE BEEN FLOATING SINCE TAPE 1. DO YOU SELL A TAPE THAT GETS YOU DOWN. NAN
+@channel.eight: AND that's tape ten Nan, coming next spring
+
+=== Handheld (does not turn on)
+price: 90
+condition: Does not turn on
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 1w
+HANDHELD GAME. IT DOES NOT TURN ON. IT HAS NEVER TURNED ON. I HAVE OWNED IT FOR 200 YEARS AND I AM SURE IT IS VERY GOOD. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @quickbasic.pat
+@quickbasic.pat: Does it have the colander game?
+@thrumbert.p.o: IT DOES NOT TURN ON. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@quickbasic.pat: Have you changed the batteries?
+@thrumbert.p.o: WHAT ARE BATTERIES. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@quickbasic.pat: The little cylinders in the back.
+@thrumbert.p.o: THERE ARE NO CYLINDERS. THERE IS A MOTH. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@quickbasic.pat: That's probably why.
+@thrumbert.p.o: THE MOTH STAYS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Spare moon (lets itself in)
+price: free
+condition: Full
+seller: @cress.upstairs
+where: Flat 3, upstairs from Orna
+posted: 2d
+pic: s059:0
+Not really ours to sell, but if anyone has a spare room the moon would like, it's welcome to move. It sits on the stool. It's no trouble. It's quite heavy.
+--- chat @yield.prophet
+@yield.prophet: I have a box room in the back of my shell. Ninety a tide.
+@cress.upstairs: The moon doesn't have money, Pell.
+@yield.prophet: The moon has tides. That's money with extra steps.
+@cress.upstairs: I don't think you've thought this through.
+--- chat @macro.oracle
+@macro.oracle: If the moon moves, the tide reverses. I must ask you not to do this.
+@cress.upstairs: It's on a stool, Fennimore.
+@macro.oracle: The stool is load-bearing for the entire sector.
+
+=== Glass dish, OVAL (WANTED)
+price: wanted
+condition: Wanted back
+seller: @val.salon
+where: The hall, then Val's Salon
+posted: 6h
+WANTED. My big OVAL glass dish. Last seen at the hall on Sunday with the jelly station in it. The round one in the hall cupboard is Denise's. If you've got it, no questions asked. Some questions asked.
+--- chat @ysolde.oblong
+@val.salon: Ysolde. Enda says he sold you an oval dish.
+@ysolde.oblong: I BOUGHT A DISH. IT IS OVAL. IT IS MINE. YSOLDE MARROWGATE OBLONG
+@val.salon: Does it have a little chip on the rim by the handle?
+@ysolde.oblong: ...YSOLDE MARROWGATE OBLONG
+@val.salon: Ysolde.
+@ysolde.oblong: I WILL SELL IT TO YOU FOR 4. YSOLDE MARROWGATE OBLONG
+@val.salon: IT'S MY DISH
+@ysolde.oblong: 3. YSOLDE MARROWGATE OBLONG
+
+=== Ferry pie, one bite out
+price: 1
+condition: Round
+seller: @midnight.magpie
+where: The 6.40, top deck
+posted: 3h
+found it. took one bite to check. it is round. a pie in the sense that it is round. 1 credit or a better pie
+--- chat @the.palate
+@the.palate: I have reviewed this pie. One star.
+@midnight.magpie: that's the same pie
+@the.palate: I know. It hasn't improved.
+
+=== Signal-booster aerial (carried by six)
+price: 300
+condition: Long
+seller: @len.printroom
+where: The print room, Dock Road
+posted: 5d
+The great aerial from the procession. Takes six to carry, seven to turn round. Picks up stations nobody else gets, including one that just plays a tea urn. Pick up only. Bring six friends.
+--- chat @tin.ear
+@tin.ear: does it pick up the tea urn drummer. we need the first 30 seconds
+@len.printroom: It picks up everything. Mostly the urn.
+@tin.ear: we'll bring six friends. we have two friends
+@len.printroom: Then you'll be turning it for a while.
+
+=== Bread tin, strung (gig used)
+price: 35
+condition: Out of tune on purpose
+seller: @tin.ear
+where: Under the third pillar, the Sump
+posted: 2d
+the original bread tin. played at every gig since the monorail first broke. three rubber bands. one is the bass. comes with a flash sheet of itself from the booth (krix's or mags's, depends who you ask)
+--- chat @needle.and.nebula
+@needle.and.nebula: The flash sheet is mine.
+@tin.ear: mags says it's hers
+--- chat @static.mags
+@static.mags: The flash sheet is mine.
+@tin.ear: krix says it's his
+@static.mags: Krix can't draw bread.
+--- chat @plated.by.ostra
+@plated.by.ostra: omg can I bake in it after?? it's SO cute
+@tin.ear: if you can get the bread past the bass band
+
+=== Tattoo booth chair (still warm)
+price: 45
+condition: Spinny
+seller: @needle.and.nebula
+where: Booth under the monorail, second pillar
+posted: 1d
+Getting a new chair. This one spins. Doesn't stop. Seen a lot of egg club patches. Power not included.
+--- chat @static.mags
+@static.mags: I'll give you 45 so I know where it went.
+@needle.and.nebula: Not to you.
+@static.mags: 50.
+@needle.and.nebula: Not to you.
+@static.mags: 60 and I'll stop saying my needles are cleaner.
+@needle.and.nebula: ...
+@needle.and.nebula: 70.
+
+=== Upgraded noodle vent extension lead
+price: 9
+condition: Borrowed
+seller: @static.mags
+where: Upstairs from the noodle vent, buzz twice
+posted: 3d
+Long lead. Reaches from the vent to most of the Sump. Not stolen, borrowed. The vent has never complained.
+--- chat @midnight.magpie
+@midnight.magpie: does it come with noodles
+@static.mags: It's a lead, Corvin.
+@midnight.magpie: delicious lead
+
+=== Front half of a horse costume
+price: 20
+condition: Smells of Mick
+seller: @medlar.lanes
+where: Medlar Lanes, the old bowling alley
+posted: 1w
+From the fete. Back end not included because Mick is still in it. Smells strongly of boots.
+--- chat @understudy.gil
+@understudy.gil: I'd love to be the front of a horse. Do I get top billing?
+@medlar.lanes: You'd be the front, so yes.
+@understudy.gil: I've never had top billing.
+@medlar.lanes: It's a horse costume, Gil.
+@understudy.gil: It's a start.
+
+=== Comet bowling ball (jellyfish inside)
+price: 120
+condition: Still glowing
+seller: @medlar.lanes
+where: Medlar Lanes, the old bowling alley
+posted: 3d
+The ball from the comet bowler's record game: 342,800. Jellyfish inside is very calm and has been fed. Ball must stay with the jellyfish. Jellyfish must stay with the ball.
+--- chat @wellness.by.quill
+@wellness.by.quill: Is the jellyfish happy in there?
+@medlar.lanes: It hasn't said otherwise.
+@wellness.by.quill: That's the same as happy, really.
+
+=== Ferret, front half (unclaimed)
+price: free
+condition: Friendly
+seller: @ferry.desk
+where: Lost property desk, the 6.40
+posted: 2d
+Not for sale. Please, if this is your ferret, come and collect the front half. The back half is believed to be on the 7.15. They seem to be getting on fine at a distance.
+--- chat @low.res.witness
+@low.res.witness: Is it one ferret or two?
+@ferry.desk: One, Pinch.
+@low.res.witness: BREAKING: ferret is one (probably)
+
+=== Retirement clear-out: caretaker's keys and lamp thread
+price: free
+condition: Well used
+seller: @night.caretaker
+where: Under the blue mug
+posted: 1d
+Free to whoever takes over nights. Every key in the building, a reel of lamp thread (gone funny), and a list of the small things worth noticing. The blue patch on the third step comes at ten past nine. Please look at it for me.
+--- chat @understudy.gil
+@understudy.gil: I'd like to apply for nights.
+@night.caretaker: You'd be wonderful, Gil. You've been waiting your whole life for this.
+@understudy.gil: I really have.
+@night.caretaker: The key's under the blue mug.
+
+=== Six-armed bath bench (heat print included)
+price: 40
+condition: Warm
+seller: @soundings.ivo
+where: The bathhouse, late session
+posted: 4d
+Old bench four from the bathhouse. Comes with the heat print of the last bather and a small dog, which won't wash off. Dogs on Tuesdays only.
+--- chat @kickflip.kreel
+@kickflip.kreel: is the dog still available
+@soundings.ivo: The dog is a heat print, Kreel.
+@kickflip.kreel: even better
+
+=== Tide season ticket (one seat, slightly flooded)
+price: 220
+condition: Damp
+seller: @ultra.dennis
+where: North Stand, row 9
+posted: 2h
+SELLING MY SEASON TICKET. I CAN'T DO IT ANYMORE. THE KEEPER LEFT THE GOAL. THE KIT HAS HOLES. THE BRINE-O MACHINE TOOK MY COIN IN SEASON ONE. I'M DONE
+--- chat @eightgloves
+@eightgloves: Dennis. Don't go. Proud of you.
+@ultra.dennis: ...
+@ultra.dennis: LISTING REMOVED. UP THE TIDE
+--- chat @cratervale.utd
+@cratervale.utd: We have a seat for you at Crater Vale, Dennis. It's dusty, but it's yours.
+@ultra.dennis: I WOULD RATHER SIT IN THE CAR PARK
+
+=== Jar of $GLOOP (actually jam)
+price: 2
+condition: Opened
+seller: @moonbag.mavis
+where: Anywhere, gloop is everywhere
+posted: 1d
+Thrumbert sold me this thinking it was gloop. It is jam. I'm reselling it as the first physical $GLOOP. Each spoonful is a token. We're so early.
+--- chat @macro.oracle
+@macro.oracle: Mavis, this is jam.
+@moonbag.mavis: jam is a store of value fennimore
+@macro.oracle: Jam is a store of jam.
+@moonbag.mavis: buy the dip
+@macro.oracle: The dip is toast.
+@moonbag.mavis: toast is also on sale. see nan's listing
+--- chat @midnight.magpie
+@midnight.magpie: is it the good jam
+@moonbag.mavis: it's the gloop jam
+@midnight.magpie: buying. eating. that's my strategy
+
+=== Bean-bag shell (one careful hermit)
+price: 85
+condition: Lived in
+seller: @yield.prophet
+where: The back of my shell
+posted: 8h
+Moving to a bigger shell. My old one is a turnkey investment opportunity. Comes with a sitting tenant, who is lovely, and a camera, which he uses. Not a home. A vehicle.
+--- chat @low.res.witness
+@low.res.witness: Is the tenant included?
+@yield.prophet: The tenant is the yield, Pinch.
+@low.res.witness: Does the tenant know?
+@yield.prophet: The tenant will be told during handover.
+--- chat @ysolde.oblong
+@ysolde.oblong: I ALREADY HAVE A SHELL. I WILL GIVE YOU 2 FOR THE CAMERA. YSOLDE MARROWGATE OBLONG
+@yield.prophet: The camera belongs to the tenant, Ysolde.
+@ysolde.oblong: THEN I WILL TALK TO THE TENANT. YSOLDE MARROWGATE OBLONG
+
+=== Wooden tennis racquet (flamingo used)
+price: 26
+condition: Points a lot
+seller: @outside.broadcast
+where: The commentary box, court one
+posted: 5d
+Left behind by a flamingo who spent forty minutes pointing at the line with it. I'm told it was in. I'm told it was out. I'm selling it to avoid the question.
+--- chat @legday.x6
+@legday.x6: does it count as core
+@outside.broadcast: Only if you point with it for forty minutes, Bran.
+@legday.x6: on it
+
+=== Set of six teacups (all six full)
+price: 18
+condition: Still pouring
+seller: @wellness.by.quill
+where: The pier, by the director's chair
+posted: 2d
+Selling the cups from my rest practice. They came full. They are still full. Nobody has ever seen them empty and I'm not sure they can be.
+--- chat @the.palate
+@the.palate: Is it the same tea as the cuttlefish's?
+@wellness.by.quill: It might be the same cuttlefish, Aurelio.
+@the.palate: Then no.
+
+=== Shade palette: Dusk and Slightly Later
+price: 32
+condition: Swatched once
+seller: @glazed.tadpole
+where: Studio vanity, Gorrowmere West
+posted: 1d
+Selling my backup palette!! Dusk is warm. Slightly Later is honest. I swatched each once on my left fin. Not the same as Vesper's own (nothing is).
+--- chat @argent.thorax
+@argent.thorax: Is there a silver.
+@glazed.tadpole: no babe it's a dusk palette
+@argent.thorax: Then it's not finished.
+--- chat @mr.plumage
+@mr.plumage: I'll take it. I'll wear Slightly Later to the races. They're not ready.
+@glazed.tadpole: the races are at dawn lucan
+@mr.plumage: Then I'll be early.
+
+=== Feathered tram coat (long)
+price: 400
+condition: Moulting
+seller: @mr.plumage
+where: The tram platform, Gorrowmere Central
+posted: 3d
+Worn once, on the tram. They photographed it at three stops. I got off at the fourth. It still has the tram's attention. Leaves some feathers wherever it goes. That's called a legacy.
+--- chat @ysolde.oblong
+@ysolde.oblong: 5. YSOLDE MARROWGATE OBLONG
+@mr.plumage: It's 400.
+@ysolde.oblong: IT IS MOULTING. I WILL HAVE TO SWEEP. 5. YSOLDE MARROWGATE OBLONG
+@mr.plumage: You wouldn't wear it, Ysolde.
+@ysolde.oblong: I WOULD WEAR IT TO THE BOWLS CLUB AND THEY WOULD TALK ABOUT IT FOR A CENTURY. 6. YSOLDE MARROWGATE OBLONG
+@mr.plumage: ...that's tempting.
+
+=== Silver suit (only worn in silver)
+price: not for sale
+condition: Silver
+seller: @argent.thorax
+where: Undisclosed
+posted: 1w
+Not selling. Just letting you know it exists.
+--- chat @kickflip.kreel
+@kickflip.kreel: is it still available
+@argent.thorax: It was never available.
+@kickflip.kreel: cool
+
+=== Printing press tray, ninety letters missing
+price: 15
+condition: Missing most of the alphabet
+seller: @len.printroom
+where: The print room, Dock Road
+posted: 2w
+Type tray. Most letters gone. What's left spells "TEA MARK" and part of a Q. Nine credits for the tray, six for the Q.
+--- chat @postpostpost
+@postpostpost: i'd like the missing letters
+@len.printroom: They're missing, Juno.
+@postpostpost: exactly. how much
+@len.printroom: Nine. Same as anyone.
+
+=== Lift doors (open onto a red sea)
+price: 160
+condition: Sticky
+seller: @night.caretaker
+where: The old lift, the Quorra building
+posted: 3d
+pic: s078:1
+The old lift doors from the east wing. When they stick halfway you can see a red sea with a small boat on it. Nobody has ever been able to explain this and the building manager says "it does that". Free to a good home if it can't be sold.
+--- chat @nan.quorra
+@nan.quorra: THOSE ARE MY LIFT DOORS. I USE THAT LIFT EVERY DAY. NAN
+@night.caretaker: They're being replaced, Quorra. The new ones open onto the hallway.
+@nan.quorra: THAT IS VERY BORING. NAN
+@night.caretaker: I agree.

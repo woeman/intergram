@@ -27,6 +27,12 @@ If it doesn't load, your Mac may ask whether to allow incoming connections for P
   - `accounts.json`: the cast (name, species, bio and avatar crop).
   - `sets.json`: which pictures make up each post.
   After editing, run `python3 tools/build_posts.py` to rebuild `posts.json`.
+  - `forum.txt`: every Crosstalk community, thread and comment.
+  - `market.txt`: every Swap Orbit listing and the haggling that goes with it.
+  - `ads.txt`: the pretend ads that turn up in the Signal feed.
+  These three are plain text, written to be easy to edit. The format is explained at the top of each file.
+  After editing any of them, run `python3 tools/build_text.py`. It rebuilds `forum.json`, `market.json` and `ads.json`, and warns you about anything it can't read.
+  - `drift.json`: optional painted layers for Drift (pictures on black). The note inside explains how.
 - `assets/logos/` holds one logo per theme.
 - `js/` and `css/` hold the code.
 

@@ -405,6 +405,11 @@
    "name": "Tavi and Lin",
    "species": "siblings",
    "bio": "Shows at six. Two pebbles."
+  },
+  "@orbitbot": {
+   "name": "Orbitbot",
+   "species": "community robot",
+   "bio": "I keep Crosstalk tidy. Beep."
   }
  }
 }

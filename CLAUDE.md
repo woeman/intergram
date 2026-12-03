@@ -70,10 +70,19 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 - Voices to keep distinct: finance gurus sound like confident slop; brain-rot accounts (@flonkworld, @gloop.gloop) barely use words; @vesper speaks in the third person; @kickflip.kreel asks "is this still available" on everything.
 - The full cast list and voice notes are in the owner's Claude Doc "Intergram cast and sample captions".
 
+## Crosstalk, Swap Orbit, ads and Drift (stages 4 and 5, built overnight 4 December 2026)
+- Forum, market and ad writing lives in plain text: `data/forum.txt`, `data/market.txt`, `data/ads.txt`. `tools/build_text.py` turns them into JSON and warns about unknown handles. The owner may edit the .txt files by hand.
+- Routes: `#/forum`, `#/forum/c/<name>`, `#/forum/t/<id>`, `#/market`, `#/market/m/<id>`. Votes, joined communities and saved listings are kept with localStorage.
+- Market prices are galaxy credits ("cr"), or a word: free, swap, wanted, taken, not for sale. A listing's picture (`pic: s035:2`) must be one of the seller's own posted pictures.
+- "Message the seller" never sends anything; it explains that messages can't cross dimensions.
+- Ads are drawn in CSS (six styles) until ad art exists. They never link anywhere. Card ads sit in the grid; banner ads run between feed batches.
+- The Signal feed is built in batches of 24 posts. Each batch is its own block of columns with `content-visibility: auto`, gets two forum teasers, two listings and one card ad woven in, and is levelled by measuring after it renders. Every second batch has a "Signal lost" card that turns into a post when tapped.
+- Drift (`js/drift.js`) is a canvas: seeded cells, parallax layers, set pieces (fleet, asteroids that part around the centre, station, comet, whale, postcards that open their post, jellyfish, billboard). It stops when the tab is hidden or another tab is open, caps pixel density, and turns off motion for reduced-motion visitors. The page-wide `.wash` is hidden on Drift and drawn into the canvas instead, because full-screen blend layers over a moving canvas were slow.
+
 ## Build stages
 1. Skeleton (approved by the owner 3 December 2026)
 2. Media: preparation script, run on the real artwork (done 4 December 2026)
 3. Cast and captions: cast list and ten samples approved 4 December 2026; all 86 posts written
-4. Forum, Marketplace and ads
-5. Drift
+4. Forum, Marketplace and ads (built 4 December 2026, waiting for the owner's review)
+5. Drift (built 4 December 2026, waiting for the owner's review)
 6. Polish and publish

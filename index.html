@@ -53,30 +53,27 @@
 
     <main>
       <section id="view-feed" class="view" aria-label="Signal">
-        <div class="grid" id="grid"></div>
+        <div class="grid-stack" id="grid"></div>
         <div class="sentinel" id="sentinel" aria-hidden="true"></div>
       </section>
 
-      <section id="view-forum" class="view placeholder-view" hidden aria-label="Crosstalk">
-        <h1>Crosstalk</h1>
-        <p class="lede">Text posts, votes and nested threads that drift wildly off topic. Coming in stage 4.</p>
-        <article class="paper ph-card"><small>c/LowerOrbitTenants · 412 votes</small><h2>Is that my shed?</h2><p>You can see where I painted around the ladder.</p></article>
-        <article class="paper ph-card"><small>c/TentacleDay · 88 votes</small><h2>How many arms is too many arms for one session?</h2><p>Asking for a friend with nine.</p></article>
-      </section>
+      <section id="view-forum" class="view" hidden aria-label="Crosstalk"></section>
 
-      <section id="view-market" class="view placeholder-view" hidden aria-label="Swap Orbit">
-        <h1>Swap Orbit</h1>
-        <p class="lede">Cosmic junk for sale, and the galaxy's elders haggling over three credits. Coming in stage 4.</p>
-        <article class="paper ph-card listing"><div><small>Used · 15 owners · Blue moon</small><h2>Orbit Rally II cartridge</h2></div><strong>640 cr</strong></article>
-        <article class="paper ph-card listing"><div><small>Fair · Lower orbit</small><h2>Half a thruster (left half)</h2></div><strong>12 cr</strong></article>
-      </section>
+      <section id="view-market" class="view" hidden aria-label="Swap Orbit"></section>
 
       <section id="view-drift" class="view drift-view" hidden aria-label="Drift">
-        <div class="drift-stars" aria-hidden="true"></div>
-        <div class="drift-copy">
-          <h1>Drift</h1>
-          <p>A free flight through endless space. Coming in stage 5.</p>
+        <canvas id="drift-canvas" aria-hidden="true"></canvas>
+        <div class="drift-hud" aria-live="polite">
+          <span class="dh-title">Drift</span>
+          <span id="drift-coords">0.000 / 0.000</span>
+          <span id="drift-near"></span>
         </div>
+        <p class="drift-hint" id="drift-hint">Drag to drift. Flick to glide. Arrow keys work too.</p>
+        <div class="drift-ctrl">
+          <button class="text-btn" id="drift-home">Home</button>
+          <button class="text-btn" id="drift-auto" aria-pressed="false">Autopilot</button>
+        </div>
+        <p class="sr-only">Drift is a calm, endless flight through painted space. It is decoration only: there is nothing to win or miss.</p>
       </section>
     </main>
   </div>
@@ -147,6 +144,16 @@
     <p>It isn't affiliated with, endorsed by or connected to any real company, app or TV show. Every account is invented.</p>
     <p>The artwork is AI-generated.</p>
     <p>There are no logins and no accounts, and nothing is collected about you. Your likes and settings stay on this device.</p>
+  </dialog>
+
+  <dialog id="ad-viewer" class="sheet ad-sheet paper" aria-label="Advert">
+    <header class="sheet-head">
+      <h2>Sponsored</h2>
+      <button class="icon-btn" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <div class="ad-box"></div>
   </dialog>
 
   <div class="wash" aria-hidden="true"></div>

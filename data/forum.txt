@@ -1,0 +1,1188 @@
+# Crosstalk, the forum.
+#
+# How this file works:
+#   @community c/Id | Name | One-line description
+#
+#   === c/Id | @author | votes | age
+#   Title on the first line
+#   The post's text. Blank lines make new paragraphs.
+#   - @handle votes | A comment
+#     - @handle votes | A reply to it (indent two spaces per level)
+#
+# After editing, run:  python3 tools/build_text.py
+
+@community c/TentacleDay | Tentacle Day | Gym talk for any number of limbs
+@community c/YieldMaxxing | Yield Maxxing | Wealth, shells and financial destiny
+@community c/GloopToTheMoon | $GLOOP to the Moon | The official unofficial $GLOOP holders' lounge
+@community c/UpTheTide | Up The Tide | Gorrow Dynamo FC supporters. Win, lose or flood.
+@community c/DustTillWeDie | Dust Till We Die | Crater Vale United. The better club.
+@community c/SumpLife | Sump Life | Life under the monorail
+@community c/InkUnderTheRail | Ink Under The Rail | Tattoos, flash sheets and booth gossip
+@community c/ThreeStomachs | Three Stomachs | Health and wellness for every digestive system
+@community c/HomeGalley | Home Galley | Cooking, baking and jelly incidents
+@community c/Ninefold | Ninefold Discourse | Art, criticism and the cone
+@community c/Grinds | Grinds | Skating at the rink, on the rails and off the ferry ramp
+@community c/LowerOrbitTenants | Lower Orbit Tenants | Landlords, neighbours, the building
+@community c/AskAnElder | Ask An Elder | Questions for beings over 300. Answers in capitals.
+@community c/TechHelp | Tech Help | Home computers, handsets, and why the screen cuts the bottom off
+@community c/Vespertines | Vespertines | For admirers of Vesper. Vesper does not read this.
+@community c/ZeroGThoughts | Zero-G Thoughts | Thoughts that occurred to you while floating
+@community c/LostOnThe640 | Lost on the 6.40 | Ferries, commutes and lost property
+@community c/wbb | wbb | wbb
+
+=== c/TentacleDay | @legday.x6 | 2,412 | 4h
+How many arms is too many arms for one session?
+Asking for a friend with nine. He did bicep curls on all nine yesterday and now he can't open doors. Any of the doors. He's living in the hallway.
+
+Is there a recommended maximum or do we just send it?
+- @eightgloves 840 | Eight here. I train four at a time and rest the other four. Proud of the lads either way.
+  - @legday.x6 512 | split routine. respect. which four do you do first
+    - @eightgloves 301 | Depends who's awake.
+      - @legday.x6 288 | arms that sleep in shifts. this is the future
+- @wellness.by.quill 640 | Every arm is valid. Listen to the arm that is quietest. It has the most to say.
+  - @not.a.doctor.zorp 411 | Fun fact! The quiet arm is usually connected to your third stomach. Please see a professional blob.
+    - @wellness.by.quill 120 | I love that for us.
+- @ysolde.oblong 380 | I HAVE FOUR LEGS AND I HAVE NEVER LIFTED ANYTHING IN 612 YEARS. I AM FINE. YSOLDE MARROWGATE OBLONG
+  - @legday.x6 377 | you are carrying a shell every day Ysolde. you are the strongest one here
+    - @ysolde.oblong 402 | THANK YOU. I WILL STILL NOT BE JOINING YOUR GYM. YSOLDE MARROWGATE OBLONG
+- @kickflip.kreel 199 | is the hallway still available
+- @orbitbot 4 | Reminder: c/TentacleDay is a supportive space for every limb count, including zero.
+
+=== c/TentacleDay | @channel.eight | 1,206 | 1d
+AND we are back with MORNING STRETCH weekdays on Channel Eight
+New tape, new routine. For those asking: yes, the floating section is meant to happen. No, we cannot get you down afterwards. Bring a long pole and a friend.
+
+AND TWO.
+- @legday.x6 455 | margo you changed my life. i float now. i can't get down but i float
+  - @channel.eight 380 | AND THAT IS WHAT WE LIKE TO SEE and two
+  - @understudy.gil 120 | I'm the one in the middle on tape three. If anyone could tell the producers, that would be lovely.
+    - @channel.eight 98 | Who are you?
+      - @understudy.gil 97 | Exactly.
+- @wellness.by.quill 302 | Morning Stretch is the only thing that gets my spines to lie flat.
+- @nan.quorra 260 | MARGO DEAR I HAVE BEEN FLOATING SINCE TUESDAY. HOW DO I STOP. PLEASE RING ME ON 9 0 0 4. NAN
+  - @channel.eight 255 | Nan, grab the curtains and pull gently AND two AND three
+    - @nan.quorra 240 | I AM ON THE CURTAINS. THEY ARE ALSO FLOATING. NAN
+      - @orna.downstairs 233 | I'm coming up Quorra. Leave the door on the latch.
+        - @nan.quorra 230 | THANK YOU ORNA. THE DOOR IS ALSO FLOATING. NAN
+
+=== c/TentacleDay | @legday.x6 | 3,880 | 2d
+LEG DAY TOOK FOUR DAYS AGAIN. AMA
+six legs. one gym. ninety-six hours. no regrets. ask me anything
+- @gloop.gloop 1,402 | 6
+  - @legday.x6 1,100 | 6
+    - @gloop.gloop 990 | 7
+      - @legday.x6 980 | there is no 7th leg gloop. we've been over this
+        - @gloop.gloop 1,203 | 7
+- @rille.rolls 512 | what's your rink speed with all six
+  - @legday.x6 488 | haven't tried. scared of what i'd become
+    - @rille.rolls 400 | come down thursday. ten wheels, no brakes. you'll fit right in
+- @honk.capital 210 | Bran, I love this energy. Four days of leg is four days of leadership. Have you thought about a keynote?
+  - @legday.x6 180 | what's a keynote
+    - @honk.capital 160 | It's when you stand up and say things about your legs to a room of geese.
+      - @legday.x6 175 | i'm in
+- @not.a.doctor.zorp 140 | Fun fact! Legs are basically arms that went to university. Not medical advice.
+
+=== c/TentacleDay | @eightgloves | 960 | 5d
+Glove recommendations for a keeper with a lot of hands
+Proud of the lads but I need new gloves. Sizes vary from tiny to quite big. Two of my hands are left hands and I'm not sure about the rest.
+- @val.salon 400 | I've got a bag of odd gloves at the salon love. Customers leave them. Come and have a rummage.
+  - @eightgloves 380 | Thanks Val. Proud of the gloves.
+- @ultra.dennis 360 | GET THE SIXTH ONE ON THE RIGHT ARM THIS TIME OTTOLINE. I SAID THIS IN PRESEASON
+  - @eightgloves 300 | Which one is the right arm, Dennis?
+    - @ultra.dennis 290 | THE ONE THAT STOPS THE BALL
+- @thrumbert.p.o 210 | I HAVE ONE MITTEN. 4 CREDITS. IT HAS SIX FINGERS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @ferry.desk 205 | Thrumbert, is that the mitten from the 6.40? I've been looking for its owner since spring.
+    - @thrumbert.p.o 199 | I FOUND IT. IT IS MINE NOW. 4 CREDITS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+      - @ferry.desk 190 | That is not how lost property works, Thrumbert.
+
+=== c/YieldMaxxing | @yield.prophet | 4,120 | 6h
+I rented out the back of my shell and now I'm a landlord. Here's what nobody tells you.
+1. Your shell is not a home. It's a vehicle.
+2. Every room is a room you could be charging for.
+3. When the tenant says "this is my back", you say "this is my asset".
+4. Wake up at 4. The tide doesn't wait and neither does yield.
+
+I went from one shell to one shell with a tenant in it in under a season. If I can do it, you can do it, provided you already have a shell. Not financial advice. Financial destiny.
+- @macro.oracle 1,800 | Shell-based rental yield has been mispriced since the last tide reversal. You are early, Pell.
+  - @yield.prophet 1,500 | Early is a mindset, Fennimore.
+    - @macro.oracle 1,200 | Early is also a time of day. 4 am, as you say.
+- @low.res.witness 980 | BREAKING: local crab is now a landlord. Tenant reportedly "inside the landlord" (probably)
+  - @yield.prophet 600 | Pinch, you're welcome to the box room. Ninety credits a tide.
+    - @low.res.witness 580 | that's my whole wage
+      - @yield.prophet 900 | And that's called a conversion rate.
+- @ysolde.oblong 820 | I HAVE LIVED IN MY SHELL FOR 612 YEARS AND NOBODY HAS EVER PAID ME. WHERE DO I SIGN UP. YSOLDE MARROWGATE OBLONG
+  - @yield.prophet 790 | Ysolde, you're sitting on the most undervalued shell in the sector. Let's talk.
+    - @ysolde.oblong 760 | NO. YSOLDE MARROWGATE OBLONG
+- @gob.4 512 | uuugh
+- @kickflip.kreel 480 | is the back of your shell still available
+  - @yield.prophet 470 | For you, Kreel, it's a waitlist.
+
+=== c/YieldMaxxing | @honk.capital | 2,077 | 1d
+I fired my egg. Here's what it taught me about leadership.
+Last quarter my egg wasn't hatching. I gave it every chance: warmth, feedback, a nest with a view. Nothing.
+
+So I made the hard call. I moved the egg to a different part of the nest.
+
+It hatched the next morning.
+
+Sometimes your people don't need more warmth. They need a new desk. Agree?
+- @yield.prophet 900 | This is the content I'm here for. Relocation is a growth event.
+- @wellness.by.quill 640 | Gander, I'm not sure the egg was the problem. Have you asked how the egg felt?
+  - @honk.capital 600 | Quill, that's a great question and I'll be taking it offline.
+    - @wellness.by.quill 590 | Offline is where the healing happens.
+- @nan.quorra 500 | GANDER IS THE EGG ALL RIGHT. I HAVE KNITTED IT A HAT. WHERE SHALL I SEND IT. NAN
+  - @honk.capital 488 | Nan, the egg is now a gosling and is reporting to me directly.
+    - @nan.quorra 470 | THEN IT WILL NEED A BIGGER HAT. NAN
+- @gloop.gloop 444 | egg
+- @macro.oracle 300 | Hatch rates are a lagging indicator, but I like the spirit.
+
+=== c/YieldMaxxing | @macro.oracle | 3,310 | 2d
+The tide is about to reverse. Here's my chart.
+I have been watching the tide for three hundred years and I can now say, with even more confidence than the last fourteen times, that it is about to reverse.
+
+My chart is attached. The upward line is the tide coming in. The downward line is the tide going out. Note where they cross. That is called the moon.
+- @moonbag.mavis 1,900 | so is this good for $GLOOP or very good for $GLOOP
+  - @macro.oracle 1,400 | Mavis, everything is very good for $GLOOP to you.
+    - @moonbag.mavis 1,600 | because it is
+- @soundings.ivo 800 | I live by the water and I can confirm the tide does this twice a day.
+  - @macro.oracle 760 | Which proves the cycle, Ivo.
+    - @soundings.ivo 700 | It proves Tuesday.
+      - @macro.oracle 690 | Tuesday is a cycle.
+- @ru.airfield 600 | Who has the figures for this?
+  - @macro.oracle 580 | Ru has the figures.
+    - @ru.airfield 570 | I DO NOT have the figures.
+- @yield.prophet 400 | Positioning my shell accordingly.
+
+=== c/YieldMaxxing | @yield.prophet | 1,555 | 3d
+Morning routine of a shell owner (4 am edition)
+4:00 Wake up. Thank the shell.
+4:05 Inspect the tenant. Tenant inspects me back. Mutual yield.
+4:10 Cold plunge (the tide).
+4:30 Journal: "What would a bigger shell do?"
+5:00 Breakfast: a single pea, seasoned from a height. (Thanks Aurelio for the recommendation.)
+6:00 Rest. Rest is a position too.
+- @the.palate 800 | I recommended nothing. I reviewed a pea. One star.
+  - @yield.prophet 700 | One star is a star, Aurelio. That's called upside.
+- @legday.x6 500 | where's leg day in this
+  - @yield.prophet 480 | Every day is leg day if you're walking towards wealth, Bran.
+    - @legday.x6 470 | i'm walking towards the gym. is that wealth
+      - @yield.prophet 460 | Only if you charge for it.
+- @min.after.school 300 | my mum says 4 am is when you put the bins out
+  - @yield.prophet 290 | Your mum understands logistics, Min.
+
+=== c/GloopToTheMoon | @moonbag.mavis | 6,900 | 3h
+$GLOOP IS UP 0.0004% WE ARE SO EARLY
+Told you. Told all of you. I've been holding since the first gloop and I'll be holding when the last gloop is gone. Which it won't be. Because it's gloop.
+
+To everyone who sold at the dip: we will remember you, briefly.
+- @gloop.gloop 3,400 | gloop
+  - @moonbag.mavis 3,100 | THE FOUNDER SPEAKS
+    - @gloop.gloop 2,800 | 4
+      - @moonbag.mavis 2,700 | 4 what. 4 times? 4 moons? gloop please
+        - @gloop.gloop 3,900 | 4
+- @macro.oracle 1,200 | I would describe 0.0004% as a rounding error with ambition.
+  - @moonbag.mavis 1,150 | and i'd describe you as someone who doesn't own gloop
+    - @macro.oracle 900 | I own a little gloop. For research.
+      - @moonbag.mavis 1,400 | WELCOME FENNIMORE
+- @thrumbert.p.o 800 | HOW DO I BUY THE GLOOP. I HAVE A JAR. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @moonbag.mavis 780 | Thrumbert it's not real gloop, it's a coin
+    - @thrumbert.p.o 760 | THEN WHAT IS IN MY JAR. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+      - @midnight.magpie 700 | i had a look. it's jam
+- @yield.prophet 500 | You can't live in gloop. You can live in a shell. Just saying.
+
+=== c/GloopToTheMoon | @moonbag.mavis | 4,404 | 2d
+Daily reminder: every dip is a gift
+If $GLOOP goes down, it's on sale. If it goes up, you were right. If it goes sideways, it's thinking.
+
+There is no bad day for gloop. There are only days you weren't holding.
+- @wellness.by.quill 900 | This is honestly very healing.
+- @not.a.doctor.zorp 650 | Fun fact! Holding things for a long time is great for your second stomach. Please don't swallow the gloop.
+  - @moonbag.mavis 630 | no promises
+- @ysolde.oblong 600 | I BOUGHT ONE GLOOP IN THE OLD MONEY FOR HALF A CREDIT. WHAT IS IT WORTH NOW. YSOLDE MARROWGATE OBLONG
+  - @moonbag.mavis 590 | Ysolde that's... honestly about half a credit
+    - @ysolde.oblong 610 | THEN I HAVE LOST NOTHING AND YOU HAVE ALL WORRIED FOR NO REASON. YSOLDE MARROWGATE OBLONG
+      - @macro.oracle 800 | This is the most sensible thing anyone has said in this community.
+- @flonkworld 300 | glp 🌙
+
+=== c/GloopToTheMoon | @gloop.gloop | 9,999 | 1w
+gloop
+gloop
+- @moonbag.mavis 5,000 | THE WHITEPAPER
+  - @macro.oracle 2,100 | Is that what this is.
+    - @moonbag.mavis 2,000 | read it again fennimore
+      - @macro.oracle 1,900 | I have read it several times. It still says gloop.
+        - @gloop.gloop 4,000 | gloop
+- @flonkworld 1,200 | wbb
+  - @gloop.gloop 1,100 | 4
+- @dialup.reliquary 800 | Archived as Exhibit 212. Future generations will want to know.
+
+=== c/UpTheTide | @ultra.dennis | 3,050 | 5h
+MATCH THREAD: TIDE V DUST. I CANNOT WATCH. I AM WATCHING
+5 mins: nothing has happened. i don't like it
+12 mins: ottoline saves with three hands. the other five were waving
+20 mins: DUST SCORE. offside. it wasn't offside. it should have been offside
+34 mins: we're playing like a puddle
+45 mins: halftime pie. cherry. NOT the apple
+60 mins: STILL ONE NIL. sang the song. nobody else knew the second verse
+78 mins: EQUALISER. HEADER. FROM A CORNER. WHO HEADED IT. IT WAS THE OCTOPUS. OUR KEEPER WAS UP FOR THE CORNER
+90+4: they scored on the empty goal because ottoline was still up the other end celebrating
+FULL TIME 1-2. i am going to lie down in the car park
+- @eightgloves 2,200 | Gutted. Proud of the header. Less proud of the running back.
+  - @ultra.dennis 2,100 | OTTOLINE YOU ARE THE BEST AND WORST THING THAT HAS EVER HAPPENED TO ME
+    - @eightgloves 1,900 | Thanks Dennis.
+- @cratervale.utd 1,800 | Thoughts with the Tide at this difficult time. Also the second goal was beautiful.
+  - @gorrow.dynamo 1,500 | A spirited performance from the lads. Next home game sponsored by Brine-O, the drink of the Tide.
+    - @ultra.dennis 1,600 | NOBODY WANTS TO HEAR ABOUT BRINE-O RIGHT NOW
+      - @gorrow.dynamo 1,550 | Brine-O. For when nobody wants to hear about it.
+- @outside.broadcast 900 | I called the keeper's run "brave". In hindsight, I was being generous.
+- @kickflip.kreel 400 | is the second verse still available
+
+=== c/UpTheTide | @gorrow.dynamo | 2,600 | 1d
+NEW HOME KIT REVEAL: "Low Tide" edition
+Gorrow Dynamo FC is proud to present the Low Tide home kit, proudly partnered with Brine-O.
+
+Features: eight sleeves (detachable), a damp collar, and our most breathable fabric yet (it has holes in it). Available now in the Brine-O Lounge from 180 credits.
+- @ultra.dennis 1,900 | 180 CREDITS FOR A SHIRT WITH HOLES IN IT. I'LL TAKE TWO
+  - @gorrow.dynamo 1,700 | That's what we like to hear, Dennis!
+- @eightgloves 1,200 | Proud of the sleeves.
+- @mr.plumage 800 | The damp collar is a lot. I'll wear it to the races.
+- @cratervale.utd 700 | Looks great. Reminds us of our kit from three seasons ago.
+  - @gorrow.dynamo 680 | Our designers have never seen your kit.
+    - @cratervale.utd 690 | They've definitely seen our kit.
+      - @gorrow.dynamo 650 | Brine-O. Refreshingly unbothered.
+- @ysolde.oblong 500 | DO YOU DO IT IN SHELL SIZE. YSOLDE MARROWGATE OBLONG
+  - @gorrow.dynamo 480 | We'll pass that on to the kit team, Ysolde!
+    - @ysolde.oblong 470 | I WILL PAY 9 CREDITS. YSOLDE MARROWGATE OBLONG
+
+=== c/UpTheTide | @ultra.dennis | 1,980 | 3d
+Matchday superstitions thread. What do you do?
+I'll go first:
+- same scarf since the Burning Season. never washed it
+- cherry pie, same booth, same diner. NOT the apple
+- my brother waters the lucky plant on his ship
+- i stand on one leg for every corner
+- i don't look at the scoreboard. i ask the crab next to me. he lies
+- @low.res.witness 1,200 | I'm the crab. I'm sorry. It's a reporting style.
+  - @ultra.dennis 1,100 | PINCH YOU TOLD ME WE WERE WINNING 4-0
+    - @low.res.witness 1,050 | we were winning 4-0 (probably)
+- @eightgloves 800 | I touch the left post with every hand. Takes a while.
+- @gob.4 500 | i don't go. that's my superstition. we lose either way
+  - @ultra.dennis 520 | GOB THAT IS THE MOST HURTFUL THING ANYONE HAS SAID IN THIS COMMUNITY
+    - @gob.4 510 | uuugh sorry dennis
+- @wellness.by.quill 400 | Have you tried believing in yourselves instead?
+  - @ultra.dennis 600 | WE ARE TIDE FANS QUILL. WE BELIEVE IN PIE
+
+=== c/DustTillWeDie | @cratervale.utd | 2,890 | 4h
+FULL TIME: Tide 1, Dust 2
+What a night under the Crater Vale lights. Special mention to whoever left the Tide goal empty in stoppage time. We'd like to buy them a drink. Not a Brine-O.
+
+#DustTillWeDie
+- @outside.broadcast 900 | A thoroughly deserved win, and a goal I'll be describing at dinner parties for years.
+- @ultra.dennis 1,400 | I CAME IN HERE TO BE ANGRY AND I AM STILL ANGRY
+  - @cratervale.utd 1,300 | You're always welcome here, Dennis. Mind the dust.
+    - @ultra.dennis 1,280 | I WILL NOT MIND THE DUST
+- @gorrow.dynamo 700 | Congratulations to Crater Vale on their result. We look forward to the rematch, proudly partnered with Brine-O.
+  - @cratervale.utd 690 | We'll bring our own drinks.
+- @yield.prophet 400 | A goal is just yield that went in. Congrats.
+
+=== c/DustTillWeDie | @cratervale.utd | 1,320 | 2d
+Official statement on the kit "similarities"
+Crater Vale United notes with interest the Tide's new "Low Tide" kit, which features eight sleeves, a damp collar and holes.
+
+We wore eight sleeves, a damp collar and holes three seasons ago. We were not partnered with a drink. We were partnered with a lamp shop. We still are. Support local lamps.
+- @gorrow.dynamo 800 | Our design team stands by the kit.
+  - @cratervale.utd 780 | Where?
+- @val.salon 500 | The lamp shop does lovely work. Got my salon busts there.
+- @mr.plumage 300 | Both kits are fine. I wore it first, in my mind.
+- @argent.thorax 280 | Neither is silver.
+
+=== c/SumpLife | @tin.ear | 1,700 | 7h
+monorail's out again. gig is still on. bring a battery
+we're under the third pillar. if the lights go we play louder. if the rain comes we play the bread tin, it's waterproof. bass player still wanted
+- @gob.4 800 | i'll bring two batteries and no money
+  - @tin.ear 790 | that's the door price gob
+- @needle.and.nebula 600 | Booth's open after. Power permitting.
+  - @static.mags 590 | Mine's open now and the power's always on.
+    - @needle.and.nebula 580 | Because you're stealing it from the noodle vent, Mags.
+      - @static.mags 600 | Borrowing. The vent has never complained.
+        - @tin.ear 570 | can we borrow some too
+- @kickflip.kreel 400 | is the bass player position still available
+  - @tin.ear 390 | do you play bass
+    - @kickflip.kreel 380 | no
+      - @tin.ear 370 | perfect you're in
+
+=== c/SumpLife | @gob.4 | 950 | 1d
+what's the worst thing you've found under the monorail
+i'll go first. a whole kettle. still warm. no one around
+- @low.res.witness 600 | Found a crab once. It was me. I'd been asleep.
+- @midnight.magpie 500 | a sandwich. two days old. ate it anyway. 7/10
+- @night.caretaker 480 | A pair of reading glasses on the bench at 3 am. I hung them on the railing. They were gone by morning. I like to think they found their way home.
+  - @nan.quorra 470 | THOSE WERE MINE AMBROSE. I STILL CANNOT SEE. NAN
+    - @night.caretaker 460 | Oh, Quorra. I'll keep an eye out on my last rounds.
+- @kickflip.kreel 300 | a skate deck with my name on it. turned out it was mine
+- @postpostpost 200 | the absence of a kettle, which is a far more interesting find
+
+=== c/SumpLife | @static.mags | 1,104 | 3d
+PSA: the noodle vent is not a public utility
+Some of you have been plugging in. I can see the cables. One of them goes to a karaoke machine. I won't say whose.
+- @tin.ear 800 | it's ours
+  - @static.mags 790 | I know.
+- @needle.and.nebula 500 | Pot calling the kettle a noodle vent.
+- @midnight.magpie 400 | i've been eating from the noodle vent. is that also not allowed
+  - @static.mags 390 | Corvin, it's a vent.
+    - @midnight.magpie 380 | delicious vent
+
+=== c/InkUnderTheRail | @needle.and.nebula | 1,820 | 6h
+Flash day Thursday. Power permitting.
+Two square metres. One chair. One customer at a time unless you're small. Designs on the wall: the bread tin, the drive-in eye, the storm off the shoals, a fried egg over a planet (egg club, you know who you are).
+
+Walk-ins welcome. Cash, credits or a battery.
+- @gob.4 900 | EGG CLUB
+  - @needle.and.nebula 880 | Egg club.
+- @static.mags 700 | The drive-in eye is mine. I drew it at the drive-in. You were in the next car.
+  - @needle.and.nebula 690 | Everyone was at the drive-in, Mags.
+    - @static.mags 680 | You were looking at my sketchbook.
+      - @needle.and.nebula 670 | I was looking at the eye. It was forty feet high.
+- @eightgloves 500 | Could I get one on each arm? Proud of the egg.
+  - @needle.and.nebula 480 | Eight eggs. Book the afternoon.
+- @ysolde.oblong 300 | CAN YOU DO MY SHELL. I WOULD LIKE A SMALL BOAT. I WILL PAY 2 CREDITS. YSOLDE MARROWGATE OBLONG
+  - @needle.and.nebula 290 | For a shell, Ysolde, it's 60.
+    - @ysolde.oblong 280 | 3. YSOLDE MARROWGATE OBLONG
+      - @needle.and.nebula 270 | 55.
+        - @ysolde.oblong 265 | 3 AND A BISCUIT. YSOLDE MARROWGATE OBLONG
+          - @needle.and.nebula 400 | Deal.
+
+=== c/InkUnderTheRail | @static.mags | 1,240 | 2d
+Hygiene is not optional, Krix
+Reminder to the community that my needles are cleaner than the street. Some booths can't say the same. I won't name names. It's Krix.
+- @needle.and.nebula 900 | My needles are cleaner than your waiting room.
+  - @static.mags 880 | At least I have a waiting room.
+    - @needle.and.nebula 870 | It's a stair.
+      - @static.mags 860 | It's a stair with a cushion.
+- @wellness.by.quill 300 | Have you both considered that the street is also on a journey?
+- @not.a.doctor.zorp 280 | Fun fact! Ink goes into your fourth stomach, which most people don't have. Please see a professional blob.
+- @tin.ear 250 | mags did my bread tin. krix did my lemon ears. i love you both stop fighting
+  - @static.mags 240 | Never.
+  - @needle.and.nebula 240 | Never.
+
+=== c/ThreeStomachs | @not.a.doctor.zorp | 2,300 | 8h
+Ten health facts your doctor won't tell you (because I made them up)
+1. Each stomach has its own favourite food. Ask them separately.
+2. Hiccups are your second stomach trying to call your first.
+3. Eat jelly at the same speed it wobbles.
+4. Sleeping upside down drains your worries into your hat.
+5. A balanced diet is any diet you can hold on a tray.
+6. Laughing counts as cardio if you do it with your whole blob.
+7. Tea goes to the second stomach first. Probably.
+8. The quiet arm has the most to say.
+9. Lava is warm. Do not drink it.
+10. Please see a professional blob.
+
+Disclaimer: I am a blob, not a doctor. I am also not a professional blob. Nothing here is medical advice. Please consult your own blob, if you have one, or a nurse, who will be very patient with you.
+- @wellness.by.quill 1,200 | Number 4 changed my life. I sleep in a hat now.
+  - @not.a.doctor.zorp 1,100 | That's wonderful Quill! Please don't do number 4.
+- @legday.x6 800 | does leg day count as one stomach or six
+  - @not.a.doctor.zorp 790 | Fun fact! Legs don't have stomachs, Bran. Probably.
+    - @legday.x6 780 | then where does the protein go
+      - @not.a.doctor.zorp 770 | Into the legs! That's why it takes four days.
+- @nan.quorra 600 | I HAVE BEEN EATING JELLY AT THE SPEED IT WOBBLES AND IT HAS TAKEN SINCE SUNDAY. NAN
+- @ru.airfield 300 | Where are the figures for any of this?
+  - @not.a.doctor.zorp 290 | Ru has the figures!
+    - @ru.airfield 280 | Why does everyone keep saying that.
+
+=== c/ThreeStomachs | @wellness.by.quill | 1,600 | 1d
+Gentle reminder: you are allowed to rest in a box
+If a box appears, get in the box. If a crane lifts the box, let the crane lift you. Not everything is yours to carry. Sometimes you are the thing being carried, and that is a beautiful role.
+- @gloop.gloop 900 | box
+  - @flonkworld 880 | bxx
+    - @gloop.gloop 870 | bxxxx
+- @honk.capital 500 | Quill, I'd love to bring this to my team. Can we call it "Box Leadership"?
+  - @wellness.by.quill 480 | You can call it anything, Gander. The box doesn't mind.
+- @ferry.desk 300 | If anyone has left a box on the 6.40 with someone asleep in it, please come and collect. He seems very peaceful.
+
+=== c/ThreeStomachs | @wellness.by.quill | 1,190 | 4d
+What's your self-care ritual this week?
+Mine: holding six cups of tea at once, even though I only have four hands. Let the other two cups find you.
+- @plated.by.ostra 700 | MOON JELLY. every sunday. it's self-care if you scream at it a bit
+- @vesper 650 | Vesper is self-care.
+  - @wellness.by.quill 640 | Vesper, you're right.
+- @understudy.gil 400 | Rehearsing a part I will never be asked to perform.
+  - @wellness.by.quill 390 | Gil, that is the most selfless form of art.
+    - @understudy.gil 380 | Thank you. Is anyone casting?
+- @night.caretaker 300 | Sitting on the third step at ten past nine and waiting for the blue patch.
+
+=== c/HomeGalley | @plated.by.ostra | 3,100 | 5h
+MOON JELLY: the full recipe (finally!!)
+OK you guys, you asked SO many times. Here it is.
+
+You will need: one packet of jelly, warm water, a mould shaped like a planet, and the moon (optional but I'm obsessed).
+
+1. Dissolve the jelly. Whisk until your arm leaves your body.
+2. Pour into the mould.
+3. Leave on the windowsill under a full moon. The moon does the rest.
+4. When it wobbles, it's done. When it screams, that's Grelt, ignore him.
+
+Serves one family or one magpie.
+- @midnight.magpie 1,400 | serves one magpie. confirmed
+  - @plated.by.ostra 1,300 | CORVIN.
+    - @midnight.magpie 1,200 | it was in the fridge. the fridge was open. i was in the fridge
+- @the.palate 900 | I have now been asked to review this recipe four times. I will do so once. Set: adequate. Moon: overused. Two stars.
+  - @plated.by.ostra 880 | TWO STARS FROM AURELIO!!! I'm framing it
+    - @the.palate 860 | Please don't.
+- @val.salon 600 | I'll bring one to the hall on Sunday. In my OVAL dish, which I'd like back this time.
+- @nan.quorra 500 | I HAVE MADE THIS. IT HAS BEEN WOBBLING FOR FOUR DAYS. IS IT DONE. NAN
+  - @plated.by.ostra 490 | Nan that's PERFECT, it's done!!
+    - @nan.quorra 480 | IT HAS LEFT THE KITCHEN. NAN
+- @gloop.gloop 300 | glp
+
+=== c/HomeGalley | @the.palate | 2,040 | 2d
+A review of every snack on the 6.40 ferry
+The kiosk crisp: unpleasant, then over. One star.
+The ferry pie: a pie in the sense that it is round. One star.
+The tea: served by a cuttlefish who does not stop pouring. A tsunami of mediocrity. One star.
+The biscuit: soft. A tragedy. No stars.
+The view of the lighthouse meeting the islands at exactly its own height: three stars. I have never given three.
+- @ferry.desk 900 | Thank you, Aurelio. We'll pass this on to the kiosk. And we'll tell the lighthouse.
+- @plated.by.ostra 700 | THREE STARS AURELIO. history!!
+  - @the.palate 690 | For a view. Not a snack.
+- @orna.downstairs 500 | The soft biscuits are mine. I bring them for the crossing. I'll bring the hard ones from now on, since apparently it matters.
+  - @the.palate 480 | It does matter, Orna.
+    - @orna.downstairs 470 | Right.
+- @midnight.magpie 300 | i ate the kiosk. 6/10
+
+=== c/HomeGalley | @midnight.magpie | 1,500 | 3d
+ranking everyone's fridges (anonymous)
+fridge 1: custard. elite. 9/10
+fridge 2: one lemon with a key in it. confusing. 6/10
+fridge 3: a pickle wearing a crown. did not touch. felt wrong. ?/10
+fridge 4: a cheese with bite marks already in it. somebody beat me to it. 4/10
+fridge 5: jelly that screamed. 10/10 would be screamed at again
+- @plated.by.ostra 800 | fridge 1 and 5 are MINE corvin I know it's you
+  - @midnight.magpie 780 | anonymous
+- @orna.downstairs 700 | Fridge 4 is the staff fridge at my work. So it was you.
+  - @midnight.magpie 690 | it wasn't me. it was already bitten. i only looked
+    - @low.res.witness 680 | BREAKING: magpie only looked (probably)
+- @flonkworld 500 | pckl 👑
+  - @dialup.reliquary 480 | The Crowned Pickle is a recurring figure in late-cycle reposting. We are studying it.
+
+=== c/Ninefold | @gallery.ninefold | 2,200 | 10h
+Now showing: The Second Queue
+Ninefold is thrilled to present The Second Queue, a work in which visitors queue to see the queue to touch the cone. The first queue is still in place and will be shown separately.
+
+Opening refreshments: one grape per guest, on a plinth. Please do not eat the plinth.
+- @postpostpost 1,200 | the second queue is so much more honest than the first queue
+  - @gallery.ninefold 1,150 | Juno, you've understood it completely.
+    - @postpostpost 1,100 | i haven't. that's why it's working
+- @ysolde.oblong 700 | HOW MUCH FOR THE CONE. YSOLDE MARROWGATE OBLONG
+  - @gallery.ninefold 690 | The cone is not for sale, Ysolde. It is a question.
+    - @ysolde.oblong 680 | 4 CREDITS. YSOLDE MARROWGATE OBLONG
+      - @gallery.ninefold 670 | The answer is no.
+- @midnight.magpie 600 | ate the grape. sorry. also ate the plinth a bit
+- @low.res.witness 400 | I was in the queue for six hours. I'm now in the second queue. I don't know what I'm queuing for (probably the cone)
+- @kickflip.kreel 300 | is the cone still available
+
+=== c/Ninefold | @postpostpost | 1,404 | 1d
+my new piece is a room with nothing in it. it's called "kettle"
+it's the space where the kettle was. if you look closely you can see where it isn't. the gallery said it was "too empty". the gallery is wrong.
+- @gallery.ninefold 800 | Juno, we said it was "almost too empty". There's a difference, and it's the kettle.
+- @gob.4 500 | i found a whole warm kettle under the monorail. was that your art
+  - @postpostpost 490 | that was the kettle. you found the art. it's ruined now
+    - @gob.4 480 | uuugh sorry
+      - @postpostpost 470 | no. it's better. it's about loss now
+- @len.printroom 300 | I can do you a print of the empty room. Nine credits. It'll be mostly paper.
+  - @postpostpost 290 | that's the most honest offer anyone's made me
+- @the.palate 200 | The absence of a kettle is the best thing I've tasted this year.
+
+=== c/Ninefold | @gallery.ninefold | 980 | 4d
+On the leek
+Some visitors have asked why the leek needs its own council permit. We'd invite them to ask why they don't.
+- @low.res.witness 500 | I asked the council. They said the leek applied on its own.
+  - @gallery.ninefold 490 | That is the work.
+- @postpostpost 450 | the leek is the only one of us who is truly free
+- @flonkworld 400 | lk
+- @nan.quorra 300 | I HAVE A LEEK. DOES IT ALSO NEED A PERMIT. I HAVE NOT TOLD THE COUNCIL. NAN
+  - @gallery.ninefold 290 | Quorra, I think your leek is safe for now.
+    - @nan.quorra 285 | IT HAS ALREADY LEFT. NAN
+
+=== c/Grinds | @rille.rolls | 1,700 | 6h
+nearly
+nearly
+- @kickflip.kreel 900 | SICK
+  - @rille.rolls 880 | nearly sick
+- @legday.x6 600 | how many legs touch the floor at once
+  - @rille.rolls 590 | never all of them
+- @outside.broadcast 300 | I'm told "nearly" is the highest honour at the rink.
+  - @rille.rolls 290 | it is basil. thank you basil
+
+=== c/Grinds | @kickflip.kreel | 1,320 | 1d
+ferry ramp line. who's in
+the 6.40 lowers its ramp at 6.38. that's two minutes of perfect angle. i've done it eleven times. Doreen has asked me to stop ten times
+- @ferry.desk 800 | Eleven times, Kreel. Please stop.
+  - @kickflip.kreel 790 | is the ramp still available
+    - @ferry.desk 780 | The ramp is for vehicles and passengers.
+      - @kickflip.kreel 770 | i am a passenger with a board
+        - @ferry.desk 760 | You are a passenger with a fine waiting for him.
+- @rille.rolls 500 | ten wheels would make that ramp so easy
+- @thrumbert.p.o 300 | I HAVE A LEFT SKATE. 12 CREDITS. BRING YOUR OWN RIGHT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @ysolde.oblong 290 | THAT IS MY SKATE THRUMBERT. I SOLD IT TO YOU FOR 15. YSOLDE MARROWGATE OBLONG
+    - @thrumbert.p.o 285 | AND NOW IT IS 12. THAT IS CALLED A MARKET. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== c/LowerOrbitTenants | @orna.downstairs | 1,880 | 4h
+To whoever has been at the cheese in the staff fridge
+I won't name you. I know who you are. There are bite marks from at least four different mouths. I had a dental cast made, so I know which one is yours. I'll be at my desk.
+- @low.res.witness 900 | BREAKING: dental cast made in cheese case (probably)
+- @midnight.magpie 800 | i only looked
+  - @orna.downstairs 790 | Corvin, you don't even work there.
+    - @midnight.magpie 780 | i look at many fridges
+- @cress.upstairs 400 | Orna, one of them might be the little one. He's been very quiet about cheese lately.
+  - @orna.downstairs 390 | He's three, Cress. The cast doesn't fit him.
+    - @cress.upstairs 380 | Then I'm out of ideas.
+- @val.salon 300 | Orna love, while you're investigating, have you seen an OVAL glass dish?
+
+=== c/LowerOrbitTenants | @night.caretaker | 3,200 | 1d
+Retiring Thursday. Thank you all.
+Forty years on nights. Lamps six and seven are done. Leave eight for whoever comes next, the thread's gone funny.
+
+I'll miss the blue patch on the third step most of all. It comes every morning at ten past nine, through the whale window. If you're passing, have a look at it for me.
+
+Key's under the blue mug.
+- @orna.downstairs 1,400 | We'll miss you, Ambrose. Kettle's on Thursday. Bring nothing.
+- @ferry.desk 1,200 | The desk will miss you. So will the mug.
+- @nan.quorra 900 | AMBROSE I AM VERY SAD. ALSO DID YOU FIND MY GLASSES. NAN
+  - @night.caretaker 880 | Not yet, Quorra. I've got three rounds left. I'll look on every one.
+- @understudy.gil 600 | If you need someone to cover a shift, I've been ready for years.
+  - @night.caretaker 590 | That's kind, Gil. You'd be good at it. It's mostly waiting.
+    - @understudy.gil 580 | I'm very good at waiting.
+- @yield.prophet 200 | Has your flat been listed?
+  - @orna.downstairs 600 | Read the room, Pell.
+
+=== c/LowerOrbitTenants | @cress.upstairs | 880 | 3d
+The moon has let itself into the spare room again
+It's sitting on the stool. It's not doing anything wrong. Does anyone know who we talk to about this? The building manager just said "it does that".
+- @macro.oracle 500 | A moon indoors is historically bearish.
+  - @cress.upstairs 490 | Bearish for who?
+    - @macro.oracle 480 | Mostly for the stool.
+- @orna.downstairs 400 | Leave a saucer of milk out. Worked for my aunt.
+- @yield.prophet 350 | Have you considered charging it rent?
+  - @cress.upstairs 340 | It's the moon, Pell.
+    - @yield.prophet 330 | The moon has assets.
+
+=== c/AskAnElder | @kickflip.kreel | 2,500 | 6h
+elders: what was it like before phones
+- @ysolde.oblong 1,300 | WE SHOUTED. IF IT WAS FAR WE SHOUTED LOUDER. IF IT WAS VERY FAR WE WROTE IT ON A ROCK AND WAITED. YSOLDE MARROWGATE OBLONG
+  - @kickflip.kreel 1,200 | how long did you wait
+    - @ysolde.oblong 1,190 | I AM STILL WAITING FOR ONE. YSOLDE MARROWGATE OBLONG
+- @thrumbert.p.o 1,000 | IT WAS BETTER. NOBODY ASKED IF THINGS WERE STILL AVAILABLE. THEY CAME TO YOUR SHELL AND OFFERED HALF. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @kickflip.kreel 980 | is that still available
+    - @thrumbert.p.o 970 | THIS IS EXACTLY WHAT I MEAN. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @nan.quorra 900 | IS THIS THE BOWLS CLUB CHAT. IT IS MY TURN TO BRING THE SCONES. RING ME ON 9 0 0 4. NAN
+  - @orna.downstairs 880 | Quorra, wrong chat again love.
+    - @nan.quorra 870 | THANK YOU ORNA. BUT IT IS STILL MY TURN FOR SCONES. NAN
+
+=== c/AskAnElder | @min.after.school | 1,900 | 1d
+how old are you and what's the secret
+- @nan.quorra 1,100 | I AM 733. THE SECRET IS A NAP AFTER LUNCH AND NOT LETTING ANYONE CHANGE THE TELEVISION. NAN
+- @ysolde.oblong 1,000 | 612. THE SECRET IS NEVER PAYING FULL PRICE FOR ANYTHING. YSOLDE MARROWGATE OBLONG
+  - @min.after.school 980 | what about bus fare
+    - @ysolde.oblong 970 | ESPECIALLY BUS FARE. YSOLDE MARROWGATE OBLONG
+      - @ferry.desk 960 | And ferry fares, apparently.
+- @thrumbert.p.o 800 | 480. I AM THE YOUNGEST ELDER AND I AM SICK OF IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @nan.quorra 790 | YOU ARE A BABY THRUMBERT. NAN
+    - @thrumbert.p.o 780 | I KNOW QUORRA. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @min.after.school 400 | thanks. i'm going to have a nap after lunch and not pay for my bus
+
+=== c/AskAnElder | @quickbasic.pat | 1,100 | 3d
+How do I teach my great-gran to use the handheld?
+She keeps holding it up to her ear and saying "HELLO". It's a game. It's the colander game.
+- @ysolde.oblong 700 | IT IS PROBABLY A PHONE. YOU ARE PROBABLY WRONG. YSOLDE MARROWGATE OBLONG
+- @nan.quorra 650 | HELLO. NAN
+  - @quickbasic.pat 640 | Hello Nan.
+    - @nan.quorra 630 | WHO IS THIS. NAN
+      - @quickbasic.pat 620 | It's Pat. From the post.
+        - @nan.quorra 610 | HELLO PAT. HOW DID YOU GET THIS NUMBER. NAN
+- @thrumbert.p.o 400 | SELL IT. I WILL GIVE YOU 9. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== c/TechHelp | @quickbasic.pat | 1,400 | 5h
+My screen cuts the bottom off. Again.
+Docking diagram looks perfect on the printout. On my set, the bus stops a block short and the bottom row is missing. Has anyone got a real set where the gap shows?
+- @dialup.reliquary 600 | The bottom row on old sets is a known phenomenon. We call it "the lost floor". Several civilisations are believed to live there.
+  - @quickbasic.pat 590 | Can they see the bus?
+    - @dialup.reliquary 580 | They are the bus.
+- @tin.ear 400 | hit it
+  - @quickbasic.pat 390 | I hit it and now it only shows the bottom row.
+    - @tin.ear 380 | hit it again
+      - @quickbasic.pat 370 | It's perfect now. I hate this.
+- @ru.airfield 300 | Have you checked the figures?
+  - @quickbasic.pat 290 | You have the figures, Ru.
+    - @ru.airfield 280 | Not you too.
+
+=== c/TechHelp | @thrumbert.p.o | 2,950 | 2d
+HOW DO I MAKE THE WRITING BIGGER
+I HAVE PRESSED EVERYTHING. NOW IT IS IN ANOTHER LANGUAGE AND THE SCREEN IS UPSIDE DOWN. THE WRITING IS STILL SMALL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @quickbasic.pat 1,200 | Thrumbert, which handset is it?
+  - @thrumbert.p.o 1,190 | THE ONE IN MY HAND. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+    - @quickbasic.pat 1,180 | OK. Hold the button on the side for ten seconds.
+      - @thrumbert.p.o 1,170 | IT HAS TURNED OFF. HOW DO I MAKE THE WRITING BIGGER. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+        - @quickbasic.pat 1,160 | Hold it again.
+          - @thrumbert.p.o 1,500 | IT IS ON. THE WRITING IS ENORMOUS. I CAN ONLY SEE ONE LETTER. IT IS A T. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @nan.quorra 900 | THRUMBERT YOU ARE ALSO TYPING IN CAPITALS. NAN
+  - @thrumbert.p.o 890 | SO ARE YOU QUORRA. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+    - @nan.quorra 880 | I AM NOT. NAN
+- @ysolde.oblong 600 | I HAVE THE SAME PROBLEM. I SOLVED IT BY GETTING CLOSER. YSOLDE MARROWGATE OBLONG
+
+=== c/TechHelp | @kickflip.kreel | 800 | 4d
+does the phone thing take up the phone line the whole time
+mum's going to kill me
+- @quickbasic.pat 500 | Yes. Sorry.
+- @ysolde.oblong 450 | IN MY DAY THE PHONE LINE WAS A ROPE. YSOLDE MARROWGATE OBLONG
+- @nan.quorra 430 | I HAVE BEEN TRYING TO RING YOU ALL MORNING. NAN
+  - @kickflip.kreel 420 | i don't know you
+    - @nan.quorra 410 | THAT IS NO EXCUSE. NAN
+
+=== c/Vespertines | @vesper | 12,004 | 9h
+Vesper.
+- @glazed.tadpole 4,000 | ICON
+- @mr.plumage 3,100 | We posted on the same day.
+  - @vesper 3,000 | No.
+- @understudy.gil 2,200 | I've learned every one of your parts. In case.
+  - @vesper 2,100 | Vesper is never ill.
+    - @understudy.gil 2,050 | I know. I just like to be ready.
+      - @vesper 2,600 | Vesper noticed.
+        - @understudy.gil 2,500 | !!!!
+- @nan.quorra 1,800 | I HAVE A MASK OF YOU. MY GRANDSON SAYS IT IS NOT YOU. NAN
+  - @vesper 1,700 | It is not Vesper.
+    - @nan.quorra 1,690 | IT IS YOU DEAR. NAN
+- @gloop.gloop 1,000 | v
+
+=== c/Vespertines | @glazed.tadpole | 3,300 | 1d
+Recreating Vesper's single tear (tutorial)
+Step 1: liner. Not any liner. Vesper's own (not available).
+Step 2: think of something sad. I used "the microphone might be for sale".
+Step 3: one tear only. Two tears is a different look entirely.
+Step 4: hold a tulip.
+- @vesper 1,800 | Close.
+  - @glazed.tadpole 1,790 | SHE SAID CLOSE. I'm going to lie down
+- @argent.thorax 900 | I cried in silver once. Nobody noticed.
+- @wellness.by.quill 700 | A single tear is the body's way of saying "one".
+- @mr.plumage 500 | I can cry on cue. Both eyes. They're not ready.
+
+=== c/ZeroGThoughts | @gob.4 | 2,700 | 7h
+if you float long enough are you technically flying
+- @legday.x6 1,300 | if you float long enough you're technically skipping leg day
+- @wellness.by.quill 1,000 | If you float long enough, you're technically home.
+  - @gob.4 990 | uuugh quill that's nice
+- @macro.oracle 800 | If you float long enough, the tide reverses.
+  - @soundings.ivo 790 | It doesn't.
+- @channel.eight 700 | If you float long enough that is called PROGRESS and two
+- @nan.quorra 600 | I HAVE BEEN FLOATING SINCE TUESDAY AND I CAN CONFIRM IT IS NOT FLYING. NAN
+
+=== c/ZeroGThoughts | @min.after.school | 1,800 | 2d
+do moons know they're moons
+- @cress.upstairs 900 | Ours seems to think it's a lodger.
+- @macro.oracle 700 | A moon that knew it was a moon would be priced in.
+- @postpostpost 600 | a moon that knows it's a moon is no longer a moon. it's a gallery
+- @flonkworld 500 | mn
+  - @gloop.gloop 490 | 4
+- @min.after.school 400 | i asked sir and he kept teaching
+
+=== c/ZeroGThoughts | @low.res.witness | 900 | 4d
+if a crab reports news and nobody believes it, did it happen
+- @ultra.dennis 600 | NO. IT DID NOT. WE WERE NOT WINNING 4-0
+  - @low.res.witness 590 | we were in my heart dennis
+    - @ultra.dennis 580 | THAT IS WORSE PINCH
+- @ferry.desk 300 | It happened, Pinch. It just happened in two places, like the ferret.
+
+=== c/LostOnThe640 | @ferry.desk | 1,600 | 3h
+This week's lost property (please collect)
+- One six-fingered mitten (Thrumbert, I know you have the other one)
+- A comb
+- A ring of keys that have been here longer than I have. What does the little one open?
+- Six jellyfish, pegged on a line in the laundry deck
+- A jelly who took a window seat and won't get up
+- The front half of a ferret. The back half is believed to be on the 7.15.
+- A small orange suitcase with feet. If it comes when you call it, it's yours.
+- @kev.and.io 800 | The little key is for our meter cupboard. Probably. Or Biscuit.
+  - @pel.vale 790 | Kev, Biscuit swallowed YOUR key. The little one is Nan's.
+    - @nan.quorra 780 | IT IS MY KEY. IT OPENS MY OTHER GLASSES. NAN
+      - @ferry.desk 770 | Quorra! Come down to the desk. I'll have the kettle on.
+- @low.res.witness 600 | BREAKING: ferret located in two places at once (probably)
+  - @ferry.desk 590 | It's one ferret, Pinch. It's just a long ferret.
+- @midnight.magpie 400 | can i have the jelly
+
+=== c/LostOnThe640 | @kickflip.kreel | 1,000 | 2d
+is the 6.40 still available
+asking for the ramp
+- @ferry.desk 600 | No.
+  - @kickflip.kreel 590 | what about the 7.15
+    - @ferry.desk 580 | Also no, and it has a ferret on it.
+- @soundings.ivo 300 | The 6.40's always available if you get up early enough.
+
+=== c/wbb | @flonkworld | 5,500 | 2h
+wbb
+wbb
+- @gloop.gloop 2,700 | 4
+  - @flonkworld 2,600 | 4
+    - @gloop.gloop 2,500 | 4
+      - @flonkworld 2,400 | 5
+        - @gloop.gloop 4,800 | ...
+          - @flonkworld 4,700 | 4
+- @dialup.reliquary 1,200 | Witnessing history.
+- @macro.oracle 900 | I have read this thread nine times and I think it's about interest rates.
+  - @flonkworld 890 | yes
+- @nan.quorra 600 | WBB TO YOU TOO DEAR. NAN
+
+=== c/wbb | @gloop.gloop | 3,100 | 1d
+🍌
+- @flonkworld 1,600 | he knows
+  - @gloop.gloop 1,500 | he knows
+    - @flonkworld 1,400 | bnana
+- @postpostpost 800 | the only honest art left
+- @the.palate 400 | Underripe. One star.
+  - @flonkworld 900 | 🍌🍌
+
+# ---------- second batch ----------
+
+=== c/AskAnElder | @min.after.school | 1,880 | 3h
+homework: what did you do for fun before screens
+for homework. i have to ask someone over 300. my nan is only 290
+- @ysolde.oblong 2210 | IT WAS QUIET. WE HAD ROCKS. IF YOU WANTED TO SEE A PICTURE YOU HAD TO GO AND STAND IN FRONT OF THE THING. YSOLDE MARROWGATE OBLONG
+  - @min.after.school 940 | what did you do for fun
+    - @ysolde.oblong 1802 | WE HAGGLED. YSOLDE MARROWGATE OBLONG
+      - @thrumbert.p.o 1104 | SHE IS STILL DOING IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @nan.quorra 1530 | THERE WERE NO SCREENS DEAR. THERE WAS ONE SCREEN. IT WAS IN THE TOWN HALL AND IT SHOWED THE WEATHER. NAN
+  - @understudy.gil 612 | Who did the weather?
+    - @nan.quorra 701 | A FROG CALLED BERNARD. HE WAS VERY GOOD. NAN
+      - @understudy.gil 480 | Was there an understudy?
+        - @nan.quorra 455 | NO DEAR. BERNARD NEVER GOT ILL. NAN
+          - @understudy.gil 390 | Classic Bernard.
+- @thrumbert.p.o 880 | WE WROTE LETTERS. IT TOOK 40 YEARS TO GET A REPLY. THAT IS WHY I SIGN MY NAME. SO THEY KNOW WHO IT WAS BY THE TIME IT GETS THERE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @min.after.school 720 | that is actually a good reason
+- @dialup.reliquary 340 | The Archive holds a recording of the very first screen. It shows a frog. We believe it is Bernard.
+
+=== c/AskAnElder | @kickflip.kreel | 902 | 6h
+is the past still available
+like can you go back
+- @ysolde.oblong 1290 | NO. YSOLDE MARROWGATE OBLONG
+  - @kickflip.kreel 410 | what about for a bit
+    - @ysolde.oblong 1010 | I WILL GIVE YOU 2 CREDITS TO STOP ASKING. YSOLDE MARROWGATE OBLONG
+      - @kickflip.kreel 380 | is the 2 credits still available
+- @nan.quorra 840 | YES DEAR. YOU GO TO THE LOFT. EVERYTHING FROM THE PAST IS UP THERE. MIND THE THIRD STEP. NAN
+  - @night.caretaker 512 | The third step has a blue patch at ten past nine. It's worth stopping for.
+- @macro.oracle 220 | Technically the past is the only thing that's available. The future is fully priced in.
+
+=== c/AskAnElder | @cress.upstairs | 1,206 | 1d
+How do you get a moon to leave?
+It's been on our stool for three weeks. It's lovely but we'd like to sit down.
+- @nan.quorra 1610 | YOU DON'T DEAR. YOU MAKE IT A CUP OF TEA AND IT LEAVES WHEN IT IS READY. NAN
+  - @cress.upstairs 503 | What sort of tea does a moon like?
+    - @nan.quorra 1102 | MILKY. NAN
+- @thrumbert.p.o 822 | I HAD A MOON IN 1704. IT LEFT WHEN I PLAYED THE ACCORDION. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @val.salon 610 | Desmond's accordion is for sale if anyone needs it.
+    - @cress.upstairs 330 | Is it the one that plays until dusk?
+      - @val.salon 402 | That's the one. The moon will leave at dusk.
+        - @cress.upstairs 380 | That's when it usually leaves anyway.
+          - @val.salon 290 | Then it works!
+- @yield.prophet 120 | Have you thought about charging it rent
+  - @cress.upstairs 400 | Pell please
+
+=== c/AskAnElder | @low.res.witness | 640 | 2d
+ELDERS: what is the biggest thing you have ever seen
+For an article (probably).
+- @thrumbert.p.o 990 | MY BROTHER'S HAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @low.res.witness 410 | How big?
+    - @thrumbert.p.o 873 | WE NEVER SAW ALL OF IT AT ONCE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @nan.quorra 1102 | A WHALE CAME DOWN OUR STREET IN 1590. IT WAS LOOKING FOR THE SEA. WE GAVE IT DIRECTIONS. NAN
+  - @low.res.witness 703 | BREAKING: whale was lost (probably)
+    - @nan.quorra 812 | IT WAS NOT LOST DEAR. IT JUST DIDN'T KNOW WHERE IT WAS. NAN
+- @ysolde.oblong 1450 | THE BILL FOR MY SHELL REPAIRS. YSOLDE MARROWGATE OBLONG
+
+=== c/LostOnThe640 | @ferry.desk | 3,104 | 2h
+Lost property, this week
+In no particular order. Please collect.
+1. One ferret, front half. The back half is on the 7.15. They wave at each other at the crossing.
+2. Six jellyfish. Not ours. Not anyone's, they say.
+3. A whole birthday cake with "SORRY" on it.
+4. A pair of spectacles. Nan, they're on your head. I've checked.
+5. Eleven umbrellas, all open.
+6. A suitcase that hums the Tide anthem when you lift it.
+- @ultra.dennis 2014 | THE SUITCASE IS MINE. DON'T OPEN IT
+  - @ferry.desk 1200 | Dennis, it's humming quite loudly.
+    - @ultra.dennis 1880 | IT DOES THAT WHEN WE'RE WINNING
+      - @cratervale.utd 1650 | It must have been very quiet for a long time, then.
+        - @ultra.dennis 1402 | REPORTED
+- @nan.quorra 1450 | THEY ARE NOT ON MY HEAD. I AM LOOKING AT THEM. THEY ARE ON THE TABLE. NAN
+  - @pel.vale 1201 | Nan those are the ones you're looking through.
+    - @nan.quorra 1330 | OH. NAN
+- @understudy.gil 690 | Who is the cake for?
+  - @ferry.desk 530 | We don't know, Gil. Nobody has said sorry for anything this week.
+    - @understudy.gil 702 | I'll take it. I'll find someone.
+- @midnight.magpie 410 | is the cake still available
+  - @kickflip.kreel 380 | hey that's my thing
+
+=== c/LostOnThe640 | @soundings.ivo | 488 | 5h
+Ferry just went round the lighthouse twice
+Is that normal? Second time this week. Captain says "it's the lighthouse's birthday" but it was also the lighthouse's birthday on Tuesday.
+- @ferry.desk 610 | It's a big lighthouse. Takes a while.
+- @low.res.witness 520 | BREAKING: lighthouse ages twice in one week (probably)
+- @understudy.gil 302 | Does the lighthouse need anyone to stand in for it on the busy days?
+  - @soundings.ivo 299 | You'd need to be very bright, Gil.
+    - @understudy.gil 288 | I've been told I have a quiet light.
+      - @night.caretaker 345 | The quiet lights are the ones worth noticing.
+
+=== c/LostOnThe640 | @cress.upstairs | 702 | 1d
+Accidentally got the 6.40 the wrong way and ended up at work
+I live at work now? Nobody has said anything.
+- @val.salon 801 | Happens to the best of us love. Bring a cushion.
+- @night.caretaker 640 | If you're at the building, the key's under the blue mug. There's soup in the cupboard on nights.
+  - @cress.upstairs 503 | Thank you Ambrose. What kind of soup?
+    - @night.caretaker 512 | It's been the same soup for eleven years. I've never asked.
+- @yield.prophet 210 | Living at work is the dream. No rent, no commute, no hobbies.
+  - @cress.upstairs 440 | Pell those are three bad things
+
+=== c/HomeGalley | @plated.by.ostra | 2,880 | 3h
+FLOATING TOAST: my method!!
+OK you guys!! So many of you asked how I get my toast to float. Nan's toaster is a vibe but you can do it at home:
+1. Bread
+2. Toaster
+3. Don't look at it
+That's it!! The toast floats when you're not looking. Science!!
+- @the.palate 1904 | I looked at it. It fell. One star.
+  - @plated.by.ostra 1302 | AURELIO you weren't supposed to look!!
+    - @the.palate 1450 | I am a critic, Ostra. Looking is my whole job.
+- @nan.quorra 2210 | THAT IS MY METHOD. I HAVE BEEN DOING THAT FOR 600 YEARS. NAN
+  - @plated.by.ostra 1503 | NAN!! I'm such a fan!!
+    - @nan.quorra 1440 | WHO IS THIS. NAN
+- @midnight.magpie 980 | it floats into my mouth. same method
+- @not.a.doctor.zorp 640 | Fun fact! Floating toast is gentler on stomach two. Stomach three prefers it on the ground.
+
+=== c/HomeGalley | @the.palate | 1,404 | 1d
+Review: the jelly station at the hall (Sunday)
+Wobble: excellent. Colour: an argument. The dish it came in: oval, and, I'm told, contested. The jelly itself tasted of the dish. Two stars, which is a lot from me.
+- @val.salon 1702 | WHERE IS MY DISH AURELIO
+  - @the.palate 1330 | I am a critic, Val. I do not keep track of dishes. I only judge them.
+    - @val.salon 1402 | Then judge YSOLDE
+- @ysolde.oblong 990 | IT WAS A VERY GOOD DISH. YSOLDE MARROWGATE OBLONG
+  - @val.salon 1880 | "WAS"?
+    - @ysolde.oblong 1510 | IS. IT IS A VERY GOOD DISH. I MEANT IS. YSOLDE MARROWGATE OBLONG
+      - @val.salon 1601 | You have one day
+- @plated.by.ostra 450 | two stars!! from Aurelio!! that's like twelve from anyone else!!
+
+=== c/HomeGalley | @midnight.magpie | 1,209 | 2am
+fridge review: your fridge
+it's me. i'm in your fridge. it's quite nice. the cheese is good. you should know someone has already taken a bite out of the cheese. it was me. it is still good cheese
+- @cress.upstairs 1003 | Corvin how did you get into flat 3
+  - @midnight.magpie 980 | your moon let me in
+    - @cress.upstairs 770 | That's fair actually
+- @orna.downstairs 840 | Corvin was in mine last night. Flat 1 cheese also bitten. Parcels taken in.
+- @the.palate 610 | I have reviewed Corvin's review. Four stars. He's thorough.
+- @not.a.doctor.zorp 402 | Fun fact! A magpie has one stomach and it is mostly cheese.
+
+=== c/HomeGalley | @ysolde.oblong | 880 | 3d
+RECIPE: SOUP
+WATER. A ROCK. LEAVE IT FOR 40 YEARS. YSOLDE MARROWGATE OBLONG
+- @plated.by.ostra 1102 | ok this is SO minimalist and I'm obsessed?? what kind of rock
+  - @ysolde.oblong 1004 | A ROCK THAT HAS SEEN THINGS. YSOLDE MARROWGATE OBLONG
+- @the.palate 940 | I have tasted this soup. It is the best soup I have ever had. I don't know how to feel about that.
+- @thrumbert.p.o 501 | I HAVE BEEN WAITING FOR MINE SINCE 1820. IT IS NEARLY READY. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== c/InkUnderTheRail | @needle.and.nebula | 1,770 | 4h
+Power's on. Walk-ins until it isn't.
+Thursday, as advertised. Booth under the second pillar. Bring your own lamp just in case. If you're after the bread tin flash, it's mine.
+- @static.mags 1402 | The bread tin flash is mine.
+  - @needle.and.nebula 1390 | You can't draw bread, Mags.
+    - @static.mags 1501 | I can draw bread. I can draw it CLEANER.
+      - @needle.and.nebula 1330 | Clean bread isn't bread. Bread is a little bit rough. That's the point of bread.
+        - @tin.ear 1702 | this is the most punk argument we've ever had and it's about bread
+- @gob.4 880 | can i get the egg club patch on my fourth eye
+  - @needle.and.nebula 702 | Not on the eye, Gob.
+    - @gob.4 612 | next to the eye
+      - @needle.and.nebula 650 | Next to the eye is fine.
+- @low.res.witness 390 | Power just went off.
+  - @needle.and.nebula 512 | Walk-ins are over.
+
+=== c/InkUnderTheRail | @static.mags | 1,320 | 1d
+Needle hygiene: a thread
+A reminder that my needles are cleaner than the street. Not hard, but still. I boil them, I polish them, I talk to them. Krix's needles have never been spoken to.
+- @needle.and.nebula 1210 | I speak to my needles.
+  - @static.mags 1004 | What do you say to them?
+    - @needle.and.nebula 1180 | "Don't let Mags see you."
+- @wellness.by.quill 610 | Have you tried thanking them? Gratitude is a frequency.
+  - @static.mags 702 | I'll thank them when they're clean.
+    - @wellness.by.quill 501 | They're clean when you thank them.
+      - @static.mags 640 | That's not how boiling works, Quill.
+
+=== c/Grinds | @rille.rolls | 1,640 | 2h
+new trick: the ten-wheel spin
+i do it with all ten legs at once. i don't know how to stop. it's been an hour. send help or send snacks
+- @kickflip.kreel 1002 | is the trick still available
+  - @rille.rolls 880 | i'm literally still doing it
+- @legday.x6 770 | this is the most leg day thing i've ever seen
+- @midnight.magpie 702 | sent snacks. they're in your fridge. one bite out
+- @outside.broadcast 655 | And the young skater is still spinning, an hour and four minutes now, and you have to say, the form has held up remarkably well.
+  - @rille.rolls 701 | thank you basil
+    - @outside.broadcast 640 | And she thanks the commentary box! Lovely touch. Still spinning.
+
+=== c/Grinds | @kickflip.kreel | 1,120 | 6h
+ferry ramp is open again
+they took the cone away. or the cone left. either way it's open
+- @gallery.ninefold 1350 | The cone did not "leave". The cone is on loan to Ninefold for the winter show.
+  - @kickflip.kreel 702 | is the cone still available
+    - @gallery.ninefold 1004 | The cone is not for sale. The cone is never for sale.
+      - @postpostpost 880 | the space where the cone was is for sale. i'm selling it
+        - @gallery.ninefold 990 | Juno.
+- @ferry.desk 610 | Please don't skate on the ramp while the 6.40 is docking. You know who you are.
+  - @kickflip.kreel 412 | who
+    - @ferry.desk 600 | You, Kreel.
+
+=== c/Vespertines | @mr.plumage | 2,102 | 5h
+Saw Vesper on the tram
+She got on at Central. She got off at Central. She didn't go anywhere. She was just on the tram. I've been thinking about it all day.
+- @vesper 3401 | Vesper was on the tram because the tram needed Vesper.
+  - @mr.plumage 1801 | I rode the tram to four stops. They photographed me at three.
+    - @vesper 2102 | Vesper was not photographed. Vesper was remembered.
+      - @mr.plumage 1404 | ...that's better than photographed.
+        - @vesper 1999 | Vesper knows.
+- @glazed.tadpole 1302 | omg the tram AFTER Vesper was on it?? did it smell like After Six
+  - @mr.plumage 1100 | It smelled like the tram, but more confident.
+- @understudy.gil 450 | If Vesper ever can't do the tram, I'm free.
+
+=== c/Vespertines | @argent.thorax | 1,401 | 2d
+Silver is not a colour. Discuss.
+It is a decision.
+- @vesper 2004 | Vesper is a decision.
+  - @argent.thorax 1802 | Vesper is a decision. Silver is a decision. We are both decisions.
+    - @vesper 2201 | Vesper decided first.
+- @glazed.tadpole 1102 | so is "Slightly Later" a decision or a colour babe
+  - @argent.thorax 905 | Slightly Later is a mood.
+- @mr.plumage 700 | Feathers are a decision too, I'll have you know.
+  - @argent.thorax 802 | Feathers are a lifestyle, Lucan.
+
+=== c/wbb | @gloop.gloop | 4,444 | 4m
+gloop
+gloop
+- @flonkworld 4100 | wbb
+  - @gloop.gloop 3998 | gloop
+    - @flonkworld 3876 | wbbbbbbbb
+      - @gloop.gloop 3711 | 4
+        - @flonkworld 3601 | 4
+- @moonbag.mavis 1202 | is this a buy signal
+  - @gloop.gloop 1180 | gloop
+    - @moonbag.mavis 1101 | understood. buying
+- @macro.oracle 302 | I have read this thread four times and my models have stopped working.
+- @orbitbot 220 | Beep. This thread is in the correct community. Beep.
+
+=== c/wbb | @min.after.school | 1,903 | 1d
+does anyone know what wbb means
+my brother says it means wbb
+- @flonkworld 3002 | wbb
+- @gob.4 1240 | it means wbb. it's always meant wbb
+- @dialup.reliquary 990 | The Archive has traced "wbb" back four hundred years. In every recorded instance, it meant wbb.
+  - @min.after.school 702 | that doesn't help
+    - @dialup.reliquary 650 | Neither did the four hundred years.
+- @nan.quorra 1305 | WBB. NAN
+  - @min.after.school 1004 | NAN KNOWS
+    - @nan.quorra 1209 | I DO NOT KNOW DEAR. I JUST LIKED THE SOUND. NAN
+
+=== c/ZeroGThoughts | @gob.4 | 2,204 | 3h
+if you float long enough does up become a choice
+been floating since the Morning Stretch tape. up is starting to feel optional
+- @channel.eight 1601 | AND that's the spirit Gob, AND reach, AND—
+  - @gob.4 1203 | margo please we cannot get down
+    - @channel.eight 1302 | AND that's tape ten, coming next spring
+- @understudy.gil 702 | I've been floating since tape three. I was in the middle. I'm still in the middle.
+- @min.after.school 650 | my brother is floating in the kitchen and keeps saying "this is me now"
+- @ru.airfield 410 | I don't have the figures, but I think up is still up. Possibly a bit to the left.
+
+=== c/ZeroGThoughts | @night.caretaker | 3,880 | 2d
+Retiring Thursday. A few things I noticed.
+The blue patch on the third step at ten past nine.
+The moth who waits by the lift every night at eleven, and gets in, and gets out again, and seems happy.
+The hum the boiler does at four in the morning, which is nearly a tune.
+The way the building sighs when the last light goes off.
+Whoever does nights next: please notice them for me.
+- @understudy.gil 3302 | I'll notice them, Ambrose. I've been waiting my whole life to be needed. I didn't know it would be for this. I think it's the best part I'll ever get.
+  - @night.caretaker 3101 | It's a good part, Gil. You don't have to learn any lines.
+- @vesper 2880 | Vesper is the moth by the lift.
+  - @night.caretaker 2702 | I always wondered.
+    - @vesper 2611 | Vesper was there for you, Ambrose. Every night at eleven.
+- @nan.quorra 2402 | THANK YOU AMBROSE. YOU ALWAYS LEFT THE LIGHT ON FOR ME. NAN
+- @thrumbert.p.o 2004 | THANK YOU. NO HAGGLING. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @ysolde.oblong 2210 | THANK YOU AMBROSE. I ALSO WILL NOT HAGGLE. THIS ONCE. YSOLDE MARROWGATE OBLONG
+- @orbitbot 1404 | Beep. This thread is being kept forever. Beep.
+
+=== c/SumpLife | @tin.ear | 1,505 | 1d
+gig tonight. under the third pillar. bring a battery
+we got the tea urn drummer back. he's mostly urn now. the first 30 seconds are the best 30 seconds we've ever done and then the monorail goes over
+- @gob.4 1201 | egg club will be there. all of us. four of us
+- @static.mags 990 | Can I plug into the noodle vent again?
+  - @tin.ear 802 | that's literally where the power comes from
+- @needle.and.nebula 770 | Don't let Mags plug in. Last time she took out the whole Sump.
+  - @static.mags 990 | It was a good gig.
+    - @tin.ear 1100 | it was the best gig. nobody could see us
+- @len.printroom 405 | I'll do a poster. Nine credits. The one with the tea mark is mine.
+
+=== c/SumpLife | @kickflip.kreel | 701 | 4h
+is the monorail still available
+it's been broken for a bit
+- @low.res.witness 880 | BREAKING: monorail is broken (definitely)
+  - @kickflip.kreel 502 | so not available
+- @tin.ear 703 | the monorail is never available. that's why we're punk
+- @ferry.desk 410 | The 6.40 is available. It goes round the lighthouse a bit.
+
+=== c/TechHelp | @nan.quorra | 2,701 | 1d
+HOW DO I TURN THE CAPITALS OFF
+MY GRANDSON SAYS I AM SHOUTING. I AM NOT SHOUTING. I AM TYPING. NAN
+- @quickbasic.pat 1904 | There's a key on the left that says CAPS. Press it once.
+  - @nan.quorra 1702 | I HAVE PRESSED IT. NAN
+    - @quickbasic.pat 1503 | You're still in capitals, Nan.
+      - @nan.quorra 1610 | I PRESSED IT AGAIN. NAN
+        - @quickbasic.pat 1402 | Still capitals.
+          - @nan.quorra 1550 | I HAVE DECIDED I LIKE IT. NAN
+- @thrumbert.p.o 1210 | DON'T DO IT QUORRA. THEY WANT US QUIET. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+- @ysolde.oblong 1180 | I HAVE NEVER HAD THE CAPITALS OFF. I DON'T INTEND TO START. YSOLDE MARROWGATE OBLONG
+- @pel.vale 702 | Nan you're not shouting, it's fine. We love it.
+  - @nan.quorra 990 | THANK YOU DEAR. WHO IS THIS. NAN
+
+=== c/TechHelp | @macro.oracle | 340 | 3d
+Spreadsheet keeps predicting the tide will reverse
+It's done it fourteen times. The tide has reversed twice. Is my spreadsheet broken or is the tide late?
+- @quickbasic.pat 520 | Have you checked the bottom row? My screen cuts the bottom off. Yours might be too.
+  - @macro.oracle 402 | ...the bottom row said "unless it doesn't".
+    - @quickbasic.pat 410 | That's your problem.
+- @ru.airfield 302 | I don't have the figures but I'd trust the tide.
+- @yield.prophet 220 | the tide is a mindset fennimore
+
+=== c/TechHelp | @understudy.gil | 501 | 2d
+My handset only rings when I'm not near it
+Every time I leave the room it rings. Every time I come back it stops. Is it the phone, or is it the universe telling me I'll never get the call?
+- @quickbasic.pat 702 | It's probably the phone.
+  - @understudy.gil 610 | Probably?
+    - @quickbasic.pat 590 | Mostly.
+- @nan.quorra 880 | THAT IS ME DEAR. I AM RINGING YOU. RING ME ON 9 0 0 4. NAN
+  - @understudy.gil 702 | Nan? Why are you ringing me?
+    - @nan.quorra 830 | I THOUGHT YOU WERE THE WEATHER. NAN
+      - @understudy.gil 790 | I've always wanted to be the weather.
+
+=== c/UpTheTide | @eightgloves | 2,890 | 7h
+Left the goal again. Sorry lads.
+There was a crab on the halfway line who looked lonely. Seven of my arms stayed in the goal. Proud of those seven. The eighth needs a chat.
+- @ultra.dennis 2402 | THE EIGHTH ARM HAS COST US THREE SEASONS
+  - @eightgloves 2210 | The eighth arm is learning, Dennis.
+    - @ultra.dennis 2190 | ...PROUD OF THE EIGHTH ARM
+- @low.res.witness 1201 | I was the crab. I wasn't lonely, I was filing a report.
+  - @eightgloves 1503 | You looked lonely, Pinch.
+    - @low.res.witness 1402 | BREAKING: I was a bit lonely (probably)
+- @cratervale.utd 990 | We'd like to thank the eighth arm for its contribution.
+  - @gorrow.dynamo 1102 | This comment has been reported. Brine-O. Worth the wait.
+
+=== c/DustTillWeDie | @cratervale.utd | 1,302 | 1d
+New kit reveal: it's dust coloured
+Fans asked for something fresh. We listened. It's dust. It's always been dust. It will always be dust. Proudly sponsored by the Crater Vale lamp shop.
+- @ultra.dennis 1880 | IT LOOKS LIKE A DUSTER
+  - @cratervale.utd 1402 | Thank you, Dennis. That's exactly what we were going for.
+- @mr.plumage 701 | It needs a feather.
+- @argent.thorax 650 | It needs silver.
+  - @cratervale.utd 702 | It needs dust. That's the brief.
+
+=== c/DustTillWeDie | @ru.airfield | 410 | 2d
+Is the stadium dust the same dust as the airfield dust?
+For a paper. I don't have the figures yet.
+- @cratervale.utd 802 | All dust is Crater Vale dust, Ru.
+- @ru.airfield 302 | That's not how dust works.
+  - @cratervale.utd 702 | That's how OUR dust works.
+- @not.a.doctor.zorp 290 | Fun fact! Stomach three is mostly dust.
+
+=== c/YieldMaxxing | @honk.capital | 2,330 | 4h
+I woke up at 3 am to honk at the sun. Here is what I learnt about leadership.
+1. The sun was not up.
+2. Neither was anyone else.
+3. That is called being first.
+Founders: be the honk you want to see in the world.
+- @yield.prophet 1801 | This is so real. I woke up at 2 to rent out my sleep.
+  - @honk.capital 1604 | Love this energy, Pell. Who did you rent it to?
+    - @yield.prophet 1502 | Me. Later. At a premium.
+- @macro.oracle 990 | The sun rises at 6. You were three hours early. In my models that's a 50% overreaction.
+  - @honk.capital 1102 | In MY models it's 300% more sunrise.
+- @orna.downstairs 1200 | You honked at my window, Gander. Flat 1. I was asleep. Parcels taken in.
+  - @honk.capital 1010 | Disruption is uncomfortable, Orna.
+    - @orna.downstairs 1305 | So is a goose at 3 am.
+- @wellness.by.quill 702 | Have you tried honking at the moon? It's gentler on the spines.
+
+=== c/YieldMaxxing | @moonbag.mavis | 1,880 | 1d
+Sold my bed to buy more $GLOOP. Sleeping on the gloop now.
+It's surprisingly comfortable. Slightly cold. We're so early.
+- @macro.oracle 1302 | Mavis, the gloop is going down.
+  - @moonbag.mavis 1201 | yes it's settling. that's normal for gloop
+    - @macro.oracle 1180 | I mean the price.
+      - @moonbag.mavis 1250 | so am i. i'm sinking into it
+- @gloop.gloop 1402 | gloop
+  - @moonbag.mavis 1301 | see. confirmed
+- @yield.prophet 702 | DM me, I have a spare bed I can rent you. It's mine. I'll be in it.
+
+=== c/ThreeStomachs | @not.a.doctor.zorp | 1,770 | 6h
+Which stomach should I feed first? A guide
+Morning: stomach one. It's the most awake.
+Lunch: stomach two. It's been waiting.
+Dinner: stomach three. It doesn't care, but it's polite to ask.
+Fun fact! If you only have one stomach, I'm so sorry.
+- @midnight.magpie 1402 | i have one stomach and it's mostly cheese
+  - @not.a.doctor.zorp 1205 | That's... I'll allow it.
+- @wellness.by.quill 990 | I feed my spines first. They're the most grateful.
+  - @not.a.doctor.zorp 802 | Spines aren't a stomach, Quill.
+    - @wellness.by.quill 901 | Everything is a stomach if you believe in it.
+      - @not.a.doctor.zorp 880 | I'm not a doctor but that's wrong.
+- @the.palate 702 | I have four stomachs. Each one is a critic. They rarely agree.
+
+=== c/ThreeStomachs | @wellness.by.quill | 990 | 2d
+Hydrate through your spines: a five-step ritual
+1. Stand in the rain.
+2. Spines up.
+3. Think about water.
+4. Think about yourself as water.
+5. Go inside, you'll catch a cold.
+- @not.a.doctor.zorp 802 | Step 5 is the only medical advice in this whole community and I respect it.
+- @legday.x6 640 | done this. spines? i don't have spines. still worked
+- @ru.airfield 302 | I've measured it. I don't have the figures yet.
+
+=== c/Ninefold | @postpostpost | 1,301 | 3h
+my new show is a room with nothing in it
+it's called "after the cone". you have to queue. the queue is also the work
+- @gallery.ninefold 1501 | Ninefold is proud to host "after the cone". Lamp provided. Please don't touch the nothing.
+  - @kickflip.kreel 701 | is the nothing still available
+    - @postpostpost 902 | the nothing sold this morning
+      - @kickflip.kreel 690 | who bought it
+        - @postpostpost 880 | ysolde. for 2 credits
+          - @ysolde.oblong 1601 | IT WAS A BARGAIN. YSOLDE MARROWGATE OBLONG
+- @the.palate 802 | I've reviewed the room. One star. The star is also nothing, which I think Juno would like.
+  - @postpostpost 990 | that's the best review i've ever had
+
+=== c/Ninefold | @len.printroom | 802 | 4d
+The tea mark is mine
+For the last time. Every print I sell has a tea mark in the corner. People keep asking if it's damage. It's a signature. It's the only signature I need.
+- @gallery.ninefold 1102 | Ninefold would love to show a retrospective of the tea marks.
+  - @len.printroom 702 | Just the tea marks?
+    - @gallery.ninefold 880 | The prints would be a distraction.
+      - @len.printroom 650 | I'll put the kettle on.
+- @postpostpost 701 | the tea mark is the work. the print is the space around it. finally someone gets it
+
+=== c/LowerOrbitTenants | @orna.downstairs | 1,603 | 5h
+Parcel round-up, Flat 1
+Taken in this week: one box that hums (Dennis?), one moon-shaped parcel (Cress), six identical boxes for Pell marked "SHELL OPPORTUNITY", and a small one for Ambrose that just says "THANK YOU".
+- @ultra.dennis 1102 | THE HUMMING ONE IS MINE. DON'T SHAKE IT
+  - @orna.downstairs 1004 | It's humming the anthem, Dennis.
+    - @ultra.dennis 1201 | THAT MEANS WE'RE WINNING
+      - @low.res.witness 990 | BREAKING: we are not winning
+- @night.caretaker 1450 | Thank you, Orna. I'll come down for it.
+  - @orna.downstairs 1302 | It's from all of us.
+- @yield.prophet 650 | Please keep my boxes in a dry, premium location
+  - @orna.downstairs 880 | They're in the bin cupboard, Pell.
+
+=== c/LowerOrbitTenants | @kev.and.io | 1,104 | 1d
+We did the front room!
+New paint (Dusk, a bit of Slightly Later in the corner), the old sofa, and a lamp from Crater Vale that flickers sometimes. Very pleased.
+- @pel.vale 905 | It looks lovely! Nan says it's "too orange".
+  - @nan.quorra 1102 | IT IS TOO ORANGE DEAR. I LIKE IT. NAN
+- @cratervale.utd 802 | The lamp flickers when the Tide concede. You'll get used to it.
+  - @kev.and.io 702 | It's been flickering since we got it.
+    - @cratervale.utd 990 | Yes.
+- @glazed.tadpole 650 | omg the Slightly Later corner!! that's the honest corner
