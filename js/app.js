@@ -1,7 +1,7 @@
 // Intergram: starts the app, switches tabs and wires up settings.
 import { initThemes, applyTheme, currentTheme } from './theme.js';
 import { initFeed, setFeedOptions } from './feed.js';
-import { initViewer, openPost } from './ui.js';
+import { initViewer, openPost, setAccounts } from './ui.js';
 import { load, save } from './store.js';
 import { setMediaBase } from './media.js';
 
@@ -70,6 +70,7 @@ async function start() {
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
   const data = await (await fetch('data/posts.json')).json();
+  setAccounts(data.accounts);
   initFeed(data, { phoneCols: prefs.cols, showCaptions: prefs.showCaptions, onOpen: p => openPost(p, data.accounts) });
 }
 

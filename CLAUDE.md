@@ -59,14 +59,21 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 
 ## Media pipeline
 - `tools/prepare_media.py` makes WebP grid (480 px) and large (1,600 px) versions plus 720p MP4s into `media/` (gitignored) and writes `data/media.json` (gitignored; it holds old notes that name real people). Set `INTERGRAM_CACHE` to put the PDF/zip extraction cache elsewhere.
-- `tools/build_posts.py` turns `data/sets.json` (or `sets.proposed.json` until approved), `data/exclude.json` and `data/captions.json` into `data/posts.json`.
+- `tools/build_posts.py` turns `data/sets.json` (the owner approved the grouping on 4 December 2026), `data/exclude.json`, `data/captions.json` and `data/accounts.json` into `data/posts.json`.
 - `data/config.json` holds `mediaBase`, the one setting to change if media moves to R2.
 - When writing files to the owner's Mac through the project files folder, wait about 15 seconds after copying before committing, or the old version gets copied.
 
+## Cast and world (approved 4 December 2026)
+- The cast lives in `data/accounts.json`: 43 recurring accounts plus a few neighbourhood extras, each with name, species and bio. An avatar is a crop of one of the account's own pictures (post id, item, centre x/y in percent, zoom); accounts without one get a painted initial badge.
+- Captions, picture descriptions (`alts`, one per picture; null means use the art notes' description) and comments live in `data/captions.json`, keyed by post id (s001 to s084, plus v-xxxxxx for videos).
+- World: the city is Gorrowmere; the Sump is its punk district under the monorail. Football clubs: Gorrow Dynamo FC ("the Tide", sponsor Brine-O) and Crater Vale United ("the Dust"). Elders type in capitals and sign every message with their full name.
+- Voices to keep distinct: finance gurus sound like confident slop; brain-rot accounts (@flonkworld, @gloop.gloop) barely use words; @vesper speaks in the third person; @kickflip.kreel asks "is this still available" on everything.
+- The full cast list and voice notes are in the owner's Claude Doc "Intergram cast and sample captions".
+
 ## Build stages
 1. Skeleton (approved by the owner 3 December 2026)
-2. Media: preparation script, run on the real artwork
-3. Cast and captions: cast list and ten samples for approval first
+2. Media: preparation script, run on the real artwork (done 4 December 2026)
+3. Cast and captions: cast list and ten samples approved 4 December 2026; all 86 posts written
 4. Forum, Marketplace and ads
 5. Drift
 6. Polish and publish

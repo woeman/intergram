@@ -1,13 +1,30 @@
 // Shared bits: avatars and the post viewer.
-import { mediaEl } from './media.js';
+import { mediaEl, url } from './media.js';
 import { load, save } from './store.js';
 
 function hash(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
+
+// The cast (data/accounts.json, via posts.json). Set once at start-up.
+let ACCOUNTS = {};
+export function setAccounts(a) { ACCOUNTS = a || {}; }
+export const accountName = handle => ACCOUNTS[handle]?.name || handle;
 
 export function avatarEl(handle) {
   const a = document.createElement('span');
   a.className = 'avatar';
   a.setAttribute('aria-hidden', 'true');
+  const av = ACCOUNTS[handle]?.avatar;
+  if (av) {
+    // A crop of one of the account's own pictures.
+    a.classList.add('pic');
+    a.style.backgroundImage = `url("${url(av.src)}")`;
+    a.style.backgroundSize = `${av.zoom * 100}%`;
+    // x/y name the point to centre on; convert that to CSS background-position.
+    // The picture may not be square, so its height is scaled by its shape (ar = width / height).
+    const pos = (f, z) => Math.min(100, Math.max(0, (f * z - 50) / (z - 1)));
+    a.style.backgroundPosition = `${pos(av.x, av.zoom)}% ${pos(av.y, av.zoom / (av.ar || 1))}%`;
+    return a;
+  }
   const h = hash(handle) % 360;
   a.style.background = `radial-gradient(circle at 35% 30%, hsl(${(h + 40) % 360},75%,70%), hsl(${h},55%,40%))`;
   a.textContent = handle.replace('@', '').charAt(0);
@@ -58,6 +75,8 @@ export function openPost(post, accounts) {
   const dlg = $('viewer');
   $('v-avatar').replaceWith(Object.assign(avatarEl(post.account), { id: 'v-avatar' }));
   $('v-handle').textContent = post.account;
+  const acc = ACCOUNTS[post.account];
+  $('v-name').textContent = acc && acc.name !== 'unknown' ? `${acc.name}, ${acc.species}` : '';
   $('v-sponsored').hidden = !post.sponsored;
   $('v-title').textContent = post.title || '';
   $('v-title').hidden = !post.title;

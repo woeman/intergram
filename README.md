@@ -22,7 +22,11 @@ If it doesn't load, your Mac may ask whether to allow incoming connections for P
 
 ## Where things live
 
-- `data/` holds all the content (themes, posts). Edit these to change words without touching code.
+- `data/` holds all the content. Edit these to change words without touching code:
+  - `captions.json`: each post's title, caption, picture descriptions and comments.
+  - `accounts.json`: the cast (name, species, bio and avatar crop).
+  - `sets.json`: which pictures make up each post.
+  After editing, run `python3 tools/build_posts.py` to rebuild `posts.json`.
 - `assets/logos/` holds one logo per theme.
 - `js/` and `css/` hold the code.
 

@@ -227,6 +227,7 @@ main { padding: calc(var(--gap) + 12px) var(--gap) calc(var(--tabbar-h) + env(sa
   box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--paperInk);
   filter: saturate(.75);
 }
+.avatar.pic { background-repeat: no-repeat; background-color: var(--paper); color: transparent; filter: saturate(.85) sepia(.12); }
 
 /* placeholder "video": a looping static shimmer until real clips arrive */
 .static { background:
@@ -241,7 +242,10 @@ dialog::backdrop { background: rgba(10,6,0,.78); }
 .viewer-inner { background: color-mix(in srgb, var(--bg) 82%, transparent); }
 .viewer-inner { display: flex; flex-direction: column; height: 100%; overflow-y: auto; max-width: 720px; margin: 0 auto; }
 .viewer-head { display: flex; align-items: center; gap: 10px; padding: calc(env(safe-area-inset-top) + 8px) 8px 8px 12px; }
+.viewer-head .who-line { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
 .viewer-head .handle { font: 700 15px var(--type); }
+.viewer-head .who-name { font: 12px var(--type); opacity: .7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.viewer-head .who-name:empty { display: none; }
 .viewer-head .icon-btn { margin-left: auto; color: var(--paperInk); }
 .sponsored-tag { font: 700 11px var(--type); text-transform: uppercase; letter-spacing: .08em; background: var(--accent); color: var(--paperInk); padding: 2px 6px; transform: rotate(-3deg); }
 .carousel {

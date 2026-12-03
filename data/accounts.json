@@ -1,0 +1,410 @@
+{
+ "_note": "The cast. avatar picks a crop of one of the account's own pictures: post id, item number (from 0), centre x/y in percent, and zoom.",
+ "accounts": {
+  "@yield.prophet": {
+   "name": "Pell Ochrane",
+   "species": "hermit crab",
+   "bio": "Shell owner. Landlord of my own back room.",
+   "avatar": {
+    "post": "s026",
+    "item": 0,
+    "x": 22,
+    "y": 40,
+    "zoom": 2.2
+   }
+  },
+  "@moonbag.mavis": {
+   "name": "Mavis Dree",
+   "species": "space possum",
+   "bio": "Early on $GLOOP. Early on everything. Late on rent."
+  },
+  "@macro.oracle": {
+   "name": "Dr Fennimore Sloat",
+   "species": "slug economist",
+   "bio": "Predicted 14 of the last 2 tide reversals."
+  },
+  "@honk.capital": {
+   "name": "Gander Wexley",
+   "species": "goose",
+   "bio": "Founder and CEO. Father of one egg. Thought leader (self-appointed).",
+   "avatar": {
+    "post": "s044",
+    "item": 2,
+    "x": 40,
+    "y": 18,
+    "zoom": 2.6
+   }
+  },
+  "@wellness.by.quill": {
+   "name": "Quill Ambrosine",
+   "species": "porcupine wellness coach",
+   "bio": "Hydrate through your spines. Healing is a frequency."
+  },
+  "@not.a.doctor.zorp": {
+   "name": "Zorp",
+   "species": "three-stomached blob",
+   "bio": "Gut health for all three of you."
+  },
+  "@legday.x6": {
+   "name": "Bran Thewly",
+   "species": "stag beetle",
+   "bio": "Leg day takes me all week."
+  },
+  "@channel.eight": {
+   "name": "Margo Flux",
+   "species": "aerobics host",
+   "bio": "Morning Stretch, weekdays on Channel Eight.",
+   "avatar": {
+    "post": "s066",
+    "item": 0,
+    "x": 50,
+    "y": 52,
+    "zoom": 5
+   }
+  },
+  "@outside.broadcast": {
+   "name": "Basil Fairwether",
+   "species": "elderly seal commentator",
+   "bio": "Forty years at the microphone. Most of them dry.",
+   "avatar": {
+    "post": "s024",
+    "item": 0,
+    "x": 28,
+    "y": 38,
+    "zoom": 2.2
+   }
+  },
+  "@rille.rolls": {
+   "name": "Rille",
+   "species": "many-legged roller skater",
+   "bio": "Rink rat. Ten wheels, no brakes.",
+   "avatar": {
+    "post": "s079",
+    "item": 1,
+    "x": 90,
+    "y": 46,
+    "zoom": 2.5
+   }
+  },
+  "@kickflip.kreel": {
+   "name": "Kreel",
+   "species": "axolotl street skater",
+   "bio": "Gills out. Board up."
+  },
+  "@gorrow.dynamo": {
+   "name": "Gorrow Dynamo FC",
+   "species": "football club, the Tide",
+   "bio": "Official account. Proudly partnered with Brine-O."
+  },
+  "@cratervale.utd": {
+   "name": "Crater Vale United",
+   "species": "football club, the Dust",
+   "bio": "The other club. The better one."
+  },
+  "@eightgloves": {
+   "name": "Ottoline Vask",
+   "species": "octopus goalkeeper",
+   "bio": "One for each.",
+   "avatar": {
+    "post": "s021",
+    "item": 1,
+    "x": 50,
+    "y": 40,
+    "zoom": 2.2
+   }
+  },
+  "@ultra.dennis": {
+   "name": "Dennis Pobble",
+   "species": "toad, Tide fan since season one",
+   "bio": "Same scarf since the Burning Season. Never washed it. Never will."
+  },
+  "@plated.by.ostra": {
+   "name": "Ostra Plume",
+   "species": "ostrich home cook",
+   "bio": "Recipes from my galley to yours!!",
+   "avatar": {
+    "post": "s009",
+    "item": 0,
+    "x": 50,
+    "y": 12,
+    "zoom": 2.6
+   }
+  },
+  "@the.palate": {
+   "name": "Aurelio Stilt",
+   "species": "heron food critic",
+   "bio": "Reviews. One star is a compliment.",
+   "avatar": {
+    "post": "s030",
+    "item": 0,
+    "x": 32,
+    "y": 22,
+    "zoom": 2.4
+   }
+  },
+  "@midnight.magpie": {
+   "name": "Corvin",
+   "species": "magpie",
+   "bio": "Snack reviews from inside your fridge, 2 am.",
+   "avatar": {
+    "post": "s009",
+    "item": 1,
+    "x": 50,
+    "y": 42,
+    "zoom": 2.6
+   }
+  },
+  "@flonkworld": {
+   "name": "unknown",
+   "species": "unknown",
+   "bio": "wbb",
+   "avatar": {
+    "post": "s048",
+    "item": 1,
+    "x": 36,
+    "y": 24,
+    "zoom": 2
+   }
+  },
+  "@gloop.gloop": {
+   "name": "unknown",
+   "species": "unknown",
+   "bio": "4"
+  },
+  "@vesper": {
+   "name": "Vesper",
+   "species": "violet moth diva",
+   "bio": "Vesper.",
+   "avatar": {
+    "post": "s054",
+    "item": 1,
+    "x": 50,
+    "y": 26,
+    "zoom": 2
+   }
+  },
+  "@mr.plumage": {
+   "name": "Lucan Fawley",
+   "species": "secretary bird model",
+   "bio": "Main character since hatching.",
+   "avatar": {
+    "post": "s008",
+    "item": 1,
+    "x": 66,
+    "y": 14,
+    "zoom": 3
+   }
+  },
+  "@argent.thorax": {
+   "name": "Argent",
+   "species": "cicada model (they/them)",
+   "bio": "Silver is a decision.",
+   "avatar": {
+    "post": "s008",
+    "item": 2,
+    "x": 52,
+    "y": 16,
+    "zoom": 3.6
+   }
+  },
+  "@glazed.tadpole": {
+   "name": "Marisol Glaze",
+   "species": "tadpole beauty guru",
+   "bio": "Shade ranges for every hour of the night.",
+   "avatar": {
+    "post": "s013",
+    "item": 1,
+    "x": 50,
+    "y": 28,
+    "zoom": 2
+   }
+  },
+  "@gallery.ninefold": {
+   "name": "Ondine Vrell",
+   "species": "anglerfish gallery director",
+   "bio": "Ninefold. By appointment. Lamp provided."
+  },
+  "@postpostpost": {
+   "name": "Juno Thrip",
+   "species": "art student",
+   "bio": "my work is about the space where the work was"
+  },
+  "@len.printroom": {
+   "name": "Len",
+   "species": "printmaker",
+   "bio": "Prints, 9 each. The one with the tea mark is mine.",
+   "avatar": {
+    "post": "s030",
+    "item": 2,
+    "x": 36,
+    "y": 36,
+    "zoom": 2.8
+   }
+  },
+  "@needle.and.nebula": {
+   "name": "Krix",
+   "species": "mantis tattooist under the monorail",
+   "bio": "Walk-ins Thursday if the power's on."
+  },
+  "@static.mags": {
+   "name": "Mags Ohm",
+   "species": "cyborg moth tattooist",
+   "bio": "Cleaner needles than the street. Not hard."
+  },
+  "@tin.ear": {
+   "name": "Tin Ear",
+   "species": "Sump punk band",
+   "bio": "gigs under the monorail. bring a battery",
+   "avatar": {
+    "post": "s067",
+    "item": 0,
+    "x": 66,
+    "y": 16,
+    "zoom": 2.6
+   }
+  },
+  "@gob.4": {
+   "name": "Gob",
+   "species": "four-eyed zine kid",
+   "bio": "egg club since forever"
+  },
+  "@ysolde.oblong": {
+   "name": "Ysolde Marrowgate Oblong",
+   "species": "tortoise, aged 612",
+   "bio": ""
+  },
+  "@thrumbert.p.o": {
+   "name": "Thrumbert Vasquill Pennywhistle-Ord",
+   "species": "land snail, aged 480",
+   "bio": "SELLING ITEMS. NO TIME WASTERS.",
+   "avatar": {
+    "post": "s011",
+    "item": 1,
+    "x": 32,
+    "y": 38,
+    "zoom": 2.4
+   }
+  },
+  "@nan.quorra": {
+   "name": "Quorra Fitch-Unwin",
+   "species": "owl, aged 733",
+   "bio": "Please ring if you need me.",
+   "avatar": {
+    "post": "s023",
+    "item": 2,
+    "x": 20,
+    "y": 42,
+    "zoom": 3.2
+   }
+  },
+  "@understudy.gil": {
+   "name": "Gil Mardle",
+   "species": "gecko understudy",
+   "bio": "Ready if needed. Never needed.",
+   "avatar": {
+    "post": "s003",
+    "item": 3,
+    "x": 60,
+    "y": 22,
+    "zoom": 2.2
+   }
+  },
+  "@low.res.witness": {
+   "name": "Pinch",
+   "species": "crab citizen journalist",
+   "bio": "BREAKING (probably).",
+   "avatar": {
+    "post": "s014",
+    "item": 0,
+    "x": 50,
+    "y": 55,
+    "zoom": 2.2
+   }
+  },
+  "@ferry.desk": {
+   "name": "Doreen",
+   "species": "lost property, 6.40 ferry",
+   "bio": "Lost something? I have it. Probably."
+  },
+  "@orna.downstairs": {
+   "name": "Orna",
+   "species": "ground-floor neighbour",
+   "bio": "Flat 1. Parcels taken in."
+  },
+  "@quickbasic.pat": {
+   "name": "Pat",
+   "species": "home computer hobbyist",
+   "bio": "11 hours 46 minutes and counting."
+  },
+  "@min.after.school": {
+   "name": "Min",
+   "species": "aged about eleven",
+   "bio": "my brother is not allowed on this"
+  },
+  "@val.salon": {
+   "name": "Val",
+   "species": "salon owner",
+   "bio": "All booked Saturday."
+  },
+  "@night.caretaker": {
+   "name": "Ambrose",
+   "species": "night caretaker",
+   "bio": "Keys under the blue mug."
+  },
+  "@dialup.reliquary": {
+   "name": "The Archivist",
+   "species": "dusty bookworm",
+   "bio": "Preserving the oldest reposts in the sector."
+  },
+  "@pel.vale": {
+   "name": "Pel",
+   "species": "Kev's sister",
+   "bio": "Family stuff. Mostly Nan."
+  },
+  "@kev.and.io": {
+   "name": "Kev and Io",
+   "species": "a couple",
+   "bio": "We did the front room."
+  },
+  "@pigeon.supplement": {
+   "name": "The Sunday Supplement",
+   "species": "weekend paper",
+   "bio": "Funnies every Sunday."
+  },
+  "@cress.upstairs": {
+   "name": "Cress",
+   "species": "upstairs neighbour",
+   "bio": "Flat 3. The moon visits."
+  },
+  "@ru.airfield": {
+   "name": "Ru",
+   "species": "airfield scientist",
+   "bio": "I do not have the figures."
+  },
+  "@medlar.lanes": {
+   "name": "Medlar Lanes",
+   "species": "old bowling alley",
+   "bio": "Open late since forever."
+  },
+  "@enda.and.son": {
+   "name": "Enda and Son",
+   "species": "market stall",
+   "bio": "In town till four."
+  },
+  "@belltone": {
+   "name": "Belltone",
+   "species": "marble collector",
+   "bio": "Missing the green."
+  },
+  "@soundings.ivo": {
+   "name": "Ivo",
+   "species": "night sounder",
+   "bio": "Port lamp only."
+  },
+  "@tavi.and.lin": {
+   "name": "Tavi and Lin",
+   "species": "siblings",
+   "bio": "Shows at six. Two pebbles."
+  }
+ }
+}

@@ -6,7 +6,7 @@ Builds data/posts.json for the Signal feed from the prepared media and the sets.
 
 Reads:
   data/media.json          made by prepare_media.py
-  data/sets.json           the approved grouping (falls back to data/sets.proposed.json)
+  data/sets.json           the approved grouping of pictures into posts (approved 4 December 2026)
   data/exclude.json        artwork left out on purpose
   data/captions.json       titles, captions, accounts and comments per set (stage 3; optional)
 
@@ -33,9 +33,9 @@ def main():
     flagged = {f["id"] for f in load(sets_file, {}).get("flagged", [])}
     captions = load("captions.json", {}).get("posts", {})
 
-    def item(m):
+    def item(m, alt=None):
         out = {"type": m["type"], "w": m["w"], "h": m["h"], "src": m["src"],
-               "alt": m.get("alt") or m["notes"].get("alt") or ""}
+               "alt": alt or m.get("alt") or m["notes"].get("alt") or ""}
         if m.get("thumb"):
             out["thumb"] = m["thumb"]
             out["thumbW"] = m.get("thumbW")
@@ -52,6 +52,7 @@ def main():
         used.update(m["id"] for m in ms)
         key = f"s{n + 1:03}"
         c = captions.get(key, {})
+        alts = c.get("alts") or []
         first = ms[0]["notes"]
         posts.append({
             "id": key,
@@ -62,7 +63,7 @@ def main():
             "sponsored": c.get("sponsored", False),
             "comments": c.get("comments", []),
             "placeholder": "account" not in c,
-            "items": [item(m) for m in ms],
+            "items": [item(m, alts[i] if i < len(alts) else None) for i, m in enumerate(ms)],
         })
 
     for m in media.values():
@@ -72,9 +73,27 @@ def main():
             posts.append({"id": key, "set": "video", "account": c.get("account", "@channel.static"),
                           "title": c.get("title", "Signal test"), "caption": c.get("caption", ""),
                           "sponsored": False, "comments": c.get("comments", []), "placeholder": "account" not in c,
-                          "items": [item(m)]})
+                          "items": [item(m, (c.get("alts") or [None])[0])]})
 
     accounts = load("accounts.json", {"accounts": {}})["accounts"]
+    # An avatar is a crop of one of the account's own pictures: turn post + item into that picture's file.
+    by_id = {p["id"]: p for p in posts}
+    for h, a in accounts.items():
+        av = a.get("avatar")
+        if not av or "post" not in av:
+            continue
+        it = by_id.get(av["post"], {}).get("items", [])
+        if av.get("item", 0) < len(it):
+            pic = it[av.get("item", 0)]
+            a["avatar"] = {"src": pic.get("thumb") or pic.get("poster") or pic["src"],
+                           "x": av.get("x", 50), "y": av.get("y", 50), "zoom": av.get("zoom", 2),
+                           "ar": round(pic["w"] / pic["h"], 4)}
+        else:
+            print(f"warning: avatar for {h} points at a missing picture")
+            del a["avatar"]
+    unknown = sorted({h for p in posts for h in [p["account"]] + [c["account"] for c in p["comments"]]} - set(accounts))
+    if unknown:
+        print("warning: accounts not in accounts.json:", ", ".join(unknown))
     out = {"_note": "Made by tools/build_posts.py from the sets and captions. Edit captions in data/captions.json, "
                     "then re-run the script.", "accounts": accounts, "posts": posts}
     (DATA / "posts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))

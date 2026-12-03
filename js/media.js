@@ -21,7 +21,7 @@ function placeholderSVG(item, label) {
 // Where processed media lives (data/config.json). One setting, so media can move to R2 later.
 let BASE = '';
 export function setMediaBase(b) { BASE = b || ''; }
-const url = p => (p && !/^(https?:|data:|blob:)/.test(p) ? BASE + p : p);
+export const url = p => (p && !/^(https?:|data:|blob:)/.test(p) ? BASE + p : p);
 
 export function mediaEl(item, { large = false, label = 'SIGNAL', tileW = 0 } = {}) {
   if (item.type === 'video') {

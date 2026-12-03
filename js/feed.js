@@ -30,7 +30,8 @@ function tileEl(post) {
   const tile = document.createElement('button');
   tile.className = 'tile';
   tile.type = 'button';
-  const who = state.accounts[post.account]?.name || post.account;
+  const n = state.accounts[post.account]?.name;
+  const who = n && n !== 'unknown' ? n : post.account;
   tile.setAttribute('aria-label', `${post.title || 'Post'} by ${who}${post.items.length > 1 ? `, ${post.items.length} items` : ''}`);
 
   const media = document.createElement('div');
