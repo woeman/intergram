@@ -55,7 +55,7 @@ Intergram is a parody photo-sharing app from another dimension: the visitor has 
 The first edition (O1) has many caricatures of real celebrities and parodies of named franchises. The owner chose to leave all of those out (85 pictures, listed in `data/exclude.json`). Apply the same rule to new batches: flag any picture whose notes name a real person, show, channel, brand or team.
 
 ## Feed names (chosen 4 December 2026)
-Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space scroll). Code and URLs keep the plain ids feed, forum, market and drift.
+Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space scroll). Code and URLs keep the plain ids feed, forum, market and drift. Uplink (business network, added 3 December 2026) has the id work.
 
 ## Media pipeline
 - `tools/prepare_media.py` makes WebP grid (480 px) and large (1,600 px) versions plus 720p MP4s into `media/` (gitignored) and writes `data/media.json` (gitignored; it holds old notes that name real people). Set `INTERGRAM_CACHE` to put the PDF/zip extraction cache elsewhere.
@@ -101,3 +101,10 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 - Visitor handles are random (`@quiet.tern`) until they pick one. A handle that matches a cast member gets a number added.
 - An AI writer for replies was considered and not used: it would need a paid API key and a small server, and would send visitors' words off the device.
 - Pile-ons (the owner asked for "slightly unhinged", 3 December 2026): on the visitor's first comment, and on about half after that, three or four haters arrive (@that.never.happened gaslights, @well.actually.vorn disagrees, @grudge.moss is hostile, @ratio.kreb mocks), a defender steps in because the visitor has a Human tag and humans are "less developed" (@prof.ostrander or @human.welfare), they argue for a while, then a moderator (@the.hive.mods or @orbitbot) posts a notice and every comment in the fight shows as removed. The visitor's own comments are never removed. These accounts never appear as ordinary replies. Lines live in `data/replies.txt` (role:, attack:, defend:, remove:). Keep the hostility PG and silly.
+
+## Uplink, the business feed (added 3 December 2026)
+- A fifth tab parodying a professional network: private-equity squid, bossgirl mantises, sycophants of Halcyon-Vex Multigalactic, and the five-billion-strong hivemind at the audit firm Countless & Co. Route `#/work`; code in `js/uplink.js`, styles in `css/uplink.css` (all classes start `up-`).
+- Writing lives in `data/uplink.txt` (profiles, posts, comments, news headlines), built to `data/uplink.json` by `python3 tools/build_uplink.py`, which warns about missing profiles and pictures. The format is explained at the top of the .txt. Post ids (u001...) come from the order in the file, so add new posts at the end.
+- Uplink-only characters have painted SVG headshots drawn from a `look:` line (`js/headshot.js`); Signal cast members keep their Signal avatars. Videos are talking headshots with burnt-in subtitles (`say:` lines), not real video files. A `pic:` borrowed from someone else's Signal post shows "Borrowed from Signal".
+- One column, shuffled and endless; never the same author twice in a row. A right-hand news column from 1120px, the visitor's guest card from 1400px; on narrower screens the news is woven into the feed.
+- Endorse, repost, connect and poll votes are kept with localStorage (`upReacts`, `upReposts`, `upConnects`, `upVotes`). Send, Apply, Learn more and Request a proposal never go anywhere; they explain why in a toast.

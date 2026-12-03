@@ -8,9 +8,10 @@ import { initForum, show as showForum } from './forum.js';
 import { initInbox } from './inbox.js';
 import { initMarket, show as showMarket } from './market.js';
 import { initAds } from './ads.js';
+import { initUplink, showUplink, stopUplink } from './uplink.js';
 import { initDrift, startDrift, stopDrift, setDriftOpen } from './drift.js';
 
-const TABS = ['feed', 'forum', 'market', 'drift'];
+const TABS = ['feed', 'forum', 'market', 'work', 'drift'];
 let ready = false;
 const scrolls = {};      // where each page was scrolled to, so Back returns to the same spot
 let lastHash = '';
@@ -31,6 +32,7 @@ function route() {
   if (active === 'forum') showForum(rest);
   if (active === 'market') showMarket(rest);
   if (active === 'feed') { document.title = 'Intergram'; feedShown(); }
+  if (active === 'work') showUplink(); else stopUplink();
   if (active === 'drift') { document.title = 'Drift · Intergram'; startDrift(); } else stopDrift();
   window.scrollTo(0, scrolls[lastHash] || 0);
 }
@@ -88,16 +90,17 @@ async function start() {
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
   const get = async (f, fallback) => { try { return await (await fetch('data/' + f)).json(); } catch { return fallback; } };
-  const [data, forum, market, ads, drift, replies] = await Promise.all([
+  const [data, forum, market, ads, drift, replies, uplink] = await Promise.all([
     get('posts.json', { posts: [], accounts: {} }), get('forum.json', { communities: [], threads: [] }),
     get('market.json', { listings: [] }), get('ads.json', { ads: [] }), get('drift.json', {}),
-    get('replies.json', { voices: {}, topics: [], awards: [] }),
+    get('replies.json', { voices: {}, topics: [], awards: [] }), get('uplink.json', { profiles: {}, posts: [], news: [] }),
   ]);
   setAccounts(data.accounts);
   initForum(forum, replies);
   initInbox();
   initMarket(market, data.posts);
   initAds(ads.ads);
+  initUplink(uplink, data.posts, data.accounts, p => openPost(p, data.accounts));
   initDrift(drift, data.posts);
   setDriftOpen(p => openPost(p, data.accounts));
   initFeed(data, {

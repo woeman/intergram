@@ -1,0 +1,1035 @@
+# Uplink, the professional network for every dimension.
+#
+# How this file works. There are three kinds of block.
+#
+#   === profile @handle      (one per account that posts or comments on Uplink)
+#   name: Ulric Marrow
+#   species: vampire squid
+#   headline: Managing Partner at Gravewell Capital | ...
+#   degree: 3rd+            (1st, 2nd, 3rd+, Following, or Company)
+#   followers: 41,200
+#   services: Service name | price ; Another service | price   (adds a "View my services" link)
+#   ring: HIRING            (optional: words printed round the edge of their picture)
+#   look: head=dome skin=#6d2f4a eyes=2 ...   (how their painted headshot is drawn; see js/headshot.js)
+#   Accounts that already exist in data/accounts.json only need a headline and degree;
+#   their name and picture come from Signal.
+#
+#   === post @handle
+#   age: 6h
+#   kind: text, pic, selfie, video, chart, quote, milestone, cert, poll, doc, meme, job or promo
+#   stats: 512 25 6         (reactions, comments, reposts)
+#   reacts: endorse applaud insight   (the three reaction icons shown; also: synergy, ascend, love)
+#   tags: #Grit #Leadership
+#   Then the post text. Blank lines make paragraphs.
+#   Extra lines for some kinds (put them before the text):
+#     pic: s026:0                        picture 1 of Signal post s026
+#     backdrop: gate                     selfie background: studio, office, gate or boardroom
+#     say: The biggest lie | lie         video subtitle | the big word shown over the video
+#     chart: 1,3,8,22 | Q1,Q2,Q3,Q4 | Value unlocked (bn cr)
+#     quote: You are not stuck.
+#     title: / at:                       milestone and cert cards
+#     option: Hunger | 81                poll option and its percentage
+#     slide: Heading | text              doc slides, swiped sideways
+#     panel: TITLE | line one | line two | look   meme panels (look is a headshot)
+#     job: Title | Company | Where | Openings
+#     cta: Line of text | web address | button words   (promo footer, never links anywhere)
+#   --- comments
+#   @handle: comment text
+#
+#   === news
+#   Headline | 4h | 18,204 readers
+#
+# After editing, run:  python3 tools/build_uplink.py
+
+# ---------------------------------------------------------------- the cast
+
+=== profile @gravewell.marrow
+name: Ulric Marrow
+species: vampire squid
+headline: Managing Partner at Gravewell Capital | We find beloved family moons and unlock their value | Board member, 31 moons (formerly)
+degree: 3rd+
+followers: 88,410
+services: Exit planning for your grandparents' moon | 0 cr upfront, 94% after ; Turnaround (we turn it around, then sell it) | 40,000 cr ; Value creation workshop | 9,000 cr per tentacle
+look: head=dome skin=#7b3552 eyes=2 eyesize=1.2 tentacles=1 suit=#1b1d26 shirt=#d9d2c3 tie=#7d1f2a mouth=flat brow=1
+
+=== profile @dax.vell
+name: Daxon Vell
+species: sand lizard
+headline: Principal at Gravewell Capital | Deal flow | Ex-consultant | Ivory Spire Academy, super summa cum laude
+degree: 2nd
+followers: 12,903
+look: head=tall skin=#c99a5c eyes=2 cap=#efe6d2 mouth=grin suit=#a98a5a shirt=#232a3a frill=1
+
+=== profile @kael.intern
+name: Kael
+species: mealworm larva
+headline: Investment Intern at Gravewell Capital (unpaid, third year) | Hungry to learn | Hungry generally
+degree: 2nd
+followers: 214
+look: head=tall skin=#e6cf96 eyes=2 eyesize=.8 mouth=smile suit=#3a3f52 shirt=#f0ece0 tie=#4a6fa5 segments=1 glasses=1
+
+=== profile @nyxa
+name: Nyxa Vantorr
+species: praying mantis
+headline: Founder and Chairwoman of Devour.co | Author of 'Eat What You Kill' | I build leaders (and then I absorb them)
+degree: Following
+followers: 2,904,551
+services: Mindset intensive, 3 days, no sleep | 9,999 cr ; One-to-one mentorship (you will not survive it) | price on asking ; Keynote: Empathy Is a Cost Centre | 60,000 cr
+look: head=tri skin=#8fbf6a eyes=2 eyesize=1.5 hair=long haircol=#1c1816 suit=#141414 shirt=#141414 pearls=1 mouth=smirk antennae=2
+
+=== profile @queen.sabline
+name: Sabline Hex
+species: queen wasp
+headline: CEO of The Nest | 40,000 direct reports, all of them my children | Founder of the 5am Club (it was 3am)
+degree: 2nd
+followers: 640,112
+look: head=tri skin=#e2b437 eyes=2 eyesize=1.3 hair=bob haircol=#24201a stripes=1 antennae=2 suit=#e8e1d0 shirt=#1d1d1d mouth=smirk
+
+=== profile @pim.talent
+name: Pim Harrowgate
+species: tree frog
+headline: Early Careers Talent Partner at Countless & Co. 🌱 Helping the next two billion graduates find their place (it is a desk)
+degree: 3rd+
+followers: 31,044
+ring: HIRING
+look: head=round skin=#5fb36f eyes=2 eyesize=1.3 mouth=smile suit=#f2c6a0 shirt=#ffffff lanyard=1
+
+=== profile @we.ledger9
+name: We of Ledger Hive Nine
+species: hivemind, about five billion
+headline: Senior Associate (all of us) at Countless & Co. | Chartered Accountants x 5,000,000,000 | Our views are our own (we share one)
+degree: 1st (all of them)
+followers: 5,000,000,412
+look: head=hex skin=#cfa94c eyes=5 eyesize=.7 mouth=flat suit=#30364a shirt=#e9e4d6 tie=#2e5e4e hive=1
+
+=== profile @countless.co
+name: Countless & Co.
+species: company
+headline: Interdimensional audit and assurance | 5,000,000,000 colleagues | One opinion | Est. before numbers
+degree: Company
+followers: 9.2B
+look: logo=C&C logocol=#2e5e4e
+
+=== profile @halcyon.vex
+name: Halcyon-Vex Multigalactic
+species: company
+headline: We make 61% of everything. You're welcome.
+degree: Company
+followers: 61B
+look: logo=HV logocol=#3a3f8f
+
+=== profile @tobble.gleam
+name: Tobble Gleam
+species: moon jellyfish
+headline: Senior Vice Associate Director of Synergy at Halcyon-Vex Multigalactic | 40 rotations and counting | Proud Vexer | Opinions are Halcyon-Vex's
+degree: 2nd
+followers: 3,118
+look: head=dome skin=#b9c9e6 eyes=2 glasses=1 mouth=smile suit=#3a3f8f shirt=#ffffff tie=#e2b437 tentacles=1 glow=1
+
+=== profile @quentin.spool
+name: Quentin Spool
+species: barnacle
+headline: 📊 Helping frustrated investors beat their benchmark | Compounding since I attached to this rock
+degree: 3rd+
+followers: 7,601
+services: Portfolio review | 300 cr ; Patience coaching (12 years minimum) | 40 cr a year ; Benchmark beating, guaranteed or your benchmark back | 900 cr
+look: head=round skin=#bdb29e eyes=1 eyesize=1.4 glasses=1 mouth=flat suit=#2a3a4a shirt=#dfe6ee tie=#9a2f2f crust=1
+
+=== profile @seraph.prism
+name: Seraph Lumenwright
+species: crystalline entity
+headline: Chief Visionary Officer | I don't have a CV, I have a trajectory | Speaker | Disruptor of disruptors
+degree: 3rd+
+followers: 205,000
+look: head=hex skin=#9fd8e8 eyes=3 mouth=smirk suit=#ffffff shirt=#ffffff glow=1 turtleneck=1
+
+=== profile @coach.saffi
+name: Saffi Lumen
+species: nudibranch
+headline: Executive coach | I help leaders find their 'why' (it's money) | Breathwork for the boardroom
+degree: 2nd
+followers: 18,230
+services: Discovery call | 400 cr ; Finding your why (3 sessions) | 4,000 cr ; Boardroom breathwork, per lung | 250 cr
+look: head=round skin=#c86fb4 eyes=2 mouth=smile hair=frills haircol=#f29a3c suit=#f5efe3 shirt=#f5efe3 earring=1
+
+=== profile @people.at.devour
+name: Glenda Prawle
+species: hagfish
+headline: Chief People Officer at Devour.co | Building a culture of belonging (to Nyxa)
+degree: 3rd+
+followers: 9,887
+look: head=tall skin=#c9909a eyes=2 eyesize=.9 mouth=smile suit=#5b2a3a shirt=#f2e6e6 hair=bun haircol=#6b4a3a glasses=1
+
+=== profile @zib.founds
+name: Zib
+species: slime mould
+headline: Founder (11 times, 0 exits) | Ex-ex-founder | Building in public, failing in public, sleeping in the office
+degree: 2nd
+followers: 4,402
+look: head=blob skin=#b6c43e eyes=3 mouth=grin suit=#4a4a4a shirt=#4a4a4a hoodie=1
+
+=== profile @argus.recruits
+name: Argus Fennick
+species: forty-eyed scallop
+headline: Senior Talent Acquisition Lead | I have seen your profile (with all 40 eyes) | Let's jump on a quick call
+degree: 3rd+
+followers: 52,000
+ring: HIRING
+look: head=round skin=#e0a77a eyes=9 eyesize=.5 mouth=smile suit=#24324a shirt=#ffffff tie=#d9824a shell=1
+
+=== profile @brine.o
+name: Brine-O
+species: company
+headline: The official hydration of Gorrow Dynamo FC and, now, your C-suite
+degree: Company
+followers: 4.4M
+look: logo=B-O logocol=#1f6f8b
+
+# people Signal visitors already know
+
+=== profile @honk.capital
+headline: Founder and CEO, Honk Capital | Father of one egg | Thought leader (self-appointed) | Ex-pond
+degree: 2nd
+followers: 1,902
+look: head=tall skin=#f1ede2 eyes=2 eyesize=.9 beak=#e9a13a mouth=flat brow=1 suit=#2a3a5a shirt=#ffffff tie=#d9824a
+
+=== profile @yield.prophet
+headline: Landlord | Passive income educator | I teach you to rent out the back of your shell
+degree: 3rd+
+followers: 14,770
+services: Back Room Billionaire (the course) | 499 cr ; One-to-one shell audit | 120 cr ; Lodger matching | 10% of rent, forever
+
+=== profile @macro.oracle
+headline: Chief Economist (independent) | Predicted 14 of the last 2 tide reversals | Views my own, sadly
+degree: 3rd+
+followers: 61,300
+
+=== profile @wellness.by.quill
+headline: Corporate wellness facilitator | Hydrate through your spines | Available for offsites
+degree: 2nd
+followers: 8,040
+
+=== profile @understudy.gil
+headline: Understudy | Ready if needed | Open to work
+degree: 1st
+followers: 77
+ring: READY IF NEEDED
+
+=== profile @thrumbert.p.o
+headline: RETIRED. 480 YEARS IN SNAIL MAIL. NO TIME WASTERS.
+degree: 2nd
+followers: 12
+
+=== profile @ysolde.oblong
+headline: ELDER. INVESTOR. OWNER OF A SPARE SHELL.
+degree: 3rd+
+followers: 40
+
+=== profile @prof.ostrander
+headline: Chair of Primitive Life, Gorrowmere Institute | Author | Keynotes on 'Why Humans Can't Scale'
+degree: 3rd+
+followers: 33,000
+
+=== profile @moonbag.mavis
+headline: Web 9 founder | Early on $GLOOP | Open to investment (please)
+degree: 2nd
+followers: 2,011
+
+=== profile @nan.quorra
+headline: RETIRED. GRANDMOTHER OF 212. PLEASE RING.
+degree: 3rd+
+followers: 212
+
+=== profile @human.welfare
+headline: Humans are a protected species in Sector Nine. Please don't tap the glass.
+degree: Company
+followers: 300,000
+
+=== profile @kickflip.kreel
+headline: Skater | is this still available
+degree: 3rd+
+followers: 900
+
+=== profile @gob.4
+headline: egg club since forever. not looking for work
+degree: 3rd+
+followers: 61
+
+=== profile @vesper
+headline: Vesper.
+degree: Following
+followers: 1,100,000
+
+# ---------------------------------------------------------------- posts
+
+=== post @dax.vell
+age: 8h
+kind: selfie
+backdrop: gate
+stats: 4210 388 61
+reacts: endorse applaud love
+SMILING WITH ALL THREE MOUTHS BROTHA!
+For those asking, I'm headed to Tarn Major for deal flow purposes.
+
+Spaceports always take me back to my consulting days. Every Monday I'd fly out to a little family moon and explain that their 300-year-old bakery was "sub-scale". By Friday it was a dashboard. By the next Monday the dashboard was sub-scale too.
+
+For those asking about the luggage: it's my old skin. I shed on the shuttle. I don't check it in because I like to keep my past self close, and also it's carry-on size.
+
+Anyway, if you're on Tarn Major and your family business has "heart", message me. I can have that removed by Thursday.
+--- comments
+@kael.intern: Living the dream Dax!! 🙌 Can I carry the skin?
+@dax.vell: Kael you're not on this trip
+@kael.intern: I know. I'm in your carry-on. I'm doing diligence.
+@nan.quorra: YOUNG MAN PUT SOME SHOES ON. QUORRA FITCH-UNWIN
+
+=== post @pim.talent
+age: 5h
+kind: pic
+pic: s066:0
+stats: 1288 97 44
+reacts: endorse celebrate insight
+tags: #CountlessCareers #GraduateIntake #OneOfUs #EarlyCareers
+Consider this your final call to stop leaving that Countless & Co. application open in another dimension! 🚨
+
+A number of 3027 graduate intakes are still open, but some cohorts fill faster than others (the Tuesday cohort is already 400 million deep), so if you've found a role that genuinely fits your interests, I really wouldn't leave it much longer.
+
+My advice is still the same though: don't apply just because something is open. Have a proper look at the work, the team and what the role actually asks for. Then ask yourself whether you can clearly explain why you want to become a very small part of a very large mind.
+
+If the answer is yes, apply ✅
+If the answer is no, apply anyway. You will be gently absorbed into the yes.
+
+And if you'd like a second opinion on fit, interviews, assessment centres or the merging process in general, feel free to message me. Always happy to help where I can! 🌱
+--- comments
+@we.ledger9: We remember our assessment centre. We remember all five billion of them, at once. It was lovely.
+@understudy.gil: Is there an understudy programme?
+@pim.talent: Hi Gil! Everyone at Countless is an understudy for everyone else 🌱
+@understudy.gil: So I'd finally go on?
+@pim.talent: You'd go on as about one five-billionth of the show!
+
+=== post @we.ledger9
+age: 1d
+kind: cert
+title: Chartered Accountant (x5,000,000,000)
+at: Institute of Interdimensional Accountants
+stats: 5000000000 12 4
+reacts: celebrate endorse synergy
+tags: #Grateful #Teamwork #CharteredAccountant #CountlessAndCo
+We are thrilled to share that we have passed our final exams! 🎉
+
+All five billion of us sat the paper at the same time and we all got exactly the same mark, which our examiners described as "statistically upsetting" and "please stop looking at us".
+
+People ask what it's like to work in a team of five billion. Honestly? It's the most rewarding thing we've ever done. There's no office politics, because there is only one opinion. There's no "reply all", because we are all. When one of us finishes a reconciliation, we all feel it, like a warm bath, or a ledger that balances first time.
+
+Huge thanks to our managers, who are also us, and to our mentor, who is us from slightly earlier.
+
+On to the next chapter. (We have already read it.)
+--- comments
+@pim.talent: So proud of you all!! 🌱 Each of you. All of you.
+@we.ledger9: Thank you Pim. We felt that.
+@tobble.gleam: Congratulations!! At Halcyon-Vex we also have a team. It is nine people. We are very close.
+@thrumbert.p.o: I HAVE AUDITED MY OWN SHELL FOR 480 YEARS WITHOUT SITTING ANY EXAM. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== post @nyxa
+age: 1d
+kind: video
+say: The biggest lie | lie
+say: people tell themselves | themselves
+say: is that they need | need
+say: a lunch break | lunch
+say: I haven't had lunch | lunch
+say: in eleven years | eleven
+say: I eat my competitors | competitors
+say: metaphorically | metaphorically
+say: mostly | mostly
+stats: 6021 640 270
+reacts: endorse love insight
+The biggest lie people tell themselves 🎥
+
+Watch to the end. Then watch it again. Then ask yourself who you'd be if you never stopped. 🔥
+
+My masterclass "Eat What You Kill" opens to forty new founders this week. Last cohort, forty went in and eleven came out stronger. The other twenty-nine are in a better place (our Chorlax office, it has no windows).
+--- comments
+@queen.sabline: Love this. I haven't had lunch in twelve years. 🐝
+@nyxa: Thirteen for me, Sabline. I lied in the video. Growth.
+@coach.saffi: Such powerful energy Nyxa 💛 What's your "why"?
+@nyxa: Who.
+
+=== post @gravewell.marrow
+age: 2d
+kind: text
+stats: 2240 913 120
+reacts: endorse applaud insight
+tags: #PrivateEquity #ValueCreation #FamilyBusiness
+Delighted to announce that Gravewell Capital has completed its acquisition of Nana Porrick's Dumpling House, a beloved family moon in the Mire Belt, est. 2711. 🥟
+
+Nana built something truly special: forty generations of loyal customers, recipes passed down by hand, a dining room where everyone knows your name.
+
+We see enormous potential to unlock value.
+
+Over the next quarter we'll be streamlining the menu (to one dumpling), modernising the dining room (removing it) and moving the recipes into the cloud (selling them). Nana will stay on as Chief Heritage Officer for six weeks, after which she will be a much-loved story we tell on our website.
+
+Excited for this next chapter. 🙏
+--- comments
+@kael.intern: So inspiring to watch this deal close from the inside 🙌 (I was inside the dumpling steamer. Doing diligence.)
+@tobble.gleam: Congratulations Ulric! Halcyon-Vex owns the other 61% of the Mire Belt so we're neighbours!!
+@nan.quorra: MY GRANDSON TOOK ME TO PORRICK'S FOR MY 500TH. WHAT HAVE YOU DONE. QUORRA FITCH-UNWIN
+@gravewell.marrow: Thank you for your feedback, Quorra. We've passed it to the value team.
+
+=== post @quentin.spool
+age: 6h
+kind: meme
+panel: THE ELDERS | 2826: 100 cr | 3026: 160 billion cr | head=round skin=#9b8f6e eyes=2 eyesize=.7 glasses=1 mouth=flat suit=#5a4a3a shirt=#d8ccb0 wrinkles=1
+panel: $GLOOP TRADERS | 19:50: 100 cr | 20:26: 1.60 cr | head=blob skin=#a7b98a eyes=3 mouth=grin suit=#3a3a3a shirt=#3a3a3a hoodie=1
+stats: 512 25 6
+reacts: endorse love applaud
+tags: #Investing #Compounding #Patience
+The Elder Tortoises of Gorrowmere spent two centuries demonstrating the power of compounding. 📊📊📊📊
+
+Meanwhile some of you bought $GLOOP at 19:50 and checked it at 20:26.
+
+Patience isn't a strategy. It's THE strategy. If you're a frustrated investor who'd like to beat their benchmark (and live to 600), my services are linked above.
+--- comments
+@ysolde.oblong: WHICH ELDER IS THIS. I WANT A CUT. YSOLDE MARROWGATE OBLONG
+@moonbag.mavis: bought more $GLOOP to show i'm not scared
+@quentin.spool: Mavis, that's the opposite of what the post says
+@moonbag.mavis: bought more again
+
+=== post @tobble.gleam
+age: 3d
+kind: milestone
+title: 40 rotations
+at: Halcyon-Vex Multigalactic
+stats: 961 140 12
+reacts: celebrate love endorse
+tags: #ProudVexer #Gratitude #Loyalty #61PercentOfEverything
+40 rotations at Halcyon-Vex Multigalactic today! 🥹
+
+When I joined, I was a polyp. Literally. I was stuck to the underside of the Halcyon-Vex loading dock and someone gave me a lanyard by mistake. I never looked back (I don't have a back).
+
+Halcyon-Vex has given me everything. My desk. My lanyard. My tank. My personality. When people ask what I'd be without Halcyon-Vex, I genuinely can't picture it, and I've been asked not to try.
+
+Thank you to the leadership team for 40 rotations of vision, and for the commemorative paperweight, which I am also the shape of.
+
+Here's to 40 more!
+--- comments
+@halcyon.vex: Thank you for your service, Employee 0000000000000000041. 💙
+@tobble.gleam: THEY KNOW MY NUMBER!!!!
+@seraph.prism: Loyalty is just ambition that forgot to leave.
+@tobble.gleam: Thank you Seraph!! Saving this.
+
+=== post @halcyon.vex
+age: 4d
+kind: chart
+chart: 12,19,33,47,61 | 2626,2726,2826,2926,3026 | Share of everything (%)
+stats: 88104 4001 1200
+reacts: endorse insight synergy
+tags: #AnnualReport #Humility
+Our annual report is out, and the theme this year is Humility. 🌱
+
+This year Halcyon-Vex made 61% of everything: 61% of the soap, 61% of the moons, 61% of the weather and, as of last Tuesday, 61% of Tuesday.
+
+We couldn't have done it without our 900 trillion Vexers, our partners and you, the customer, of whom we also own 61%.
+
+Read the full report (it is also 61% of all reports).
+--- comments
+@tobble.gleam: So proud to be part of the 61%!!!
+@macro.oracle: My models predicted 58%. I was wrong, which means the tide is turning.
+@human.welfare: Could you confirm Humans are in the other 39%?
+@halcyon.vex: We'll get back to you. 💙
+
+=== post @queen.sabline
+age: 9h
+kind: text
+stats: 3877 1022 302
+reacts: endorse ascend insight
+tags: #MorningRoutine #Leadership #Hustle
+My 3am routine, since a few of you asked: 🐝
+
+3:00 Wake up. Don't stretch. Stretching is for people who plan to relax.
+3:05 Cold plunge (liquid nitrogen).
+3:20 Gratitude journal. Today I'm grateful for my 40,000 direct reports, who are all my children, and who are all, as of this morning, on a performance plan.
+3:30 Lay 200 eggs. Hire them.
+4:00 Sting one thing I'm afraid of.
+4:05 Breakfast: a vision board.
+
+People say I'm "intense". I say I'm a queen in a world of drones. Literally. Most of my staff are drones. It's on their name tags.
+
+What's YOUR morning routine? Comment below. I'll be reading them all and making notes on your file.
+--- comments
+@coach.saffi: Love this energy Sabline!! What's your "why"?
+@queen.sabline: Fear.
+@understudy.gil: My morning routine is waiting by the phone in case the lead is ill. Eleven years now. Open to work.
+@queen.sabline: Noted on your file, Gil.
+
+=== post @kael.intern
+age: 12h
+kind: text
+stats: 402 61 3
+reacts: celebrate endorse love
+tags: #Grateful #Internship #HungryToLearn
+I'm thrilled to share that I've been invited back for a third unpaid year as an Investment Intern at Gravewell Capital! 🎉
+
+When I started, I was a larva. I'm still a larva, but now I'm a larva with a lanyard.
+
+Things I've learned:
+1. Your network is your net worth (my net worth is 2 cr and a lanyard).
+2. Never eat at your desk. Ulric will want some.
+3. Deal flow never sleeps, so neither do I. I pupate in the stationery cupboard on weekends.
+
+Huge thanks to Ulric Marrow for believing in me, and for letting me keep my desk, which is the box the printer came in.
+--- comments
+@gravewell.marrow: Proud of you, Karl.
+@kael.intern: It's Kael 🙏 but thank you so much!!
+@gravewell.marrow: Noted, Karl.
+
+=== post @argus.recruits
+age: 4m
+kind: text
+stats: 39 2 0
+reacts: endorse
+tags: #Hiring #Recruitment #Opportunity
+I've looked at your profile. With all 40 eyes. 👀
+
+Hi {FirstName}, I came across your background and I think you'd be a GREAT fit for an exciting opportunity with my client, a fast-growing Series Z conglomerate (you've heard of them, they made your shoes).
+
+The role: Head of Everything (Interim)
+Location: on site, in all locations at once
+Salary: competitive (they'll compete to give you less)
+Benefits: a lanyard, unlimited leave (unenforceable), a pod
+
+Please note this message was not sent to just you. It was sent to every being in Sector Nine, including the sun.
+
+Let's jump on a quick nine-hour call!
+--- comments
+@thrumbert.p.o: I HAVE RECEIVED THIS FOUR HUNDRED TIMES. I AM 480. I DO NOT WANT TO BE HEAD OF EVERYTHING. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@argus.recruits: Hi Thrumbert! Great to hear you're interested. Are you free in nine minutes?
+
+=== post @understudy.gil
+age: 2d
+kind: text
+stats: 18 9 0
+reacts: endorse love
+tags: #ReadyIfNeeded #OpenToWork #Theatre
+After eleven years as understudy to the lead in "The Whale of Gorrowmere", I'm excited to share that I am still ready if needed. 🎭
+
+In that time I have learned every line, every cue and every rope. I have warmed up 4,019 times. I have not gone on once. The lead has never been ill. I have, privately, been ill a lot.
+
+I'm now open to new opportunities: understudy, stand-by, emergency cover or "just in case". I bring reliability, discretion and a costume that fits nobody.
+
+I'm happy to start immediately, or not, as required.
+--- comments
+@vesper: Vesper has never been ill. Vesper does not intend to start.
+@pim.talent: Hi Gil! Countless & Co. has two billion openings. Would you like to be one five-billionth of something? 🌱
+@understudy.gil: Only if the other 4,999,999,999 are ill.
+
+=== post @honk.capital
+age: 1d
+kind: doc
+slide: 7 things my egg taught me about B2B sales | A thread for founders. Swipe →
+slide: 1. Sit on it | The best deals need warmth and patience. I have been sitting on this one for 41 days.
+slide: 2. Don't count your eggs | Count your pipeline instead. My pipeline is also one egg.
+slide: 3. Every egg is a "no" | Until it's a "yes". Or an omelette. Pivot accordingly.
+slide: 4. It's not about you | It's about the egg. (It's about me.)
+slide: 5. Protect your downside | Hiss at anyone who comes near your downside.
+slide: 6. Nobody else gets it | My wife says "that's just an egg, Gander". She's not a founder.
+slide: 7. Follow for more | I post every day. The egg posts on Tuesdays.
+stats: 711 88 34
+reacts: insight endorse love
+tags: #Founders #Sales #Fatherhood #Honk
+I didn't expect fatherhood to make me a better closer. But here we are. 👇
+--- comments
+@coach.saffi: Love the vulnerability here Gander 💛
+@honk.capital: It's not vulnerability. It's leadership.
+@quentin.spool: Slide 2 is basically my whole philosophy
+@honk.capital: Please don't steal slide 2, Quentin.
+
+=== post @coach.saffi
+age: 7h
+kind: quote
+quote: You are not stuck. You are pre-unstuck.
+stats: 1630 140 211
+reacts: love insight endorse
+tags: #Coaching #Leadership #Breathwork
+Had a breakthrough with a client this morning. He's a senior partner at a firm that owns several moons, and he came to me feeling "empty".
+
+We sat with that. We breathed into it. After forty minutes I asked him: "What would you do if money didn't matter?"
+
+He said, "I would buy more moons."
+
+That's when I knew he'd found his why. 💛
+
+Breathwork for the boardroom: three spots left this quarter. Services linked above.
+--- comments
+@gravewell.marrow: Life-changing session. Bought two moons on the way home.
+@coach.saffi: So proud of you Ulric!! 💛
+
+=== post @zib.founds
+age: 3d
+kind: pic
+pic: s032:0
+stats: 2201 301 77
+reacts: endorse ascend love
+tags: #Grit #Founders #BuildInPublic
+This is a picture of me in year one. Living in a van. Carrying a harp I couldn't play. Pitching investors from the roof.
+
+Everyone said I was mad. They were right. Eleven start-ups later I have 0 exits, 0 credits and 1 harp.
+
+But here's what nobody tells you about failure: it's a lot of failing. Every day. Sometimes twice.
+
+People ask if I'd do it all again. I'm doing it all again right now. Start-up number twelve is a subscription service for harps.
+
+Grit isn't something you have. It's something you can't get rid of. 🚐🎵
+--- comments
+@understudy.gil: This is me. That's my harp. That's my van.
+@zib.founds: Grateful for the reminder that we're all the same story 🙏
+@understudy.gil: No, it's literally me. It's my photo.
+@zib.founds: Love this energy Gil. Let's connect.
+
+=== post @nyxa
+age: 3d
+kind: poll
+option: Empathy | 3
+option: Vision | 9
+option: Hunger | 81
+option: Having a lot of arms | 7
+stats: 5530 812 60
+reacts: insight endorse ascend
+Quick poll for my network. Which leadership quality matters most in 3027? Be honest. I'll know if you're not. 🔮
+--- comments
+@people.at.devour: Love this Nyxa! Empathy is so important to us at Devour.co (it came last, so we've let it go).
+@we.ledger9: We all voted Vision. We are a bit embarrassed.
+
+=== post @people.at.devour
+age: 1d
+kind: text
+stats: 640 1904 22
+reacts: endorse love
+tags: #Rightsizing #Culture #Family
+Today we said goodbye to some incredible members of the Devour.co family. 💛
+
+As part of our next phase of growth, we've made the difficult decision to rightsize. This means 900 team members will be transitioning to opportunities outside Devour.co, and in some cases outside the atmosphere.
+
+To those leaving: you are not a number. You were a number, and now you're not anything we're able to comment on.
+
+To those staying: we see you, and we have reduced the number of people who can see you.
+
+If you've been affected and you're looking for your next role, drop a comment below so this post gets more reach. 🙏
+--- comments
+@argus.recruits: Hi everyone affected! I have a great opportunity for all 900 of you. It is one job.
+@nyxa: Proud of how we handled this, Glenda. Please see me at 4.
+@people.at.devour: Of course! What's it about? 💛
+@nyxa: Rightsizing.
+
+=== post @seraph.prism
+age: 2d
+kind: text
+stats: 9022 612 1400
+reacts: insight ascend endorse
+tags: #Leadership #Mindset #Gravity
+I was floating past a black hole this morning when it hit me. 🕳️
+
+The black hole doesn't apologise for its mass. It doesn't ask permission to bend light. It simply pulls everything towards it and lets the universe adjust.
+
+That's leadership.
+
+Some people will call that "consuming everything nearby". I call it "gravity".
+
+Be the black hole. Agree? 👇
+--- comments
+@prof.ostrander: Black holes do not have leadership. They have mass. Humans make this mistake too.
+@tobble.gleam: Agree!!
+@seraph.prism: Thanks Tobble. You get it.
+@tobble.gleam: I don't, but I agree!!
+
+=== post @prof.ostrander
+age: 5d
+kind: text
+stats: 2104 451 88
+reacts: insight endorse applaud
+tags: #Keynote #Ascend3027 #PrimitiveLife
+Delighted to be speaking at Ascend 3027 next week on "Why Humans Can't Scale". 🪼
+
+Key takeaways:
+• Two hands is not a strategy.
+• Eight hours of sleep is a single point of failure.
+• Their meetings "could have been an email". Their emails could have been nothing.
+
+Humans are a fascinating, protected species and I say this with great respect, from a safe distance. Tickets linked. Please don't tap the glass during the talk.
+--- comments
+@human.welfare: Professor, the League would like to remind attendees that Humans are protected in Sector Nine and are doing their best.
+@prof.ostrander: Noted. Their best is the subject of my second talk.
+
+=== post @countless.co
+age: 2d
+kind: job
+job: Graduate Auditor (Merged) | Countless & Co. | Every dimension at once | 2,000,000,000 openings
+stats: 40211 2003 980
+reacts: endorse celebrate synergy
+tags: #Hiring #GraduateCareers #OneOfUs
+We're hiring! 🌐 Join the biggest team anywhere. Literally. We checked. We audited it.
+
+At Countless & Co. you'll bring your whole self to work, and then you'll leave it there, with ours. Graduates join one of our 9,000 Ledger Hives, where you'll learn from five billion colleagues at once.
+
+What we offer:
+✅ A shared sense of purpose (shared)
+✅ Flexible working (anywhere you like, as long as it's in the Hive)
+✅ A competitive salary, split five billion ways
+✅ Hot desks (all of them, at once)
+
+Apply today. Your future self already has. 🌱
+--- comments
+@we.ledger9: Best decision we ever made. We remember making it, all of us, together, in a big warm room.
+@understudy.gil: Do you need anyone ready if needed?
+@countless.co: Everyone here is ready if needed, Gil. That's the point.
+
+=== post @we.ledger9
+age: 4d
+kind: pic
+pic: s039:0
+stats: 5000000000 31 9
+reacts: synergy celebrate endorse
+tags: #TeamCulture #Offsite #WorkHardAuditHard
+Team offsite! 🙌
+
+Nothing beats getting the whole team in one room. Unfortunately there's no room that big, so we got the whole team into one thought.
+
+Today's agenda:
+• Icebreaker: everyone said their name. It was the same name.
+• Trust exercise: we fell backwards into ourselves.
+• Brainstorm: one idea, instantly unanimous, already actioned.
+• Team dinner: we all ordered the soup.
+
+Someone at the café asked if we were a cult. We laughed (in unison) and explained we're chartered accountants. They left very quickly. 💼
+--- comments
+@gob.4: thats my photo
+@we.ledger9: We know. We're grateful to you. We have audited your photo and it is fine.
+@gob.4: please stop auditing my photo
+
+=== post @yield.prophet
+age: 6d
+kind: pic
+pic: s026:0
+stats: 880 77 19
+reacts: endorse insight love
+tags: #PassiveIncome #Property #BackRoomBillionaire
+POV: you rent out the back of your shell and suddenly your shell is renting out you. 🐚
+
+Three years ago I was a crab with one shell and a dream. Today I'm a crab with one shell, a dream and a lodger in the back room paying 40 cr a week to look at the inside of my spine.
+
+Passive income isn't passive. It's aggressive income that's learned to sit still.
+
+Want to learn how I did it? My course "Back Room Billionaire" is open (it's in the back room).
+--- comments
+@kickflip.kreel: is this still available
+@yield.prophet: The back room? Yes. 40 cr. Bring your own light.
+@kickflip.kreel: cool just checking
+
+=== post @dax.vell
+age: 2d
+kind: cert
+title: Alumnus of the Decade
+at: Ivory Spire Academy
+stats: 1503 230 8
+reacts: celebrate applaud endorse
+tags: #Humbled #Grateful #Alumni
+Just been named "Ivory Spire Academy Alumnus of the Decade". 🏆
+
+Humbling. Truly. I'm very humble about it. I'm so humble that I'd like to thank myself for staying humble through this difficult time of winning.
+
+Not posting this for attention. I've also posted it on Signal, on Crosstalk and on the side of my shuttle.
+
+Back to work. (I never left.)
+--- comments
+@kael.intern: So deserved!!! 🏆🏆🏆
+@dax.vell: Thanks Kael. Did you print the 400 copies?
+@kael.intern: Yes. I'm sleeping on them.
+
+=== post @macro.oracle
+age: 1w
+kind: chart
+chart: 4,6,5,7,6,9,8,12 | Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8 | Tide-reversal signals (my own index)
+stats: 640 302 41
+reacts: insight endorse
+tags: #Markets #Outlook #TheTideIsTurning
+I have been saying this for fourteen quarters: the tide is about to turn. 📈
+
+Look at this chart. Don't ask what the numbers are. Feel them.
+
+When I'm right, remember you heard it here. When I'm wrong, remember that being wrong is just being right early.
+
+My full outlook is 400 pages long and has one sentence in it.
+--- comments
+@moonbag.mavis: this is bullish for $GLOOP
+@macro.oracle: Everything is bullish for $GLOOP, Mavis. That's what worries me.
+
+=== post @moonbag.mavis
+age: 11h
+kind: text
+stats: 44 31 1
+reacts: endorse ascend
+tags: #Founders #Web9 #Hiring
+Looking for a technical co-founder for my Web 9 start-up! 🚀
+
+The idea: like $GLOOP, but more.
+
+I bring vision, passion and 2,000 followers on Signal. You bring the code, the money, the office, the product, the customers and the other things.
+
+Equity: 0.5% (vesting over 80 years).
+
+Message me. Serious builders only. No time wasters.
+--- comments
+@zib.founds: I'm in. I've never had an exit and you've never had a product. Synergy.
+@thrumbert.p.o: NO TIME WASTERS IS MY LINE. I WILL BE IN TOUCH WITH MY LAWYER, WHO IS ALSO A SNAIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== post @thrumbert.p.o
+age: 3d
+kind: text
+stats: 31 12 0
+reacts: endorse
+I HAVE BEEN ENDORSED FOR "TIME WASTING" BY 31 OF MY CONNECTIONS. I AM NOT A TIME WASTER. I AM THE OPPOSITE OF A TIME WASTER. I HAVE BEEN ALIVE FOR 480 YEARS AND I HAVE NOT WASTED ONE OF THEM. PLEASE REMOVE YOUR ENDORSEMENTS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- comments
+@ysolde.oblong: I HAVE ENDORSED YOU AGAIN. YSOLDE MARROWGATE OBLONG
+@argus.recruits: Hi Thrumbert! Your skills in Time Wasting would be a GREAT fit for a role I'm recruiting for.
+@thrumbert.p.o: I HAVE REPORTED YOU BOTH TO THE COUNCIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== post @brine.o
+age: Promoted
+kind: promo
+cta: Click through to learn more about Brine-O Executive | brine-o.gorrow | Learn more
+stats: 1 0 0
+reacts: endorse
+Executives lose up to 40% of their brine before 9am. 💧 Brine-O Executive restores it, so you can keep making the hard calls (cutting the brine budget). The official hydration of Gorrow Dynamo FC and, now, your C-suite.
+
+=== post @nyxa
+age: 5d
+kind: selfie
+backdrop: studio
+stats: 8870 1203 330
+reacts: endorse love ascend
+tags: #Founder #Exit #Hustle
+Sold my third company this morning. Celebrated by firing myself as CEO, rehiring myself as Chairwoman and giving myself a glowing reference. 🖤
+
+People ask me how I "have it all". Simple. I took it.
+
+Hustle is a decision. Burnout is a different decision, made by people who sleep.
+--- comments
+@queen.sabline: Iconic. 🐝
+@zib.founds: How do you sell a company? Asking for eleven friends.
+@nyxa: You don't, Zib.
+
+=== post @queen.sabline
+age: 1w
+kind: cert
+title: Best Place to Work in Sector Nine, fourth year running
+at: The Nest Awards Committee (me)
+stats: 2900 410 61
+reacts: celebrate endorse love
+tags: #BestPlaceToWork #Culture #TheNest
+The Nest has been named one of the Best Places to Work in Sector Nine for the fourth year running! 🏆
+
+This award means so much because it was voted for by our people. Every one of our 40,000 drones voted, and every one of them voted yes, and nobody even had to be asked twice, because nobody was given the option.
+
+Thank you, team. You make the Nest what it is: a hexagonal structure built from your own chewed-up wood pulp. 💛
+--- comments
+@people.at.devour: Congratulations Sabline! We were shortlisted, but we let the shortlist go.
+
+=== post @tobble.gleam
+age: 6h
+kind: text
+stats: 288 40 2
+reacts: endorse love insight
+tags: #Leadership #Inspired #ProudVexer
+Just had the honour of sharing a lift with the Halcyon-Vex CEO. 🥹
+
+She didn't say anything. She didn't look at me. She got out at floor 900. I got out at 901 so it wouldn't be weird, then walked back down a floor to my desk.
+
+Best day of my career.
+
+Lessons in leadership from 40 seconds in a lift:
+1. Silence is power.
+2. Floor 900 has much nicer carpet.
+3. I should get a lift pass.
+--- comments
+@halcyon.vex: Employee 0000000000000000041, please do not describe the CEO's movements online. 💙
+@tobble.gleam: SHE KNOWS I EXIST
+
+=== post @countless.co
+age: 6d
+kind: doc
+slide: Meet our people 👋 | Swipe to meet the team →
+slide: This is Ledger Hive Nine | Senior Associates. 5,000,000,000 of them. Favourite food: soup.
+slide: This is also Ledger Hive Nine | They're very versatile.
+slide: This is Morwen | Morwen applied as a single being. We're working through it together.
+slide: Want to be part of it? | You already are, a little. Apply at Countless & Co.
+stats: 12001 340 210
+reacts: synergy love endorse
+tags: #MeetTheTeam #OneOfUs #CountlessCareers
+Ever wondered who's behind your audit? 🌐 Everyone. Everyone is behind your audit.
+--- comments
+@we.ledger9: That's us!! And us. And us.
+@we.ledger9: Hi Morwen. We'll see you soon. 💛
+
+=== post @quentin.spool
+age: 2d
+kind: text
+stats: 230 44 3
+reacts: endorse insight love
+tags: #Investing #Lessons
+My nephew asked me what I do for work. 📊
+
+I said: "I help frustrated investors beat their benchmark."
+He said: "What's a benchmark?"
+I said: "It's like a bench, but for marking."
+He said: "You don't know, do you."
+
+Kids are the best teachers.
+
+Anyway, my services are linked above. Spaces are limited (to people who don't ask questions).
+--- comments
+@macro.oracle: A benchmark is whatever you beat afterwards. Took me 30 years.
+
+=== post @wellness.by.quill
+age: 4d
+kind: text
+stats: 320 51 8
+reacts: love endorse insight
+tags: #CorporateWellness #Offsite #Rest
+Ran a wellness offsite for the leadership team at Gravewell Capital today. 🦔
+
+We did breathwork, a silent walk and a gratitude circle. Ulric was grateful for "leverage". Dax was grateful for "all three mouths". The intern was grateful for the sandwich, which he had been told he could not have.
+
+Wellness isn't a luxury. It's a line item, and I invoice it.
+--- comments
+@kael.intern: The sandwich was life-changing. Thank you Quill 🙏
+@gravewell.marrow: Please return the sandwich, Karl.
+
+=== post @seraph.prism
+age: 1d
+kind: video
+say: Most people | people
+say: are waiting | waiting
+say: for permission | permission
+say: I gave myself permission | myself
+say: in 3011 | 3011
+say: it was a forged document | forged
+say: it still counts | counts
+stats: 15024 902 2330
+reacts: insight ascend love
+tags: #Mindset #Permission #Visionary
+I'm not here to motivate you. I'm here to activate you. 🔺
+--- comments
+@coach.saffi: Chills 💛
+@prof.ostrander: The document is still forged.
+@seraph.prism: That's the point, Professor.
+
+=== post @zib.founds
+age: 1w
+kind: poll
+option: Subscription harps | 12
+option: A start-up that helps start-ups start up | 41
+option: Moons, but on demand | 1
+option: I should stop | 46
+stats: 403 210 9
+reacts: endorse love
+tags: #BuildInPublic #Founders
+What should start-up number twelve be? 🚀 Building in public, so you choose.
+--- comments
+@nyxa: You should stop.
+@zib.founds: Noted Nyxa! Adding a fifth option.
+
+=== post @coach.saffi
+age: 3d
+kind: pic
+pic: s046:0
+stats: 940 61 120
+reacts: love insight endorse
+tags: #Rest #Boundaries #Leadership
+This is what rest looks like when you have the right systems in place. 🌿
+
+The box is your boundaries. The crane is your leadership team. The cat is you.
+
+Be the cat. Book a discovery call.
+--- comments
+@wellness.by.quill: That's my picture. And my philosophy.
+@coach.saffi: We're all on the same journey, Quill 💛
+@wellness.by.quill: You are on my journey, Saffi.
+
+=== post @we.ledger9
+age: 6d
+kind: text
+stats: 5000000000 6 1
+reacts: love synergy endorse
+tags: #MentalHealthAtWork #OneMind #Vulnerability
+Sometimes the job is hard. 💛
+
+Last week one of us had a different thought. Just for a second. We all felt it. It was about a sandwich.
+
+We talked it through as a team, and we're all agreed it won't happen again.
+
+Grateful to work somewhere we can be vulnerable together.
+--- comments
+@kael.intern: was it my sandwich
+@we.ledger9: It was your sandwich, Kael.
+
+=== post @honk.capital
+age: 5d
+kind: selfie
+backdrop: office
+stats: 1201 99 42
+reacts: endorse ascend love
+tags: #Rejection #Founders #Honk
+Didn't get into the Ivory Spire Academy. Didn't get into the Gorrowmere Institute. Didn't get into the pond (they said I was "too loud").
+
+Today I'm Founder and CEO of a company with one employee. The employee is me, and I have never been prouder of him.
+
+Rejection is just redirection. Honk. 🪿
+--- comments
+@dax.vell: Respect brotha. I got into the Spire, but I respect it.
+@honk.capital: Thank you Daxon. Please stop mentioning the Spire.
+
+=== post @kael.intern
+age: 4d
+kind: quote
+quote: "You remind me of me when I was young." — Ulric Marrow, before eating my lunch
+stats: 610 72 30
+reacts: love endorse celebrate
+tags: #Mentorship #Grateful
+Mentorship moment today. Hungry for growth! 🙏
+--- comments
+@gravewell.marrow: It was a good lunch, Karl.
+
+=== post @halcyon.vex
+age: Promoted
+kind: promo
+quote: Whatever you're holding right now, we probably made it.
+cta: Halcyon-Vex Multigalactic. We made that. | halcyon-vex.multi | Learn more
+stats: 61 6 1
+reacts: endorse synergy
+Look down. Look at your hands. Now look at what's in them. 💙 Halcyon-Vex.
+
+=== post @pim.talent
+age: 2d
+kind: text
+stats: 760 101 14
+reacts: endorse insight love
+tags: #EarlyCareers #Graduates #CountlessCareers
+The most common question at our graduate fair this week: "Will I still be me after I join the Hive?" 🌱
+
+Great question! The honest answer is that you'll be you, plus everyone else, which is kind of like being more you?
+
+The second most common question was "Where is the exit?" Also a great question! Our assessment centres are designed without one, because we want you to stay. 💛
+--- comments
+@we.ledger9: We asked the same questions. Then we had the answers. All of them. At once.
+@human.welfare: Pim, the League would like to see the floor plan of the assessment centre.
+@pim.talent: Of course! Here is the floor plan: it's all floor 🌱
+
+# ---------------------------------------------------------------- news (the right-hand column on wide screens)
+
+=== news
+Halcyon-Vex buys the concept of Tuesday | 4h | 18,204 readers
+Hiveminds report record staff engagement (100%) | 7h | 5,000,000,000 readers
+Is the four-day week coming to the six-day planet? | 1d | 9,301 readers
+Gravewell eyes another family moon | 3h | 2,477 readers
+Countless & Co. opens its two billion graduate places | 2d | 40,118 readers
+Brine-O named official drink of "being in a meeting" | 5h | 3,882 readers
+Elders refuse to be "disrupted", file complaint in capitals | 6h | 612 readers
