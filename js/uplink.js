@@ -109,8 +109,14 @@ function chartSVG([vals, labels, title]) {
   return `<figure class="up-chart"><figcaption>${esc(title)}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${title}: ${l.map((t, i) => `${t} ${v[i]}`).join(', ')}`)}">${grid}${marks}${xl}</svg><small>${tr('Source: internal. Very internal.')}</small></figure>`;
 }
 
+// Uplink's own picture for a post (img: and alt: in uplink.txt)
+function postPicHTML(post) {
+  return `<figure class="up-photo"><img src="${esc(url(post.img))}" alt="${esc(post.alt || '')}" loading="lazy" decoding="async" width="720" height="720"></figure>`;
+}
+
 function mediaHTML(post, p) {
   const k = post.kind || 'text';
+  if (post.img && k !== 'video' && k !== 'milestone') return postPicHTML(post);
   if (k === 'pic' && post.pic) {
     const sp = signalPic(post.pic);
     if (!sp) return '';
@@ -126,7 +132,7 @@ function mediaHTML(post, p) {
   if (k === 'video') {
     const first = post.says?.[0] || ['', ''];
     return `<div class="up-video" data-video="${post.id}" role="img" aria-label="${esc(tr('Video of {name} talking to camera. Subtitles: {subs}', { name: p.name, subs: (post.says || []).map(s => s[0]).join(' ') }))}">
-      ${p.photo ? photoHTML(p, true) : sceneSVG(p.look || {}, post.by, post.by === '@seraph.prism' ? 'office' : 'studio')}
+      ${post.img ? `<img class="hs hs-photo" src="${esc(url(post.img))}" alt="" loading="lazy" decoding="async" width="720" height="720">` : p.photo ? photoHTML(p, true) : sceneSVG(p.look || {}, post.by, post.by === '@seraph.prism' ? 'office' : 'studio')}
       <span class="up-big" aria-hidden="true">${esc(first[1])}</span>
       <span class="up-sub" aria-hidden="true">${esc(first[0])}</span>
       <span class="up-vbtns"><button type="button" class="up-vbtn" data-cc aria-label="${tr('Subtitles')}" aria-pressed="true">${tr('CC')}</button>
@@ -140,7 +146,7 @@ function mediaHTML(post, p) {
   }
   if (k === 'milestone') {
     return `<div class="up-mile"><span class="confetti" aria-hidden="true"></span><small>${tr('Celebrating')}</small><strong>${esc(post.title)}</strong><span>${tr('at {place}', { place: esc(post.at) })}</span>
-      <span class="up-mile-av">${avatarHTML(post.by, 64)}</span></div>`;
+      <span class="up-mile-av">${avatarHTML(post.by, 64)}</span></div>${post.img ? postPicHTML(post) : ''}`;
   }
   if (k === 'cert') {
     return `<div class="up-cert paper"><small>${tr('This certifies that')}</small><b>${esc(p.name)}</b><small>${tr('has been awarded')}</small>

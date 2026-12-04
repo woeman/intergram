@@ -92,6 +92,8 @@
 /* media blocks sit edge to edge like a printed plate */
 .up-pic { display: block; position: relative; width: 100%; margin: 6px 0 0; padding: 0; border: 0; cursor: zoom-in; background: #000; }
 .up-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.up-photo { margin: 6px 0 0; aspect-ratio: 1; background: #2a2622; overflow: hidden; }
+.up-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .up-credit { position: absolute; left: 10px; bottom: 10px; padding: 4px 8px; border-radius: 4px; font: 11px var(--type); color: #f3ead6; background: rgba(10,12,18,.72); }
 .up-scene, .up-video { position: relative; aspect-ratio: 4 / 5; margin: 6px 0 0; background: #222; overflow: hidden; }
 .up-scene svg, .up-video svg.hs-scene, .up-panel svg { display: block; width: 100%; height: 100%; }

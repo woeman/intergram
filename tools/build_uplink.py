@@ -100,7 +100,7 @@ def main():
                     elif l.strip():
                         problems.append(f"{post['id']}: comment line without a handle: {l[:40]}")
                     continue
-                m = re.match(r"^(age|kind|stats|reacts|tags|pic|backdrop|say|chart|quote|title|at|option|slide|panel|job|cta):\s*(.*)$", l)
+                m = re.match(r"^(age|kind|stats|reacts|tags|pic|img|alt|backdrop|say|chart|quote|title|at|option|slide|panel|job|cta):\s*(.*)$", l)
                 if m and not text:
                     k, v = m.groups()
                     if k in LIST_KEYS:
@@ -144,7 +144,13 @@ def main():
     for h, p in profiles.items():
         if "name" not in p and h not in accounts:
             problems.append(f"{h}: no name, and not in data/accounts.json")
+    media = APP / "media"
     for p in posts:
+        if "img" in p:
+            if not (media / p["img"]).exists():
+                problems.append(f"{p['id']}: picture media/{p['img']} not found (fine if media lives elsewhere)")
+            if "alt" not in p and p.get("kind") != "video":
+                problems.append(f"{p['id']}: img has no alt: line (a short description for screen readers)")
         if "pic" in p:
             pid, _, i = p["pic"].partition(":")
             if pid not in signal or int(i or 0) >= len(signal[pid]["items"]):
