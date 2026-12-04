@@ -449,7 +449,10 @@ const baseOf = post => {
     votes: 3 + hash(post.id + key) % 400, replies: (c.replies || []).map((r, j) => one(r, key + '.' + j)) });
   return (post.comments || []).map((c, i) => one(c, String(i)));
 };
-const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell'];
+const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell',
+  '@grakk.unbowed', '@hustle.hen', '@lex.carapace', '@drones.local40k', '@tamsin.agrees', '@osric.bmt', '@nana.porrick', '@quiet.mopsy', '@spore.intern', '@dunmore.pike',
+  '@tabby.lattice', '@vorlax.hoard', '@brevin.loop', '@glacia.mor', '@krill.collective', '@oubliette.hr', '@baron.vellum', '@prompt.goblin', '@ambassador.oom', '@burnout.bea',
+  '@augustus.slyme', '@recruitbot.7', '@doris.drifte', '@mira.ledge', '@kvort.clear', '@duchess.ratchet', '@flex.mcgrind'];
 
 function openComments(id, item) {
   const post = data.posts.find(p => p.id === id);
@@ -502,9 +505,9 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   registerSpace(id => id.startsWith('w:'), id => {
     const post = data.posts.find(p => p.id === id.slice(2));
     if (!post) return null;
-    const people = [post.by, ...(post.comments || []).map(c => c.by)];
+    const people = [...new Set([post.by, ...(post.comments || []).flatMap(c => [c.by, ...(c.replies || []).map(r => r.by)])])];
     return { by: post.by, c: 'Uplink', where: tr('Uplink'), kind: 'work', title: tr("{name}'s post", { name: profile(post.by).name }),
-      base: baseOf(post), people, regulars: UPLINK_REGULARS.filter(h => (hash(post.id + h) % 3) === 0), link: item => `#/work/c/${post.id}${item ? '/' + item : ''}` };
+      base: baseOf(post), people, regulars: UPLINK_REGULARS.filter(h => (hash(post.id + h) % 4) === 0), link: item => `#/work/c/${post.id}${item ? '/' + item : ''}` };
   });
   // Uplink's own people get their painted headshots in comment sections too
   setFaceMaker(h => {
