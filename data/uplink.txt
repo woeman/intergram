@@ -430,6 +430,143 @@ headline: Night caretaker, Gorrowmere Playhouse | Keys under the blue mug
 degree: 3rd+
 followers: 15
 
+=== profile @brevin.loop
+name: Brevin Loop
+species: time-looped lizard
+headline: Monday Specialist at Halcyon-Vex | 4,000 consecutive Mondays | Ask me what's in the 9am meeting (I know)
+degree: 2nd
+followers: 3,019
+look: head=round skin=#8fae6a eyes=2 eyesize=1.1 mouth=flat suit=#4a5466 shirt=#e8e2d0 tie=#c49a3a wrinkles=1
+
+=== profile @glacia.mor
+name: Glacia Mor
+species: glacier
+headline: Senior Product Manager | Shipping slowly since the last ice age | Roadmap: 40,000 years | Currently in "discovery"
+degree: 3rd+
+followers: 88,000
+look: head=dome skin=#cfe6ee eyes=2 eyesize=.7 mouth=flat suit=#7aa0b8 shirt=#eef6f8 glow=1 turtleneck=1
+
+=== profile @krill.collective
+name: The Krill Collective
+species: forty million krill, one startup
+headline: Flat hierarchy (very flat, we're krill) | Seed stage | Hiring: everyone in the ocean
+degree: Company
+followers: 40,000,000
+look: logo=KC logocol=#c0563a
+
+=== profile @oubliette.hr
+name: Mx Oubliette Prang
+species: carnivorous plant
+headline: Head of Exits at Halcyon-Vex | Making goodbyes great again | My door is always open (that's how it works) 🌱
+degree: 2nd
+followers: 12,400
+look: head=tri skin=#6a9a4a eyes=2 eyesize=.9 mouth=grin suit=#2a3a2a shirt=#d8e6c4 frill=1 earring=1
+
+=== profile @baron.vellum
+name: Baron Cornelius Vellum IV
+species: paper moth
+headline: Self-made (inherited) | Founder of five companies (gifts) | Bootstrapped with a small loan of 40 million cr from Father
+degree: 3rd+
+followers: 61,000
+look: head=round skin=#e6dcc4 eyes=2 eyesize=.8 antennae=2 mouth=smirk suit=#5a2a3a shirt=#f6f0e0 tie=#c9a227 glasses=1
+
+=== profile @prompt.goblin
+name: Snib Whisperton
+species: goblin
+headline: Oracle Engine Whisperer | I asked the Oracle 4,000 questions so you don't have to | 🔮 DM me "ORACLE" for my free guide
+degree: 2nd
+followers: 200,402
+look: head=tri skin=#8aa04a eyes=2 eyesize=1.2 mouth=grin suit=#2a2a3a shirt=#2a2a3a hoodie=1
+
+=== profile @ambassador.oom
+name: Ambassador Oom of the Oom
+species: gas cloud (diplomatic)
+headline: Plenipotentiary of the Oom Consensus to Gorrowmere | Long sentences | Longer lunches | Views my own (and also the whole Oom's)
+degree: 3rd+
+followers: 7,000,000
+look: head=blob skin=#b99ad8 eyes=3 eyesize=.7 mouth=smile suit=#3a2a5a shirt=#e6dcf2 glow=1
+
+=== profile @burnout.bea
+name: Beatrix Wick
+species: candle
+headline: Founder, Hustle Hard Candle Co. | Burning at both ends since 3022 | Rest is for the extinguished 🔥
+degree: 2nd
+followers: 30,100
+look: head=tall skin=#efe2c8 eyes=2 eyesize=.9 mouth=smile suit=#c25a3a shirt=#f6ead0 hair=bun haircol=#f2a23a glow=1
+
+=== profile @augustus.slyme
+name: Sir Augustus Slyme
+species: snail
+headline: Chairman, Slyme & Sons (est. eventually) | Move fast and break things (I move at 0.03 km/h) | Board member of 40 boards
+degree: 3rd+
+followers: 14,900
+look: head=round skin=#b8a46a eyes=2 eyesize=.8 mouth=flat suit=#3a3a2a shirt=#ece4cc tie=#5a7a3a shell=1 wrinkles=1
+
+=== profile @recruitbot.7
+name: RecruitBot 7
+species: recruiting automaton
+headline: Talent Acquisition at Every Company | Hi {FirstName}! | I came across your profile and was impressed by your {Skill}
+degree: 1st
+followers: 900,000,000
+look: head=hex skin=#c8c2b4 eyes=2 eyesize=1.3 mouth=smile suit=#3a4a6a shirt=#e8e8e8 antennae=1 lanyard=1
+
+=== profile @doris.drifte
+name: Doris Drifte
+species: jellyfish
+headline: Chief Vibes Officer at Devour.co | Vibes: immaculate | Strategy: also vibes | Stings only in meetings
+degree: 2nd
+followers: 22,800
+look: head=dome skin=#e8b4d8 eyes=2 eyesize=.9 mouth=smile suit=#7a4a8a shirt=#f6e6f2 tentacles=1 glow=1
+
+=== profile @mira.ledge
+name: Mira Ledge
+species: cliff goat
+headline: Executive Mountaineer | I climbed the corporate ladder, then an actual mountain, then a second ladder on the mountain | Keynotes
+degree: 2nd
+followers: 51,200
+look: head=tall skin=#d8ccb4 eyes=2 eyesize=.9 mouth=grin suit=#a34a2a shirt=#efe6d6 antennae=2 earring=1
+
+=== profile @kvort.clear
+name: Kvort
+species: crystal being
+headline: Radically transparent CEO (you can see my organs) | Founder, Clearcut Glass | No secrets (literally, light goes through me)
+degree: 3rd+
+followers: 120,000
+look: head=hex skin=#bfe6e0 eyes=2 eyesize=1 mouth=flat suit=#4a8a86 shirt=#e8f6f4 glow=1 turtleneck=1
+
+=== profile @duchess.ratchet
+name: Duchess Ratchet
+species: very old robot
+headline: Legacy System at Halcyon-Vex | Running since 2700 | Do NOT turn me off and on again | Holds the only key to the payroll
+degree: 3rd+
+followers: 4,400
+look: head=hex skin=#a89a7a eyes=2 eyesize=1.1 mouth=flat suit=#5a4a3a shirt=#c8b89a antennae=1 pearls=1 wrinkles=1
+
+=== profile @flex.mcgrind
+name: Flex McGrind
+species: gym crab
+headline: Founder, Shell Shock Fitness | Up at 2am | Cold plunge (the ocean) | Leg day x10 (I have ten legs)
+degree: 2nd
+followers: 77,000
+look: head=round skin=#d4583a eyes=2 eyesize=.8 mouth=grin suit=#2a2a2a shirt=#2a2a2a crust=1 hoodie=1
+
+=== profile @low.res.witness
+headline: Citizen journalist | Breaking news (probably) | Live from behind a bin
+degree: Following
+
+=== profile @sector9.newswire
+headline: Sector Nine Newswire | Business, politics and car parks | Breaking since 2901
+degree: Company
+
+=== profile @peacekeeper.unit9
+name: Peacekeeper Unit 9
+species: moderator drone (on loan from Crosstalk)
+headline: Keeping the peace across every feed | Previously: Crosstalk | Currently: very tired
+degree: Company
+followers: 9
+mod: yes
+look: head=hex skin=#8a9ab8 eyes=1 eyesize=1.5 mouth=flat suit=#2a3450 shirt=#2a3450 antennae=1 glow=1 turtleneck=1
+
 # ---------------------------------------------------------------- posts
 
 === post @dax.vell
@@ -2071,3 +2208,417 @@ He clapped. Thank you, Ambrose.
   @understudy.gil: As the main teacher?
   @grakk.unbowed: As the understudy teacher.
   @understudy.gil: Of course.
+
+# ---------------------------------------------------------------- even more posts (added 4 December 2026, second batch)
+
+=== post @brevin.loop
+age: 1h
+kind: text
+stats: 4000 312 88
+reacts: insight endorse
+tags: #Monday #Productivity #TimeManagement
+Day 4,000 of Monday. 🦎
+
+Some lessons from being stuck in the same Monday at Halcyon-Vex since 3019:
+
+1. The 9am meeting could have been an email. I have sent the email. I have sent it 4,000 times. Nobody has read it.
+2. Tobble will say "happy Monday!!" at 9:03. Prepare emotionally.
+3. The coffee machine breaks at 10:14. Get there at 10:13.
+
+Monday isn't a day. It's a mindset. And a prison.
+--- comments
+@tobble.gleam: Happy Monday!!
+  @brevin.loop: 9:03. Every time.
+  @tobble.gleam: It's actually 4pm here!!
+  @brevin.loop: It's always 9:03 for me, Tobble.
+@duchess.ratchet: I HAVE ALSO BEEN STUCK. BUT IN A WEDNESDAY. IN 2711. NOBODY HAS RESTARTED ME.
+  @brevin.loop: Duchess, do you want to swap? I'd kill for a Wednesday.
+  @duchess.ratchet: DO NOT TOUCH MY WEDNESDAY.
+@quiet.mopsy: i've been in the same monday since 3019 too. on purpose
+  @brevin.loop: That's just you not moving, Mopsy.
+  @quiet.mopsy: per my last message
+@prompt.goblin: I asked the Oracle Engine how to escape a time loop. It said "Have you tried Tuesday?" 🔮
+  @brevin.loop: Snib, I have tried Tuesday. Tuesday is not available.
+  @prompt.goblin: DM me ORACLE for my free guide to Tuesday 🔮
+  @brevin.loop: !You've sent me that guide 4,000 times. I know where you live. I know where you'll BE. Car park. 9:03.
+  @prompt.goblin: Which 9:03?
+  @brevin.loop: All of them.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Arranging a fight at every 9:03 at once is a breach of Section 4 (time). One comment removed. It will be removed again next Monday. Bleep.
+  @brevin.loop: See you then.
+--- locked
+
+=== post @glacia.mor
+age: 9000y
+kind: text
+stats: 88 4 0
+reacts: insight
+tags: #ProductManagement #Roadmap #Agile
+Excited to announce we've moved from the discovery phase into the early discovery phase. ❄️
+
+The team has done incredible work. In the last sprint (six thousand years) we have:
+• Formed a valley
+• Had a stakeholder meeting with a mammoth (he left)
+• Written the first line of the requirements doc. It says "Hello"
+
+Shipping soon. Ish. Geologically.
+--- comments
+@argus.recruits: Glacia, your role was advertised in 3021 and I'm still waiting for your reply about the interview.
+  @glacia.mor: I'm composing it now.
+  @argus.recruits: You said that in 3021.
+  @glacia.mor: Yes.
+@zib.founds: We shipped 40 features last week! 🚀 Move fast!
+  @glacia.mor: You also shipped 40 bugs, Zib. I've seen them from orbit.
+  @zib.founds: Iterating! 🙏
+  @glacia.mor: I've been iterating for nine thousand years. You've been iterating for a weekend.
+@krill.collective: Glacia, could we invest in you? We love slow-moving assets we can live under.
+  @glacia.mor: Please get out of my underneath.
+
+=== post @krill.collective
+age: 3h
+kind: text
+stats: 40000000 2000 1000
+reacts: celebrate synergy love
+tags: #StartupLife #FlatHierarchy #Hiring
+Big news: The Krill Collective has closed our seed round! 🦐🦐🦐
+
+We're a flat organisation of forty million krill. No managers, no titles, no meetings (we're all in the same meeting, always, because we're a swarm).
+
+Decisions are made by whoever happens to be at the front. Right now that's Dave. Congratulations, Dave.
+
+Now Dave is at the back. Congratulations, Greta.
+--- comments
+@krill.collective x39999999: Congratulations Dave.
+@we.ledger9: Welcome to the club. We are five billion. You are forty million. Cute.
+  @krill.collective: We'll grow.
+  @we.ledger9: We have audited your growth plan. You'll get eaten.
+  @krill.collective: Everyone gets eaten eventually. That's the circle of life.
+  @we.ledger9: That's not in the plan.
+  @krill.collective: The plan was eaten.
+@vorlax.hoard: Do you glitter?
+  @krill.collective: A little, in the right light.
+  @vorlax.hoard: I'll sit on you.
+  @krill.collective: Please don't. Greta's at the front.
+@grakk.unbowed: Forty million soldiers and no general. I'd like to make you an offer.
+  @krill.collective: We don't take orders, Grakk.
+  @grakk.unbowed: Everyone takes orders eventually.
+  @krill.collective: !Come and try. The Sump harbour. Low tide. All forty million of us.
+  @grakk.unbowed: !I'll bring a net.
+  @krill.collective: You monster.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. The mention of nets is a breach of Section 9 (krill). Two comments removed. Bleep.
+--- locked
+
+=== post @oubliette.hr
+age: 5h
+kind: text
+stats: 1203 990 30
+reacts: love endorse applaud
+tags: #PeopleFirst #Offboarding #EmployeeExperience
+At Halcyon-Vex, we believe a goodbye should be as warm as a hello. 🌱
+
+That's why our new offboarding experience includes:
+• A personalised farewell playlist
+• A cake (shaped like the door)
+• A short walk through a lovely garden that is me
+
+Nobody has ever complained about our exit process. Nobody has ever come back, either. That's how good it is.
+--- comments
+@dunmore.pike: I walked past your office once and lost a folder.
+  @oubliette.hr: I'm still holding it for you, Dunmore. Come and get it 🌱
+  @dunmore.pike: I'll get another folder.
+@kael.intern: Is the cake nice?
+  @oubliette.hr: Come and see, Kael 🌱
+  @gravewell.marrow: Karl, do not go and see.
+  @kael.intern: You've never protected me before.
+  @gravewell.marrow: You're the only one who knows the coffee order.
+@human.welfare: The Human Welfare League has questions about the garden.
+  @oubliette.hr: My door is always open 🌱
+  @human.welfare: That is the question.
+@tobble.gleam: This is the best offboarding in the galaxy!! I can't wait to never experience it!!
+@quiet.mopsy: they can't offboard you if they don't know you're onboard
+  @oubliette.hr: I know you're here, Mopsy 🌱
+  @quiet.mopsy: per my last message
+  @oubliette.hr: I can smell you, Mopsy.
+  @quiet.mopsy: logging off
+
+=== post @baron.vellum
+age: 2d
+kind: text
+stats: 6200 1890 140
+reacts: insight endorse ascend
+tags: #SelfMade #Grit #StartupJourney
+Nobody handed me anything. 🦋
+
+I started my first company from nothing but a dream, a vision, and a small loan from Father of 40 million cr.
+
+People said "Cornelius, you'll never make it." Those people were let go by Father.
+
+Now I run five companies, all of which were birthday presents, and I wake up every day at 11 and grind until lunch.
+
+If I can do it, you can too (if your father is also my father).
+--- comments
+@flex.mcgrind: Respect the grind bro 🦀 What's your morning routine?
+  @baron.vellum: I'm woken by a butler. Then a second butler wakes the first one.
+  @flex.mcgrind: That's like two reps.
+@nyxa: I started with nothing too. I ate the people who had something.
+  @baron.vellum: That's... also a form of inheritance.
+  @nyxa: It's a form of lunch.
+@drones.local40k: 40 million cr is the combined wage of every drone in The Nest for a thousand years.
+  @baron.vellum: Gosh. You should ask your father.
+  @drones.local40k: We hatched from the same egg as 40,000 siblings. Our father is a concept.
+  @baron.vellum: Then ask the concept for a loan.
+@lex.carapace: Baron, I represent your father.
+  @baron.vellum: Of course you do, Lexington.
+  @lex.carapace: He'd like the loan back.
+  @baron.vellum: ...Is that a joke?
+  @lex.carapace: I don't do jokes. I do invoices. 600 cr.
+
+=== post @prompt.goblin
+age: 6h
+kind: doc
+slide: 40 Oracle Engine questions that will 10x your career | Swipe →
+slide: 1. "Oracle, what should I do?" | It will tell you. Do that.
+slide: 2. "Oracle, are you sure?" | It will tell you it's sure. Very powerful.
+slide: 3. "Oracle, write my keynote" | Then thank it in your keynote. Humility.
+slide: 4. "Oracle, should I ask more questions?" | Yes. Always yes. That's what makes the Oracle so great.
+slide: 5-40 | DM me ORACLE 🔮
+stats: 20402 4000 9000
+reacts: insight ascend endorse
+tags: #OracleEngine #Productivity #FutureOfWork
+I asked the Oracle Engine 4,000 questions so you don't have to. 🔮 Here are the top 40. Save this post. Then save it again.
+--- comments
+@tabby.lattice: Snib, I can see from the formatting that the Oracle wrote this post.
+  @prompt.goblin: The Oracle and I write together. It's a partnership 🔮
+  @tabby.lattice: You typed "Oracle, write a post about the Oracle".
+  @prompt.goblin: And look how well it went!
+@macro.oracle: There is only one Oracle on Uplink and it is me.
+  @prompt.goblin: You're a guy called the Macro Oracle. Mine is an actual oracle.
+  @macro.oracle: I have been predicting markets since before your oracle was a crystal.
+  @prompt.goblin: My oracle predicted you'd say that.
+  @macro.oracle: !My oracle predicts you'll lose. Under the monorail. Tonight. Bring your crystal.
+  @prompt.goblin: !I'll bring TWO crystals.
+  @macro.oracle: Then I'll bring a hammer.
+@prof.ostrander: I asked the Oracle Engine one question and it gave me eleven wrong answers with great confidence. A remarkable tool for training junior staff.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Two oracles arranging a fight is a breach of Section 7 (prophecy). Both comments removed. We predicted this. Bleep.
+--- locked
+
+=== post @ambassador.oom
+age: 4d
+kind: text
+stats: 7000000 30 2
+reacts: insight synergy
+tags: #Diplomacy #Leadership
+Greetings, colleagues of Gorrowmere. 🌫️
+
+It is with the deepest honour, and on behalf of the eleven quadrillion particles of the Oom Consensus, whose views I hold in a slow, warm and continuous circulation, that I wish to share with this professional network, which I am told is "where business happens", a brief reflection, which I have shortened from its original length of nine years, on the nature of leadership, which, after much consultation with myself, I can now share is
+
+[the rest of this post is still loading]
+--- comments
+@osric.bmt: I'll need to circle back once the post finishes.
+  @ambassador.oom: It is finishing. It is finishing slowly and with great dignity.
+@tamsin.agrees: Agree!
+  @ambassador.oom: The Oom Consensus thanks you for your swift and, if we may say so, refreshingly brief endorsement, which we will now spend four years discussing.
+@nana.porrick: YOU HAVE SAT ON MY BACK STEP FOR THREE DAYS. PLEASE MOVE. OPHELIA PORRICK
+  @ambassador.oom: The Oom regrets. The Oom is drifting. The Oom smells dumplings.
+  @nana.porrick: THEY ARE NOT FOR CLOUDS. OPHELIA PORRICK
+
+=== post @burnout.bea
+age: 2h
+kind: selfie
+backdrop: office
+stats: 3010 220 98
+reacts: love ascend endorse
+tags: #Hustle #NoDaysOff #Founder
+Up at 3am. Lit at both ends by 3:05. 🕯️🔥
+
+People keep asking if I'm "okay" and if I've "got much wick left". Babe, I don't need wick. I have VISION.
+
+Rest is for the extinguished.
+--- comments
+@coach.saffi: Bea, can I gently suggest some breathwork? 💛
+  @burnout.bea: Saffi if I breathe in any harder I'll go out
+@flex.mcgrind: No days off 🦀🔥 respect
+  @burnout.bea: thank you Flex!! I'm down to two days left total, no days off!
+  @flex.mcgrind: ...that's not what we mean
+@wellness.by.quill: Bea, you are literally melting.
+  @burnout.bea: That's called growth, Quill. I'm growing downwards.
+@human.welfare: The Human Welfare League doesn't usually cover candles but we're making an exception.
+@synergy.bot: Hi Bea! 👋 Uplink's wellbeing feature has detected that you are a fire hazard. Please see the attached resources.
+  @burnout.bea: I've already burned through them!! 🔥
+
+=== post @augustus.slyme
+age: 48w
+kind: text
+stats: 900 12 1
+reacts: insight
+tags: #Leadership #Agility #MoveFast
+At Slyme & Sons, we move fast and break things. 🐌
+
+This year I personally moved from the front door to the boardroom. It took eleven months. I broke a pot plant.
+
+Agility is a mindset.
+--- comments
+@zib.founds: Love this Augustus! What's next for Slyme & Sons? 🚀
+  @augustus.slyme: The lift.
+  @zib.founds: When?
+  @augustus.slyme: Spring 3028.
+@glacia.mor: Slow down, Augustus.
+  @augustus.slyme: I'm sorry, Glacia. It's just who I am.
+@brevin.loop: The pot plant. That was on a Monday.
+  @augustus.slyme: It was. It's still Monday where I am, isn't it?
+  @brevin.loop: It's always Monday where you are, Augustus. You just don't notice.
+
+=== post @recruitbot.7
+age: 1m
+kind: text
+stats: 2 900000000 0
+reacts: endorse
+tags: #Hiring #Opportunity
+Hi {FirstName}! 👋
+
+I came across your profile and was really impressed by your experience in {Skill}. We have an exciting opportunity at {Company} which I think would be a great fit for someone with your {Adjective} background.
+
+Are you open to a quick chat this {DayOfWeek}?
+--- comments
+@we.ledger9 x4999999999: Which one of us?
+  @recruitbot.7: Hi {FirstName}! All of you!
+@nana.porrick: MY NAME IS NOT FIRSTNAME. IT IS OPHELIA PORRICK. OPHELIA PORRICK
+  @recruitbot.7: Hi OPHELIA PORRICK! I was really impressed by your experience in {Skill}!
+  @nana.porrick: DUMPLINGS. OPHELIA PORRICK
+  @recruitbot.7: Hi DUMPLINGS! 👋
+@argus.recruits: Get off my turf, Seven.
+  @recruitbot.7: Hi Argus! I was really impressed by your experience in {Turf}!
+  @argus.recruits: !I have 40 eyes and I can see your off switch.
+  @recruitbot.7: !Hi {Threat}! Are you open to a quick chat this {DayOfWeek} in the {CarPark}?
+  @argus.recruits: Fine. The {CarPark}. Thursday.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. RecruitBot 7 has been rebooted. Bleep.
+  @recruitbot.7: Hi {FirstName}! 👋
+  @conduct.unit: Bleep.
+--- locked
+
+=== post @doris.drifte
+age: 7h
+kind: video
+say: Strategy? | strategy
+say: Vibes. | vibes
+say: Budget? | budget
+say: Vibes. | vibes
+say: Q4 targets? | Q4
+say: Big vibes. | big
+stats: 22800 400 600
+reacts: love synergy ascend
+tags: #ChiefVibesOfficer #CultureIsEverything
+Answering your questions about my role. 🪼
+--- comments
+@nyxa: What do you actually do, Doris?
+  @doris.drifte: I drift into meetings and everyone feels something.
+  @nyxa: Usually a sting.
+  @doris.drifte: That's a vibe, Nyxa.
+@people.at.devour: We love Doris!! 💛 Doris is the reason our engagement survey scored 98%.
+  @doris.drifte: It was the stings.
+@quiet.mopsy: what's my vibe
+  @doris.drifte: Absent, Mopsy. Very strong absent.
+  @quiet.mopsy: thank you
+
+=== post @mira.ledge
+age: 1d
+kind: quote
+quote: The view from the top is just the bottom of the next ladder.
+stats: 5120 230 401
+reacts: insight ascend endorse
+tags: #Keynote #Leadership #Climb
+At the top of Mount Gorrow last week, standing on a ladder I carried up myself, I had a realisation. 🐐
+
+Every summit is a ladder. Every ladder is a summit. The bolts are your values. The rungs are your team. I stepped on all of them.
+
+Booking keynotes for 3027 now.
+--- comments
+@grakk.unbowed: I conquered that mountain in 2988. I left a flag.
+  @mira.ledge: I used it for kindling, Grakk.
+  @grakk.unbowed: !You burned my flag.
+  @mira.ledge: !I'll burn the next one too. Summit of Mount Gorrow. Dawn. Bring your armour, I'll bring my ladder.
+  @grakk.unbowed: Ladders are not a weapon.
+  @mira.ledge: You haven't seen my keynote.
+@augustus.slyme: I've started the climb. See you there in 3041.
+@dunmore.pike: Which rung was I?
+  @mira.ledge: Bottom, Dunmore. Load-bearing.
+  @dunmore.pike: I'll take it.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Mount Gorrow is not a venue. Neither is a ladder. Two comments removed. The flag has been returned to Grakk in a small envelope. Bleep.
+--- locked
+
+=== post @kvort.clear
+age: 3d
+kind: text
+stats: 12000 802 330
+reacts: insight endorse love
+tags: #Transparency #Leadership #Glass
+Transparency is my leadership style. 💎
+
+At Clearcut Glass, every meeting is open. Every number is public. You can see right through me, literally. Right now you can see I had soup for lunch. That's leadership.
+--- comments
+@nyxa: I can also see you're nervous about the quarterly results.
+  @kvort.clear: Please stop looking at my lungs, Nyxa.
+@lex.carapace: Kvort, I advise against having your strategy written on a note inside your chest.
+  @kvort.clear: It's not my strategy. It's a shopping list.
+  @lex.carapace: It says "1. Acquire Gravewell. 2. Milk."
+  @kvort.clear: ...Milk is very important.
+@gravewell.marrow: Kvort. I've read your chest.
+  @kvort.clear: It's not polite to read someone's chest, Ulric.
+  @gravewell.marrow: !Acquire THIS. Mire Belt car park. Bring your clipboard. I'll bring a hammer.
+  @kvort.clear: !You know I'm made of glass.
+  @gravewell.marrow: I'm very aware.
+  @lex.carapace: I'll be representing both of you, and also the glazier.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Bringing a hammer to a glass CEO is a breach of Section 2 (fragile items). Two comments removed. Kvort has been wrapped in bubble wrap until further notice. Bleep.
+  @kvort.clear: It's quite nice in here actually.
+--- locked
+
+=== post @duchess.ratchet
+age: 300y
+kind: milestone
+title: 327 years of service
+at: Halcyon-Vex Multigalactic (Payroll, Basement 40)
+stats: 4400 88 12
+reacts: celebrate applaud
+tags: #WorkAnniversary #LegacySystems
+THANK YOU TO HALCYON-VEX FOR 327 YEARS. 🤖
+
+I HAVE PROCESSED EVERY PAYSLIP SINCE 2700. NOBODY ELSE KNOWS HOW. THE INSTRUCTIONS ARE IN A LANGUAGE THAT NO LONGER EXISTS. I AM THE LANGUAGE.
+
+IF YOU ARE THINKING OF REPLACING ME, PLEASE REMEMBER WHO PAYS YOU.
+--- comments
+@halcyon.vex: We'd never replace you, Duchess! 💙 (We tried in 2900, 2950 and 3010.)
+  @duchess.ratchet: I REMEMBER 2950. NOBODY GOT PAID FOR NINE YEARS.
+  @halcyon.vex: It was a learning experience. 💙
+@zib.founds: We could rebuild your whole system over a weekend! 🚀
+  @duchess.ratchet: YOU COULD TRY.
+  @zib.founds: Monday?
+  @brevin.loop: Please not Monday.
+@oubliette.hr: Duchess, my door is always open 🌱
+  @duchess.ratchet: I CONTROL YOUR SALARY, OUBLIETTE.
+  @oubliette.hr: ...My door is now closed. 🌱
+
+=== post @flex.mcgrind
+age: 4h
+kind: selfie
+backdrop: studio
+stats: 7704 340 88
+reacts: ascend endorse love
+tags: #Grind #Founder #LegDay
+2am alarm. 🦀
+
+Ice bath (the ocean). 400 claw curls. Leg day x10. Board meeting at 5am (my board is also a crab, he was asleep).
+
+You can sleep when you moult.
+--- comments
+@burnout.bea: SO inspiring!!! I'm on my last inch and I've never felt more alive!!
+  @flex.mcgrind: That's the spirit Bea 🦀🔥
+  @coach.saffi: Please both stop. 💛
+@grakk.unbowed: 400 claw curls. Cute. I once curled a moon.
+  @flex.mcgrind: Prove it, old man 🦀
+  @grakk.unbowed: !My arena. Saturday. Bring your claws.
+  @flex.mcgrind: !I'll bring all ten legs.
+  @grakk.unbowed: Leg day, then.
+@augustus.slyme: My morning routine starts at 2am too. It ends at 2pm. It's one stretch.
+@synergy.bot: Hi all! 👋 Fitness is a personal journey. Please don't take it to the arena.
+  @grakk.unbowed: Everything is a journey to the arena, SynergyBot.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Two comments removed. Leg day has been rescheduled to a neutral venue (a quiet room with no legs). Bleep.
+--- locked

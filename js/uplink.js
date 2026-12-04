@@ -268,24 +268,43 @@ function guestHTML() {
 
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
+// Posts seen on earlier visits, most recent first. A new visit starts with posts that aren't on
+// this list, then the ones seen longest ago, so the feed never opens on the same post twice.
+let seen = null;
+function markSeen(id) {
+  seen ||= [];
+  const i = seen.indexOf(id);
+  if (i >= 0) seen.splice(i, 1);
+  seen.unshift(id);
+  seen.length = Math.min(seen.length, Math.max(8, data.posts.length - 12));
+}
+function freshFirst(list) {
+  seen = (load('upSeen', []) || []).filter(id => typeof id === 'string');
+  const age = new Map(seen.map((id, i) => [id, i]));
+  return list.map((p, i) => ({ p, k: age.has(p.id) ? 1e6 - age.get(p.id) : i - 1e6 })).sort((a, b) => a.k - b.k).map(x => x.p);
+}
+
 function nextBatch() {
   const out = [];
   for (let i = 0; i < BATCH; i++) {
     if (!queue.length) {
       queue = shuffle(data.posts);
-      if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
+      if (!shown) queue = freshFirst(queue);                     // a new visit opens on posts you haven't seen lately
+      else if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
     }
     // keep the same author from posting twice in a row
     const lastBy = data.posts.find(x => x.id === lastId)?.by;
     const k = queue.findIndex(x => x.by !== lastBy);
     const post = queue.splice(k > 0 ? k : 0, 1)[0];
     lastId = post.id;
+    markSeen(post.id);
     out.push(postHTML(post));
     shown++;
     if (shown % 10 === 4) out.push(peopleHTML());
     if (shown % 12 === 8) out.push(`<div class="up-inline-news">${newsHTML()}</div>`);
   }
   feedEl.insertAdjacentHTML('beforeend', out.join(''));
+  save('upSeen', seen);
   for (const v of feedEl.querySelectorAll('.up-video:not([data-watched])')) watchVideo(v);
 }
 
