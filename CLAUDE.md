@@ -88,6 +88,6 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 6. Polish and publish
 
 ## Installing on phones (added 3 December 2026)
-- Intergram is an installable web app: `manifest.webmanifest`, icons in `assets/icons/` (drawn by `node tools/make_icons.js`), and `sw.js`, registered from `js/app.js`. All paths are relative so it works under `/intergram/` on GitHub Pages and at the root on Cloudflare.
+- Intergram is an installable web app: `manifest.webmanifest`, icons in `assets/icons/` (drawn from `icon.svg` and the one-colour `icon-mono.svg`, used by phones that theme their icons, by `node tools/make_icons.js`; the owner asked for a "more epic" icon on 4 December 2026), and `sw.js`, registered from `js/app.js`. All paths are relative so it works under `/intergram/` on GitHub Pages and at the root on Cloudflare.
 - `sw.js` fetches app files fresh when online and keeps a copy for offline; pictures and fonts are kept on the device (up to 300 pictures). Videos are left to the browser. Bump `VERSION` in `sw.js` when its file list or behaviour changes, and add new JS or data files to `SHELL_FILES`.
 - iPhone and iPad have no install button: Safari's Share, then Add to Home Screen, is the install.
