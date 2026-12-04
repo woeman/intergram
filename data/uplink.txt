@@ -25,6 +25,9 @@
 #   Then the post text. Blank lines make paragraphs.
 #   Extra lines for some kinds (put them before the text):
 #     pic: s026:0                        picture 1 of Signal post s026
+#     img: uplink/posts/u005.webp        Uplink's own picture (in the media folder). On a selfie it replaces the
+#                                        drawn scene; on a video it is the still behind the subtitles.
+#     alt: A squid shakes hands with...  what the img shows, for screen readers (not needed on videos)
 #     backdrop: gate                     selfie background: studio, office, gate or boardroom
 #     say: The biggest lie | lie         video subtitle | the big word shown over the video
 #     chart: 1,3,8,22 | Q1,Q2,Q3,Q4 | Value unlocked (bn cr)
@@ -95,6 +98,7 @@ headline: CEO of The Nest | 40,000 direct reports, all of them my children | Fou
 degree: 2nd
 followers: 640,112
 look: head=tri skin=#e2b437 eyes=2 eyesize=1.3 hair=bob haircol=#24201a stripes=1 antennae=2 suit=#e8e1d0 shirt=#1d1d1d mouth=smirk
+photo: uplink/heads/queen-sabline.webp
 
 === profile @pim.talent
 name: Pim Harrowgate
@@ -466,6 +470,7 @@ headline: Monday Specialist at Halcyon-Vex | 4,000 consecutive Mondays | Ask me 
 degree: 2nd
 followers: 3,019
 look: head=round skin=#8fae6a eyes=2 eyesize=1.1 mouth=flat suit=#4a5466 shirt=#e8e2d0 tie=#c49a3a wrinkles=1
+photo: uplink/heads/brevin-loop.webp
 
 === profile @glacia.mor
 name: Glacia Mor
@@ -474,6 +479,7 @@ headline: Senior Product Manager | Shipping slowly since the last ice age | Road
 degree: 3rd+
 followers: 88,000
 look: head=dome skin=#cfe6ee eyes=2 eyesize=.7 mouth=flat suit=#7aa0b8 shirt=#eef6f8 glow=1 turtleneck=1
+photo: uplink/heads/glacia-mor.webp
 
 === profile @krill.collective
 name: The Krill Collective
@@ -490,6 +496,7 @@ headline: Head of Exits at Halcyon-Vex | Making goodbyes great again | My door i
 degree: 2nd
 followers: 12,400
 look: head=tri skin=#6a9a4a eyes=2 eyesize=.9 mouth=grin suit=#2a3a2a shirt=#d8e6c4 frill=1 earring=1
+photo: uplink/heads/oubliette-hr.webp
 
 === profile @baron.vellum
 name: Baron Cornelius Vellum IV
@@ -498,6 +505,7 @@ headline: Self-made (inherited) | Founder of five companies (gifts) | Bootstrapp
 degree: 3rd+
 followers: 61,000
 look: head=round skin=#e6dcc4 eyes=2 eyesize=.8 antennae=2 mouth=smirk suit=#5a2a3a shirt=#f6f0e0 tie=#c9a227 glasses=1
+photo: uplink/heads/baron-vellum.webp
 
 === profile @prompt.goblin
 name: Snib Whisperton
@@ -506,6 +514,7 @@ headline: Oracle Engine Whisperer | I asked the Oracle 4,000 questions so you do
 degree: 2nd
 followers: 200,402
 look: head=tri skin=#8aa04a eyes=2 eyesize=1.2 mouth=grin suit=#2a2a3a shirt=#2a2a3a hoodie=1
+photo: uplink/heads/prompt-goblin.webp
 
 === profile @ambassador.oom
 name: Ambassador Oom of the Oom
@@ -599,6 +608,8 @@ look: head=hex skin=#8a9ab8 eyes=1 eyesize=1.5 mouth=flat suit=#2a3450 shirt=#2a
 # ---------------------------------------------------------------- posts
 
 === post @dax.vell
+img: uplink/posts/u001.webp
+alt: Dax Vell, a lizard in a cap and safari shirt, takes an arm's-length selfie at a busy spaceport gate, a shuttle parked outside the window.
 age: 8h
 kind: selfie
 backdrop: gate
@@ -666,6 +677,7 @@ On to the next chapter. (We have already read it.)
 @thrumbert.p.o: I HAVE AUDITED MY OWN SHELL FOR 480 YEARS WITHOUT SITTING ANY EXAM. THRUMBERT VASQUILL PENNYWHISTLE-ORD
 
 === post @nyxa
+img: uplink/posts/u004.webp
 age: 1d
 kind: video
 say: The biggest lie | lie
@@ -691,6 +703,8 @@ My masterclass "Eat What You Kill" opens to forty new founders this week. Last c
 @nyxa: Who.
 
 === post @gravewell.marrow
+img: uplink/posts/u005.webp
+alt: A vampire squid in a charcoal suit shakes hands with a tiny pangolin grandmother outside a dumpling shop on a moon. He smiles; she doesn't.
 age: 2d
 kind: text
 stats: 2240 913 120
@@ -811,6 +825,8 @@ Read the full report (it is also 61% of all reports).
 @halcyon.vex: We'll get back to you. 💙
 
 === post @queen.sabline
+img: uplink/posts/u009.webp
+alt: A queen wasp sits bolt upright in a steaming ice bath at night, writing in a little notebook.
 age: 9h
 kind: text
 stats: 3877 1022 302
@@ -867,6 +883,8 @@ What's YOUR morning routine? Comment below. I'll be reading them all and making 
 --- locked
 
 === post @kael.intern
+img: uplink/posts/u010.webp
+alt: A mealworm intern gives a thumbs-up and holds out his blank lanyard card at a cluttered desk beside the photocopier.
 age: 12h
 kind: text
 stats: 402 61 3
@@ -888,6 +906,8 @@ Huge thanks to Ulric Marrow for believing in me, and for letting me keep my desk
 @gravewell.marrow: Noted, Karl.
 
 === post @argus.recruits
+img: uplink/posts/u011.webp
+alt: Extreme close-up of a scallop recruiter in a headset, dozens of tiny blue eyes along his shell staring straight at you.
 age: 4m
 kind: text
 stats: 39 2 0
@@ -1049,6 +1069,8 @@ If you've been affected and you're looking for your next role, drop a comment be
 @nyxa: Rightsizing.
 
 === post @seraph.prism
+img: uplink/posts/u018.webp
+alt: A crystal-headed figure in a spacesuit floats with arms spread wide in front of a glowing black hole.
 age: 2d
 kind: text
 stats: 9022 612 1400
@@ -1128,6 +1150,8 @@ Apply today. Your future self already has. 🌱
 @countless.co: Everyone here is ready if needed, Gil. That's the point.
 
 === post @we.ledger9
+img: uplink/posts/u021.webp
+alt: Rows of identical bee-like accountants in grey suits lie face down in a perfect grid on the lawn outside an office block.
 age: 4d
 kind: pic
 pic: s039:0
@@ -1284,6 +1308,8 @@ reacts: endorse
 Executives lose up to 40% of their brine before 9am. 💧 Brine-O Executive restores it, so you can keep making the hard calls (cutting the brine budget). The official hydration of Gorrow Dynamo FC and, now, your C-suite.
 
 === post @nyxa
+img: uplink/posts/u028.webp
+alt: Nyxa, a mantis with long black hair and a black suit, poses with her arms folded against a dark studio backdrop.
 age: 5d
 kind: selfie
 backdrop: studio
@@ -1409,6 +1435,7 @@ Wellness isn't a luxury. It's a line item, and I invoice it.
 @gravewell.marrow: Please return the sandwich, Karl.
 
 === post @seraph.prism
+img: uplink/posts/u034.webp
 age: 1d
 kind: video
 say: Most people | people
@@ -1496,6 +1523,8 @@ Grateful to work somewhere we can be vulnerable together.
 @we.ledger9: It was your sandwich, Kael.
 
 === post @honk.capital
+img: uplink/posts/u038.webp
+alt: A goose in a navy suit and orange tie takes a selfie in a small, plain office.
 age: 5d
 kind: selfie
 backdrop: office
@@ -1532,6 +1561,8 @@ reacts: endorse synergy
 Look down. Look at your hands. Now look at what's in them. 💙 Halcyon-Vex.
 
 === post @pim.talent
+img: uplink/posts/u041.webp
+alt: A tree frog recruiter waves from a careers fair stall full of green balloons while a queue of nervous young aliens waits with their papers.
 age: 2d
 kind: text
 stats: 760 101 14
@@ -1618,6 +1649,8 @@ Thoughts?
 --- locked
 
 === post @hustle.hen
+img: uplink/posts/u043.webp
+alt: A hen in a pink blazer sits on a nest of cardboard boxes in her lounge room, surrounded by fluffy chicks.
 age: 5h
 kind: text
 stats: 900 433 12
@@ -1695,6 +1728,8 @@ Conquest is just change management with better armour.
   @grakk.unbowed: Thursday, then. Bring a filing cabinet.
 
 === post @conduct.unit
+img: uplink/posts/u045.webp
+alt: A boxy moderator robot in a navy uniform stands behind a long table of confiscated items, each in its own bag.
 age: 2h
 kind: text
 stats: 2210 140 900
@@ -1734,6 +1769,8 @@ Thank you for keeping Uplink professional. Bleep.
   @conduct.unit: We would settle for two. Bleep.
 
 === post @vorlax.hoard
+img: uplink/posts/u046.webp
+alt: A red dragon in a black suit lies curled on a huge pile of gold coins in a wood-panelled office.
 age: 2d
 kind: text
 stats: 3301 210 77
@@ -1762,6 +1799,8 @@ We are now taking pitches. Please bring gold. Not for us. We just like to look a
   @nana.porrick: THE BACK DOOR IS OPEN THURSDAYS. GOLD ONLY. OPHELIA PORRICK
 
 === post @tabby.lattice
+img: uplink/posts/u047.webp
+alt: A spreadsheet with a friendly face types on two keyboards at once, surrounded by walls of old green-screen computer terminals.
 age: 8h
 kind: text
 stats: 5110 388 902
@@ -1825,6 +1864,8 @@ Be present. Or appear to be. Same thing.
   @synergy.bot: We don't know. It's that neutral.
 
 === post @dunmore.pike
+img: uplink/posts/u049.webp
+alt: A pike in a grey suit strides across an empty office floor, clutching a folder to his chest.
 age: 4d
 kind: text
 stats: 1880 140 222
@@ -1896,6 +1937,8 @@ Agree! 🦜
 @conduct.unit: We have reviewed this post and agree. Bleep.
 
 === post @lex.carapace
+img: uplink/posts/u052.webp
+alt: An armadillo barrister in a black suit and white court bands reads from a clipboard in a dark car park, onlookers gathered under a streetlamp.
 age: 1d
 kind: text
 stats: 990 312 41
@@ -1924,6 +1967,8 @@ Also available for dumpling-related matters.
   @grakk.unbowed: A bigger duel, on a mountain.
 
 === post @nana.porrick
+img: uplink/posts/u053.webp
+alt: A pangolin grandmother in a cardigan stands at her back door at night beside stacks of steaming dumpling baskets, a finger to her lips.
 age: 7h
 kind: text
 stats: 30411 2201 4004
@@ -1954,6 +1999,8 @@ OPHELIA PORRICK
   @nana.porrick: THEN I WILL GIVE THEM BOWLS. OPHELIA PORRICK
 
 === post @drones.local40k
+img: uplink/posts/u054.webp
+alt: Little worker bees in hard hats picket outside a giant honeycomb tower with blank placards, while someone hands one of them a pizza.
 age: 1h
 kind: text
 stats: 40000 3020 12000
@@ -1987,6 +2034,7 @@ We have been offered a pizza party. We have declined the pizza party. Solidarity
   @lex.carapace: You agree on something. That's progress. 1,000 cr.
 
 === post @queen.sabline
+img: uplink/posts/u055.webp
 age: 50m
 kind: video
 say: Some people | people
@@ -2067,6 +2115,8 @@ Requirements: a face. Experience with faces preferred.
   @quiet.mopsy: per my last message
 
 === post @kael.intern
+img: uplink/posts/u059.webp
+alt: Kael, a mealworm intern in a grey suit, holds open the door of an empty boardroom.
 age: 3d
 kind: selfie
 backdrop: boardroom
@@ -2179,6 +2229,8 @@ MY BOSS MADE ME JOIN UPLINK. HERE IS MY PROFESSIONAL UPDATE. I HAVE BEEN PROMOTE
 --- locked
 
 === post @coach.saffi
+img: uplink/posts/u064.webp
+alt: Coach Saffi, an axolotl in a cream suit, meditates cross-legged on a rock by the sea at sunset.
 age: 1d
 kind: selfie
 backdrop: studio
@@ -2250,6 +2302,8 @@ He clapped. Thank you, Ambrose.
 # ---------------------------------------------------------------- even more posts (added 4 December 2026, second batch)
 
 === post @brevin.loop
+img: uplink/posts/u067.webp
+alt: Brevin, a lizard in a grey jacket, stares blankly over his mug in a meeting room, as if he has sat through it before.
 age: 1h
 kind: text
 stats: 4000 312 88
@@ -2286,6 +2340,8 @@ Monday isn't a day. It's a mindset. And a prison.
 --- locked
 
 === post @glacia.mor
+img: uplink/posts/u068.webp
+alt: A glacier in a navy vest stands by a whiteboard of sticky notes, an icy valley out the window and a woolly mammoth wandering past.
 age: 9000y
 kind: text
 stats: 88 4 0
@@ -2312,6 +2368,8 @@ Shipping soon. Ish. Geologically.
   @glacia.mor: Please get out of my underneath.
 
 === post @krill.collective
+img: uplink/posts/u069.webp
+alt: A pink swarm of krill in the shape of an office team celebrates around a glass boardroom table.
 age: 3h
 kind: text
 stats: 40000000 2000 1000
@@ -2346,6 +2404,8 @@ Now Dave is at the back. Congratulations, Greta.
 --- locked
 
 === post @oubliette.hr
+img: uplink/posts/u070.webp
+alt: A smiling carnivorous plant in a green cardigan holds a cake in a leafy office atrium while a colleague carries his desk box out.
 age: 5h
 kind: text
 stats: 1203 990 30
@@ -2379,6 +2439,8 @@ Nobody has ever complained about our exit process. Nobody has ever come back, ei
   @quiet.mopsy: logging off
 
 === post @baron.vellum
+img: uplink/posts/u071.webp
+alt: A paper moth in a velvet dressing gown sits at a breakfast table piled with gift-wrapped boxes and silverware.
 age: 2d
 kind: text
 stats: 6200 1890 140
@@ -2484,6 +2546,8 @@ Rest is for the extinguished.
   @burnout.bea: I've already burned through them!! 🔥
 
 === post @augustus.slyme
+img: uplink/posts/u075.webp
+alt: A snail in a suit inches across a polished boardroom floor, leaving a shiny trail past a knocked-over pot plant.
 age: 48w
 kind: text
 stats: 900 12 1
@@ -2689,6 +2753,8 @@ The Professional Conduct Unit said only: "Bleep."
 --- locked
 
 === post @nyxa
+img: uplink/posts/u083.webp
+alt: A mantis in a black suit sits at a long boardroom table with a pen, smiling sweetly beside an empty chair.
 age: 3h
 kind: text
 stats: 9400 1302 400
@@ -2741,6 +2807,8 @@ Thank you Halcyon-Vex for this opportunity to sit near furniture!!!
   @tobble.gleam: ...I'm getting out of the chair.
 
 === post @gravewell.marrow
+img: uplink/posts/u085.webp
+alt: A vampire squid in a suit stands in a rainy car park at night beside a wooden ticket booth and a velvet rope.
 age: 6h
 kind: text
 stats: 2210 940 61
@@ -2868,6 +2936,8 @@ If you're tired, you're simply not glowing hard enough.
 @duchess.ratchet: I WAS LAST TURNED OFF IN 2711. I DO NOT RECOMMEND IT.
 
 === post @kael.intern
+img: uplink/posts/u090.webp
+alt: A mealworm intern holds an umbrella and the car door open for a vampire squid in the rain.
 age: 5h
 kind: text
 stats: 2201 330 40
@@ -3013,6 +3083,8 @@ I prefer Crosstalk. Crosstalk is honest. Bleep.
   @orbitbot: I am not a trading card.
 
 === post @drones.local40k
+img: uplink/posts/u097.webp
+alt: Hundreds of tiny worker bees in hard hats cheer on the steps of a giant honeycomb tower, one holding up a single leaf like a trophy.
 age: 2h
 kind: milestone
 title: Strike won
@@ -3069,6 +3141,8 @@ Anyway the leaf contracts are lovely. I'm told the pizza was good. I wasn't invi
   @queen.sabline: Saffi. I'm begging you.
 
 === post @burnout.bea
+img: uplink/posts/u099.webp
+alt: A candle in a black blazer sits at a meeting table with her flame blown out and a wisp of smoke rising, a lizard colleague behind her.
 age: 20m
 kind: text
 stats: 900 600 30
@@ -3111,6 +3185,8 @@ The company does "things". I'm told they're very good things. I'll find out on M
   @baron.vellum: It comes with a moth. Me. I come with it.
 
 === post @nana.porrick
+img: uplink/posts/u101.webp
+alt: A pangolin grandmother serves dumplings from a battered food van at night to a queue of rough-looking aliens in bandages.
 age: 2h
 kind: text
 stats: 40100 3010 8000
