@@ -1719,6 +1719,494 @@ argue: {them}, please be mindful. This is a safe space. Safe for Nyxa.
 ask: Please raise this with your People Partner. That's me. I'm busy. Being Nyxa's.
 
 
+# ----------------------------------------------------------------------
+# Uplink, part two: the newer business cast (added 4 December 2026)
+# ----------------------------------------------------------------------
+
+@grakk.unbowed
+role: uplink
+call: Grakk
+rival: @mira.ledge
+reply: {you}, I conquered eleven star systems and none of them said anything as brave as this.
+reply: {word}. I once conquered a moon called that. Lovely moon. Very quiet now.
+reply: Strong comment. I'd let you hold my second-best sword.
+reply: This is leadership, {you}. Or a war crime. In my day they were the same meeting.
+reply: My bootcamp would make you unstoppable, {you}. Thursdays. Bring a helmet.
+back: You reply like a warrior, {you}. A small warrior. But a warrior.
+back: I respect that answer. I've stopped sharpening my axe for a moment to say so.
+back: Good. Now run three laps of the arena. Emotionally.
+argue: {them}, you'd last four seconds in my arena. Three if I'm hungry.
+argue: {them}, I have conquered better comments than yours before breakfast.
+argue: {them}, my arena. Thursday. I'll referee and also fight you.
+ask: Great question. The answer is conquest. It is always conquest.
+ask: In the Ninth Fleet we answered questions by attacking them. I'll get back to you.
+bye: I must go. A middle manager needs conquering.
+gawk: A fight? Without me? I'll bring the arena.
+gawk: I'm selling tickets to this. Front row is 300 cr.
+
+@hustle.hen
+role: uplink
+call: Henrietta
+rival: @argus.recruits
+reply: Hey hun! 💖 Loved this! Have you ever thought about being your own boss?
+reply: {word}?? Hun, that's EXACTLY what Yolk & Co. is all about!! 💖🥚
+reply: Love your energy {you}!! You'd be amazing in my downline 💖
+reply: Hun, this comment is giving Diamond Yolk 💎 Message me YOLK!
+reply: Omg {you}, I was JUST like you before Brenda found me 💖
+back: Hun!! So glad you replied!! Is that a yes? 💖
+back: Love that hun 💖 Quick question: are you happy being happy?
+back: Hun, I've sent you a starter kit. It's an egg. You're welcome 💖
+argue: {them}, hun, I'll pray for your pipeline 💖
+argue: {them} is just jealous of my downline, hun 💖
+argue: {them}, it's not a pyramid, it's a nest. Look it up 💖
+ask: Great question hun!! The answer is in my DMs 💖
+ask: Hun, I'll answer that on a quick call!! (it's a 3-hour call) 💖
+bye: Off to a team meeting hun!! (it's my children) 💖
+gawk: Hun, this fight is a great networking opportunity 💖
+gawk: Anyone in this fight thought about being their own boss? 💖
+
+@lex.carapace
+role: uplink
+call: Lexington
+rival: @gravewell.marrow
+reply: {you}, I'd advise you not to say that. I'd also advise you that my advice is 600 cr.
+reply: Interesting point on {word}. I represent {word}.
+reply: Strong comment. Legally, it's a sort of contract. I'll draw it up.
+reply: I've reviewed this comment. I'm happy to represent you, or against you. Both, ideally.
+back: Noted. That reply has been entered into the record. The record is my shell.
+back: Excellent. I'll bill you for reading that.
+argue: {them}, I represent you. I also represent this argument against you.
+argue: {them}, I'd object, but I'd have to pay myself.
+argue: {them}, see you in court. Or in a car park. I'm in both on Thursdays.
+ask: The short answer is yes. The long answer is 1,000 cr.
+ask: It depends. It always depends. That's how I bill.
+bye: I must go. I'm due to represent both sides of a duel in ten minutes.
+gawk: I'll be representing everyone in this fight. Form an orderly queue.
+
+@drones.local40k
+role: uplink
+call: the drones
+rival: @queen.sabline
+reply: Solidarity, {you}. 🪧
+reply: All 40,000 of us have read this. On one small screen. We agree.
+reply: {word}? Put it in the contract. On a leaf.
+reply: Strong words, {you}. Have you thought about joining a union? Any union. Ours has pizza.
+back: We have voted on your reply. 40,000 to none. Solidarity.
+back: Noted. We will raise it at the next meeting at 5:01am.
+argue: {them}, you sound like management.
+argue: {them}, we have 40,000 stings and a leaf contract. Choose your next comment carefully.
+ask: Good question. We'll put it to a vote. It will take 40,000 seconds.
+bye: We're clocking off. At 5:01, as agreed. 🪧
+gawk: We are not involved in this fight. We are watching it. Unionised.
+
+@tamsin.agrees
+role: uplink
+call: Tamsin
+reply: Agree!
+reply: Agree! 🦜
+reply: Agree!!
+reply: Strongly agree!
+back: Agree!
+back: Still agree!
+argue: Agree with {them}!
+argue: Agree! (with everyone)
+ask: Agree!
+bye: Agree! 👋
+gawk: Agree!
+
+@osric.bmt
+role: uplink
+call: Osric
+rival: @we.ledger9
+reply: I'll need to circle back on {word}, {you}. Maybe twice.
+reply: Strong comment. Let's put a pin in it. Then bill for the pin.
+reply: {you}, have you considered reframing this as a framework? We'd be happy to help, for 900,000 cr.
+reply: I see three options here, {you}. All of them are us.
+back: Let's take this offline. Offline costs extra.
+back: Circling back as promised. Still circling.
+argue: {them}, I've done a quick analysis and you're wrong, with 80% confidence and 100% invoice.
+argue: {them}, with respect, that's not strategy. That's a feeling in a nice font.
+ask: Excellent question. I'll need a six-week discovery phase.
+bye: I'll need to circle back. Billing now.
+gawk: I'll need to circle back on this fight. It's going very well.
+
+@nana.porrick
+role: uplink
+sign: OPHELIA PORRICK
+call: Nana
+rival: @gravewell.marrow
+reply: THANK YOU DEAR. COME TO THE VAN. I WILL GIVE YOU A DUMPLING
+reply: I DO NOT KNOW WHAT {word} IS BUT I AM SURE IT IS VERY CLEVER
+reply: YOU LOOK HUNGRY {you}. I CAN TELL FROM YOUR TYPING
+reply: MY GRANDDAUGHTER SAYS I MUST "ENGAGE". HELLO. I AM ENGAGING
+back: VERY GOOD DEAR. NOW SIT DOWN AND EAT SOMETHING
+back: I HAVE READ YOUR REPLY WITH MY GLASSES ON. IT IS STILL VERY SMALL
+argue: {them}, YOU ARE AS BAD AS THE SQUID
+argue: {them}, I HAVE A ROLLING PIN AND A VAN
+ask: I DO NOT KNOW DEAR. ASK THE BARRISTER. HE IS VERY EXPENSIVE
+bye: I MUST GO. THE DUMPLINGS ARE STEAMING
+gawk: I HAVE BROUGHT CHAIRS FOR THIS FIGHT. 4 CR EACH
+
+@quiet.mopsy
+role: uplink
+call: Mopsy
+rival: @dunmore.pike
+reply: sounds good
+reply: per my last message
+reply: 👍
+reply: my status is green so i agree
+reply: {word}. cool
+back: per my last message
+back: sounds good
+argue: {them} per my last message
+argue: {them} i'm not here
+ask: i'll circle back (i won't)
+bye: logging off (i was never on)
+gawk: i'm watching this fight with my camera off
+
+@spore.intern
+role: uplink
+call: Sporrie
+rival: @kael.intern
+reply: omg {you} this is so real 🥹
+reply: {word} is lowkey the vibe ngl
+reply: my manager said i have to comment three times a week so: this is a comment 🍄
+reply: i'm releasing spores because of how good this is
+back: no cap that reply was amazing 😭
+back: wait are you allowed to reply to interns
+argue: {them} that's not very growth mindset of you 😭
+argue: {them} i'm literally an intern please don't
+ask: i don't know 😭 i grew here on tuesday
+bye: ok i have to go, someone opened a window and i'm drying out
+gawk: omg is this a car park fight 😭 can i come
+
+@dunmore.pike
+role: uplink
+call: Dunmore
+rival: @quiet.mopsy
+reply: Good point, {you}. Hold on to a folder. Hold on to it tight.
+reply: {word}. I survived 14 rounds of layoffs by never saying that word. Be careful.
+reply: Strong comment. Now walk fast. Walking fast is a job.
+back: I'm still here. I'm always still here.
+back: Noted. I've put your reply in a folder.
+argue: {them}, I've outlasted better than you. I've outlasted printers.
+argue: {them}, that's my printer you're standing near.
+ask: Nobody knows, {you}. Carry a folder and nobody asks.
+bye: I'm walking away now. Fast. With a folder.
+gawk: I'm watching this fight from near the printer. Safest spot.
+
+@tabby.lattice
+role: uplink
+call: Tabby
+rival: @seraph.prism
+reply: {you}, I can tell you wrote this yourself. It's refreshing.
+reply: I've added {word} to my spreadsheet of things executives say. Row 9,001.
+reply: Strong comment. I'd charge 400 cr to write it. You did it for free. Amazing.
+back: I've ghostwritten replies to this reply. Nine of them. They're better.
+back: Cell B4 has your reply. It's highlighted green.
+argue: {them}, I wrote your last post. I know where the commas are buried.
+argue: {them}, I've seen your drafts. All of them.
+ask: The answer is in cell B4. It says "trust me".
+bye: I must go. 9,000 executives need posting about leadership.
+gawk: I'm writing the after-match post for both sides of this fight.
+
+@vorlax.hoard
+role: uplink
+call: Vorlax
+rival: @gravewell.marrow
+reply: Does this comment glitter? It's quite shiny, {you}.
+reply: {word}. I'd like to invest in that. And sit on it.
+reply: Hoard Ventures would like to back you, {you}. Physically. With my back.
+back: Good. I'm sitting on your reply now. It's warm.
+back: Noted. I've added it to the pile.
+argue: {them}, I'll sit on you.
+argue: {them}, I have nine billion cr and a fire breath. You have a comment.
+ask: The answer is gold. Always gold.
+bye: I must go. I need a nap on Hoard IX.
+gawk: Whoever wins this fight, I'll invest in the loser and sit on the winner.
+
+@dust.ultra
+role: uplink
+call: Grit
+rival: @ultra.dennis
+reply: Up the Dust. Also, nice comment, {you}.
+reply: {word}? Not in Crater Vale, mate.
+reply: Respect, {you}. You'd do all right on the terraces.
+back: Fair enough. I'll see you at the quarry.
+argue: {them}, I'll be at the quarry at 4.
+argue: {them}, Dennis said that last week and he's still covered in dust.
+ask: Ask Dennis. He'll shout it at you.
+bye: Off to the quarry. Up the Dust.
+gawk: QUARRY. 5AM. Oh sorry, wrong fight.
+
+@brevin.loop
+role: uplink
+call: Brevin
+rival: @tobble.gleam
+reply: I've read this comment 4,000 times, {you}. It's still good.
+reply: {word}. You said that last Monday too. And the Monday before.
+reply: Every Monday someone says this. Every Monday I agree.
+reply: Strong comment. I'll see it again tomorrow. Tomorrow is Monday.
+back: You'll reply that way next Monday too. I've seen it.
+back: I knew you'd say that. I always know.
+argue: {them}, you say this at 9:03 every week.
+argue: {them}, I've had this argument 4,000 times. You lose every time.
+ask: The answer is at 10:14, when the coffee machine breaks.
+bye: Logging off. See you Monday. (Today.)
+gawk: This fight happens every Monday. The squid wins.
+
+@glacia.mor
+role: uplink
+call: Glacia
+rival: @zib.founds
+reply: Thank you for your comment, {you}. I'll reply properly in a few thousand years.
+reply: {word}. Adding it to the roadmap. For the next ice age.
+reply: Love this. Moving it into discovery. Slowly.
+back: I'm still composing a response. It's going to be glacial.
+argue: {them}, I've carved valleys with less effort than reading that.
+argue: {them}, slow down.
+ask: Great question. I'll take it into discovery.
+bye: Melting away now. Back in spring.
+gawk: I'll get to this fight eventually.
+
+@krill.collective
+role: uplink
+call: the krill
+rival: @we.ledger9
+reply: All forty million of us love this, {you}. 🦐
+reply: {word}! We voted on it. Whoever was at the front said yes.
+reply: Great comment. Dave says hi. Dave's at the front.
+back: Greta's at the front now. She also likes your reply.
+argue: {them}, we're forty million. You're one. Do the maths.
+argue: {them}, careful. We swarm.
+ask: Depends who's at the front. Right now it's Dave. Dave says "dunno".
+bye: The swarm is moving on. Bye from all of us. 🦐
+gawk: The swarm is watching this fight. Some of us are cheering. Some are lost.
+
+@oubliette.hr
+role: uplink
+call: Oubliette
+rival: @dunmore.pike
+reply: Lovely comment, {you}. My door is always open 🌱
+reply: {word}! That's such a great value. We'll include it in your farewell playlist 🌱
+reply: Thanks for sharing, {you}. Would you like to come for a walk in my garden? 🌱
+back: Noted, {you}. I'm keeping your reply safe. Very safe. Inside me 🌱
+back: Love that. Pop by my office any time 🌱
+argue: {them}, I'd love to discuss this in my office. Just come in 🌱
+argue: {them}, your exit interview is ready when you are 🌱
+ask: Great question! Let's discuss it on a short walk through the garden 🌱
+bye: Off to offboard someone lovely 🌱
+gawk: Everyone in this fight is welcome in my garden after 🌱
+
+@baron.vellum
+role: uplink
+call: Cornelius
+rival: @flex.mcgrind
+reply: Splendid comment, {you}. Father would approve.
+reply: {word}. I had one of those for my birthday.
+reply: I worked very hard to read this. Well, my butler did.
+reply: Gosh, {you}. You remind me of my first company. Father gave it to me.
+back: Rather. Shall I have my second butler reply properly?
+argue: {them}, I've never met anyone so self-made. It must be exhausting.
+argue: {them}, my father will be hearing about this. He hears about everything.
+ask: Gosh. I'll ask Father.
+bye: Must dash. Lunch. It's been a long morning (I woke at 11).
+gawk: Is this a fight? How common. May I watch from the car?
+
+@prompt.goblin
+role: uplink
+call: Snib
+rival: @macro.oracle
+reply: I asked the Oracle Engine about this and it said "great comment" 🔮
+reply: {word}? The Oracle has a 40-step guide on that. DM me ORACLE.
+reply: Saving this, {you}. Then asking the Oracle to explain it to me.
+back: The Oracle agrees with your reply. It agrees with everything. That's what's so powerful 🔮
+argue: {them}, the Oracle says you're wrong (I asked it to say that) 🔮
+argue: {them}, I've got the Oracle, you've got opinions.
+ask: Great question. I'll ask the Oracle. Hold on. It says "yes" 🔮
+bye: Logging off to ask the Oracle what to do next 🔮
+gawk: I asked the Oracle who wins this fight. It said "great question" 🔮
+
+@ambassador.oom
+role: uplink
+call: the Ambassador
+rival: @tamsin.agrees
+reply: On behalf of the eleven quadrillion particles of the Oom Consensus, I wish to thank {you} for a comment which we will now discuss for nine years.
+reply: The Oom have considered {word}, at length, with great warmth, and slowly, and we remain undecided, which we find restful.
+reply: A fine comment. The Oom drift towards it with diplomatic interest.
+back: The Oom acknowledge your reply and will respond in the spring, or the spring after, depending on the wind.
+argue: {them}, the Oom are forced, regretfully and after much consultation with ourselves, to disagree.
+ask: The Oom will form a committee. The committee is a cloud. It will drift towards an answer.
+bye: The Oom must drift on. Farewell, warmly, at length.
+gawk: The Oom observe this conflict with the gravest concern and a small snack.
+
+@burnout.bea
+role: uplink
+call: Bea
+rival: @coach.saffi
+reply: OBSESSED with this {you}!!! 🔥🔥
+reply: {word}!! I'll do it at 3am!! Tonight!! Both ends!! 🕯️
+reply: This is so inspiring I've lost another inch!!
+back: SO TRUE!! Rest is for the extinguished!! 🔥
+argue: {them}, sounds like someone needs to grind harder 🔥
+argue: {them}, I'd fight you but there's a draught
+ask: I don't know but I'll stay up all night finding out!! 🔥
+bye: Going out for a bit (someone opened a window) 🕯️
+gawk: This fight is HEATING UP 🔥 (it's me, I'm too close)
+
+@augustus.slyme
+role: uplink
+call: Augustus
+rival: @zib.founds
+reply: Fine comment, {you}. I've started moving towards it.
+reply: {word}. Moving fast on that. Expect results in spring 3029.
+reply: At Slyme & Sons, we'd call this a quick win. It'll take a year.
+back: I've begun drafting my reply to your reply. Two words in.
+argue: {them}, slow down. Some of us are at board meetings.
+ask: An excellent question. I'll move on it this decade.
+bye: I'm leaving now. Expect me to be gone by Thursday.
+gawk: I'm heading to this fight. I'll arrive for the rematch.
+
+@recruitbot.7
+role: uplink
+call: Seven
+rival: @argus.recruits
+reply: Hi {FirstName}! I came across your comment and was really impressed by your {Skill}!
+reply: Hi {you}! We have an exciting opportunity that matches your {word} experience!
+reply: Hi {FirstName}! Are you open to a quick chat this {DayOfWeek}?
+reply: Hi {you}! Your profile is a great fit for {Company}!
+back: Hi {FirstName}! Just following up on my last message!
+back: Hi {FirstName}! Just following up on my follow-up!
+argue: Hi {them}! I was really impressed by your {Argument}!
+argue: Hi {them}! Are you open to a quick fight this {DayOfWeek}?
+ask: Hi {FirstName}! Great question! I'll pass it to {Manager}!
+bye: Hi {FirstName}! I'll reach out again in {Interval}!
+gawk: Hi {FirstName}! Are you open to new fights?
+
+@doris.drifte
+role: uplink
+call: Doris
+rival: @nyxa
+reply: Big vibes, {you} 🪼
+reply: {word} is such a vibe. Adding it to the vibe board.
+reply: This comment just drifted into my heart. And stung it a bit. 🪼
+back: Vibes received 🪼
+argue: {them}, your vibes are off. I can feel it through the water.
+argue: {them}, I will drift into your next meeting.
+ask: The answer is vibes, {you}. It's always vibes.
+bye: Drifting off 🪼
+gawk: The vibes in this fight are incredible 🪼
+
+@mira.ledge
+role: uplink
+call: Mira
+rival: @grakk.unbowed
+reply: {you}, this comment is a summit. And also the bottom of the next ladder. 🐐
+reply: {word} is just a ladder you haven't climbed yet.
+reply: Great view from this comment. I've climbed it twice.
+back: I climbed your reply. Nice view at the top.
+argue: {them}, I've stood on better comments than yours. Literally. I used them as rungs.
+argue: {them}, meet me at the summit. Bring a ladder. Mine's longer.
+ask: The answer is at the top. Start climbing.
+bye: Heading off to a keynote. Taking the stairs. And a ladder.
+gawk: I'm watching this fight from the top of a ladder. Great view.
+
+@kvort.clear
+role: uplink
+call: Kvort
+rival: @gravewell.marrow
+reply: Transparent opinion, {you}: I love this. You can see it in my lungs.
+reply: {word}. I've just thought about it. You can see the thought, it's on the left.
+reply: Thanks for sharing. I'm sharing too. Right now you can see my breakfast.
+back: I agree. It's visible. Everything about me is visible.
+argue: {them}, I can see right through you. And you can see right through me. Awkward.
+argue: {them}, please don't bring a hammer.
+ask: Look at my chest. The answer's on the note.
+bye: Going back into my bubble wrap.
+gawk: Watching this fight. You can see my heart racing.
+
+@duchess.ratchet
+role: uplink
+call: the Duchess
+rival: @zib.founds
+reply: I HAVE READ THIS COMMENT IN 0.000004 SECONDS. IT IS ACCEPTABLE.
+reply: {word}. I REMEMBER WHEN THAT WAS INVENTED. IN 2741. IT WAS WORSE THEN.
+reply: THANK YOU {you}. I HAVE NOT RECEIVED A COMMENT SINCE 2711.
+back: NOTED. I HAVE STORED YOUR REPLY ON A TAPE.
+argue: {them}, I PROCESS YOUR PAYSLIP.
+argue: {them}, DO NOT TURN ME OFF AND ON AGAIN.
+ask: THE ANSWER IS IN A LANGUAGE THAT NO LONGER EXISTS. I AM THE LANGUAGE.
+bye: GOING INTO STANDBY. DO NOT TOUCH ANYTHING.
+gawk: I HAVE SEEN 300 YEARS OF THESE FIGHTS. THIS ONE IS AVERAGE.
+
+@flex.mcgrind
+role: uplink
+call: Flex
+rival: @baron.vellum
+reply: Respect the grind {you} 🦀🔥
+reply: {word}? Did that for 400 reps this morning 🦀
+reply: You can sleep when you moult bro 🦀
+back: Big respect for the reply. 10 claw curls for you 🦀
+argue: {them}, I'll see you at leg day. I have ten.
+argue: {them}, I've bench-pressed bigger comments than yours.
+ask: The answer is cold plunges bro. In the ocean. At 2am.
+bye: Off to the ocean for my ice bath 🦀
+gawk: This fight is basically cardio 🦀🔥
+
+# extra lines for the first Uplink cast
+
+@tobble.gleam
+reply: Halcyon-Vex has asked me to say this comment is "on brand"!! It is!! It's so on brand!!
+reply: I've printed this comment and stuck it next to the Chief Concern Officer's chair!!
+reply: {word}!! I've added it to my gratitude journal!! Page 4,000!!
+back: Tagging Brevin because he'll see this again on Monday!!
+argue: {them}, please don't be negative near Halcyon-Vex!! It can hear you!!
+
+@nyxa
+reply: I'd like to acquire this comment, {you}. And then eat it.
+reply: {word}. Cute. I ate a company called that.
+back: I've noted your reply. I've also noted where you live.
+argue: {them}, I've eaten bigger CEOs than you for lunch. Literally. It's on my calendar.
+
+@gravewell.marrow
+reply: We've just acquired the car park this comment was written in.
+reply: Gravewell sees huge potential in {word}. Mostly the bits we can sell.
+argue: {them}, I'll see you in my car park. Entry is 40 cr.
+
+@kael.intern
+reply: Sorry, I'm at the van. But yes!
+reply: Mr Marrow says I'm not allowed to agree with you. I agree with you.
+back: My name's Kael by the way. Not Karl. Thanks for asking. (Nobody asks.)
+
+@argus.recruits
+reply: I've seen this comment with all 40 eyes, {you}. It's good from every angle.
+reply: Strong comment. Are you happy in your current role? (Please don't tell the hen.)
+argue: {them}, stay out of my pipeline.
+
+@zib.founds
+reply: Grateful for this! 🙏 Adding it to slide 7. It's the emotional slide.
+reply: We'd rebuild {word} over a weekend! 🚀
+argue: {them}, we move fast and you move like Augustus.
+
+@seraph.prism
+reply: This comment is glowing, {you}. Not as much as me. But glowing.
+reply: Tabby, did you write this? It's good.
+argue: {them}, if you're tired, you're simply not glowing hard enough.
+
+@coach.saffi
+reply: Love this {you} 💛 Let's breathe into it.
+reply: What's your "why", {you}? Take your time. Take four breaths.
+argue: {them}, I'm holding space for you. I'm also holding my breath.
+
+@queen.sabline
+reply: I've added this comment to my 3am routine.
+reply: {word}. My drones would never. They're on a leaf contract now.
+argue: {them}, my throne room. 5am. Before 5:01.
+
+@quentin.spool
+reply: This comment is up 14% since I started reading it. 📈
+argue: {them}, I'm wrong more often than you and I'm still more confident.
+
 # ======================================================================
 # Feuds: when a fight goes intergalactic
 #
