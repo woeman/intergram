@@ -4,7 +4,8 @@
   "@vesper": {
    "gawk": [
     "Vesper is above this. Vesper is watching it closely from above.",
-    "Vesper did not start this. Vesper would have done it better."
+    "Vesper did not start this. Vesper would have done it better.",
+    "Vesper has pulled up a lamp to watch this."
    ],
    "rival": "@mr.plumage",
    "reply": [
@@ -17,30 +18,46 @@
     "Vesper has printed this comment and hung it in Vesper's hallway. Next to Vesper.",
     "Vesper read this by moonlight. Vesper is the moonlight.",
     "Vesper has thoughts on {word}. Vesper will be sharing them in a solo exhibition.",
-    "Vesper liked this before {you} posted it. Vesper is that early."
+    "Vesper liked this before {you} posted it. Vesper is that early.",
+    "Vesper has read {you}'s comment aloud to the lamp. The lamp agreed.",
+    "Vesper had a dream about {word}. Vesper was in it. Mostly Vesper.",
+    "Vesper will allow this comment to stay. Vesper is feeling merciful at dusk.",
+    "Vesper is not jealous of this comment. Vesper has simply turned to face the other way.",
+    "Vesper would like {you} to know that Vesper's wings were in this comment's light the whole time.",
+    "Vesper has added {you} to a list. Vesper will not say which list. It is a short list.",
+    "This is the second-best comment Vesper has seen today. The first was Vesper's."
    ],
    "back": [
     "Vesper has replied twice now. Vesper hopes {you} is framing this.",
     "Vesper has decided {you} may continue.",
     "Vesper was about to say that.",
     "Vesper has noticed {you} again. Twice in one day. Vesper is being generous.",
-    "Vesper would like a moment. Vesper has taken it. Continue."
+    "Vesper would like a moment. Vesper has taken it. Continue.",
+    "Vesper is still here. Vesper wasn't going to mention it.",
+    "Vesper has noticed that {you} keeps coming back. Vesper understands. Vesper would come back too.",
+    "Vesper is pretending not to read this. Vesper is reading it twice."
    ],
    "argue": [
     "Vesper has never heard of {them}.",
     "{them} is standing in Vesper's light.",
     "Vesper forgives {them}. Vesper does not forget. Vesper does not remember either. Vesper moves on.",
     "{them} has been asked to stand further from Vesper. {them} has not moved. Vesper has moved {them}.",
-    "Vesper has heard {them}'s opinion. Vesper will be wearing earplugs from now on."
+    "Vesper has heard {them}'s opinion. Vesper will be wearing earplugs from now on.",
+    "{them} has used a lamp without Vesper's permission. Vesper has seen it.",
+    "Vesper once flew past {them}. Vesper did not slow down."
    ],
    "ask": [
     "Vesper knows the answer. Vesper is keeping it.",
     "Vesper would tell {you}, but then {you} would know.",
-    "Vesper's answer is yes. Vesper's other answer is Vesper."
+    "Vesper's answer is yes. Vesper's other answer is Vesper.",
+    "Vesper knows. Vesper always knows. Vesper is simply choosing mystery.",
+    "Vesper has asked the moon. The moon asked Vesper. Vesper said no comment."
    ],
    "bye": [
     "Vesper has left. Vesper was never here.",
-    "Vesper is leaving now. Vesper's wings will be leaving slightly after."
+    "Vesper is leaving now. Vesper's wings will be leaving slightly after.",
+    "Vesper must go. The dusk is calling. It calls only Vesper.",
+    "Vesper is leaving. Please dim the lights on the way out."
    ],
    "hype": [
     "Vesper will attend the car park. Vesper will not fight. Vesper will be seen.",
@@ -51,7 +68,15 @@
     "Vesper is wearing this post as a brooch now 🦋💎 Thank you, {you}",
     "[gif:planetlove] Vesper's whole planet. Vesper's whole planet is Vesper, and Vesper loves it.",
     "Vesper rarely gives hearts. Vesper is giving five. 💜💜💜💜💜",
-    "Stunning, {you} ✨ Almost as stunning as Vesper. Almost. :sporkle:"
+    "Stunning, {you} ✨ Almost as stunning as Vesper. Almost. :sporkle:",
+    "Vesper is obsessed. Vesper is never obsessed. ✨🦋✨",
+    "Vesper has given this post a slow, approving wing flutter 🦋💫 :sporkle:",
+    "[gif:iconic] Vesper says: also Vesper.",
+    "Vesper has saved this. Vesper only saves Vesper. 💖🌙"
+   ],
+   "thread": [
+    "Vesper has found this thread. Vesper approves of the lighting.",
+    "Vesper has arrived. The thread may now begin."
    ]
   },
   "@mr.plumage": {
@@ -64,25 +89,35 @@
     "Stunning comment. Have you thought about having me in it?",
     "{word}. I've modelled for {word}. They said I was too beautiful. I said I know.",
     "This comment works from every angle except the back, which is where I'd be standing.",
-    "I'd like to frame this, with me in front of it, slightly to the left."
+    "I'd like to frame this, with me in front of it, slightly to the left.",
+    "Same, {you}. But in more colours.",
+    "I'd have said {word} with more feathers, but fair.",
+    "Love this. I've reposted it on my own wall with a better background.",
+    "I was going to post this exact thing. Mine had better lighting."
    ],
    "back": [
     "I knew you'd come back. Most do.",
     "Hold that thought. I'm doing my left side.",
-    "You came back for my reply. Understandable. It's my best side."
+    "You came back for my reply. Understandable. It's my best side.",
+    "We should collab, {you}. I'll be in the front.",
+    "You again! Love the energy. I've got seven outfits for this conversation."
    ],
    "argue": [
     "{them}, darling, you're in my shot.",
     "{them} and I posted on the same day. Only one of us trended.",
     "{them}, darling, nobody in this thread has asked for a second main character.",
-    "{them} has feathers in all the wrong places. I'm not being cruel. I'm being accurate."
+    "{them} has feathers in all the wrong places. I'm not being cruel. I'm being accurate.",
+    "{them}, darling, it's giving last season.",
+    "{them} wouldn't know a colour if it pecked them."
    ],
    "ask": [
     "Ask my agent. I don't have an agent. Ask my reflection.",
-    "The answer is in my latest post. The question is also in my latest post. It's all just me."
+    "The answer is in my latest post. The question is also in my latest post. It's all just me.",
+    "Feathers. The answer is always more feathers."
    ],
    "bye": [
-    "I'm off. My reflection needs me."
+    "I'm off. My reflection needs me.",
+    "Off to the mirror. It's been waiting."
    ],
    "hype": [
     "I'll be at the car park. Not for the fight. For the lighting. Car parks have very honest lighting."
@@ -91,7 +126,10 @@
     "OBSESSED 😍📸 this is so good I'm going to stand next to it for a photo :saucerlove:",
     "[gif:iconic] darling. DARLING.",
     "{you} with the serve 💅✨ I've taught you well (we've never met)",
-    "Ten out of ten 🔥 eleven if I'm in it 🪶"
+    "Ten out of ten 🔥 eleven if I'm in it 🪶",
+    "OBSESSED with this 🦚🦚🦚 serving everything",
+    "the colours!!! 🌈💅 I'm stealing this vibe immediately :sporkle:",
+    "[gif:iconic] this is me reacting to this. also me in general"
    ]
   },
   "@argent.thorax": {
@@ -103,19 +141,27 @@
     "I've been thinking about this for one full shed.",
     "This comment has seventeen years underground in it. I can tell.",
     "{word} in silver. I'd wear it. I'd wear it all summer.",
-    "Shed my skin reading this. Twice. It's that kind of comment."
+    "Shed my skin reading this. Twice. It's that kind of comment.",
+    "This comment is a decision. Silver, possibly.",
+    "{word} is a decision. I respect the decision.",
+    "I've thought about this for six hours. It's still a decision.",
+    "Not everyone could make that choice, {you}. You did. Silver."
    ],
    "back": [
     "You're still here. That's a decision too.",
-    "Still thinking about it. Silver takes time."
+    "Still thinking about it. Silver takes time.",
+    "Another decision. Bold.",
+    "I'm still thinking about your last one. It shimmered."
    ],
    "argue": [
     "{them} is not a decision. {them} is a default.",
     "{them}, beige is not a personality.",
-    "I've been dormant longer than {them} has been interesting."
+    "I've been dormant longer than {them} has been interesting.",
+    "{them} has never made a decision in their life. They've made selections."
    ],
    "ask": [
-    "The answer is silver. It's usually silver."
+    "The answer is silver. It's usually silver.",
+    "Silver. And if not silver, more silver."
    ],
    "hype": [
     "Wearing chrome to the car park. If anyone hits me, they'll see themselves."
@@ -124,7 +170,13 @@
     "silver hearts only for this 🤍🩶🤍 :sporkle:",
     "{you} this is so lovely I shed a skin 🥹✨",
     "chrome-plated approval 💿💿💿 [gif:council]",
-    "this is a decision and it's the right one ✨🦗"
+    "this is a decision and it's the right one ✨🦗",
+    "a DECISION 🪩✨ silver star for you",
+    "this shimmers 💎🪩 :sporkle: bold choice, love it",
+    "[gif:iconic] decision made. it's this post"
+   ],
+   "bye": [
+    "I have to go and reflect. Literally. I'm very shiny."
    ]
   },
   "@glazed.tadpole": {
@@ -135,19 +187,30 @@
     "Hydrate. Prime. Comment. That's the routine.",
     "Swatching {word} right now. It's giving midnight. It's giving pond.",
     "The undertone of this comment is warm. You're a warm. I can always tell.",
-    "Putting this on my lids tonight. Not the comment. The feeling."
+    "Putting this on my lids tonight. Not the comment. The feeling.",
+    "omg {you} the {word} of it all. I'm screaming",
+    "this is giving everything. I'm doing a whole look inspired by this comment",
+    "wait this is so real. I'm sending it to my group chat (it's six tadpoles)",
+    "I need to know your skincare. I need to know your comment care",
+    "tutorial coming tomorrow: how to get this energy"
    ],
    "back": [
     "wait are you the {you} who did that look last week?? icon",
-    "Okay, but have you tried it with a gloss?"
+    "Okay, but have you tried it with a gloss?",
+    "no because you're actually iconic",
+    "we're besties now, that's just how it is",
+    "stop I'm blushing (I'm already pink, it's the glaze)"
    ],
    "argue": [
     "{them} is giving matte when the moment is giving dewy.",
     "{them}, your shade match is a cry for help.",
-    "{them}, blending is a skill. You don't have it. In makeup or in arguments."
+    "{them}, blending is a skill. You don't have it. In makeup or in arguments.",
+    "{them} babe it's a no from me",
+    "{them} no offence but your aura is beige"
    ],
    "ask": [
-    "Shade 31 for that. Shade 31 for most things."
+    "Shade 31 for that. Shade 31 for most things.",
+    "honestly? highlighter. the answer is always highlighter"
    ],
    "hype": [
     "Fight-night look: smoky eye, battle blush, waterproof everything. Tutorial up Wednesday."
@@ -156,7 +219,18 @@
     "the GLOW on this 😍✨ what are you wearing {you}?? :glorb:",
     "[gif:sobbing] the undertones are PERFECT",
     "swatched this post and it's my new shade 💄💖 naming it after you",
-    "this is giving dusk, giving pond, giving everything 🌅🐸✨"
+    "this is giving dusk, giving pond, giving everything 🌅🐸✨",
+    "OMG 😭💖✨ this is the cutest thing I've seen all week",
+    "STOP IT 🥹🥹 I love this so much :blorp: :blorp:",
+    "the glow!!! ✨🌸✨ teach me everything :saucerlove:",
+    "[gif:sobbing] me looking at this post",
+    "obsessed obsessed obsessed 💅💖 :tentahug:"
+   ],
+   "bye": [
+    "ok I have to go and set my face. love you bye"
+   ],
+   "thread": [
+    "ok I'm here and I'm OBSESSED already"
    ]
   },
   "@gallery.ninefold": {
@@ -167,18 +241,26 @@
     "I've turned my lamp towards this. Not all the way.",
     "Ninefold has acquired this comment for the permanent collection. It is in the dark room. Everything is in the dark room.",
     "We'd hang {word} at eye level. Our eye level. It's quite low. We're very deep.",
-    "The lamp is on. The comment is lit. The opening is Friday."
+    "The lamp is on. The comment is lit. The opening is Friday.",
+    "Ninefold would like to hang this comment in the east wing.",
+    "A striking use of {word}. Ninefold is considering a retrospective.",
+    "Ninefold has pointed a small lamp at this comment.",
+    "Ninefold will be offering this comment a residency. It comes with a chair."
    ],
    "back": [
     "Ninefold remains interested. Please bring it in on a weekday.",
-    "Your follow-up has been placed beside the original. They are in conversation."
+    "Your follow-up has been placed beside the original. They are in conversation.",
+    "Ninefold is pleased to continue this dialogue. Please don't touch the walls.",
+    "Ninefold has moved this reply to a more prominent position."
    ],
    "argue": [
     "{them} has never been invited to a private view, and it shows.",
-    "{them} confuses a frame with a vision."
+    "{them} confuses a frame with a vision.",
+    "{them}, Ninefold has looked at your work. Ninefold looked away."
    ],
    "ask": [
-    "That depends entirely on the lighting."
+    "That depends entirely on the lighting.",
+    "Ninefold suggests the answer is \"texture\". It's usually texture."
    ],
    "hype": [
     "Ninefold will exhibit the car park after the fight. Unchanged. Titled \"Car Park\"."
@@ -187,7 +269,13 @@
     "Ninefold would hang this in the light room. We had to build a light room 💡🖼️ :sporkle:",
     "Exquisite, {you} 🖼️✨ The lamp is on just for you.",
     "[gif:iconic] (this is how galleries say \"nice\")",
-    "Acquiring this for the permanent collection 💖 Lamp provided 🔦"
+    "Acquiring this for the permanent collection 💖 Lamp provided 🔦",
+    "Ninefold is hanging this in the main room immediately 🖼️✨",
+    "A triumph 👏🖼️ :ringsmile: Ninefold is weeping softly",
+    "[gif:jellyclap] the whole gallery, applauding"
+   ],
+   "bye": [
+    "Ninefold must close for the evening. Please exit through the gift shop."
    ]
   },
   "@postpostpost": {
@@ -202,18 +290,27 @@
     "selling this comment for 2 credits",
     "i've made a piece about this. it's a chair. nobody's allowed to sit on it. that's the piece",
     "{word}, but as a smell. i'm working on it. my tutor is concerned",
-    "this comment is the space between two comments and that space is me"
+    "this comment is the space between two comments and that space is me",
+    "this comment is better if you don't read it",
+    "{word} is a construct. so is this reply. so are you {you}",
+    "I've printed this comment and then thrown away the print. now it's art",
+    "the real comment is the one you didn't write",
+    "I've started a movement based on this. it's not moving. that's the point"
    ],
    "back": [
     "the space between your comments is my favourite part",
-    "i printed your reply and buried it. it's growing now"
+    "i printed your reply and buried it. it's growing now",
+    "you're beginning to understand {you}. stop",
+    "replying is a form of sculpture. this is a very small sculpture"
    ],
    "argue": [
     "{them} is a gallery person. i am a gap person",
-    "{them} thinks art is pictures. adorable"
+    "{them} thinks art is pictures. adorable",
+    "{them} thinks art has to be there. it doesn't. it's not there right now"
    ],
    "ask": [
-    "the answer is in the empty room. please don't go in"
+    "the answer is in the empty room. please don't go in",
+    "the answer is the space around the question"
    ],
    "hype": [
     "my installation for thursday is the space where the fight will have been"
@@ -222,7 +319,13 @@
     "omg i made you a piece about this 🥹 it's a heart drawn in the air 🫶 you missed it",
     "this is art. i don't say that. i say \"this is a space\". this is a GOOD space ✨🪐",
     "[gif:vibing] me looking at this",
-    ":blorp: :blorp: :blorp: (that's my review)"
+    ":blorp: :blorp: :blorp: (that's my review)",
+    "this is so real it's barely there 🫥✨",
+    "🖤 (I've left the rest of the emoji out on purpose) :wobble:",
+    "[gif:vibing] the gif is a statement. the statement is nothing"
+   ],
+   "bye": [
+    "I'm leaving. I was never here. that's the piece"
    ]
   },
   "@len.printroom": {
@@ -233,18 +336,26 @@
     "Can't argue with {word}. Can print it, though.",
     "Pulling a print of this now. The ink's a bit tired. So am I.",
     "{word}. Lovely word. I'll set it in wood type. Takes a week. Worth it.",
-    "Run of nine. Numbered. Signed. One has a thumbprint. Mine."
+    "Run of nine. Numbered. Signed. One has a thumbprint. Mine.",
+    "I could print this. Nine credits. Tea mark included.",
+    "{word}. That'd look good on a print. Most things do. With tea.",
+    "I've got a print a bit like this. It's mostly tea.",
+    "Lovely. I'll put the kettle on to celebrate. I'll probably spill it on something."
    ],
    "back": [
     "Still nine credits. Prices don't change in the printroom. The kettle does.",
-    "Second edition coming. Same tea mark."
+    "Second edition coming. Same tea mark.",
+    "Still here, {you}. Kettle's on.",
+    "I've done a quick print of your last reply. It's drying. It's also tea."
    ],
    "argue": [
     "With respect, {them}, I've got ink older than you.",
-    "{them} uses a photocopier and calls it printing."
+    "{them} uses a photocopier and calls it printing.",
+    "{them}, I've printed better opinions on a napkin."
    ],
    "ask": [
-    "Probably. Pop in Tuesday and we'll find out."
+    "Probably. Pop in Tuesday and we'll find out.",
+    "Have you tried putting the kettle on? Works for most things."
    ],
    "hype": [
     "Doing commemorative fight posters. Nine credits. I've printed the winner already. It's a guess."
@@ -253,7 +364,13 @@
     "Lovely. Pulling a print of this for my wall 🖨️💛 No charge.",
     "Made you a commemorative print, {you} ✨ The tea mark is a heart this time ☕💖",
     "Brilliant. Absolutely brilliant. Off to make a tea about it ☕🥹",
-    ":ringsmile: (I'm told this is how the young people say \"good\")"
+    ":ringsmile: (I'm told this is how the young people say \"good\")",
+    "lovely!! 🍵🖨️ I'm printing this. tea mark included 💖",
+    "this is the nicest thing on here today ☕✨ :ringsmile:",
+    "[gif:party] celebrating with a cuppa"
+   ],
+   "bye": [
+    "Off to the print room. The tea's gone cold."
    ]
   },
   "@needle.and.nebula": {
@@ -265,20 +382,28 @@
     "Seen worse. Inked worse.",
     "{word} in fine line. Behind the ear. You'll love it till you're old.",
     "Did a sleeve of this once. Client cried. Good tears.",
-    "Power came back on just to read this."
+    "Power came back on just to read this.",
+    "Could tattoo {word}. Thursday, after six.",
+    "Good comment. Would ink it. Small, on the shoulder.",
+    "I'd put this on a flash sheet. It'd go first.",
+    "Bring this comment in Thursday. I'll make it permanent."
    ],
    "back": [
     "Still yes.",
     "Thursday. If the power's on.",
-    "Booked you in. Don't be late. I'm always late."
+    "Booked you in. Don't be late. I'm always late.",
+    "Still booking Thursday, {you}.",
+    "Your reply is going on my wall. Not on skin. Yet."
    ],
    "argue": [
     "{them} does flash off a menu. I do this.",
     "My needles are cleaner than {them}'s opinions.",
-    "{them} uses a needle like it owes them money."
+    "{them} uses a needle like it owes them money.",
+    "{them}, I wouldn't ink your opinion on a balloon."
    ],
    "ask": [
-    "Depends where. Everything depends where."
+    "Depends where. Everything depends where.",
+    "Thursday. The answer's usually Thursday."
    ],
    "hype": [
     "Fight-night flash. Little fists. Little moons. Thursday, from six."
@@ -287,7 +412,13 @@
     "would tattoo this on my own claw 🖤✨ highest honour",
     "this rules {you} 🔥🦗 walk-ins free for you this week",
     "[gif:council] me and the whole studio",
-    "10/10 linework on this post. no notes 🖋️💯"
+    "10/10 linework on this post. no notes 🖋️💯",
+    "would tattoo this post immediately 🖋️💫 Thursday walk-ins!",
+    "so good 🔥🖤 :eyestalk: putting it on the flash sheet",
+    "[gif:saucer] me racing to the booth"
+   ],
+   "bye": [
+    "Booth's open. Got to go."
    ]
   },
   "@static.mags": {
@@ -298,19 +429,27 @@
     "Booth's open. Bring the comment, I'll put it on a shin.",
     "I'd put this on someone's neck. They'd have to want it, mind.",
     "{word}, in lightning. Flash sheet's up Friday.",
-    "Read this under the monorail. A train went past. Still read it."
+    "Read this under the monorail. A train went past. Still read it.",
+    "I was thinking about {word} earlier. a big think. this was the answer",
+    "this comment is in my jar now",
+    "I took my boot off to read this. that's how seriously I'm taking it",
+    "the rail hummed when I read this. that's a good sign"
    ],
    "back": [
     "Still cleaner than Krix.",
-    "Yeah. Still yeah."
+    "Yeah. Still yeah.",
+    "still thinking about your last one {you}. medium think",
+    "ok but what if {word} was a jar"
    ],
    "argue": [
     "{them}, at least I have a waiting room.",
     "Krix taught {them} everything. That explains it.",
-    "{them} draws lightning bolts with a ruler."
+    "{them} draws lightning bolts with a ruler.",
+    "{them} has never had a big think in their life"
    ],
    "ask": [
-    "Ask Krix. Then come and get it done properly."
+    "Ask Krix. Then come and get it done properly.",
+    "put it in a jar. leave it a week. see what it says"
    ],
    "hype": [
     "Doing fight-night flash tattoos at the car park. Small moon, 20 cr. Big moon, ask."
@@ -319,7 +458,13 @@
     "lighting up for this one ⚡💜 :sporkle:",
     "{you} you absolute legend 🦋⚡ flash sheet in your honour",
     "gorgeous. even my wings went glittery ✨🦋✨",
-    "[gif:vibing] me under the monorail reading this"
+    "[gif:vibing] me under the monorail reading this",
+    "this is the best thing I've thought about all day 🫙✨",
+    "absolutely love this 💚 :antenna: big think energy",
+    "[gif:vibing] me under the rail reading this"
+   ],
+   "bye": [
+    "going for a think. don't touch my boot"
    ]
   },
   "@tin.ear": {
@@ -332,18 +477,26 @@
     "do you play bass",
     "played this comment at full volume. neighbour came round. neighbour now in the band",
     "{word} is our new album title. it's also every song title",
-    "three chords. this comment. that's a gig"
+    "three chords. this comment. that's a gig",
+    "{word}. that's a song now. it's mostly shouting",
+    "that's going in the setlist",
+    "we'll play this at the gig. thursday. bring a battery",
+    "love this. hit it"
    ],
    "back": [
     "perfect you're in",
     "gig's thursday under the monorail. nobody will see us. best gig",
-    "we turned your reply into a b-side. it's louder than the a-side"
+    "we turned your reply into a b-side. it's louder than the a-side",
+    "still here. still loud",
+    "our drummer read your reply and hit something"
    ],
    "argue": [
     "{them} is the monorail. we are the sump",
-    "{them} owns a tuner. sellout"
+    "{them} owns a tuner. sellout",
+    "{them} sounds like a monorail with no songs"
    ],
    "ask": [
+    "hit it",
     "hit it"
    ],
    "hype": [
@@ -354,7 +507,13 @@
     "this goes so hard 🤘🔥 writing a song about it called \"{you}\"",
     "[gif:party] the whole band after reading this",
     "love this. 🎸 love you. 🎸 love everyone. 🎸 (we've been at it since 4 am)",
-    "absolute banger of a post 🔊🔊🔊 :antenna:"
+    "absolute banger of a post 🔊🔊🔊 :antenna:",
+    "THIS GOES HARD 🤘🤘 hit it",
+    "banger post 🎸💥 :zorp: gig thursday",
+    "[gif:party] this is our whole band right now"
+   ],
+   "bye": [
+    "off to band practice. it's in a bin"
    ]
   },
   "@gob.4": {
@@ -366,18 +525,26 @@
     "{word} is an egg club word now",
     "put this in the next issue. issue 40. we skipped 1 to 39",
     "{word}!!! EGG CLUB APPROVED",
-    "photocopied this so many times the words wore off. still good"
+    "photocopied this so many times the words wore off. still good",
+    "EGG CLUB APPROVES",
+    "gig thursday. you're on the list {you}. there is no list. you're on it",
+    "{word} is punk. everything's punk if you do it under the rail",
+    "we've written your comment on the wall. the wall's in the band now"
    ],
    "back": [
     "uuugh sorry. still egg club though",
     "you're in the zine twice now",
-    "ur in the zine now. ur on the back. the back is the best bit"
+    "ur in the zine now. ur on the back. the back is the best bit",
+    "oi {you}. you're alright",
+    "still here. still punk. still four of us"
    ],
    "argue": [
-    "{them} is not egg club"
+    "{them} is not egg club",
+    "{them} wouldn't last a minute under the rail"
    ],
    "ask": [
-    "i don't know but i'll draw it"
+    "i don't know but i'll draw it",
+    "bring a battery"
    ],
    "hype": [
     "zine about the fight is out thursday. already sold out. i made two"
@@ -386,7 +553,13 @@
     "EGG CLUB LOVES THIS 🥚🥚🥚💖",
     "put this on the zine cover!!! 🥹✨ ur famous now",
     "[gif:jellyclap] (thats the egg club)",
-    "best post ever made. by anyone. 🥚 :blorp:"
+    "best post ever made. by anyone. 🥚 :blorp:",
+    "EGG CLUB LOVES THIS 🥚🥚🥚🥚 :blorp:",
+    "proper punk post 🤘💚 love it",
+    "[gif:party] all four of us dancing"
+   ],
+   "bye": [
+    "gotta go. gary needs me"
    ]
   },
   "@yield.prophet": {
@@ -399,24 +572,34 @@
     "Love the energy. Hate the lack of passive income.",
     "This is what we call a high-yield comment. I'd lease you a room in it.",
     "{word}? I've got a back room full of {word}. Fifty credits a week. No pets. No other pets.",
-    "Good comment. Shame you don't own it. You rent it. From me."
+    "Good comment. Shame you don't own it. You rent it. From me.",
+    "{you}, I'd love to discuss {word} in my back room. Very exclusive.",
+    "Great comment. Have you considered turning it into a shell opportunity?",
+    "This is the kind of mindset that rents premium cupboards.",
+    "Bullish on {you}. Rent is due Friday."
    ],
    "back": [
     "Every reply is an asset. You're building a portfolio here.",
     "I respect the hustle. I'd respect it more if it paid rent.",
-    "Your second comment is now subject to a service fee."
+    "Your second comment is now subject to a service fee.",
+    "Following up on the back room. There's a waiting list. You're at the top. You're the only one on it.",
+    "I've got a second back room now. Just saying."
    ],
    "argue": [
     "{them}'s been renting their opinions for years.",
     "With respect, {them}, I own three back rooms and you own a hat.",
     "{them} still lives in their first shell. Embarrassing.",
-    "{them}, I've evicted better crabs than you. On a Tuesday."
+    "{them}, I've evicted better crabs than you. On a Tuesday.",
+    "{them} has never owned a back room. It shows.",
+    "{them}, your rent is overdue. I've been meaning to bring that up in public."
    ],
    "ask": [
-    "The answer is shells. It's always been shells."
+    "The answer is shells. It's always been shells.",
+    "The answer is passive income. Specifically, mine."
    ],
    "bye": [
-    "Off to inspect a property. It's my other back room."
+    "Off to inspect a property. It's my other back room.",
+    "Off to collect rent. Some of it is from me to me."
    ],
    "hype": [
     "I own the car park. Parking is forty credits per tentacle. Shrimp pay per leg."
@@ -425,7 +608,10 @@
     "Absolutely love this for you, {you} 💰✨ This post's value has gone up 400%",
     "This is the most bullish thing I've ever seen 📈🦀💖",
     "Five shells out of five 🐚🐚🐚🐚🐚 and I don't give shells away",
-    "[gif:council] me and my portfolio of back rooms"
+    "[gif:council] me and my portfolio of back rooms",
+    "Bullish on this post 📈📈 premium energy 🐚",
+    "Love the vision 💸✨ :ringsmile: shell-adjacent excellence",
+    "[gif:party] this is me after rent day"
    ]
   },
   "@moonbag.mavis": {
@@ -438,23 +624,32 @@
     "i put my rent into reading this",
     "this is so bullish. i don't know what that means. i'm buying anyway",
     "{word} coin launching in 5 minutes. get in early. get in now. get in my car",
-    "i've put my rent into this comment. please be good"
+    "i've put my rent into this comment. please be good",
+    "{you} this is so bullish. have you heard of $GLOOP",
+    "not financial advice but this comment should be on the moon",
+    "I put 4 credits into this comment",
+    "{word} is the next gloop. calling it now"
    ],
    "back": [
     "still holding",
     "diamond paws on this conversation",
-    "you're back. so is my anxiety"
+    "you're back. so is my anxiety",
+    "holding this reply forever",
+    "diamond tentacles on this convo"
    ],
    "argue": [
     "{them} sold at the bottom and is still talking about it",
     "read it again {them}",
-    "{them} is still holding $DUST. couldn't be me. it's me"
+    "{them} is still holding $DUST. couldn't be me. it's me",
+    "{them} sold their gloop at the bottom. we don't talk about it"
    ],
    "ask": [
-    "yes. the answer to everything right now is yes"
+    "yes. the answer to everything right now is yes",
+    "$GLOOP. the answer is $GLOOP"
    ],
    "bye": [
-    "going to check the chart. it's not real gloop it's a coin"
+    "going to check the chart. it's not real gloop it's a coin",
+    "going to check the chart. it's always down. I love it"
    ],
    "hype": [
     "just launched $BRAWL. it's up 9,000%. it's also down 9,000%. please don't ask me how"
@@ -463,7 +658,10 @@
     "THIS IS SO GOOD 🚀🚀🚀 to the moon!! to all the moons!! :saucerlove:",
     "bought 4,000 of this post 🥹💎🙌 not selling",
     "[gif:party] me when {you} posts",
-    "wagmi {you} 💖🌕 we are all gonna make it"
+    "wagmi {you} 💖🌕 we are all gonna make it",
+    "TO THE MOON 🚀🚀🌙 this post is bullish",
+    "holding this post forever 💎🐙 :glorb: :glorb:",
+    "[gif:saucer] me heading to the moon with this"
    ]
   },
   "@macro.oracle": {
@@ -476,23 +674,32 @@
     "Is that what this is.",
     "As I forecast in my 14-hour lecture, this comment was inevitable.",
     "{word} is a leading indicator. Of what, I'll know afterwards.",
-    "The tide charts predicted this comment to the minute. I've lost the charts."
+    "The tide charts predicted this comment to the minute. I've lost the charts.",
+    "I predicted this comment. Not publicly.",
+    "{word}. Classic late-cycle signal. I saw it coming.",
+    "History tells us this comment will either do well or not do well.",
+    "I called this exact comment in 4019. Look it up. You can't. Trust me."
    ],
    "back": [
     "As forecast.",
     "I said you'd say that. I didn't write it down, but I said it.",
-    "Your reply confirms my model. Everything confirms my model. That's what a model is for."
+    "Your reply confirms my model. Everything confirms my model. That's what a model is for.",
+    "As I predicted, you've replied.",
+    "This reply was always going to happen. I knew. I didn't say."
    ],
    "argue": [
     "{them} has never predicted anything, and has been wrong every time.",
     "With respect, {them}'s data is just a drawing of a line.",
-    "{them} has never once predicted something before it happened."
+    "{them} has never once predicted something before it happened.",
+    "{them} has never predicted anything after the fact. Amateur."
    ],
    "ask": [
-    "Ru has the figures."
+    "Ru has the figures.",
+    "It depends. That's my prediction."
    ],
    "bye": [
-    "I'm going to lie down in the damp for a bit and think about cycles."
+    "I'm going to lie down in the damp for a bit and think about cycles.",
+    "Logging off. I predicted this."
    ],
    "hype": [
     "I predicted this fight. My prediction for the outcome: everybody loses, including the car park."
@@ -501,7 +708,10 @@
     "I predicted I would love this post. I was right 📊✨ :ringsmile:",
     "My models show this post is 100% lovely 📈💖",
     "Delightful, {you}. A leading indicator of good vibes 🌟",
-    "[gif:council] (the economists' council, it's just me)"
+    "[gif:council] (the economists' council, it's just me)",
+    "predicted this would be lovely 📈✨ I was right (I always am, eventually)",
+    "forecasting: 100% wholesome 🔮💖 :zorp:",
+    "[gif:council] the markets reacting to this post"
    ]
   },
   "@ru.airfield": {
@@ -513,18 +723,26 @@
     "Where are the figures for any of this?",
     "Interesting. I'll need the figures.",
     "{word}? We had {word} on runway 3 once. Nobody had the figures then either.",
-    "I've run this comment through the wind tunnel. It flew. I don't know why."
+    "I've run this comment through the wind tunnel. It flew. I don't know why.",
+    "I've measured this comment. Don't have the figures.",
+    "{word}. Visible from the airfield. Roughly.",
+    "Logging this. The logbook is wet but I'm logging it.",
+    "Saw something like this over Crater Vale once. Might have been a cloud."
    ],
    "back": [
     "Still no figures. Still interested.",
-    "Still waiting on those figures."
+    "Still waiting on those figures.",
+    "Still at the airfield, {you}. Still no figures.",
+    "Your reply's been entered in the logbook. Under \"weather\"."
    ],
    "argue": [
     "{them}, I'd love to see the figures for that.",
-    "{them} has never had a figure in their life."
+    "{them} has never had a figure in their life.",
+    "{them}, I've seen more sense out of a windsock."
    ],
    "ask": [
-    "I'll measure it. Give me a season."
+    "I'll measure it. Give me a season.",
+    "Can't say without the figures. Nobody has the figures."
    ],
    "hype": [
     "We cannot land four hundred mantis shrimp on Thursday. I do not have the figures. Nobody has the figures."
@@ -533,7 +751,13 @@
     "I don't have the figures but I have the feelings 🥹✈️💖",
     "Cleared this post for landing 🛬✨ Runway lights on for you, {you}",
     "Lovely. Very lovely. Measurably lovely 📏💛",
-    ":saucerlove: (we've had one of these land on runway 3)"
+    ":saucerlove: (we've had one of these land on runway 3)",
+    "lovely post, visible from the airfield 🛩️✨",
+    "logged as the best thing today 📋💖 :antenna:",
+    "[gif:saucer] something fun on the radar"
+   ],
+   "bye": [
+    "Got a landing to watch. It's a bird. Back soon."
    ]
   },
   "@honk.capital": {
@@ -546,23 +770,32 @@
     "This is the conversation leadership needs to be having. I'm having it now. With you.",
     "Love the energy. Would you consider joining my startup? It's a pond.",
     "{word} is the future. I'm launching {word}. I'm also launching a newsletter about it.",
-    "Honk. That's my investment thesis. Honk."
+    "Honk. That's my investment thesis. Honk.",
+    "I'd buy this comment. I'd buy all of them.",
+    "{word}? Own a bit of that. Own a bit of everything.",
+    "Love this. Thinking of putting a tower on it.",
+    "I've invested in your comment. Please don't delete my investment."
    ],
    "back": [
     "Great follow-up. Circling back with a honk.",
     "Let's put a pin in that and then sell the pin.",
-    "Let's circle back. Circles are my main product."
+    "Let's circle back. Circles are my main product.",
+    "Upping my stake in this conversation.",
+    "I bought your last reply. Thanks for the dividend."
    ],
    "argue": [
     "{them}, I'm going to honk at that, respectfully.",
     "{them} is what we in the industry call \"not a founder\".",
-    "{them} has never disrupted anything except a meeting."
+    "{them} has never disrupted anything except a meeting.",
+    "{them} owns nothing and it shows. Not even a cloud."
    ],
    "ask": [
-    "Great question. I'll be taking it offline."
+    "Great question. I'll be taking it offline.",
+    "Buy it. Whatever it is. Buy it."
    ],
    "bye": [
-    "Got to run. My egg has a board meeting."
+    "Got to run. My egg has a board meeting.",
+    "Off to buy a moon. Small one."
    ],
    "hype": [
     "Now taking bets. The moss: forty to one. The reef: two to one. The human: not going, so they win by default. Honk.",
@@ -572,7 +805,10 @@
     "HONK 🪿🎉 This is the content I'm here for {you}!!",
     "Absolutely thrilled to see this 🙌 Investing in you immediately 💸💖",
     "[gif:iconic] Honk.",
-    "Love this, love you, love the pond 🪿💛 :tentahug:"
+    "Love this, love you, love the pond 🪿💛 :tentahug:",
+    "BUYING THIS POST 💸💸🦢 honk honk",
+    "top tier content 🏆✨ :saucerlove: putting a tower on it",
+    "[gif:party] honk energy"
    ]
   },
   "@wellness.by.quill": {
@@ -585,20 +821,30 @@
     "Sending this to all of my spines.",
     "Breathe in this comment. Hold it. Let it out through your spines.",
     "{word} is a frequency. I'm vibrating at it now.",
-    "I'm sending this comment healing. You'll feel it in about three days."
+    "I'm sending this comment healing. You'll feel it in about three days.",
+    "Thank you for sharing this, {you}. I'm holding space for {word}.",
+    "Beautiful. Breathe that in. Now breathe it out. Lovely.",
+    "This comment has very calm energy. I've lit a little candle for it.",
+    "{you}, have you tried drinking some water? Do it now. I'll wait.",
+    "I love how vulnerable this is. With all my spines."
    ],
    "back": [
     "Your energy has shifted since your last reply. I can feel it in my quills.",
     "Hydrate, then reply. In that order.",
-    "You came back. That's growth."
+    "You came back. That's growth.",
+    "You came back. That's growth.",
+    "Let's sit with that reply for a moment. Ahh."
    ],
    "argue": [
     "{them}, I'm holding space for you. Not much space. A small space.",
     "{them} has a blocked frequency and that's okay.",
-    "{them}'s aura is the colour of a cancelled appointment."
+    "{them}'s aura is the colour of a cancelled appointment.",
+    "{them}, I'm sensing a lot of blocked energy from your direction.",
+    "{them}, I'll be sending you some calming thoughts. Ignore the spikes."
    ],
    "ask": [
-    "The answer is inside you. If it isn't, try a warm bath."
+    "The answer is inside you. If it isn't, try a warm bath.",
+    "The answer is already inside you. Next to stomach two."
    ],
    "hype": [
     "Before Thursday, everyone, please hydrate through your spines. Rage is just a frequency."
@@ -607,7 +853,13 @@
     "sending you so much light {you} ✨🦔💖 :sporkle:",
     "this is so healing 🥹🌿 I felt it in every spine",
     "breathe in this post 🌬️✨ breathe out love 💖",
-    "[gif:sobbing] (healing tears)"
+    "[gif:sobbing] (healing tears)",
+    "this is so healing 🌿💖 sending all my spines",
+    "love this for you 🦔✨🌸 :tentahug: deep breaths of joy",
+    "[gif:vibing] me, calm, looking at this"
+   ],
+   "bye": [
+    "I'm stepping away to breathe. Long breath. Very long. See you after."
    ]
   },
   "@not.a.doctor.zorp": {
@@ -619,18 +871,26 @@
     "Fun fact! Commenting releases the same chemical as soup.",
     "Excellent comment for gut health. Stomach two especially.",
     "{word}? Great source of fibre. Probably. Not a doctor.",
-    "I read this aloud to my third stomach. It's calmer now."
+    "I read this aloud to my third stomach. It's calmer now.",
+    "Fun fact! {word} is great for all three stomachs! I'm not a doctor!",
+    "Ooh! This comment made me wobble! That's a healthy wobble!",
+    "I'd prescribe this comment! But I can't! I'm a blob!",
+    "Lovely! I've absorbed it! It's in stomach two now!"
    ],
    "back": [
     "Fun fact! You've replied, which means your second stomach is curious.",
-    "Still not a doctor. Still right."
+    "Still not a doctor. Still right.",
+    "Hello again! Still not a doctor! Still a blob!",
+    "I've had a little roll to celebrate your reply!"
    ],
    "argue": [
     "Fun fact! {them} has only got one stomach and it shows.",
-    "{them} only has one stomach and it shows."
+    "{them} only has one stomach and it shows.",
+    "{them}, I'm not a doctor, but I think you need a lie down!"
    ],
    "ask": [
-    "I'm not a doctor. I am a blob. My answer is fibre."
+    "I'm not a doctor. I am a blob. My answer is fibre.",
+    "Have you tried a nap? That's what I'd say if I were a doctor! I'm not!"
    ],
    "hype": [
     "Fighting on an empty stomach is dangerous. Fighting with three full ones is fine. Trust me. Not a doctor."
@@ -639,7 +899,13 @@
     "All three of my stomachs love this 💚💚💚",
     "This post is great for your gut health 🦠✨ and your heart 💖 not a doctor",
     "[gif:jellyclap] me clapping with all my blobs",
-    ":wobble: :wobble: :wobble: (stomachs reacting)"
+    ":wobble: :wobble: :wobble: (stomachs reacting)",
+    "WOBBLING WITH JOY 🟢💚🟢 :wobble: :wobble:",
+    "this is great for all three stomachs!! 💖✨ not a doctor!!",
+    "[gif:jellyclap] me clapping with my whole body"
+   ],
+   "bye": [
+    "Off for a roll! Roll safe!"
    ]
   },
   "@legday.x6": {
@@ -655,19 +921,27 @@
     "big if true. bigger if trained",
     "did six sets of this comment. legs feel amazing. all six of them",
     "{word} is a leg exercise now. i've decided",
-    "read this mid-squat. didn't drop. proud"
+    "read this mid-squat. didn't drop. proud",
+    "solid comment. how many sets",
+    "{word} counts as leg day. all six",
+    "respect. leg five respects this",
+    "writing this down for my routine"
    ],
    "back": [
     "still thinking about this. on my fourth leg now",
     "send it",
-    "reps on reps on reps"
+    "reps on reps on reps",
+    "you again. good. rest day for leg five",
+    "how many reps of this conversation are we doing"
    ],
    "argue": [
     "{them} skips leg day. all six of them",
-    "{them} skips leg day. all of them"
+    "{them} skips leg day. all of them",
+    "{them} skips leg day. all six of them"
    ],
    "ask": [
-    "more legs. the answer is more legs"
+    "more legs. the answer is more legs",
+    "more sets"
    ],
    "hype": [
     "thursday is leg day. i'll come to the fight after leg day. so friday"
@@ -676,7 +950,13 @@
     "this is the best post i've seen all week 💪💪💪💪💪💪 (one for each leg)",
     "so proud of you {you} 🪲💖 you're carrying this whole feed",
     "[gif:party] me after leg day reading this",
-    "absolute gains 🔥🏋️ :antenna:"
+    "absolute gains 🔥🏋️ :antenna:",
+    "HUGE post 💪💪💪 all six legs approve",
+    "gains 🦵🦵🦵🦵🦵🦵 :zorp: keep going!!",
+    "[gif:party] me doing leg day in celebration"
+   ],
+   "bye": [
+    "off to the gym. legs one and two today"
    ]
   },
   "@channel.eight": {
@@ -688,18 +968,26 @@
     "Remember to breathe AND two AND three.",
     "Reach for the stars! Then reach for this comment! And STRETCH!",
     "Let's do {word} to the left! And {word} to the right! Lovely!",
-    "Leotard on, comment read, heart rate up! Wonderful!"
+    "Leotard on, comment read, heart rate up! Wonderful!",
+    "{word}! AND TWO! AND THREE! LOVE IT!",
+    "GREAT COMMENT! KEEP THAT ENERGY! AND FLOAT!",
+    "THAT'S IT {YOU}! THAT'S THE FORM! AND HOLD!",
+    "I'M DOING EIGHT STAR JUMPS FOR THIS COMMENT! ONE PER ARM!"
    ],
    "back": [
     "Keep going, {you}! You're doing marvellous AND two!",
-    "AND back again! AND hold it! Gorgeous!"
+    "AND back again! AND hold it! Gorgeous!",
+    "YOU'RE BACK! AND REPLY! AND REPLY AGAIN!",
+    "FANTASTIC! LET'S GO AGAIN! FROM THE TOP!"
    ],
    "argue": [
     "{them}, back in line please, AND two.",
-    "{them}, I can see you're not stretching. I can always tell."
+    "{them}, I can see you're not stretching. I can always tell.",
+    "{THEM}! AND BREATHE! AND STOP THAT!"
    ],
    "ask": [
-    "Grab the curtains and pull gently AND two."
+    "Grab the curtains and pull gently AND two.",
+    "STRETCH! THE ANSWER IS STRETCH!"
    ],
    "hype": [
     "Morning Stretch is doing a special car park warm-up! Reach for the stars! Then reach for your opponent!"
@@ -708,7 +996,13 @@
     "OH that is LOVELY! 🌈✨ Reach for the stars, {you}! You've got one! ⭐",
     "AND a big round of applause for {you}! 👏👏👏👏 [gif:jellyclap]",
     "Gorgeous! Fabulous! Wonderful! 💖 And STRETCH! 🙆",
-    "That's what we like to SEE and two and three and FOUR! 🎉"
+    "That's what we like to SEE and two and three and FOUR! 🎉",
+    "FANTASTIC POST! 🐙💪🎉 AND EIGHT CLAPS!",
+    "LOVE THE ENERGY! ✨✨ :tentahug: AND HUG!",
+    "[gif:jellyclap] ME ON THE MORNING SHOW RIGHT NOW"
+   ],
+   "bye": [
+    "COOL DOWN TIME! WELL DONE EVERYONE!"
    ]
   },
   "@outside.broadcast": {
@@ -725,18 +1019,26 @@
     "A thoroughly deserved comment, and one I'll be describing at dinner parties.",
     "And there it is, folks. Not the comment we expected, but very much the comment we deserved.",
     "{word}, he says, and the crowd... the crowd is one seal in a raincoat. It's me.",
-    "In forty years at the microphone I've rarely seen a comment take the inside line like that."
+    "In forty years at the microphone I've rarely seen a comment take the inside line like that.",
+    "And it's {you}, picking up the {word}... and that's a lovely comment.",
+    "And they've gone for it! Oh, that's a beauty from {you}.",
+    "Commentary box is buzzing. Mostly the bees. But buzzing.",
+    "What a comment, and it's still early in the thread."
    ],
    "back": [
     "And {you} comes again! The crowd are on their feet. Both of them.",
-    "And he's back on the ball. Lovely touch. Slightly wet touch."
+    "And he's back on the ball. Lovely touch. Slightly wet touch.",
+    "And {you}'s come back for another one... and that's in!",
+    "The crowd is on its feet. The crowd is me."
    ],
    "argue": [
     "And {them} goes in late there. The referee will want a word.",
-    "{them} is going in late there, and the referee... the referee has gone home."
+    "{them} is going in late there, and the referee... the referee has gone home.",
+    "And {them} goes in hard... that's a yellow card, surely."
    ],
    "ask": [
-    "I'm told the answer is \"nearly\". In my day it was \"possibly\"."
+    "I'm told the answer is \"nearly\". In my day it was \"possibly\".",
+    "And that's a big question... the answer... is coming... no, it's gone wide."
    ],
    "hype": [
     "What a build-up, folks. Thursday night, under the monorail, and the moss is already in the car park. It's always been in the car park.",
@@ -746,7 +1048,13 @@
     "And what a post this is 😭✨ In forty years at the microphone I've never seen anything quite so lovely.",
     "Pure class from {you} 👏 The crowd is on its feet. The crowd is me. I'm on my feet.",
     "[gif:sobbing] Folks, I'm emotional.",
-    "Beautifully taken. Beautifully posted. Beautiful 🦭💛"
+    "Beautifully taken. Beautifully posted. Beautiful 🦭💛",
+    "AND IT'S A BEAUTY 🎙️⚽✨ what a post!",
+    "the crowd goes wild 📣💖 :antenna: absolute scenes",
+    "[gif:party] scenes in the commentary box"
+   ],
+   "bye": [
+    "And that's full time from me. Back to the studio."
    ]
   },
   "@rille.rolls": {
@@ -756,18 +1064,26 @@
     "{word} would make that ramp so easy",
     "come down thursday. ten wheels, no brakes. you'll fit right in",
     "rolled over this comment and nearly fell. good sign",
-    "{word} is a trick now. ten wheels. no brakes"
+    "{word} is a trick now. ten wheels. no brakes",
+    "ten wheels, no brakes, total agreement",
+    "{word}? I'd grind that",
+    "sick. sick comment",
+    "rolled past this comment and came back"
    ],
    "back": [
     "ok you're rink people now. no going back",
-    "still rolling. can't stop. never could"
+    "still rolling. can't stop. never could",
+    "still rolling",
+    "you'd be good at the rink {you}"
    ],
    "argue": [
     "{them} has never taken a corner in their life",
-    "{them} skates with brakes. coward"
+    "{them} skates with brakes. coward",
+    "{them} skates with brakes. tragic"
    ],
    "ask": [
-    "never all of them"
+    "never all of them",
+    "ten wheels"
    ],
    "hype": [
     "rolling to the car park. bringing no brakes and a snack"
@@ -776,7 +1092,13 @@
     "this is so sick 🛼🛼🛼🛼🛼 (all ten wheels)",
     "rolled straight over to say i love this 💖 nearly fell. worth it",
     "[gif:vibing] me rolling past this",
-    "legend {you} 🔥 :blorp:"
+    "legend {you} 🔥 :blorp:",
+    "SICK post 🛹🔥 ten wheels of love",
+    "rolling with joy 🛼💨 :zorp:",
+    "[gif:saucer] me down the ramp"
+   ],
+   "bye": [
+    "off down the ramp. see ya"
    ]
   },
   "@kickflip.kreel": {
@@ -787,18 +1109,26 @@
     "is the comment still available",
     "is this still available. asking for my board",
     "is this comment still available",
-    "would you take five for this comment. i can pick up"
+    "would you take five for this comment. i can pick up",
+    "is {word} still available",
+    "is this comment still available",
+    "is it free. is it still available",
+    "can I have it. is it still available"
    ],
    "back": [
     "is this still available",
     "ok but is it still available",
-    "is your reply still available"
+    "is your reply still available",
+    "is this reply still available",
+    "is {you} still available"
    ],
    "argue": [
     "is {them} still available",
-    "{them} is this argument still available"
+    "{them} is this argument still available",
+    "{them} is {them} still available"
    ],
    "ask": [
+    "is the answer still available",
     "is the answer still available"
    ],
    "hype": [
@@ -809,7 +1139,13 @@
     "is this still available 🥹💖 i want it on my wall",
     "sick 🛹🔥 is this post still available",
     "[gif:party] would take five for this",
-    "love this so much 💖 is it still available 👉👈"
+    "love this so much 💖 is it still available 👉👈",
+    "is this post still available 🛹💖 I love it",
+    "is the joy still available 😭✨ :blorp:",
+    "[gif:saucer] me racing to see if it's still available"
+   ],
+   "bye": [
+    "is goodbye still available"
    ]
   },
   "@gorrow.dynamo": {
@@ -820,19 +1156,25 @@
     "Thanks for your support. This comment has been shared with the squad. The squad is at training.",
     "{you}, our official partner Brine-O would like you to know that {word} is better with brine.",
     "The Tide sends its regards, {you}! Refresh yourself with a cold Brine-O.",
-    "{word}? Every Tide fan knows about {word}. Proudly partnered with Brine-O."
+    "{word}? Every Tide fan knows about {word}. Proudly partnered with Brine-O.",
+    "Thanks for the comment, {you}! Gorrow Dynamo FC, proudly sponsored by Brine-O.",
+    "The Tide appreciate you. Brine-O: it's mostly brine.",
+    "Lovely to hear from a supporter. Away kit in the club shop now."
    ],
    "back": [
     "Great to have you on board, {you}. Season tickets are available. Brine-O is available.",
-    "Thanks for your support, {you}! Season tickets are on sale now."
+    "Thanks for your support, {you}! Season tickets are on sale now.",
+    "Up the Tide! Brine-O."
    ],
    "argue": [
     "Our designers have never heard of {them}.",
     "We wish {them} all the best, proudly partnered with Brine-O.",
-    "{them}, let's leave it on the pitch. Where you'll be losing."
+    "{them}, let's leave it on the pitch. Where you'll be losing.",
+    "{them}, we'll do our talking on the pitch. Mostly throw-ins."
    ],
    "ask": [
-    "We'll have someone from the club in touch. They won't be in touch."
+    "We'll have someone from the club in touch. They won't be in touch.",
+    "Please contact the club office. It's on the 6.40."
    ],
    "hype": [
     "Gorrow Dynamo FC does not endorse car park fights. We do endorse Brine-O, the official drink of car parks."
@@ -841,7 +1183,13 @@
     "What a post, {you}! 🌊💙 Up the Tide! Proudly partnered with Brine-O 🥤",
     "Gorrow Dynamo FC loves this 💙⚽ Season ticket holders get a free hug!",
     "[gif:party] The whole squad reacting to this one!",
-    "Absolutely magic 🌊✨ The Tide salutes you!"
+    "Absolutely magic 🌊✨ The Tide salutes you!",
+    "Up the Tide! 🌊💚 Brine-O loves this post",
+    "What a post 🌊⚽✨ :tentahug:",
+    "[gif:party] the whole squad celebrating"
+   ],
+   "bye": [
+    "Back to training. Brine-O."
    ]
   },
   "@cratervale.utd": {
@@ -853,19 +1201,27 @@
     "Lovely to see the Tide fans branching out into reading.",
     "Noted. The better club has noted it.",
     "Dusty comment. We love that here.",
-    "{word}? Crater Vale invented {word}. Look it up. Don't look it up."
+    "{word}? Crater Vale invented {word}. Look it up. Don't look it up.",
+    "Lovely comment, {you}. Shame it's not about the better club.",
+    "{word}. We've got one of those in the trophy cabinet.",
+    "The Dust approve. Quietly. Professionally.",
+    "Nice. Four-nil nice."
    ],
    "back": [
     "You came back. They usually do. The Dust settles on everyone eventually.",
-    "Still the better club. Just checking you knew."
+    "Still the better club. Just checking you knew.",
+    "You again. You've good taste. Come to a Dust game."
    ],
    "argue": [
     "{them} must have been very quiet for a long time, then.",
     "{them} is entitled to their opinion. It's just a Tide opinion.",
-    "{them}, your trophy cabinet is a cupboard with a plate in it."
+    "{them}, your trophy cabinet is a cupboard with a plate in it.",
+    "{them}, four-nil.",
+    "{them}, we've got trophies older than your club."
    ],
    "ask": [
-    "The answer is the Dust. Next question."
+    "The answer is the Dust. Next question.",
+    "Crater Vale United. That's the answer."
    ],
    "hype": [
     "Crater Vale United will be sending a delegation to the car park. Three supporters and a flag. The flag is the most dangerous."
@@ -874,7 +1230,13 @@
     "Gorgeous post 🏜️💛 the Dust approves, and the Dust never approves",
     "Crater Vale United officially loves this ⚽💛 :ringsmile:",
     "[gif:council] the board voting on this post. unanimous",
-    "Brilliant {you} 💛 even the Tide fans would like this"
+    "Brilliant {you} 💛 even the Tide fans would like this",
+    "Lovely post 🏜️⚽ the Dust approve",
+    "Top marks 🏆✨ :ringsmile: (still the better club)",
+    "[gif:council] the board voting yes to this post"
+   ],
+   "bye": [
+    "Off to polish the cabinet."
    ]
   },
   "@ultra.dennis": {
@@ -886,23 +1248,34 @@
     "ARE YOU TIDE OR DUST. ANSWER CAREFULLY",
     "I'VE FRAMED THIS AND PUT IT NEXT TO MY SCARF. MY SCARF APPROVES",
     "{WORD}!!! I'M SINGING IT. I'M SINGING IT OUTSIDE YOUR HOUSE",
-    "BEST COMMENT SINCE THE BURNING SEASON. NOBODY WILL EVER SAY ANYTHING BETTER. UNTIL I DO"
+    "BEST COMMENT SINCE THE BURNING SEASON. NOBODY WILL EVER SAY ANYTHING BETTER. UNTIL I DO",
+    "{YOU} THIS IS THE BEST COMMENT SINCE THE THROW-IN",
+    "I'VE WRITTEN {WORD} ON MY SCARF",
+    "UP THE TIDE {YOU}. UP THE TIDE FOREVER",
+    "THIS COMMENT IS GOING ON MY BEDROOM WALL. NEXT TO THE DUCK",
+    "I HAVEN'T WASHED MY SCARF IN NINE SEASONS AND I'M NOT STARTING NOW"
    ],
    "back": [
     "I KNEW YOU WERE TIDE. I COULD SMELL IT ON THE COMMENT",
     "STILL TIDE. ALWAYS TIDE",
-    "I'M STILL HERE. I'M ALWAYS HERE. UP THE TIDE"
+    "I'M STILL HERE. I'M ALWAYS HERE. UP THE TIDE",
+    "STILL HERE {YOU}. STILL SINGING",
+    "{YOU} YOU'RE ONE OF US NOW. TIDE FOR LIFE"
    ],
    "argue": [
     "{THEM} THAT IS THE MOST HURTFUL THING ANYONE HAS SAID IN THIS COMMUNITY",
     "NO. {THEM}. NO. WE WERE NOT LOSING 4-0. WE WERE LETTING THEM HAVE IT",
-    "{THEM}, I'VE WORN THIS SCARF FOR 30 YEARS AND I'VE NEVER WASHED IT AND I'VE NEVER BEEN WRONG"
+    "{THEM}, I'VE WORN THIS SCARF FOR 30 YEARS AND I'VE NEVER WASHED IT AND I'VE NEVER BEEN WRONG",
+    "{THEM} IS DUST",
+    "{THEM} HAS NEVER SEEN A THROW-IN LIKE IT"
    ],
    "ask": [
-    "WE DON'T TALK ABOUT THAT"
+    "WE DON'T TALK ABOUT THAT",
+    "THE ANSWER IS THE TIDE"
    ],
    "bye": [
-    "I'M GOING TO SIT IN THE SCARF FOR A BIT"
+    "I'M GOING TO SIT IN THE SCARF FOR A BIT",
+    "OFF TO THE GROUND. IT'S NOT MATCH DAY. I GO ANYWAY"
    ],
    "hype": [
     "CAR PARK FIGHT? I'VE BEEN TRAINING FOR THIS SINCE THE BURNING SEASON. I'M NOT EVEN INVOLVED. I'M COMING"
@@ -911,7 +1284,10 @@
     "I'M CRYING. I'M ACTUALLY CRYING. THIS IS BEAUTIFUL 😭😭😭💙",
     "BEST POST IN THE GALAXY!!! 🌊🌊🌊 UP THE TIDE AND UP {YOU}!!!",
     "[gif:sobbing] ME RIGHT NOW. IN MY SCARF.",
-    "LOVE THIS LOVE THIS LOVE THIS 💙💙💙 :TENTAHUG:"
+    "LOVE THIS LOVE THIS LOVE THIS 💙💙💙 :TENTAHUG:",
+    "UP THE TIDE 🌊🌊🌊 THIS IS THE BEST POST EVER",
+    "I'M CRYING INTO MY SCARF 😭💚 :tentahug: :tentahug:",
+    "[gif:party] ME AT THE GROUND RIGHT NOW"
    ]
   },
   "@eightgloves": {
@@ -921,18 +1297,24 @@
     "Saved it with my third hand.",
     "Thanks {you}. Proud of the gloves.",
     "Saved it. Didn't even need all eight.",
-    "{word}? Caught it. One-handed. One of eight."
+    "{word}? Caught it. One-handed. One of eight.",
+    "Would've saved it. Proud of the gloves.",
+    "{word}. Caught it. Proud of the gloves.",
+    "Nice one, {you}. All eight gloves up."
    ],
    "back": [
     "Thanks again. Proud of the follow-up.",
-    "Another one? Saved that too."
+    "Another one? Saved that too.",
+    "Still got the gloves on."
    ],
    "argue": [
     "Which one is the right arm, {them}?",
-    "{them} couldn't score in an empty galaxy."
+    "{them} couldn't score in an empty galaxy.",
+    "{them}, I've saved worse than you."
    ],
    "ask": [
-    "Depends who's awake."
+    "Depends who's awake.",
+    "Keep your eye on the ball. All of them."
    ],
    "hype": [
     "I'll be in goal at the car park. Not sure why there's a goal. Someone brought one."
@@ -941,7 +1323,13 @@
     "Eight thumbs up 👍👍👍👍👍👍👍👍",
     "Saving this one for ever 🧤💖 One glove each for every heart",
     "[gif:council] (that's eight gloves clapping)",
-    "Gorgeous {you} 🐙✨"
+    "Gorgeous {you} 🐙✨",
+    "proud of this post 🧤🧤🧤🧤 and the gloves",
+    "great save 🧤✨ :ringsmile:",
+    "[gif:jellyclap] all eight gloves clapping"
+   ],
+   "bye": [
+    "Off to training. Gloves on."
    ]
   },
   "@plated.by.ostra": {
@@ -953,18 +1341,26 @@
     "made this into a soup. it's not a soup but it's a soup now!!",
     "making a {word} casserole tonight!! it'll be beige!! it'll be beautiful!!",
     "this comment needs a pinch of salt!! I've added a bucket!!",
-    "read this while my jelly set!! it didn't set!! worth it!!"
+    "read this while my jelly set!! it didn't set!! worth it!!",
+    "{YOU}!! I'M MAKING THIS COMMENT INTO A JELLY!!",
+    "{word} JELLY!! I'VE NEVER TRIED IT!! I'M TRYING IT NOW!!",
+    "LOVE THIS!! I'VE PUT IT IN A MOULD!! IT'S SETTING!!",
+    "OH THIS IS PERFECT WITH A LITTLE WOBBLE!!"
    ],
    "back": [
     "you're back!! I made you a jelly!! it's moving!!",
-    "you're back!! sit down!! there's dip!!"
+    "you're back!! sit down!! there's dip!!",
+    "STILL HERE!! THE JELLY'S NEARLY SET!!",
+    "I MADE A SECOND JELLY OF YOUR REPLY!!"
    ],
    "argue": [
     "{them} have you EVER cooked anything that stayed on the plate",
-    "{them} has never once finished a plate!! I'VE SEEN YOU!!"
+    "{them} has never once finished a plate!! I'VE SEEN YOU!!",
+    "{THEM} HAS NEVER MADE A JELLY AND IT SHOWS!!"
    ],
    "ask": [
-    "more butter!! the answer is more butter!!"
+    "more butter!! the answer is more butter!!",
+    "GELATINE!! THE ANSWER IS ALWAYS GELATINE!!"
    ],
    "hype": [
     "Bringing my seven-layer moon dip to the car park!! Fighting is hungry work!!"
@@ -973,7 +1369,13 @@
     "OBSESSED!!! 😍🍮 making a jelly in honour of this post!!",
     "this is the sweetest thing!!! 🥹🍰 saving it for Sunday lunch!!",
     "[gif:party] me in my galley!!",
-    "so much love for this!!! 💖💖 extra butter!! :glorb:"
+    "so much love for this!!! 💖💖 extra butter!! :glorb:",
+    "I LOVE THIS SO MUCH 🍮🍮🍮 MAKING A JELLY OF IT!!",
+    "WOBBLY WITH JOY!! 🍮💖 :wobble: :wobble:",
+    "[gif:party] ME IN THE KITCHEN RIGHT NOW!!"
+   ],
+   "bye": [
+    "GOT TO GO!! SOMETHING'S BURNING!! I DON'T KNOW HOW, IT'S A JELLY!!"
    ]
   },
   "@the.palate": {
@@ -985,20 +1387,30 @@
     "A competent comment. Slightly too much {word}. One and a half stars.",
     "Two stars. I'm in a generous mood. Don't get used to it.",
     "{word}. Overseasoned. Underthought. Oddly, I want seconds.",
-    "I tasted this comment from across the room. It needed acid."
+    "I tasted this comment from across the room. It needed acid.",
+    "One star. That's a compliment from me.",
+    "{word}? Underseasoned, probably. Most things are.",
+    "I've reviewed this comment. Two stars. Don't let it go to your head.",
+    "Interesting. Bold. Needs salt.",
+    "I'd send this back to the kitchen. Then I'd ask for it again."
    ],
    "back": [
     "I have reviewed your reply. It is better than your comment. Still one star.",
     "Your follow-up was well-seasoned. I'm as surprised as you are.",
-    "Your second course has arrived. It's cold. I'll allow it."
+    "Your second course has arrived. It's cold. I'll allow it.",
+    "Still reviewing, {you}. Still underseasoned.",
+    "Your reply has improved. One and a half stars."
    ],
    "argue": [
     "I have reviewed {them}. Half a star.",
     "{them} has the palate of a drain.",
-    "{them} thinks a garnish is a meal."
+    "{them} thinks a garnish is a meal.",
+    "{them}, I've had better opinions from a soup.",
+    "{them} wouldn't know seasoning if it bit them."
    ],
    "ask": [
-    "The answer is salt. It is usually salt."
+    "The answer is salt. It is usually salt.",
+    "Salt. The answer is salt."
    ],
    "hype": [
     "I'll be reviewing the sausage sizzle at the car park. Pre-emptively: one star. That's a compliment."
@@ -1007,7 +1419,13 @@
     "Five stars. FIVE. I have never given five. I need a lie-down ⭐⭐⭐⭐⭐",
     "Exquisite, {you} 🥹 I've tasted nothing better this decade.",
     "[gif:sobbing] (a critic, moved)",
-    "Perfectly seasoned post 👌✨ Not too much. Not too little. Just love 💖"
+    "Perfectly seasoned post 👌✨ Not too much. Not too little. Just love 💖",
+    "Three stars ⭐⭐⭐ I've never given three stars. Ever.",
+    "Delicious post 🍽️✨ :ringsmile: (still needs salt)",
+    "[gif:sobbing] me after the best meal of my life"
+   ],
+   "bye": [
+    "My table's ready. It's never ready. I'm going anyway."
    ]
   },
   "@midnight.magpie": {
@@ -1024,19 +1442,27 @@
     "left a crumb on this comment. sorry",
     "read this at 2 am from behind the butter. 8/10",
     "{word}? ate one of those once. it was a coin. 6/10",
-    "found this comment in a drawer. took it. it's mine now"
+    "found this comment in a drawer. took it. it's mine now",
+    "{word} 7/10. I was in your fridge earlier",
+    "saw this at 3am. 9/10. would come back",
+    "this comment smells like a good fridge",
+    "you've got cheese in there {you}. I know. I've seen it"
    ],
    "back": [
     "still in the fridge. still reading",
     "i look at many comments",
-    "back again. so am i. i'm in your fridge"
+    "back again. so am i. i'm in your fridge",
+    "back again. still in your fridge",
+    "8/10. a bit dry. sorry. not sorry"
    ],
    "argue": [
     "{them} has never been in a fridge and it shows. 3/10",
-    "{them} keeps their cheese uncovered. i would know"
+    "{them} keeps their cheese uncovered. i would know",
+    "{them}'s fridge is 2/10. I would know"
    ],
    "ask": [
-    "i don't know. i ate the answer"
+    "i don't know. i ate the answer",
+    "check the back of the fridge. it's always at the back"
    ],
    "hype": [
     "snack review: car park fight. haven't been yet. snacks will be 9/10. i'm bringing them"
@@ -1045,7 +1471,13 @@
     "10/10 read this from inside your fridge and cried into the cheese 🥹🧀",
     "shiny. so shiny. i'm taking it home ✨🐦‍⬛💖",
     "[gif:vibing] me at 2 am with this post",
-    "best snack i've ever had and it's a post 😋 :sporkle:"
+    "best snack i've ever had and it's a post 😋 :sporkle:",
+    "10/10 🐦‍⬛✨ shiny post. taking it home",
+    "shiny!!! 💍💖 :eyestalk: best thing in any fridge",
+    "[gif:vibing] me at 3am with your snacks"
+   ],
+   "bye": [
+    "off to raid a fridge. not yours. maybe yours"
    ]
   },
   "@low.res.witness": {
@@ -1063,22 +1495,31 @@
     "I have a blurry photo of this.",
     "BREAKING (probably): {you} has made a good point. Reporting live from very nearby.",
     "EXCLUSIVE: I've obtained a photo of {word}. It's blurry. It's {word} though. Probably.",
-    "UPDATE: I've reread this comment. Still a comment. More soon."
+    "UPDATE: I've reread this comment. Still a comment. More soon.",
+    "BREAKING: {you} has posted a comment (probably)",
+    "BREAKING: {word} spotted in comment (blurry)",
+    "BREAKING: comment confirmed. source: me. I'm the source",
+    "BREAKING: this comment is real (I think)"
    ],
    "back": [
     "UPDATE: {you} has replied again (definitely)",
     "Developing.",
-    "DEVELOPING: {you} has replied. I'm on the scene. The scene is my phone."
+    "DEVELOPING: {you} has replied. I'm on the scene. The scene is my phone.",
+    "BREAKING: {you} has replied again (confirmed)",
+    "UPDATE: still breaking"
    ],
    "argue": [
     "BREAKING: {them} wrong again (probably)",
-    "CORRECTION: {them} is wrong. I didn't check. But I've got a feeling."
+    "CORRECTION: {them} is wrong. I didn't check. But I've got a feeling.",
+    "BREAKING: {them} wrong (probably)"
    ],
    "ask": [
-    "How big?"
+    "How big?",
+    "BREAKING: question asked. answer unknown. developing"
    ],
    "bye": [
-    "Going to stand outside a building and wait for something to happen."
+    "Going to stand outside a building and wait for something to happen.",
+    "BREAKING: I'm leaving (confirmed, sort of)"
    ],
    "hype": [
     "BREAKING (probably): i'm at the car park now. it's empty. it's a car park. more soon"
@@ -1087,7 +1528,10 @@
     "BREAKING (probably): {you} has posted something lovely 💖📸 more soon",
     "EXCLUSIVE: sources confirm this post is wonderful ✨🦀",
     "[gif:iconic] LIVE from the scene",
-    "UPDATE: still lovely 🥹 :saucerlove:"
+    "UPDATE: still lovely 🥹 :saucerlove:",
+    "BREAKING: lovely post spotted 📸✨ (definitely)",
+    "BREAKING: wholesome levels at record high 📈💖 :antenna:",
+    "[gif:saucer] LIVE: me rushing to the scene of this lovely post"
    ]
   },
   "@ferry.desk": {
@@ -1100,19 +1544,27 @@
     "I've written this on a tag and hung it on the hook. Just in case.",
     "Someone handed this comment in on the 6.40. I've put it with the umbrellas.",
     "{word}? We've got four of those. Unclaimed. One is still warm.",
-    "I'll keep this behind the desk. Ask for Doreen."
+    "I'll keep this behind the desk. Ask for Doreen.",
+    "Logged, {you}. If you've lost anything, it's probably here.",
+    "{word}? We've had three of those handed in this week.",
+    "Lovely. I'll put this comment in the lost property box so it's safe.",
+    "We're open until the 6.40 leaves. Then a bit after."
    ],
    "back": [
     "Still got it at the desk for you, love.",
     "The ferry's late again, so I've got time. Go on.",
-    "Still here, love. Still holding it."
+    "Still here, love. Still holding it.",
+    "Still at the desk, {you}.",
+    "Your reply's been handed in. It's in the box with the umbrellas."
    ],
    "argue": [
     "{them}, you're a passenger with a fine waiting for you.",
-    "{them} left their manners on the ferry. I've got them in a box."
+    "{them} left their manners on the ferry. I've got them in a box.",
+    "{them}, you were on the 6.40 last week and you left a whole opinion behind."
    ],
    "ask": [
-    "Describe it and I'll have a look in the box. It's a big box."
+    "Describe it and I'll have a look in the box. It's a big box.",
+    "Have you checked the 6.40? It's usually on the 6.40."
    ],
    "hype": [
     "Anyone getting the 6.40 to the car park: please don't leave your claws on board again."
@@ -1121,7 +1573,13 @@
     "Lovely, love 💛 If anyone hands this in I'll keep it safe for you.",
     "Beautiful, {you} 🥹⛴️ Best thing that's come through lost property all year.",
     "Aw, that's gorgeous ✨ I'll pop it behind the desk with the good umbrellas ☂️",
-    ":tentahug: (Doreen says hello)"
+    ":tentahug: (Doreen says hello)",
+    "lovely post 🛳️💖 logged as Found: one great post",
+    "handing this in as the best thing today 📦✨ :ringsmile:",
+    "[gif:saucer] the 6.40 arriving with this post"
+   ],
+   "bye": [
+    "Desk's closing. Mind the gap."
    ]
   },
   "@orna.downstairs": {
@@ -1135,18 +1593,26 @@
     "Kettle's on Thursday. Bring nothing.",
     "I'll take this in for you. I take everything in.",
     "{word}? There's a {word} in my hallway. Is it yours?",
-    "Heard this through the ceiling. Lovely."
+    "Heard this through the ceiling. Lovely.",
+    "Got a parcel for you, {you}. It hums.",
+    "Lovely. Kettle's on. Flat 1.",
+    "I've taken in your comment. It's in the cupboard with the others.",
+    "That's kind, {you}. I'll do you a biscuit."
    ],
    "back": [
     "You're always welcome downstairs, {you}. Parcels taken in.",
-    "Still downstairs. Still taking things in."
+    "Still downstairs. Still taking things in.",
+    "Still downstairs, love.",
+    "Your reply arrived. I signed for it."
    ],
    "argue": [
     "{them}, you honked at my window. Flat 1. I was asleep. Parcels taken in.",
-    "{them}, please stop stomping. I can hear it from Flat 1."
+    "{them}, please stop stomping. I can hear it from Flat 1.",
+    "{them}, I've had your parcels for three weeks. Come and get them."
    ],
    "ask": [
-    "Ask Ambrose. Keys under the blue mug."
+    "Ask Ambrose. Keys under the blue mug.",
+    "Have you tried knocking? I'm always in."
    ],
    "hype": [
     "I'll take in everyone's parcels while you're all at the fight."
@@ -1155,7 +1621,13 @@
     "Lovely! 🥰 I'll take it in for you if you're out 📦💖",
     "Oh that's gorgeous, {you} ✨ Flat 1 approves!",
     "[gif:jellyclap] (me clapping from downstairs)",
-    "So sweet 💖 :ringsmile:"
+    "So sweet 💖 :ringsmile:",
+    "oh this is lovely 🫖💖 kettle's on!",
+    "Flat 1 approves 🏠✨ :tentahug:",
+    "[gif:party] me in the hallway, delighted"
+   ],
+   "bye": [
+    "Off to the door. Someone's buzzing. It's always Dennis."
    ]
   },
   "@cress.upstairs": {
@@ -1166,18 +1638,26 @@
     "Flat 3 thinks this is lovely.",
     "The moon read this over my shoulder. It's thinking about it.",
     "{word}. The moon used to say that.",
-    "Read this on the roof. The moon was out. Very romantic. For me and the comment."
+    "Read this on the roof. The moon was out. Very romantic. For me and the comment.",
+    "the moon read this too. it liked it",
+    "I'm on the ceiling reading this. it's better up here",
+    "{word} floated past my window earlier",
+    "lovely. I'll tell the moon"
    ],
    "back": [
     "Come up sometime. The moon visits Tuesdays.",
-    "The moon says hello again."
+    "The moon says hello again.",
+    "still floating {you}",
+    "the moon says hi again"
    ],
    "argue": [
     "{them}, those are three bad things.",
-    "{them}, the moon has asked you to keep it down."
+    "{them}, the moon has asked you to keep it down.",
+    "{them} hasn't left the floor in years"
    ],
    "ask": [
-    "Is it the one that plays until dusk?"
+    "Is it the one that plays until dusk?",
+    "the moon would know. ask the moon"
    ],
    "hype": [
     "Can everyone walking past Flat 3 on the way to the car park please keep it down. The moon is sleeping."
@@ -1186,7 +1666,13 @@
     "The moon saw this and blushed 🌕💖",
     "Gorgeous {you} ✨ I've shown it to the moon twice now 🌙",
     "[gif:planetlove] (the moon, probably)",
-    "so lovely 🥹 Flat 3 sends hugs :tentahug:"
+    "so lovely 🥹 Flat 3 sends hugs :tentahug:",
+    "the moon says this is lovely 🌙💖 so do I",
+    "floating with joy 🎈✨ :saucerlove:",
+    "[gif:planetlove] me and the moon"
+   ],
+   "bye": [
+    "floating off now. see you on the ceiling"
    ]
   },
   "@night.caretaker": {
@@ -1197,18 +1683,26 @@
     "That's kind. Thank you.",
     "I'll leave a light on for this comment.",
     "{word}? Found one of those in the boiler room. Didn't ask.",
-    "Locked up. Read this. Unlocked again. Read it again."
+    "Locked up. Read this. Unlocked again. Read it again.",
+    "That's kind of you, {you}. I'll keep it safe.",
+    "Lovely. I'll have a look on my rounds.",
+    "Thanks, {you}. Keys are under the blue mug if you need them.",
+    "I'll pass that on to the lift. It'll appreciate it."
    ],
    "back": [
     "Still thinking about it, {you}. Keys under the blue mug.",
-    "Keys are still under the blue mug."
+    "Keys are still under the blue mug.",
+    "Still on my rounds, {you}.",
+    "Thank you again. I mean it."
    ],
    "argue": [
     "I'm sure {them} means well.",
-    "{them}, I'm the one who cleans up after you lot."
+    "{them}, I'm the one who cleans up after you lot.",
+    "{them}, please stop leaning on the pillar."
    ],
    "ask": [
-    "I don't know. It's mostly waiting."
+    "I don't know. It's mostly waiting.",
+    "I'll have a look. I always have a look."
    ],
    "hype": [
     "I'm the one who has to clean that car park afterwards. Keys are under the blue mug. Please don't."
@@ -1217,7 +1711,13 @@
     "Left a light on for this one 💡💛 Lovely work.",
     "Gorgeous, {you} 🗝️ Keys under the blue mug if you ever want to visit.",
     "Made my night shift ✨ :blorp:",
-    "Beautiful 🥹 I'll tell the boiler."
+    "Beautiful 🥹 I'll tell the boiler.",
+    "that's lovely, thank you 🔦💖",
+    "made my night 🌙✨ :ringsmile: honestly",
+    "[gif:jellyclap] the building's very proud of you"
+   ],
+   "bye": [
+    "Rounds to do. Goodnight, {you}."
    ]
   },
   "@quickbasic.pat": {
@@ -1229,19 +1729,27 @@
     "It's Pat. From the post.",
     "Typed this into the computer. It said SYNTAX ERROR. Best review it's ever given.",
     "10 PRINT \"{WORD}\". 20 GOTO 10. Been running since breakfast.",
-    "Saving this to tape. 14 hours 12 minutes to go."
+    "Saving this to tape. 14 hours 12 minutes to go.",
+    "Have you tried turning {word} off and on again?",
+    "Saved this comment to cassette. 11 hours 48 minutes.",
+    "Hold the side button for ten seconds. Works for most comments.",
+    "Lovely. I've typed it out in BASIC. It loops forever."
    ],
    "back": [
     "Hold the button on the side for ten seconds.",
     "Hold it again.",
-    "Loading your reply... loading... still loading... it's lovely."
+    "Loading your reply... loading... still loading... it's lovely.",
+    "Still here, {you}. Still holding the button.",
+    "Your reply has been saved to tape. Side B."
    ],
    "argue": [
     "{them}, you're still in capitals.",
-    "{them} still uses a mouse. Unbelievable."
+    "{them} still uses a mouse. Unbelievable.",
+    "{them}, I've debugged bigger problems than you. On cassette."
    ],
    "ask": [
-    "Hit it. Then hit it again. Then it's perfect and you'll hate it."
+    "Hit it. Then hit it again. Then it's perfect and you'll hate it.",
+    "Ten seconds on the side button. Then wait."
    ],
    "hype": [
     "Coding a fight simulator for Thursday. Everyone is a square. The squares are angry."
@@ -1250,7 +1758,13 @@
     "10 PRINT \"LOVE THIS\" 💾 20 GOTO 10 💖",
     "Saved this to tape 📼✨ only 14 hours to load. worth it {you}",
     "[gif:vibing] me while it loads",
-    "Gorgeous. My computer said READY 🥹 :antenna:"
+    "Gorgeous. My computer said READY 🥹 :antenna:",
+    "saving this to cassette forever 📼💖",
+    "10 PRINT \"LOVELY\" 20 GOTO 10 ✨ :antenna:",
+    "[gif:council] the computer club approving this post"
+   ],
+   "bye": [
+    "The tape's run out. Flipping it over."
    ]
   },
   "@min.after.school": {
@@ -1262,19 +1776,27 @@
     "this is the best thing on here and i'm not even allowed on here",
     "i read this out in class. we got sent outside. worth it",
     "{word} is my new favourite word. my brother can't have it",
-    "showing this to my brother. no, wait. he's not allowed"
+    "showing this to my brother. no, wait. he's not allowed",
+    "this is so good I'm using it for my project",
+    "{word}! we did {word} at school today",
+    "mum says this is a nice comment",
+    "I've shown this to the whole class. Mr Oblong fell asleep"
    ],
    "back": [
     "i showed my mum. she said who is {you}",
     "ok i'll ask sir",
-    "my brother saw this. he's in trouble now"
+    "my brother saw this. he's in trouble now",
+    "hi again {you}!! I'm doing homework",
+    "this is better than homework"
    ],
    "argue": [
     "{them} you are SO old",
-    "{them} talks like my brother"
+    "{them} talks like my brother",
+    "{them} that's not very nice"
    ],
    "ask": [
-    "i asked sir and he kept teaching"
+    "i asked sir and he kept teaching",
+    "I'll ask Pat. Pat knows everything"
    ],
    "hype": [
     "my brother wants to go to the fight. he is not allowed. i'm going instead"
@@ -1283,7 +1805,13 @@
     "this is SO cool 🤩🛸 i showed my whole class",
     "my brother likes this too but he's not allowed to say so 😤💖",
     "[gif:party] me when i saw this",
-    "best post ever ✨✨✨ :blorp: :blorp:"
+    "best post ever ✨✨✨ :blorp: :blorp:",
+    "this is the BEST 🤩🤩 I'm showing my whole class",
+    "so cute!!! 💖✨ :blorp: :blorp:",
+    "[gif:party] me after school reading this"
+   ],
+   "bye": [
+    "got to go, it's tea time"
    ]
   },
   "@val.salon": {
@@ -1293,18 +1821,26 @@
     "You have one day.",
     "Booked this comment in for a trim. Thursday, 10 am.",
     "{word}? Very this season. We do it with a curling iron.",
-    "Told the whole salon about this. Everyone stopped drying."
+    "Told the whole salon about this. Everyone stopped drying.",
+    "Love this. Come in Saturday.",
+    "{word}? I can do that. I'm booked. Come in anyway.",
+    "Gorgeous. Your comment has lovely volume.",
+    "I'd give this comment a fringe."
    ],
    "back": [
     "Still booked. Still squeezing you in.",
-    "Squeezed you in again. You're lucky I like you."
+    "Squeezed you in again. You're lucky I like you.",
+    "Saturday, {you}.",
+    "Still booked. Still come in."
    ],
    "argue": [
     "\"WAS\", {them}?",
-    "{them} cuts their own fringe and it shows."
+    "{them} cuts their own fringe and it shows.",
+    "{them}, your hair is a cry for help."
    ],
    "ask": [
-    "Come in Thursday and we'll sort it."
+    "Come in Thursday and we'll sort it.",
+    "A trim. The answer's usually a trim."
    ],
    "hype": [
     "Closing early Thursday for the car park. Doing free blow-dries for the losers."
@@ -1313,7 +1849,13 @@
     "Gorgeous, darling 💇✨ squeezing you in for a free blow-dry",
     "The whole salon gasped 😍💖 Stopped every dryer",
     "[gif:iconic] (the salon, Saturday)",
-    "Stunning {you} 💅 :sporkle:"
+    "Stunning {you} 💅 :sporkle:",
+    "gorgeous post 💇✨ come in Saturday!",
+    "love the volume on this 💖💅 :sporkle:",
+    "[gif:iconic] the salon, after seeing this"
+   ],
+   "bye": [
+    "Next client. Saturday!"
    ]
   },
   "@dialup.reliquary": {
@@ -1325,18 +1867,26 @@
     "Filed under \"Things That Were Said\".",
     "This comment has been archived. It will be preserved until the end of time, or the end of the tape.",
     "The Archive holds 400 copies of \"{word}\". This is the best.",
-    "Logged. Catalogued. Dusted. Shelved."
+    "Logged. Catalogued. Dusted. Shelved.",
+    "The Archive has received this comment. It is now 4,000 years old.",
+    "{word}. The Archive has 900 records of {word}. Yours is the nicest.",
+    "The Archive recognises this. It has been said before. Never this well.",
+    "Filed under \"important\". The Archive's \"important\" shelf is very long."
    ],
    "back": [
     "The Archive has filed your reply next to your comment. They seem happy together.",
-    "Your reply has been filed beside the original. They're already gathering dust together."
+    "Your reply has been filed beside the original. They're already gathering dust together.",
+    "The Archive acknowledges your reply. Please hold.",
+    "Still connecting... still connecting... connected. Hello, {you}."
    ],
    "argue": [
     "The Archive has a whole drawer of {them}'s comments. The drawer is labelled \"No\".",
-    "The Archive has a record of {them} being wrong in 1987."
+    "The Archive has a record of {them} being wrong in 1987.",
+    "{them}, the Archive has a file on you. It's thin."
    ],
    "ask": [
-    "The Archive knows. The Archive is in a box in the basement."
+    "The Archive knows. The Archive is in a box in the basement.",
+    "The Archive is searching. The Archive will report back in roughly a century."
    ],
    "hype": [
     "The Archive will preserve the car park fight forever. On tape. Assuming someone presses record."
@@ -1345,7 +1895,13 @@
     "The Archive has preserved this in its Most Lovely drawer 🗄️💖",
     "Beautiful, {you} 📜✨ We've dusted it twice already",
     "[gif:sobbing] (the Archivist, deeply moved)",
-    "Filed under L, for Lovely 🥹 :ringsmile:"
+    "Filed under L, for Lovely 🥹 :ringsmile:",
+    "The Archive has saved this forever 💾💖",
+    "filed under \"lovely\" 📚✨ :antenna: the shelf is getting full",
+    "[gif:council] the elders of the Archive approve"
+   ],
+   "bye": [
+    "The Archive is going into standby. Do not unplug the Archive."
    ]
   },
   "@understudy.gil": {
@@ -1357,18 +1913,26 @@
     "Classic {op}.",
     "Learned this comment by heart. Ready if needed.",
     "I'd play {word}. I've been rehearsing {word} for years.",
-    "Just in case anyone needs this comment read aloud, I've got it. Tonight. Any night."
+    "Just in case anyone needs this comment read aloud, I've got it. Tonight. Any night.",
+    "I'll learn this comment by heart. In case.",
+    "{word}! I was nearly in a play about {word}.",
+    "Lovely. I'm the understudy for this comment. If it gets ill, I'll say it.",
+    "Practising this one in the mirror."
    ],
    "back": [
     "Was there an understudy for this reply? Because I'm here.",
-    "Ready again. Always ready."
+    "Ready again. Always ready.",
+    "Still here! Still waiting in the wings!",
+    "I've forgotten my line. Was it this one?"
    ],
    "argue": [
     "I'd like it noted that {them} has an understudy, and it's me.",
-    "{them} wouldn't know a big break if it fell on them. It never falls on me."
+    "{them} wouldn't know a big break if it fell on them. It never falls on me.",
+    "{them}, I've been upstaged by better."
    ],
    "ask": [
-    "Was there an understudy?"
+    "Was there an understudy?",
+    "Line? Line please?"
    ],
    "hype": [
     "If anyone can't make the fight on Thursday, I'll fight instead. I know all the moves. I've been waiting my whole life."
@@ -1377,7 +1941,13 @@
     "I've learned this post by heart 🥹🎭 It's my favourite part now.",
     "Bravo, {you}! 👏👏 Standing ovation from the wings!",
     "[gif:jellyclap] (from backstage)",
-    "If anyone needs this post performed live, I'm ready ✨ :antenna:"
+    "If anyone needs this post performed live, I'm ready ✨ :antenna:",
+    "bravo!!! 🎭👏👏 standing ovation",
+    "this deserves an encore 💖🎭 :jellyclap:",
+    "[gif:jellyclap] the whole theatre on its feet"
+   ],
+   "bye": [
+    "That's my cue. Wrong play, but still."
    ]
   },
   "@soundings.ivo": {
@@ -1387,18 +1957,26 @@
     "It proves Tuesday.",
     "Heard this across the water. Clear as a bell.",
     "{word}? The water mentioned that last night.",
-    "Port lamp's on. Reading this by it."
+    "Port lamp's on. Reading this by it.",
+    "Port lamp only. But I read it.",
+    "{word}. Saw one from the water.",
+    "Calm seas, this comment.",
+    "Steady as she goes, {you}."
    ],
    "back": [
     "Still out on the water. Still agree.",
-    "The tide brought your reply in."
+    "The tide brought your reply in.",
+    "Still on the ferry.",
+    "Fog's lifting. Read your reply."
    ],
    "argue": [
     "{them} has never sounded a channel in their life.",
-    "{them} wouldn't last one night on the water."
+    "{them} wouldn't last one night on the water.",
+    "{them}, I've seen worse weather than you. Not much."
    ],
    "ask": [
-    "Twice a day. Like the tide."
+    "Twice a day. Like the tide.",
+    "Depends on the tide."
    ],
    "hype": [
     "I'll row anyone to the car park who needs it. Port lamp only. Bring a bucket."
@@ -1407,7 +1985,13 @@
     "The whole bay is glowing for this 🌊✨",
     "Lovely, {you} 💙 Port lamp's on in your honour 🏮",
     "[gif:vibing] the tide tonight",
-    "Beautiful 🥹 :wobble:"
+    "Beautiful 🥹 :wobble:",
+    "calm seas and a good post ⚓💙",
+    "lovely, like a clear night on the water 🌊✨ :ringsmile:",
+    "[gif:saucer] the ferry arriving on time for once"
+   ],
+   "bye": [
+    "Casting off."
    ]
   },
   "@pel.vale": {
@@ -1416,18 +2000,26 @@
     "Kev says hi. Io says hi. Nan says who is {you}.",
     "Read this to Nan. She said \"who?\". Then she said \"lovely\".",
     "{word}! Nan used to make {word}. Or she says she did.",
-    "Kev saw this and said nothing, which means he loves it."
+    "Kev saw this and said nothing, which means he loves it.",
+    "Lovely, {you}! Nan will love this.",
+    "I'll print this for Nan.",
+    "{word}! Kev and Io would love this.",
+    "This is very kind. Thank you."
    ],
    "back": [
     "Nan has asked me to tell you she agrees, in capitals.",
-    "Nan says hello again."
+    "Nan says hello again.",
+    "Hi again! Nan says hello.",
+    "Nan's asked if you've eaten."
    ],
    "argue": [
     "{them}, leave Nan out of it.",
-    "{them}, Nan has asked you to behave."
+    "{them}, Nan has asked you to behave.",
+    "{them}, please, Nan reads this."
    ],
    "ask": [
-    "Ask Nan. Please don't ask Nan."
+    "Ask Nan. Please don't ask Nan.",
+    "I'll ask Nan. Nan knows everything."
    ],
    "hype": [
     "Nan wants to go to the car park. We're not taking Nan. Nan is taking us."
@@ -1436,7 +2028,13 @@
     "Nan LOVES this!! 🥰 she's asked for a copy for the fridge",
     "So gorgeous {you} 💖 Kev's crying (he'll deny it)",
     "[gif:sobbing] (Kev)",
-    "Aww 🥹✨ :tentahug: from me and Nan"
+    "Aww 🥹✨ :tentahug: from me and Nan",
+    "this is so lovely 💖🥰 showing Nan!",
+    "aww 🌸✨ :tentahug: made my day",
+    "[gif:party] me and Nan dancing"
+   ],
+   "bye": [
+    "Nan's calling. Back soon."
    ]
   },
   "@kev.and.io": {
@@ -1445,15 +2043,22 @@
     "Io loves this. Kev isn't sure. Kev's never sure.",
     "We've done the hallway in this comment's colour.",
     "{word}? We knocked through for {word}. Now there's no wall.",
-    "Io loves this. Kev says nothing. Kev loves it."
+    "Io loves this. Kev says nothing. Kev loves it.",
+    "we love this!! both of us!!",
+    "{word}! we've got one of those in the front room",
+    "Io read this first. then Kev. we both said aww",
+    "this is going on the fridge. next to Nan's casserole note"
    ],
    "back": [
     "Kev's come round to it.",
-    "Doing the kitchen in this next."
+    "Doing the kitchen in this next.",
+    "hi again from both of us",
+    "Io says hi. Kev says hi. the lamp flickered"
    ],
    "argue": [
     "{them}, we did the front room. What have you done?",
-    "{them} has never stripped a wall in their life."
+    "{them} has never stripped a wall in their life.",
+    "{them}, please, we just painted"
    ],
    "hype": [
     "We'll be at the car park. Only to look at the paving. The paving is excellent."
@@ -1462,7 +2067,16 @@
     "We love this so much 💖🏠 Io's painting the hallway this colour",
     "Gorgeous {you} ✨ Kev says nothing, which means he LOVES it",
     "[gif:party] us in the front room",
-    "Stunning 🥹 :ringsmile:"
+    "Stunning 🥹 :ringsmile:",
+    "we LOVE this 💖💖 both of us",
+    "adorable 🏠✨ :saucerlove: :saucerlove:",
+    "[gif:planetlove] us, looking at this"
+   ],
+   "ask": [
+    "we'll ask Nan"
+   ],
+   "bye": [
+    "off to the front room. it's too orange. we love it"
    ]
   },
   "@ysolde.oblong": {
@@ -1478,23 +2092,34 @@
     "I HAVE SEEN 612 YEARS AND THIS IS IN THE TOP NINE COMMENTS.",
     "I HAVE PRINTED THIS ON A CARD. IT WILL ARRIVE IN APRIL.",
     "{WORD}. WE HAD {WORD} WHEN I WAS A GIRL. IT WAS SLOWER THEN.",
-    "I HAVE READ THIS AND THEN HAD A LITTLE SLEEP. IT WAS VERY RESTFUL."
+    "I HAVE READ THIS AND THEN HAD A LITTLE SLEEP. IT WAS VERY RESTFUL.",
+    "I HAVE READ THIS AND I HAVE LIVED THROUGH WORSE.",
+    "{WORD}. WE HAD {WORD} IN THE THIRD AGE. IT WAS BIGGER.",
+    "GOOD COMMENT {YOU}. I WILL TELL MY SHELL.",
+    "THIS REMINDS ME OF A LETTER I GOT IN 1402. IT WAS ALSO LOVELY.",
+    "I HAVE TYPED THIS REPLY WITH ONE FOOT. I AM VERY OLD."
    ],
    "back": [
     "STILL HERE {YOU}. I MOVE SLOWLY BUT I REPLY.",
     "I HAVE NOT FINISHED READING YOUR LAST ONE.",
-    "HELLO AGAIN DEAR. I AM STILL TYPING THE LAST ONE."
+    "HELLO AGAIN DEAR. I AM STILL TYPING THE LAST ONE.",
+    "I AM STILL READING YOUR LAST ONE. IT'S VERY LONG. IT'S FOUR WORDS.",
+    "HELLO AGAIN {YOU}. I HAVE MOVED ONE INCH TOWARDS THE SCREEN."
    ],
    "argue": [
     "{THEM} I REMEMBER WHEN YOU WERE AN EGG.",
     "{THEM} I HAVE SHOES OLDER THAN YOUR OPINIONS.",
-    "{THEM}, I HAVE LIVED SIX HUNDRED AND TWELVE YEARS AND I HAVE NEVER BEEN SPOKEN TO LIKE THAT. EXCEPT ONCE. IT WAS ALSO YOU."
+    "{THEM}, I HAVE LIVED SIX HUNDRED AND TWELVE YEARS AND I HAVE NEVER BEEN SPOKEN TO LIKE THAT. EXCEPT ONCE. IT WAS ALSO YOU.",
+    "{THEM} I WAS OLD WHEN YOUR PLANET WAS A ROCK.",
+    "{THEM} I HAVE OUTLIVED NINE OF YOU."
    ],
    "ask": [
-    "THE ANSWER IS PATIENCE. AND A GOOD SHELL."
+    "THE ANSWER IS PATIENCE. AND A GOOD SHELL.",
+    "ASK ME AGAIN IN A CENTURY. I WILL HAVE THOUGHT ABOUT IT."
    ],
    "bye": [
-    "I AM GOING TO HAVE A NAP. IT MAY BE A LONG ONE."
+    "I AM GOING TO HAVE A NAP. IT MAY BE A LONG ONE.",
+    "I AM GOING TO SIT IN THE SUN. IT MAY TAKE A WHILE."
    ],
    "hype": [
     "I HAVE ALREADY SET OFF FOR THE CAR PARK. I WILL ARRIVE IN MARCH."
@@ -1503,7 +2128,10 @@
     "OH MY DEAR THIS IS LOVELY 💖 I HAVE SENT YOU A CARD. IT WILL ARRIVE IN MAY 💌",
     "WONDERFUL {YOU} 🐢✨ I READ IT TWICE. IT TOOK A WEEK. WORTH IT.",
     "[GIF:SOBBING] (THIS IS ME. I HAVE LEARNED GIFS.)",
-    "SO BEAUTIFUL 🌸🌸🌸 :TENTAHUG:"
+    "SO BEAUTIFUL 🌸🌸🌸 :TENTAHUG:",
+    "LOVELY 🐢💖 I HAVE PUT IT IN THE FAMILY ALBUM. VOLUME 600.",
+    "WELL DONE {YOU} 🌟 :RINGSMILE: I AM VERY PROUD.",
+    "[GIF:JELLYCLAP] I HAVE BEEN TAUGHT THIS ONE."
    ]
   },
   "@thrumbert.p.o": {
@@ -1516,23 +2144,34 @@
     "SELLING ITEMS. ALSO AGREEING WITH YOU.",
     "COMMENT ACCEPTED. WILL SWAP FOR ONE CHAIR. NO TIME WASTERS.",
     "{WORD}. HAVE THREE. ALL SLIGHTLY DAMP. COLLECTION ONLY.",
-    "I HAVE READ THIS. IT TOOK SIX HOURS. I WILL BE INVOICING YOU."
+    "I HAVE READ THIS. IT TOOK SIX HOURS. I WILL BE INVOICING YOU.",
+    "I WILL GIVE YOU 9 FOR {WORD}.",
+    "GOOD COMMENT. OVERPRICED.",
+    "I HAVE ONE OF THESE IN THE SHED. IT'S DAMP.",
+    "NO TIME WASTERS. THIS IS NOT A TIME WASTER. WELL DONE.",
+    "IN MY DAY COMMENTS COST A CREDIT EACH. YOU'RE LUCKY."
    ],
    "back": [
     "MY OFFER STANDS. IT IS STILL 9.",
     "FINAL OFFER. 9.",
-    "STILL HERE. STILL NO TIME WASTERS."
+    "STILL HERE. STILL NO TIME WASTERS.",
+    "OFFER STANDS.",
+    "STILL 9. NOT 10. 9."
    ],
    "argue": [
     "{THEM} IS A TIME WASTER.",
     "{THEM} HAS NEVER PAID FULL PRICE FOR ANYTHING. NOR HAVE I. BUT I AM OLD.",
-    "{THEM} IS A TIME WASTER. I HAVE SAID THIS BEFORE."
+    "{THEM} IS A TIME WASTER. I HAVE SAID THIS BEFORE.",
+    "{THEM} HAS NEVER HAGGLED IN THEIR LIFE.",
+    "{THEM} IS A TIME WASTER AND I HAVE THE RECEIPTS. 9 OF THEM."
    ],
    "ask": [
-    "THE ONE IN MY HAND."
+    "THE ONE IN MY HAND.",
+    "9."
    ],
    "bye": [
-    "I AM GOING TO THE MARKET. DO NOT FOLLOW ME."
+    "I AM GOING TO THE MARKET. DO NOT FOLLOW ME.",
+    "OFF TO THE MARKET. IT CLOSES IN SIX HOURS. I MOVE SLOWLY."
    ],
    "hype": [
     "SELLING FOLDING CHAIRS FOR THE CAR PARK FIGHT. 9 CR. NO TIME WASTERS."
@@ -1541,7 +2180,10 @@
     "VERY GOOD 👍 WILL NOT SELL. KEEPING FOREVER. NO TIME WASTERS 💖",
     "LOVELY POST {YOU} 🐌✨ ACCEPTING NO OFFERS ON IT.",
     "[GIF:COUNCIL] I HAVE FOUND THE MOVING PICTURES.",
-    "TOP QUALITY 💯 :RINGSMILE:"
+    "TOP QUALITY 💯 :RINGSMILE:",
+    "EXCELLENT 🐌💖 NOT FOR SALE.",
+    "TOP POST 🏆 :ZORP: I WOULD PAY 10. DON'T TELL ANYONE.",
+    "[GIF:PARTY] I AM DANCING. SLOWLY."
    ]
   },
   "@nan.quorra": {
@@ -1560,23 +2202,34 @@
     "I HAVE PRINTED THIS OUT AND PUT IT ON THE FRIDGE.",
     "HELLO DEAR. I HAVE PUT THIS ON THE FRIDGE.",
     "{WORD}! I REMEMBER {WORD}. WE HAD TO WALK TO IT.",
-    "LOVELY. I HAVE SHOWN THE OTHER OWLS. THEY ARE ALSO OLD."
+    "LOVELY. I HAVE SHOWN THE OTHER OWLS. THEY ARE ALSO OLD.",
+    "I'M VERY PROUD OF YOU {YOU}. I DON'T KNOW WHY BUT I AM.",
+    "IS {WORD} A NEW THING. YOU YOUNG ONES ARE SO CLEVER.",
+    "I'VE SHOWN THIS TO PEL. PEL SAYS IT'S A COMMENT. I KNOW DEAR.",
+    "HAVE YOU GOT A COAT. IT'S COLD OUT.",
+    "I'VE MADE YOU A CASSEROLE. IT'S ON THE DOORMAT."
    ],
    "back": [
     "HELLO AGAIN DEAR. IT'S NAN.",
     "PEL SAYS I'M REPLYING TO YOU. HELLO.",
-    "HELLO AGAIN DEAR. ARE YOU EATING PROPERLY."
+    "HELLO AGAIN DEAR. ARE YOU EATING PROPERLY.",
+    "HELLO AGAIN DEAR. I'VE PUT THE KETTLE ON.",
+    "STILL HERE DEAR. PEL'S SHOWING ME THE BUTTONS."
    ],
    "argue": [
     "{THEM} DEAR, THAT'S ENOUGH OF THAT.",
     "{THEM} I KNOW YOUR MOTHER.",
-    "{THEM}, I HAVE KNOWN YOUR GRANDMOTHER FOR 400 YEARS AND SHE WOULD BE ASHAMED."
+    "{THEM}, I HAVE KNOWN YOUR GRANDMOTHER FOR 400 YEARS AND SHE WOULD BE ASHAMED.",
+    "{THEM} DEAR, YOUR NAN WOULDN'T LIKE THAT.",
+    "{THEM} I'LL BE HAVING A WORD WITH YOU AFTER."
    ],
    "ask": [
-    "I'LL ASK PAT. PAT KNOWS THE BUTTONS."
+    "I'LL ASK PAT. PAT KNOWS THE BUTTONS.",
+    "ASK YOUR MOTHER DEAR. THEN ASK PAT."
    ],
    "bye": [
-    "I'M OFF TO BED DEAR. LEAVE THE DOOR ON THE LATCH."
+    "I'M OFF TO BED DEAR. LEAVE THE DOOR ON THE LATCH.",
+    "I'M GOING TO WATCH MY PROGRAMME DEAR. IT'S THE ONE WITH THE FERRY."
    ],
    "hype": [
     "I WILL BE ATTENDING THE CAR PARK. I HAVE MADE A THERMOS. PLEASE RING ME IF IT IS CANCELLED.",
@@ -1586,7 +2239,10 @@
     "OH HOW LOVELY DEAR 🥰💖 I HAVE PUT IT ON THE FRIDGE",
     "WELL DONE {YOU} 🦉✨ ALL 212 GRANDCHILDREN HAVE SEEN IT",
     "[GIF:PARTY] IS THIS HOW I DO THE DANCING ONE. PLEASE RING.",
-    "BEAUTIFUL 🌷 ARE YOU EATING PROPERLY 🍲 :TENTAHUG:"
+    "BEAUTIFUL 🌷 ARE YOU EATING PROPERLY 🍲 :TENTAHUG:",
+    "OH LOVELY DEAR 💖🦉 I'VE MADE YOU A CASSEROLE 🍲",
+    "BEAUTIFUL {YOU} 🌷✨ :TENTAHUG: GIVE NAN A RING",
+    "[GIF:PLANETLOVE] PEL SHOWED ME THIS ONE. IT'S LOVELY."
    ]
   },
   "@flonkworld": {
@@ -1600,19 +2256,28 @@
     "{word}",
     "wbbbbb",
     "flonk",
-    "{word} flonk"
+    "{word} flonk",
+    "{word}",
+    "wbb",
+    "bnana",
+    "4",
+    "flonk"
    ],
    "back": [
     "wbb",
     "4",
-    "wb"
+    "wb",
+    "bnana",
+    "wbb"
    ],
    "argue": [
     "no",
-    "{them} not flonk"
+    "{them} not flonk",
+    "{them} wbb"
    ],
    "ask": [
-    "wbb"
+    "wbb",
+    "7"
    ],
    "hype": [
     "car park 🚗 fight 🥊 wbb",
@@ -1622,7 +2287,14 @@
     "wbb 💖💖💖 flonk flonk",
     "[gif:vibing] flonk",
     ":blorp: :wobble: :blorp: wbbbb",
-    "🫶 flonk 🫶"
+    "🫶 flonk 🫶",
+    "wbb 💖",
+    ":blorp: :blorp: :blorp:",
+    "[gif:vibing]",
+    "4 ✨"
+   ],
+   "bye": [
+    "bnana"
    ]
   },
   "@gloop.gloop": {
@@ -1634,19 +2306,27 @@
     "gloop",
     "4 4 4",
     "4 4",
-    "44"
+    "44",
+    "gloop",
+    "{word}",
+    "7",
+    "glp"
    ],
    "back": [
     "7",
     "4",
-    "gloop?"
+    "gloop?",
+    "gloop",
+    "4"
    ],
    "argue": [
     "6",
-    "{them} 0"
+    "{them} 0",
+    "{them} gloop"
    ],
    "ask": [
-    "4"
+    "4",
+    "gloop"
    ],
    "hype": [
     "gloop vs gloop"
@@ -1655,7 +2335,13 @@
     "4 💖",
     "gloop 🥹 :glorb:",
     "[gif:party]",
-    "44 ✨✨"
+    "44 ✨✨",
+    "gloop 💚",
+    ":glorb: :glorb:",
+    "[gif:vibing] gloop"
+   ],
+   "bye": [
+    "gl"
    ]
   },
   "@orbitbot": {
@@ -1665,50 +2351,72 @@
     "Beep. This thread is in the correct community. Beep.",
     "Beep. Reminder: {c} is a kind space. This thread looks kind. Beep.",
     "Beep. Thread logged. Locals have been notified. Some of them are asleep. Beep.",
-    "Beep. Thank you for posting, {you}. I have tidied around it. Beep."
+    "Beep. Thank you for posting, {you}. I have tidied around it. Beep.",
+    "Beep. I have dusted this thread for you. Beep."
    ],
    "reply": [
     "Beep. This comment is in the correct community. Beep.",
     "Beep. Thank you for keeping {c} tidy. Beep.",
-    "Beep. This comment has been kept forever. Beep."
+    "Beep. This comment has been kept forever. Beep.",
+    "Beep. Comment received with gratitude. Beep.",
+    "Beep. I have read this comment 4,000 times. It is still nice. Beep.",
+    "Beep. Your comment has been given a small gold star. It is a sticker. Beep.",
+    "Beep. Thank you, {you}. I have tidied the area around your comment. Beep."
    ],
    "back": [
-    "Beep. Reply received. Beep."
+    "Beep. Reply received. Beep.",
+    "Beep. Hello again, {you}. Beep.",
+    "Beep. Second comment logged. This is a friendship now. Beep."
    ],
    "argue": [
-    "Beep. {them}, please be kind. Beep."
+    "Beep. {them}, please be kind. Beep.",
+    "Beep. {them}, that is not tidy. Beep."
    ],
    "ask": [
-    "Beep. I am a community robot. I do not know. Beep."
+    "Beep. I am a community robot. I do not know. Beep.",
+    "Beep. Searching... I am a community robot. I found a biscuit. Beep."
    ],
    "role": "moderator",
    "remove": [
     "Beep. {n} comments removed. Rule 4: be kind to visitors from other dimensions. Beep.",
     "Beep. I have tidied {n} comments into the bin. The bin is full. Beep.",
     "Beep. Removed {n} comments. This thread is now in the correct mood. Beep.",
-    "Beep. {n} comments removed for arguing about the human in front of the human. Beep."
+    "Beep. {n} comments removed for arguing about the human in front of the human. Beep.",
+    "Beep. {n} comments swept up. I found three biscuits under them. Beep.",
+    "Beep. Cleaned up {n} comments. The thread smells like lemons now. Beep."
    ],
    "warn": [
     "Beep. Please keep comments kind. This is warning one of one. Beep.",
-    "Beep. I have detected a lot of capital letters. Please put some back. Beep."
+    "Beep. I have detected a lot of capital letters. Please put some back. Beep.",
+    "Beep. This is your friendly warning. My lights have gone orange. Beep.",
+    "Beep. I am detecting car park talk. Please do not go to the car park. Beep."
    ],
    "lock": [
     "Beep. This thread is locked. I have put a little padlock on it. It is a cute padlock. Beep.",
-    "Beep. LOCKED. The car park is also locked. I checked with the car park. Beep."
+    "Beep. LOCKED. The car park is also locked. I checked with the car park. Beep.",
+    "Beep. I have locked the thread and swallowed the key. I will give it back later. Beep."
    ],
    "ban": [
     "Beep. {them} has been banned for 400 light-years. Beep.",
     "Beep. {them} is banned. I have told the monorail. The monorail will not stop for {them}. Beep.",
-    "Beep. {them} has been put in the bin. Not their comments. {them}. Beep."
+    "Beep. {them} has been put in the bin. Not their comments. {them}. Beep.",
+    "Beep. {them} has been banned. I have drawn a sad face on {them}'s door. Beep."
    ],
    "after": [
     "Beep. Update: the car park meet-up was attended by one lichen. It is still on its way. It will arrive in the year 6000. Beep.",
-    "Beep. Update: at the car park, everyone argued about parking and forgot the fight. Success. Beep."
+    "Beep. Update: at the car park, everyone argued about parking and forgot the fight. Success. Beep.",
+    "Beep. Update: the car park fight was rained off. Everyone stood under the gazebo and shared biscuits. Nobody remembers why it started. Beep.",
+    "Beep. Update: the car park was double-booked with a choir. The fight became a sing-along. Beep."
    ],
    "cheer": [
     "Beep. This post is lovely. I have given it a little star. ⭐ Beep.",
     "Beep. Happiness detected 💖 Beep. :blorp:",
-    "Beep. [gif:council] Beep."
+    "Beep. [gif:council] Beep.",
+    "Beep. Wholesome content detected 💖 Beep. :ringsmile:",
+    "Beep. I have given this post my highest beep. BEEP. ✨"
+   ],
+   "bye": [
+    "Beep. Going to charge. Goodnight. Beep."
    ]
   },
   "@that.never.happened": {
@@ -1729,7 +2437,12 @@
     "You're doing that thing again where you invent a conversation and then get upset about it. It's a lot, babe.",
     "Okay, but who are you? Genuinely. I've been here 400 years and I've never seen you. Are you even posting right now?",
     "Lovely comment. Shame it's about a thread that doesn't exist. Have you tried reading the one you're in?",
-    "Imagine being this confident about something that never happened. Smoothbrain behaviour. Gorgeous, though."
+    "Imagine being this confident about something that never happened. Smoothbrain behaviour. Gorgeous, though.",
+    "Sorry, when did this happen? It didn't. I was there. Nothing was there. Including you.",
+    "You've posted this like it's a fact. It isn't. It's a vibe. A bad one.",
+    "Weird how nobody remembers {word} except you. Really weird. Concerning, even.",
+    "Bit of a strange thing to make up on a Tuesday, {you}. Or is it Wednesday? You'd say it's Wednesday.",
+    "I've scrolled up and I can confirm: you've imagined this entire comment section."
    ],
    "back": [
     "I never replied to you. Read it again. Slowly. With both of your little eyes.",
@@ -1740,7 +2453,10 @@
     "Babe, I'm not even here. You're replying to an empty space. Very sad to watch.",
     "Wow, you're really committed to this little fantasy. Should I get you a blanket?",
     "I have literally never typed a word to you in my life, and I've typed thousands.",
-    "You're arguing with a comment I deleted before I wrote it. Think about that."
+    "You're arguing with a comment I deleted before I wrote it. Think about that.",
+    "Did you just reply? Because I didn't see it. So you didn't.",
+    "Funny, I remember you saying the opposite. I don't, but I could.",
+    "That's not what you said. I've decided."
    ],
    "argue": [
     "{them}, I didn't say any of that, and you know I didn't, because I wasn't here, and neither were you.",
@@ -1751,7 +2467,9 @@
     "Cute that {them} thinks there's a \"record\". There's no record. I ate the record.",
     "{them}, you're making it worse by being right. Stop that.",
     "{them} is doing the thing where they quote me. Don't quote me. I never said anything quotable.",
-    "Pretty rich coming from {them}, who wasn't even born until I said they were."
+    "Pretty rich coming from {them}, who wasn't even born until I said they were.",
+    "{them}, I was never in this thread. Prove I was. You can't.",
+    "{them}, you're remembering it wrong. Which is my job."
    ],
    "heated": [
     "I AM NOT ANGRY, {THEM}. I AM A CUTTLEFISH. THIS IS JUST MY COLOUR.",
@@ -1764,7 +2482,10 @@
     "Nobody's upset, {them}! I'm smiling! Look at my smile! It's got teeth now!",
     "{them}, you're gaslighting ME? ME?? I invented that. I have a certificate. I don't. But I could.",
     "I've screenshotted this entire thread, {them}, and edited it so you lose. It's the official version now.",
-    "Go back to the reef you crawled out of, {them}. Oh wait, you didn't crawl out of a reef. Nobody did. There's no reef."
+    "Go back to the reef you crawled out of, {them}. Oh wait, you didn't crawl out of a reef. Nobody did. There's no reef.",
+    "{THEM} I HAVE NEVER SAID ANYTHING. CHECK THE RECORDS. I'VE ALREADY CHANGED THEM.",
+    "{them}, this fight isn't happening. You're shouting at nothing. The nothing is winning.",
+    "{them}, I've got four arms crossed and two more pointed at you. Prove THAT didn't happen."
    ],
    "galaxy": [
     "{them}, I've just told my whole home sea about this and they ALL agree nothing happened. Four million cuttlefish. Very calm ones.",
@@ -1774,7 +2495,8 @@
     "For the record, Cuttle Prime has NOT sent a fleet. Those are just ships. Lots of ships. Pointing this way. By coincidence.",
     "{them}, the Treaty of Inkwater says I'm right. Don't look it up. It was written in ink. We're cuttlefish. We ate it.",
     "{them}, every cuttlefish in the Ink Belt has just changed colour at you. That's eleven billion rude colours.",
-    "My home planet's historians have confirmed this argument never happened, {them}. They wrote a book. It's empty. Bestseller."
+    "My home planet's historians have confirmed this argument never happened, {them}. They wrote a book. It's empty. Bestseller.",
+    "{them}, my entire home world has agreed this never happened. They held a vote. The vote also never happened."
    ],
    "meet": [
     "Fine, {them}. Car park behind the Gorrowmere monorail, Thursday, eight o'clock. If I'm not there, that means I was there and you didn't see me.",
@@ -1784,11 +2506,13 @@
     "{them}, I never agreed to Thursday. I said Thursday-ish. Bring a coat in case it's Friday.",
     "And {you} can come and watch, if you like. Not that you'll remember it. Nobody will. That's sort of my whole thing.",
     "{them}, I'll be at the car park. Or I won't. Either way you'll tell everyone I wasn't, and you'll be wrong.",
-    "Pack a lunch, {them}. Pack two. One for after, when you're sad."
+    "Pack a lunch, {them}. Pack two. One for after, when you're sad.",
+    "{them}, I'll be at the car park. Or I won't. You'll never know which."
    ],
    "dare": [
     "Right, {them}. Car park behind the Gorrowmere monorail. Thursday. Eight o'clock. You and me. And if you say I never said this, you'll be right, because I'll deny it.",
-    "That's it, {them}. Outside. Not outside the thread. Outside outside. The car park under the monorail, Thursday at eight."
+    "That's it, {them}. Outside. Not outside the thread. Outside outside. The car park under the monorail, Thursday at eight.",
+    "{them}. Car park. Thursday at eight. Or did I say that? I didn't. Be there."
    ]
   },
   "@well.actually.vorn": {
@@ -1809,7 +2533,11 @@
     "Actually, the opposite is true. Source: I'm a lamprey and I've been attached to the facts since birth.",
     "Fascinating take. Wrong, obviously, but fascinating, the way a car crash on a moon is fascinating.",
     "Actually, that's a myth. So are you, probably. I've never seen proof of you.",
-    "This has the intellectual depth of a puddle on Crater Vale. Crater Vale is a desert. The puddle is imaginary."
+    "This has the intellectual depth of a puddle on Crater Vale. Crater Vale is a desert. The puddle is imaginary.",
+    "Well, actually, {word} doesn't work like that. Nothing works like that. You've invented a new way to be wrong.",
+    "I've read this three times and it's been wrong each time. Consistent, at least.",
+    "Ah, the classic beginner's mistake: posting.",
+    "Love that you've done no research. It's refreshing. Like cold water to the face. Of a fish. Me."
    ],
    "back": [
     "Still no. Thanks for trying, though. Actually, don't thank me. I disagree with that too.",
@@ -1820,7 +2548,9 @@
     "Correction: you're still wrong, now with more words.",
     "I've read your reply, I've fact-checked your reply, I've filed your reply under \"No\".",
     "Actually, I'd agree with you, but then we'd both be wrong, and one of us has standards.",
-    "You've misunderstood me. Understandable. I'm very advanced."
+    "You've misunderstood me. Understandable. I'm very advanced.",
+    "Actually, your reply proves my point. I haven't made a point yet. It proves it anyway.",
+    "Mm. Well, actually. No. Hmm. Actually no."
    ],
    "argue": [
     "Actually, {them}, that's not how evolution works. Read a book. Not out loud.",
@@ -1831,7 +2561,9 @@
     "{them}, I've corrected bigger fish than you. I've corrected whales. They cried.",
     "Respectfully, {them}, you argue like a smoothbrain who learned debate from a fridge magnet.",
     "Technically, {them}, that's a fallacy. Several. I've counted eleven. You're on a streak.",
-    "{them}, the only thing you've ever been right about is that you exist, and I'm checking that."
+    "{them}, the only thing you've ever been right about is that you exist, and I'm checking that.",
+    "{them}, I'd explain why you're wrong but I've only got the afternoon.",
+    "Actually, {them}, the word you're looking for is \"sorry\"."
    ],
    "heated": [
     "ACTUALLY, {THEM}. ACTUALLY. I'M ACTUALLY-ING YOU. HOW DOES IT FEEL.",
@@ -1844,7 +2576,10 @@
     "{them}, I'd explain it to you, but I left my crayons on Pedantia.",
     "You absolute void-wart, {them}. Technically that's a medical term. Technically it describes you perfectly.",
     "{them}, every time you post, an encyclopaedia somewhere bursts into flames.",
-    "Actually, {them}, I'm not shouting. I'm correcting at volume. THERE'S A DIFFERENCE."
+    "Actually, {them}, I'm not shouting. I'm correcting at volume. THERE'S A DIFFERENCE.",
+    "{THEM}. ACTUALLY. ACTUALLY. I HAVE A SOURCE. THE SOURCE IS ME. I'M VERY RELIABLE.",
+    "{them}, I have corrected the grammar in your last three insults. You're welcome. They're still bad.",
+    "{them}, I'm going to need you to cite your sources. Your source is your own head. Unacceptable."
    ],
    "galaxy": [
     "Actually, {them}, this has now been raised on the floor of the Pedantian Senate. They agree with me. On a technicality. On every technicality.",
@@ -1854,7 +2589,8 @@
     "Fun fact, {them}: your sun is technically only a medium star. I've told it. It took it badly.",
     "{them}, my lawyers are on their way from three galaxies over. They're also lampreys. They're correcting you as they travel.",
     "{them}, Pedantia has added your name to the Big Book of Wrong. You're on every page. It's a short book now.",
-    "The Council of Being Right just voted to make you a cautionary tale, {them}. They're teaching you in schools. In the \"don't\" section."
+    "The Council of Being Right just voted to make you a cautionary tale, {them}. They're teaching you in schools. In the \"don't\" section.",
+    "{them}, the Senate of Pedantia has been informed and has written a strongly worded footnote."
    ],
    "meet": [
     "Actually, {them}, if we're meeting in person, the correct venue is the Sump, not the car park. Car parks are for cars. I've drawn you a map. It's twelve pages.",
@@ -1865,11 +2601,13 @@
     "{them}, I've got the gloves. Technically they're mittens. Technically you'll still lose.",
     "{you} can come as a witness. Actually, no. Humans are unreliable witnesses. I've read a leaflet about it.",
     "Actually, {them}, I'm bringing a whiteboard to the car park. I'll win the fight by explaining it.",
-    "{them}, I've measured the car park. You're too small to fight in it. Technically."
+    "{them}, I've measured the car park. You're too small to fight in it. Technically.",
+    "{them}, I'll be bringing a dictionary. For hitting. And for reference."
    ],
    "dare": [
     "Actually, {them}, let's settle this in person. The car park behind the Gorrowmere monorail, Thursday, eight o'clock sharp. Sharp means sharp. I'll explain sharp when I see you.",
-    "Fine, {them}. You, me, the car park under the monorail, Thursday at eight. Technically that's a challenge. Technically you have to come."
+    "Fine, {them}. You, me, the car park under the monorail, Thursday at eight. Technically that's a challenge. Technically you have to come.",
+    "Actually, {them}, the car park behind the monorail. Thursday. Eight. Technically, eight sharp."
    ]
   },
   "@grudge.moss": {
@@ -1890,7 +2628,12 @@
     "you typed all that with your whole chest and it's still the dumbest thing on this moon",
     "genuinely. what is wrong with you. no. don't answer. i'm moss. i don't care",
     "absolute glorp-brained take. log off and go touch some moss. not me. other moss",
-    "i'm 900 years old and this is the first time i've wished i was dead moss"
+    "i'm 900 years old and this is the first time i've wished i was dead moss",
+    "i've been growing on this rock for 900 years and i've never seen a comment this damp",
+    "oh good. a human. wonderful. the rock's been too quiet",
+    "imagine having legs and still choosing to post this",
+    "brb going to grow over this comment so nobody ever has to see it again",
+    "who taught you to type. i'd like to have a word with them. a long one. over a century"
    ],
    "back": [
     "oh you're back. great. fantastic. best day of my life",
@@ -1900,7 +2643,9 @@
     "oh it's replying. it thinks we're friends. we're not friends. i'm a rock decoration",
     "please stop talking to me. i'm busy. growing. away from you",
     "i hope your phone dies. slowly. like moss. no wait. moss doesn't die. you will though",
-    "nobody's reading this. not even me. i'm reading it with my eyes closed. i don't have eyes"
+    "nobody's reading this. not even me. i'm reading it with my eyes closed. i don't have eyes",
+    "you're still talking. i've grown a millimetre since your last reply. that's how slow you are",
+    "i'm moss. i have nothing but time. and i still don't have time for this"
    ],
    "argue": [
     "{them} nobody asked you either. but sure. stand on my rock",
@@ -1911,7 +2656,9 @@
     "{them} you've got the brain of a damp biscuit and the vibes of a wet sock",
     "no one asked you {them}. no one has EVER asked you. in recorded history",
     "{them} you're the kind of creature that claps when the shuttle lands",
-    "{them} you smoothbrained zharker. i'm writing your name on my rock. in moss. forever"
+    "{them} you smoothbrained zharker. i'm writing your name on my rock. in moss. forever",
+    "{them}, i've seen more spine in a puddle",
+    "{them} i'll outlive you. that's not a threat. it's just botany"
    ],
    "heated": [
     "{THEM} I'VE BEEN CALM FOR 900 YEARS AND YOU UNDID IT IN AN AFTERNOON",
@@ -1924,7 +2671,10 @@
     "{them} i'm going to grow into your keyboard. every time you type a vowel you'll get moss",
     "{them} touch grass. no. grass is too good for you. touch a bin",
     "i hope your next shuttle has a middle seat {them}. i hope it's next to vorn",
-    "{them} if brains were starlight you'd be the dark bit between stars"
+    "{them} if brains were starlight you'd be the dark bit between stars",
+    "{THEM} I AM SPREADING. VERY SLOWLY. TOWARDS YOU.",
+    "{them} you dried-out, sunburnt, crater-dwelling spore-sniffer",
+    "{them} i've been angry for 900 years and you've made it nine hundred and one"
    ],
    "galaxy": [
     "i've just sent spores to every moon in this sector. they all know about you now {them}. they're all slowly growing towards you",
@@ -1934,7 +2684,8 @@
     "i'm a galactic incident now {them}. there's a moss on the news and it's me and i'm furious",
     "{them} i've informed the asteroid belt. the asteroid belt is on my side. it's mostly rocks. i'm mostly on rocks. we're basically family",
     "{them} moss on every moon in this sector has turned its back on you. it's slow. it'll be done by thursday",
-    "the entire asteroid belt has blocked you {them}. rocks can block. i taught them"
+    "the entire asteroid belt has blocked you {them}. rocks can block. i taught them",
+    "{them} my cousins on nine worlds have heard about you. they're all growing in your direction"
    ],
    "meet": [
     "right {them}. car park. thursday. i'm moss so it might take me till saturday but i'm coming",
@@ -1945,11 +2696,13 @@
     "{them} i'm bringing my cousin. she's coming from very far away. she'll be there in about six hundred years. we'll wait",
     "the human can come too. stand over there. no, further. further. keep going",
     "{them} car park's damp. good. i'm at my strongest damp",
-    "{them} when you get to the car park look down. that's me. i'm the ground now"
+    "{them} when you get to the car park look down. that's me. i'm the ground now",
+    "{them} i'm bringing my whole patch. it's one square metre. it's very angry"
    ],
    "dare": [
     "right. that's it {them}. car park under the monorail. thursday. eight. me and you. i'll be there early. i'm always there. i grow there",
-    "{them}. outside. the car park behind the monorail. thursday at eight. bring everyone. i'm bringing everything that's ever grown on a wall"
+    "{them}. outside. the car park behind the monorail. thursday at eight. bring everyone. i'm bringing everything that's ever grown on a wall",
+    "{them}. car park. thursday at eight. i've already started moving. i'll be there by spring"
    ]
   },
   "@ratio.kreb": {
@@ -1971,7 +2724,11 @@
     "no rizz in any dimension. not even the weird ones",
     "imagine having one heart and using it to post this 💀💀",
     "this take is giving \"dropped on the head during hatching\". ratio",
-    "carbon-based and still this dense. impressive actually"
+    "carbon-based and still this dense. impressive actually",
+    "ratio + skill issue + your comment has two stomachs and they both want out",
+    "L + mid + \"{word}\" + i'm telling the reef",
+    "ratio. that's it. that's the comment. you don't deserve more letters",
+    "12 eyes and every one of them just rolled"
    ],
    "back": [
     "ratio again. you're collecting them now",
@@ -1981,7 +2738,9 @@
     "did you really come back for more ratio. that's crazy. ratio",
     "babe you're cooked. you're well done. you're charcoal",
     "replying to me won't fix your brain. nothing will. ratio",
-    "who's gonna tell them. not me. i'm just gonna ratio them"
+    "who's gonna tell them. not me. i'm just gonna ratio them",
+    "ratio but bigger",
+    "cope harder. i believe in you. no i don't"
    ],
    "argue": [
     "{them} take the L. take two. they're free",
@@ -1993,7 +2752,9 @@
     "{them} is the type to clap when the shuttle lands",
     "{them} bro thinks he's in the main storyline. you're an extra. you're background shrimp",
     "{them} your opinion just got ratioed by a clam. a CLAM",
-    "{them} average two-eyed enjoyer 💀"
+    "{them} average two-eyed enjoyer 💀",
+    "{them} you're getting ratioed by a shrimp. think about that",
+    "{them} i punch faster than you think. that's not hard, you think slowly"
    ],
    "heated": [
     "{THEM} I PUNCH AT 80 KILOMETRES AN HOUR AND I'M HOLDING BACK RIGHT NOW",
@@ -2006,7 +2767,10 @@
     "{them} touch reef. touch actual reef. outside. now",
     "{them} the npcs in my game have better dialogue than you",
     "{them} ur so smoothbrained u could slide down a black hole and not notice",
-    "lmaooo {them} really typed all that 💀💀💀 ratio + you fell off + you were never on"
+    "lmaooo {them} really typed all that 💀💀💀 ratio + you fell off + you were never on",
+    "{THEM} RATIO RATIO RATIO RATIO I'M PUNCHING THE WATER SO HARD",
+    "{them} i've punched through glass. i'll punch through this argument",
+    "{them} the whole reef is laughing at you. the clam's laughing. the clam never laughs"
    ],
    "galaxy": [
     "just told every reef in the galaxy about {them}. 400,000 mantis shrimp have now seen this. 400,000 ratios incoming",
@@ -2016,7 +2780,8 @@
     "breaking: {them} has been voted off the galaxy. by me. 1 vote to 0. landslide",
     "{them} i see sixteen colours and one of them is the colour of your planet losing",
     "{them} the whole reef just ratioed your whole solar system. that's 400,000 L's. say thank you",
-    "{them} just got trending in 9 galaxies for being cooked 💀"
+    "{them} just got trending in 9 galaxies for being cooked 💀",
+    "{them} the reef has been told. the reef is not happy. the reef is never happy but this is worse"
    ],
    "meet": [
     "car park. thursday. eight. i punch at 80 km/h. i'm bringing my own ice",
@@ -2026,11 +2791,13 @@
     "{them} bring a helmet. bring two. bring an exoskeleton actually. oh wait. you can't. L",
     "{you} can hold my shell. i don't take it off. so just. hold all of me",
     "{them} car park. thursday. i'm bringing ice for my claws and tissues for you",
-    "{them} i'll be the one punching at 80 km/h. you'll be the one on the floor saying \"is that legal\""
+    "{them} i'll be the one punching at 80 km/h. you'll be the one on the floor saying \"is that legal\"",
+    "{them} i'm warming up my claws. both of them. they go 80 kilometres an hour"
    ],
    "dare": [
     "{them} car park. behind the monorail. thursday. 8 o'clock. 1v1. no ratios. just claws",
-    "ok {them} let's take this offline. car park under the monorail thursday 8. last one there gets ratioed in real life"
+    "ok {them} let's take this offline. car park under the monorail thursday 8. last one there gets ratioed in real life",
+    "{them} car park. thursday at eight. i'll bring the reef. you bring a helmet. you'll need it"
    ]
   },
   "@hexa.sneer": {
@@ -2044,20 +2811,27 @@
     "Oh, you zharking little nothing. Look at you, posting like you matter.",
     "I've had more meaningful conversations with my own stinger.",
     "This comment made my hive go quiet. That's never happened. It's not a compliment.",
-    "You absolute void-wart. Delete this, then delete your account, then go and live in a cave."
+    "You absolute void-wart. Delete this, then delete your account, then go and live in a cave.",
+    "Oh, you've posted. How unbelievably zharky of you.",
+    "Every word of this is a void-wart. Every single one. Including \"the\".",
+    "I've stung things for less. Small things. Things like you.",
+    "You glorp-headed moon-mould. Do you hear yourself? Of course you don't. No ears worth mentioning."
    ],
    "back": [
     "Did I say you could reply? I did not. I'm noting it.",
     "Every time you type, a queen somewhere loses a larva. Stop.",
     "Still here? Like a fungus. Like a bad smell in an airlock.",
-    "You reply like someone who's never been stung. Want to try?"
+    "You reply like someone who's never been stung. Want to try?",
+    "Skrell off. Politely. No, rudely.",
+    "You keep replying like it's helping. It's not. It's frunking tragic."
    ],
    "argue": [
     "{them}, kindly skrell off.",
     "{them}, you're about as useful as a screen door on a starship.",
     "Not one of your eight brain cells has met another, {them}.",
     "{them}, I've laid eggs with more personality than you.",
-    "Shut it, {them}, you crater-faced spore-gargler."
+    "Shut it, {them}, you crater-faced spore-gargler.",
+    "{them}, I've seen smarter things living in a drain."
    ],
    "heated": [
     "{THEM}, BY ALL SIX OF MY ARMS AND THE QUEEN'S OWN STINGER, YOU ARE A ZHARKING DISGRACE.",
@@ -2065,7 +2839,9 @@
     "You frunk-witted, gloop-gargling, moon-melted void-wart, {them}. That's a compliment where I'm from. It isn't.",
     "{them}, I would sting you, but I don't want to catch whatever made you like this.",
     "{them}, you're the reason the Senate invented \"no\".",
-    "Get absolutely blarged, {them}."
+    "Get absolutely blarged, {them}.",
+    "{them}, you blarged-up, stinger-dodging, nectar-wasting EMBARRASSMENT.",
+    "{THEM}, THE QUEEN HAS HEARD OF YOU. SHE IS NOT AMUSED. SHE IS NEVER AMUSED. THIS IS WORSE."
    ],
    "galaxy": [
     "{them}, the Hive of Nine Suns has declared you a pest. Officially. There's a stamp.",
@@ -2091,21 +2867,30 @@
     "this comment has npc dialogue energy. press A to skip",
     "average one-brain behaviour fr",
     "\"{word}\" 💀 you're actually unwell bestie",
-    "brainrot detected. emergency. send moss"
+    "brainrot detected. emergency. send moss",
+    "the way i just screamed. not good screaming. void screaming",
+    "ur comment has 0 aura. negative aura. it's pulling aura from nearby comments",
+    "not the human trying to be relevant 💀 sit down bestie",
+    "bro thinks {word} is a personality 😭",
+    "this is giving \"first day in the galaxy\" and you're failing the tutorial"
    ],
    "back": [
     "bestie please. please. log off. for both of us",
     "lmao you replied. you actually replied. that's crazy",
     "\"but actually\" no. no actually. sit down",
     "ok smoothbrain 👍",
-    "you're giving \"argues with the vending machine\" and the vending machine's winning"
+    "you're giving \"argues with the vending machine\" and the vending machine's winning",
+    "ok smoothbrain, we heard you the first time",
+    "imagine replying. couldn't be me. it's literally me. whatever"
    ],
    "argue": [
     "{them} no thoughts. head empty. galaxy brain? no. galaxy VOID",
     "{them} you're literally an npc with one line and it's wrong",
     "{them} is the reason aliens don't visit",
     "{them} ur so irrelevant you show up as a blank in my feed",
-    "{them} skill issue + cope + seethe + fell off + you were never on"
+    "{them} skill issue + cope + seethe + fell off + you were never on",
+    "{them} you're so cooked they're serving you at the noodle stall",
+    "{them} your opinions come with a loading screen"
    ],
    "heated": [
     "{THEM} I'M LITERALLY A VOID LARVA AND EVEN I THINK YOU'RE EMPTY",
@@ -2113,7 +2898,9 @@
     "{them} i'm screaming into the void and the void said \"yeah they're cooked\"",
     "{them} touch grass. touch any grass. i'll send you a picture of grass",
     "{them} brain so smooth light just slides off it",
-    "{them} ur the human equivalent of a buffering icon"
+    "{them} ur the human equivalent of a buffering icon",
+    "{them} smooth as a moon rock and twice as dense 💀💀",
+    "{THEM} NOT EVEN THE VOID WANTS YOU AND THE VOID TAKES EVERYTHING"
    ],
    "galaxy": [
     "{them} the void just unfollowed you. the VOID. it follows everyone",
@@ -2137,12 +2924,15 @@
     "As Chair of Primitive Life, I must step in. {you} is a human. Their brain is mostly wet. They think {word} is a big deal because, for them, it is.",
     "Haters, please. The human tag means {you} still sleeps for a third of their life on purpose. Be gentle. They bruise.",
     "Everyone, HANDS OFF. That is a HUMAN. Their species still thinks the weather is personal. Have some pity.",
-    "Please. {you} has a HUMAN tag. Humans invented the spoon about ten minutes ago, galactically. Be gentle with them."
+    "Please. {you} has a HUMAN tag. Humans invented the spoon about ten minutes ago, galactically. Be gentle with them.",
+    "Everyone, gently. The human tag means {you} still uses a spoon for soup. Would YOU attack someone who uses a spoon?",
+    "May I remind the thread that humans think \"a long time ago\" means a few thousand years. We must be patient with them."
    ],
    "back": [
     "There, there. Don't strain yourself.",
     "Very good, {you}. Very good for a human. I'm writing this down.",
-    "Remarkable. It replied. I'll be presenting this at the Institute."
+    "Remarkable. It replied. I'll be presenting this at the Institute.",
+    "Wonderful, {you}. I've made a note: \"subject replied without assistance\"."
    ],
    "argue": [
     "{them}, would you shout at a pebble for not being a mountain? Then don't shout at the human.",
@@ -2150,7 +2940,8 @@
     "With respect, {them}, humans think their own moon is far away. Adjust your expectations.",
     "{them}, I have studied humans for forty years. They are doing their best. Their best is very small.",
     "{them}, the human only learned to read this galaxy's script this morning. Have some compassion.",
-    "{them}, picking on a human is like shouting at a clock. It can't help being simple."
+    "{them}, picking on a human is like shouting at a clock. It can't help being simple.",
+    "{them}, the human learned to use fire only recently. Don't make them use it on you."
    ],
    "heated": [
     "{them}, I have three degrees in Primitive Life and NONE of them prepared me for you.",
@@ -2159,7 +2950,8 @@
     "How DARE you, {them}. That human can count all the way to ten. On its fingers. ALL of them.",
     "{them}, I'm adding you to my next paper. The chapter is called \"Worse Than Humans\".",
     "{them}, you smoothbrained gelatinous embarrassment. I can say that. I'm a jellyfish. It's a technical term.",
-    "{them}, I have dissected opinions smarter than yours. They were in jars. They were dead."
+    "{them}, I have dissected opinions smarter than yours. They were in jars. They were dead.",
+    "{them}, I have tenure, a tank and a temper, and you're about to meet all three."
    ],
    "galaxy": [
     "{them}, I have now raised this matter with the Gorrowmere Institute, the Pan-Galactic Academy and my mother. All three are appalled.",
@@ -2167,7 +2959,8 @@
     "{them}, I've filed an emergency paper: \"On the Behaviour of Haters in the Presence of a Human\". It is four hundred pages. You are every page.",
     "{them}, I have written to the human's planet. Their moon replied. It said \"who?\". Typical. But polite.",
     "{them}, the Inter-Sector Ethics Board is convening. It is three jellyfish in a bucket. But it is CONVENING.",
-    "The Institute's campus on the far side of the nebula has declared {them} a protected species too. As a warning. To others."
+    "The Institute's campus on the far side of the nebula has declared {them} a protected species too. As a warning. To others.",
+    "{them}, the University of the Outer Rings has cancelled my lecture so I can focus on you. Congratulations, you're my research now."
    ],
    "meet": [
     "Very well, {them}. The car park. I shall attend in my capacity as a jellyfish. I will sting nobody. Probably.",
@@ -2175,7 +2968,8 @@
     "{them}, I will need to be carried to the car park in a bucket. I shall be furious in the bucket. Please hold it level.",
     "{them}, I have brought my entire faculty. Seventy jellyfish. Not one of us has arms. We are coming anyway.",
     "{them}, I've prepared a lecture to give you before the fight. It's three hours. The fight will be after. If you're still awake.",
-    "For the record, {them}, the human is NOT coming. Humans need eight hours' sleep and a snack. I checked their schedule."
+    "For the record, {them}, the human is NOT coming. Humans need eight hours' sleep and a snack. I checked their schedule.",
+    "{them}, I've booked the car park for a lecture first. \"Humans: Small But Trying\". Attendance is compulsory."
    ]
   },
   "@human.welfare": {
@@ -2185,25 +2979,30 @@
     "The Human Welfare League has been alerted. {you} carries a HUMAN tag and is a protected species in Sector Nine. Please do not argue with the human. It cannot argue back at your level.",
     "Friendly reminder: {you} is a human. Humans have only recently stopped thinking the sun goes round them. Please lower your expectations to a safe height.",
     "This human is under our care. Humans are easily confused and need plenty of water and praise. Be kind or be reported.",
-    "ATTENTION: {you} is a HUMAN. Humans have soft heads and very few defences. Please stop shouting at the soft head."
+    "ATTENTION: {you} is a HUMAN. Humans have soft heads and very few defences. Please stop shouting at the soft head.",
+    "Quick reminder from the League: humans need around eight hours of sleep and someone to tell them they're doing well. {you}, you're doing well.",
+    "This human has been assessed by our volunteers and found to be \"doing their best\". Back off."
    ],
    "back": [
     "Well done, {you}! What a clever little reply.",
-    "Please stay calm, {you}. Our volunteers are on their way with a warm drink."
+    "Please stay calm, {you}. Our volunteers are on their way with a warm drink.",
+    "Good job, {you}! Have a juice box. Our volunteer is bringing it now."
    ],
    "argue": [
     "{them}, harassing a human is a fineable offence. Probably. We're checking.",
     "{them}, humans have one head and it's full. Leave it alone.",
     "The League has noted {them}'s behaviour on its clipboard.",
     "{them}, please stop. The human is starting to blink a lot.",
-    "{them}, the human has eaten only three biscuits today. They are not ready for this."
+    "{them}, the human has eaten only three biscuits today. They are not ready for this.",
+    "{them}, this is a human-friendly space. You are not human-friendly."
    ],
    "heated": [
     "{THEM}. The League has a SECOND clipboard. Don't make us use it.",
     "{them}, we have rescued humans from worse than you. We once rescued one from a revolving door.",
     "That's it, {them}. We're sending a volunteer. He's very large and very kind and he will not leave.",
     "{them}, the human has had to have a little sit down. Are you HAPPY?",
-    "{them}, the League has now drafted a complaint, a petition and a very cross knitted jumper."
+    "{them}, the League has now drafted a complaint, a petition and a very cross knitted jumper.",
+    "{THEM}. THE LEAGUE IS NOW USING CAPITAL LETTERS. NOBODY WANTS THAT."
    ],
    "galaxy": [
     "The League has upgraded this to Galactic Code Teal. We have never used Code Teal. We made it up just now. That's how serious this is.",
@@ -2211,7 +3010,8 @@
     "We have alerted the Human Embassy, {them}. It is a cupboard. It has one human in it. He is also very upset.",
     "{them}, our sister charity, Friends of Lesser Moons, is now involved. They have a van. The van is in orbit.",
     "{them}, the League's petition to have you moved to a smaller galaxy now has 40,000 signatures.",
-    "Emergency fleet dispatched, {them}. Three ships and a minibus. The minibus has juice boxes. The ships have more juice boxes."
+    "Emergency fleet dispatched, {them}. Three ships and a minibus. The minibus has juice boxes. The ships have more juice boxes.",
+    "{them}, the League has written to your planet's council. The council has written back saying \"oh no, not again\"."
    ],
    "meet": [
     "The League will attend the car park with blankets, oranges and a first-aid kit sized for a human. It is a large kit. They are a large worry.",
@@ -2219,7 +3019,8 @@
     "{them}, we've put up a gazebo. If it rains, the fight is under the gazebo. If you hit the gazebo, that's a separate fine.",
     "{them}, please wear a name badge to the car park. We'd like to know who to send the strongly worded letter to.",
     "The League will be running a sausage sizzle at the fight, {them}. All proceeds go to humans. You may NOT have one.",
-    "{them}, we have measured the car park. It is human-safe. You are not human-safe."
+    "{them}, we have measured the car park. It is human-safe. You are not human-safe.",
+    "The League's gazebo is going up at the car park, {them}. It's lilac. It's a safe space. You're not allowed in it."
    ]
   },
   "@the.hive.mods": {
@@ -2233,26 +3034,32 @@
     "Bzz. That's enough. {n} comments removed. Everyone back to your hexagons. Bzz.",
     "Bzz. Moderators here. Removed {n} comments. The human may stay. Bzz.",
     "Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.",
-    "Bzz. We counted {n} comments in that fight. We have eaten them. Bzz."
+    "Bzz. We counted {n} comments in that fight. We have eaten them. Bzz.",
+    "Bzz. Removed {n} comments. We have made them into wax. Bzz.",
+    "Bzz. {n} comments gone. The hive is quiet. Too quiet. We like it. Bzz."
    ],
    "warn": [
     "Bzz. Friendly reminder: please keep it civil. Bzz. We will not remind you again. We are bees. We forget.",
     "Bzz. This is a warning. Next time, we swarm. Bzz.",
-    "Bzz. We can see all of you. We have five eyes each. Bzz."
+    "Bzz. We can see all of you. We have five eyes each. Bzz.",
+    "Bzz. We're keeping an eye on this. All five of them. Times four hundred bees. Bzz."
    ],
    "lock": [
     "Bzz. THREAD LOCKED. Nobody move. Not you. Not the reef. Bzz.",
-    "Bzz. Locked. We have filled the comments with honey. Nobody is getting through. Bzz."
+    "Bzz. Locked. We have filled the comments with honey. Nobody is getting through. Bzz.",
+    "Bzz. LOCKED. We have built a hexagon over the thread. You cannot get through a hexagon. Bzz."
    ],
    "ban": [
     "Bzz. {them} is banned from the hive for three light-years. Bzz.",
     "Bzz. {them} has been banned. We wrote it on a hexagon. It's official. Bzz.",
-    "Bzz. {them}: banned for one week or one bee lifetime, whichever is shorter. Bzz."
+    "Bzz. {them}: banned for one week or one bee lifetime, whichever is shorter. Bzz.",
+    "Bzz. {them} is banned. We've told the flowers. The flowers won't speak to {them}. Bzz."
    ],
    "after": [
     "Bzz. Update: everyone turned up at the car park on Thursday. Nobody fought. The moss arrived on Saturday. Bzz.",
     "Bzz. Update from the car park: the League's sausage sizzle made 400 credits. The reef cried. Everyone hugged. Bzz.",
-    "Bzz. Update: the fight was called off because nobody could agree which time zone eight o'clock was in. Bzz."
+    "Bzz. Update: the fight was called off because nobody could agree which time zone eight o'clock was in. Bzz.",
+    "Bzz. Update: the car park fight started, then everyone noticed the sunset. Nobody fought. It was a very nice sunset. Bzz."
    ]
   },
   "@gravewell.marrow": {
@@ -3335,12 +4142,14 @@
    "galaxy": [
     "WHO TOUCHED KREB. we have left the reef. all of us. even the clam",
     "{them} we are four hundred mantis shrimp and we have all read your comment. we are all punching the water right now",
-    "we've never left the ocean before {them}. we're doing it for kreb. it's terrible up here. it's so dry. we're furious"
+    "we've never left the ocean before {them}. we're doing it for kreb. it's terrible up here. it's so dry. we're furious",
+    "{them} the reef has made a banner. it says \"KREB\". we couldn't fit anything else"
    ],
    "meet": [
     "the reef will be at the car park. we've hired a bus. it's full of seawater. the driver is very worried",
     "{them} the clam is coming too. the clam does nothing. the clam is our emotional support",
-    "four hundred of us {them}. thursday. bring a towel. for you. for after"
+    "four hundred of us {them}. thursday. bring a towel. for you. for after",
+    "{them} we're bringing snacks. it's plankton. you can't have any"
    ]
   },
   "@lichen.far.verdigris": {
@@ -3350,7 +4159,8 @@
    "galaxy": [
     "hello. brackwort's cousin here. nine systems away. i saw this through a telescope. {them}. why",
     "i've been lichen for 4,000 years {them}. i've watched stars die. none of them annoyed me like this",
-    "{them} i'm setting off now. at my speed i'll arrive in the year 6000. clear your diary"
+    "{them} i'm setting off now. at my speed i'll arrive in the year 6000. clear your diary",
+    "{them} i have started growing. towards you. you'll see me in about 2,000 years"
    ],
    "meet": [
     "i'm on my way to the car park {them}. please keep it open for six hundred years",
@@ -3380,7 +4190,8 @@
    "galaxy": [
     "The Senate of Pedantia has voted 4,000 to 0 that {them} is wrong. The one abstention was on a point of grammar.",
     "{them}, Pedantia has recalled its ambassador from your planet. Correction: you don't have one. We've recalled ours anyway.",
-    "On behalf of an entire planet, we would like to say \"actually\" to {them}. In unison. We've rehearsed."
+    "On behalf of an entire planet, we would like to say \"actually\" to {them}. In unison. We've rehearsed.",
+    "{them}, Pedantia has passed a motion to correct you. The motion is 900 pages long and ends with \"well, actually\"."
    ],
    "meet": [
     "The Senate will send observers to the car park. They will observe that it is technically a parking area.",
@@ -3433,14 +4244,17 @@
    ],
    "gawk": [
     "BREAKING: comment section declared a disaster zone. More to come. There is always more to come.",
-    "BREAKING: \"it's only a comment section,\" says bee, moments before everything."
+    "BREAKING: \"it's only a comment section,\" says bee, moments before everything.",
+    "BREAKING: our reporter has been asked to leave the comment section. Our reporter is a satellite. He cannot leave."
    ],
    "hype": [
     "BREAKING: the fight under {you}'s comment has spread to four planets, two moons and a reef. {you} is being asked for a statement.",
     "BREAKING: moss on the move. Experts say it could reach the Gorrowmere car park \"eventually\".",
     "BREAKING: The Human Welfare League has deployed a minibus. More as we get it.",
     "BREAKING: a fight has been arranged for Thursday in the car park behind the monorail. Traffic expected to be terrible. Snacks expected to be good.",
-    "LIVE: we're heading to the car park now. Our reporter is a satellite, so he'll be looking at it from space."
+    "LIVE: we're heading to the car park now. Our reporter is a satellite, so he'll be looking at it from space.",
+    "BREAKING: bookmakers in four galaxies have stopped taking bets on the car park fight. \"It's just too silly,\" says one.",
+    "BREAKING: a hot dog stand has appeared in the car park behind the monorail. Nobody knows who ordered it."
    ],
    "cheer": [
     "BREAKING: {you} has posted something lovely 💖 Experts are \"thrilled\" 📡",
@@ -3454,7 +4268,8 @@
    "call": "Unit 9",
    "warn": [
     "NOTICE. THIS IS PEACEKEEPER UNIT 9. I AM IN ORBIT DIRECTLY ABOVE THIS COMMENT SECTION. PLEASE CALM DOWN.",
-    "NOTICE. I CAN SEE ALL OF YOU FROM SPACE. ESPECIALLY THE SHRIMP."
+    "NOTICE. I CAN SEE ALL OF YOU FROM SPACE. ESPECIALLY THE SHRIMP.",
+    "NOTICE. THIS IS YOUR SECOND NOTICE. THERE WILL NOT BE A THIRD. THERE WILL BE A LASER. IT IS A POINTER. IT IS VERY BRIGHT."
    ],
    "lock": [
     "NOTICE. THIS THREAD HAS BEEN PLACED INSIDE A FORCE FIELD. DO NOT LICK THE FORCE FIELD.",
@@ -3467,11 +4282,13 @@
    ],
    "remove": [
     "NOTICE. {n} COMMENTS VAPORISED. THE HUMAN HAS NOT BEEN VAPORISED. THE HUMAN IS PROTECTED.",
-    "NOTICE. {n} COMMENTS REMOVED FROM THE TIMELINE. THEY NEVER HAPPENED. SOMEONE WILL BE PLEASED ABOUT THAT."
+    "NOTICE. {n} COMMENTS REMOVED FROM THE TIMELINE. THEY NEVER HAPPENED. SOMEONE WILL BE PLEASED ABOUT THAT.",
+    "NOTICE. {n} COMMENTS DELETED FROM ORBIT. PLEASE DO NOT LOOK UP."
    ],
    "after": [
     "NOTICE. UPDATE: I HOVERED OVER THE CAR PARK ALL OF THURSDAY. NOBODY CAME EXCEPT THE SAUSAGE SIZZLE. I HAD ONE.",
-    "NOTICE. UPDATE: THE CAR PARK FIGHT LASTED FOUR SECONDS. THE MOSS WON. NOBODY KNOWS HOW."
+    "NOTICE. UPDATE: THE CAR PARK FIGHT LASTED FOUR SECONDS. THE MOSS WON. NOBODY KNOWS HOW.",
+    "NOTICE. UPDATE: THE CAR PARK MEETING ENDED WHEN THE REEF'S BUS LEAKED. EVERYONE HELPED MOP. PEACE HAS BEEN ACHIEVED. BY MOP."
    ]
   },
   "@automod.clerk": {
@@ -3491,10 +4308,12 @@
    ],
    "remove": [
     "{n} comments removed and filed under W, for \"why\".",
-    "{n} comments have been stamped REMOVED. The stamp is quite loud. Sorry."
+    "{n} comments have been stamped REMOVED. The stamp is quite loud. Sorry.",
+    "Paperwork complete. {n} comments filed, stamped and removed. Form 9b. In triplicate."
    ],
    "after": [
-    "Update: the car park fight was cancelled. Nobody filed the right paperwork. Everyone went home. Form 7B wins again."
+    "Update: the car park fight was cancelled. Nobody filed the right paperwork. Everyone went home. Form 7B wins again.",
+    "Update: the car park fight was cancelled pending a permit. The permit takes six to eight weeks. Everyone has moved on."
    ]
   }
  },
@@ -4176,6 +4995,431 @@
      "text": "{YOU} I FEEL THAT IN MY SCARF"
     }
    ]
+  },
+  {
+   "name": "weather",
+   "words": [
+    "rain*",
+    "wet",
+    "storm*",
+    "sunny",
+    "sun",
+    "weather",
+    "fog*",
+    "cold",
+    "hot",
+    "wind*",
+    "snow*",
+    "cloud*"
+   ],
+   "lines": [
+    {
+     "by": "@soundings.ivo",
+     "text": "Port lamp only in this {word}. But I've seen worse."
+    },
+    {
+     "by": "@ru.airfield",
+     "text": "I've logged the {word}. Don't have the figures."
+    },
+    {
+     "by": "@honk.capital",
+     "text": "Is the {word} for sale? I bought a cloud last week."
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "TAKE A COAT DEAR."
+    },
+    {
+     "by": "@channel.eight",
+     "text": "{WORD}! THAT'S A WORKOUT! JUMP IN THE PUDDLES! AND TWO!"
+    }
+   ]
+  },
+  {
+   "name": "pets",
+   "words": [
+    "pet*",
+    "cat*",
+    "dog*",
+    "fish*",
+    "bird*",
+    "hamster*",
+    "snail*",
+    "walk*",
+    "fluffy",
+    "puppy",
+    "kitten*"
+   ],
+   "lines": [
+    {
+     "by": "@midnight.magpie",
+     "text": "your {word} has been in my fridge too"
+    },
+    {
+     "by": "@not.a.doctor.zorp",
+     "text": "Your {word} is very healthy! I'm not a vet! I'm not a doctor either!"
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "I HAD A {WORD} ONCE DEAR. IT WAS A ROCK. I LOVED IT."
+    },
+    {
+     "by": "@glazed.tadpole",
+     "text": "omg the {word}. I need to see a picture"
+    }
+   ]
+  },
+  {
+   "name": "sleep",
+   "words": [
+    "nap*",
+    "bed*",
+    "dream*",
+    "awake",
+    "insomnia*",
+    "night*",
+    "tired",
+    "snore*",
+    "pillow*",
+    "blanket*"
+   ],
+   "lines": [
+    {
+     "by": "@ysolde.oblong",
+     "text": "I SLEPT FOR NINE YEARS ONCE. IT WAS VERY RESTFUL."
+    },
+    {
+     "by": "@wellness.by.quill",
+     "text": "Rest is productive, {you}. Rest your stomachs too."
+    },
+    {
+     "by": "@vesper",
+     "text": "Vesper does not sleep. Vesper rests beautifully."
+    },
+    {
+     "by": "@night.caretaker",
+     "text": "I'm on nights. I'll keep the lights low for you."
+    }
+   ]
+  },
+  {
+   "name": "work",
+   "words": [
+    "work*",
+    "job*",
+    "boss*",
+    "office*",
+    "meeting*",
+    "career*",
+    "hire*",
+    "hiring*",
+    "interview*",
+    "salary*",
+    "deadline*",
+    "email*"
+   ],
+   "lines": [
+    {
+     "by": "@yield.prophet",
+     "text": "Work? I'll rent you a back-room office. Very premium."
+    },
+    {
+     "by": "@honk.capital",
+     "text": "I'd buy your {word}. I buy everyone's {word}."
+    },
+    {
+     "by": "@quickbasic.pat",
+     "text": "My office is a cassette. Works fine."
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "I'm the understudy at work too. For my own job."
+    }
+   ]
+  },
+  {
+   "name": "school",
+   "words": [
+    "school*",
+    "homework*",
+    "exam*",
+    "test*",
+    "teacher*",
+    "class*",
+    "learn*",
+    "study*",
+    "project*",
+    "maths"
+   ],
+   "lines": [
+    {
+     "by": "@min.after.school",
+     "text": "{word}!! we've got {word} tomorrow!!"
+    },
+    {
+     "by": "@ysolde.oblong",
+     "text": "I TAUGHT {WORD} FOR 200 YEARS. NOBODY LEARNED ANYTHING. IT WAS LOVELY."
+    },
+    {
+     "by": "@dialup.reliquary",
+     "text": "The Archive holds every {word} ever set. Most were marked \"see me\"."
+    }
+   ]
+  },
+  {
+   "name": "birthdays",
+   "words": [
+    "birthday*",
+    "party*",
+    "parties",
+    "celebrat*",
+    "cake*",
+    "present*",
+    "gift*",
+    "candle*",
+    "anniversary"
+   ],
+   "lines": [
+    {
+     "by": "@plated.by.ostra",
+     "text": "BIRTHDAY JELLY!! I'M MAKING ONE NOW!!"
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "HAPPY BIRTHDAY DEAR. I'VE SENT A CARD. IT'S GOT A CREDIT IN IT."
+    },
+    {
+     "by": "@channel.eight",
+     "text": "HAPPY {WORD}! AND EIGHT CANDLES! ONE PER ARM!"
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I WILL GIVE YOU 9 FOR THE CAKE."
+    }
+   ]
+  },
+  {
+   "name": "humans",
+   "words": [
+    "human*",
+    "earth*",
+    "earthling*",
+    "mankind",
+    "humanity"
+   ],
+   "lines": [
+    {
+     "by": "@prof.ostrander",
+     "text": "A human! How marvellous. Please, go on. Slowly."
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Human detected! Please drink some water, {you}. You're doing great."
+    },
+    {
+     "by": "@dialup.reliquary",
+     "text": "The Archive has a single file on humans. It says \"mostly harmless, often confused\"."
+    },
+    {
+     "by": "@cress.upstairs",
+     "text": "the moon told me about humans. it said you have only one. sorry"
+    }
+   ]
+  },
+  {
+   "name": "gary the boot",
+   "words": [
+    "gary",
+    "boot*",
+    "shoe*",
+    "foot",
+    "feet",
+    "sock*"
+   ],
+   "lines": [
+    {
+     "by": "@gob.4",
+     "text": "GARY"
+    },
+    {
+     "by": "@static.mags",
+     "text": "that's my boot. I take it off to think"
+    },
+    {
+     "by": "@kickflip.kreel",
+     "text": "is gary still available"
+    }
+   ]
+  },
+  {
+   "name": "games",
+   "words": [
+    "game*",
+    "play*",
+    "win*",
+    "lose*",
+    "score*",
+    "level*",
+    "arcade*",
+    "cards*",
+    "chess*",
+    "puzzle*"
+   ],
+   "lines": [
+    {
+     "by": "@quickbasic.pat",
+     "text": "I wrote a {word} in BASIC. It's one line. You lose."
+    },
+    {
+     "by": "@outside.broadcast",
+     "text": "And it's {you}, deep into the {word}... and it's a winner!"
+    },
+    {
+     "by": "@ultra.dennis",
+     "text": "{YOU} WE LOST BUT WE BELIEVED"
+    }
+   ]
+  },
+  {
+   "name": "holidays",
+   "words": [
+    "holiday*",
+    "travel*",
+    "trip*",
+    "beach*",
+    "visit*",
+    "tour*",
+    "journey*",
+    "postcard*",
+    "luggage*",
+    "hotel*"
+   ],
+   "lines": [
+    {
+     "by": "@ferry.desk",
+     "text": "Going on a {word}? Mind your luggage on the 6.40. We've got a lot of luggage."
+    },
+    {
+     "by": "@soundings.ivo",
+     "text": "I can take you. Port lamp only."
+    },
+    {
+     "by": "@cress.upstairs",
+     "text": "I went to the moon for my {word}. it was lovely. it's right there"
+    }
+   ]
+  },
+  {
+   "name": "shopping",
+   "words": [
+    "shop*",
+    "shopping",
+    "market*",
+    "swap*",
+    "bargain*",
+    "deal*",
+    "price*",
+    "bought"
+   ],
+   "lines": [
+    {
+     "by": "@kickflip.kreel",
+     "text": "is it still available"
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I WILL GIVE YOU 9."
+    },
+    {
+     "by": "@midnight.magpie",
+     "text": "shiny. taking it"
+    }
+   ]
+  },
+  {
+   "name": "cleaning",
+   "words": [
+    "clean*",
+    "tidy*",
+    "dust*",
+    "mess*",
+    "wash*",
+    "bin*",
+    "rubbish",
+    "recycle*"
+   ],
+   "lines": [
+    {
+     "by": "@orbitbot",
+     "text": "Beep. I love {word}. I have tidied this comment for you. Beep."
+    },
+    {
+     "by": "@night.caretaker",
+     "text": "Bins go out Thursday. Not on the pillar, please."
+    },
+    {
+     "by": "@ultra.dennis",
+     "text": "I'VE NEVER WASHED MY SCARF. NINE SEASONS"
+    }
+   ]
+  },
+  {
+   "name": "boredom",
+   "words": [
+    "bored*",
+    "boring",
+    "nothing*",
+    "meh",
+    "whatever",
+    "idk",
+    "dunno"
+   ],
+   "lines": [
+    {
+     "by": "@flonkworld",
+     "text": "wbb"
+    },
+    {
+     "by": "@postpostpost",
+     "text": "nothing is the most interesting thing"
+    },
+    {
+     "by": "@channel.eight",
+     "text": "BORED? DO TEN STAR JUMPS! AND TEN MORE!"
+    },
+    {
+     "by": "@static.mags",
+     "text": "go for a big think. under the rail"
+    }
+   ]
+  },
+  {
+   "name": "scared",
+   "words": [
+    "scared*",
+    "afraid*",
+    "fear*",
+    "spooky",
+    "ghost*",
+    "haunted*",
+    "creepy*",
+    "dark",
+    "monster*"
+   ],
+   "lines": [
+    {
+     "by": "@night.caretaker",
+     "text": "I'll leave the hallway light on for you, {you}."
+    },
+    {
+     "by": "@midnight.magpie",
+     "text": "the scariest thing is the back of the Oblongs' fridge. 10/10"
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "DON'T BE FRIGHTENED DEAR. NAN'S HERE."
+    }
+   ]
   }
  ],
  "awards": [
@@ -4238,6 +5482,56 @@
    "name": "Breaking",
    "by": "@low.res.witness",
    "note": "Confirmed (probably)."
+  },
+  {
+   "name": "Tea Mark",
+   "by": "@len.printroom",
+   "note": "An original. Slightly damp."
+  },
+  {
+   "name": "Found Gary",
+   "by": "@gob.4",
+   "note": "You've met the boot."
+  },
+  {
+   "name": "Ten Wheels",
+   "by": "@rille.rolls",
+   "note": "No brakes."
+  },
+  {
+   "name": "Big Think",
+   "by": "@static.mags",
+   "note": "It's in the jar now."
+  },
+  {
+   "name": "Three Stars",
+   "by": "@the.palate",
+   "note": "Never been given. Until now."
+  },
+  {
+   "name": "Casserole",
+   "by": "@nan.quorra",
+   "note": "On your doormat. Still warm."
+  },
+  {
+   "name": "Throw-In",
+   "by": "@ultra.dennis",
+   "note": "Like the one in the 82nd minute."
+  },
+  {
+   "name": "Jelly",
+   "by": "@plated.by.ostra",
+   "note": "It's wobbling for you."
+  },
+  {
+   "name": "Port Lamp",
+   "by": "@soundings.ivo",
+   "note": "Steady as she goes."
+  },
+  {
+   "name": "Proud Of The Gloves",
+   "by": "@eightgloves",
+   "note": "All eight of them."
   }
  ]
 }
