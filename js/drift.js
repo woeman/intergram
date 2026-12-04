@@ -558,7 +558,7 @@ const PLANET_ART = ['planet-neon', 'planet-ocean', 'planet-desert'];
 const SKY_ART = ['sky-marble', 'sky-pillars', 'sky-aurora', 'sky-teal', 'sky-ember'];
 const ROCK_ART = ['asteroid-1', 'asteroid-2'];
 const ART = [...SKY_ART, ...GALAXY_ART, ...PLANET_ART, ...ROCK_ART, 'asteroid-3', 'blackhole', 'wormhole', 'starwhale',
-  'jelly-swarm', 'koi', 'sleeping-giant', 'comet', 'ship-ember-fighter', 'ship-ember-cruiser', 'ship-tide-fighter',
+  'koi', 'sleeping-giant', 'comet', 'ship-ember-fighter', 'ship-ember-cruiser', 'ship-tide-fighter',
   'ship-tide-cruiser', 'station', 'sun-cage', 'cassette', 'diner'];
 const art = new Map();
 function loadArt() {
@@ -647,10 +647,10 @@ function drawSkyArt() {
 
 // ---------- set pieces ----------
 const PIECE_P = 0.7, PIECE_CELL = 1250;
-const KINDS = ['fleet', 'asteroids', 'station', 'comet', 'whale', 'postcards', 'jellies', 'asteroids', 'postcards',
+const KINDS = ['fleet', 'asteroids', 'station', 'comet', 'whale', 'postcards', 'asteroids', 'postcards',
   'blackhole', 'wormhole', 'koi', 'giant', 'suncage', 'cassette', 'diner', 'fleet', 'whale'];
 // the neighbourhood around home is laid out by hand, so the first few minutes show off the best things
-const FIXED = { '0,0': 'fleet', '1,0': 'asteroids', '-1,0': 'postcards', '0,-1': 'whale', '1,1': 'station', '-1,1': 'jellies',
+const FIXED = { '0,0': 'fleet', '1,0': 'asteroids', '-1,0': 'postcards', '0,-1': 'whale', '1,1': 'station', '-1,1': 'diner',
   '0,1': 'comet', '-1,-1': 'blackhole', '1,-1': 'koi', '2,0': 'diner', '-2,0': 'wormhole', '0,2': 'giant', '0,-2': 'suncage',
   '-2,1': 'cassette', '2,-1': 'wormhole', '-1,2': 'koi', '2,1': 'blackhole' };
 const NAMES = ['Marrowgate', 'Pennywhistle', 'Quorra', 'Oblong', 'Fitch', 'Unwin', 'Ord', 'Vale', 'Gorrow', 'Brine'];
@@ -675,7 +675,6 @@ function label(p) {
     comet: [tr('Comet {n}', { n }), tr('Passing through, as usual.')],
     whale: [tr('The Big Quiet'), tr('A very large whale. It is not bothered by you.')],
     postcards: [tr('Dead Letter Drift'), tr('Lost postcards. Tap one to read it.')],
-    jellies: [tr('{n} Shallows', { n }), tr('Jellyfish, drifting like you.')],
     blackhole: [tr('{n} Deep', { n }), tr('A black hole. Even the light here has given up.')],
     wormhole: [tr('The Plughole'), tr('A wormhole. It goes somewhere. Nobody has come back to say where.')],
     koi: [tr('Twin Koi'), tr('Two fish, circling each other since before the stars.')],
@@ -989,35 +988,6 @@ function drawPostcards(sx, sy, p) {
   }
 }
 
-function drawJellies(sx, sy, p) {
-  const r = rng(p.seed), swarm = ready('jelly-swarm');
-  if (swarm) {
-    const t = reducedMotion() ? 0 : T / 1000, k = small();
-    shade(sx, sy - 40, 260 * k, 380 * k, .4);
-    paint('jelly-swarm', sx, sy - 40 + Math.sin(t / 3) * 26, 420 * k, { sy: 1 + Math.sin(t * 1.6) * .025, blend: 'screen' });
-  }
-  ctx.globalCompositeOperation = 'lighter';
-  for (let i = 0; i < (swarm ? 5 : 9); i++) {
-    const t = reducedMotion() ? 0 : T / 1000;
-    const x = sx + (r() - .5) * 700 + Math.sin(t / 4 + i) * 20, y = sy + (r() - .5) * 500 - ((t * 12 + i * 80) % 160);
-    const s = 18 + r() * 28, pulse = 1 + .12 * Math.sin(t * 2.4 + i * 1.3);
-    const col = palette[i % 5];
-    ctx.globalAlpha = .35; ctx.drawImage(glow, x - s * 2, y - s * 1.6, s * 4, s * 3.2); ctx.globalAlpha = 1;
-    const bell = ctx.createRadialGradient(x - s * .3, y - s * .4, 0, x, y, s * 1.1);
-    bell.addColorStop(0, hexA('#fff1d6', .55)); bell.addColorStop(.5, hexA(col, .4)); bell.addColorStop(1, hexA(col, .1));
-    ctx.fillStyle = bell;
-    ctx.beginPath(); ctx.ellipse(x, y, s * pulse, s * .75 / pulse, 0, Math.PI, 0); ctx.fill();
-    ctx.strokeStyle = hexA(col, .35); ctx.lineWidth = 1.5;
-    for (let k = -2; k <= 2; k++) {
-      ctx.beginPath(); ctx.moveTo(x + k * s * .3, y);
-      for (let j = 1; j <= 6; j++) ctx.lineTo(x + k * s * .3 + Math.sin(t * 2 + j + k) * 4, y + j * s * .35);
-      ctx.stroke();
-    }
-  }
-  ctx.globalCompositeOperation = 'source-over';
-}
-
-// ---------- the painted set pieces ----------
 function drawBlackhole(sx, sy, p) {
   const k = small(), w = 1050 * k, calm = reducedMotion();
   shade(sx, sy, w * .5, w * .3, .75);
@@ -1106,7 +1076,7 @@ function drawDiner(sx, sy, p) {
   paint('diner', sx, y, w, { rot: Math.sin(t / 3000) * .03 });
 }
 
-const DRAW = { fleet: drawFleet, asteroids: drawAsteroids, station: drawStation, comet: drawComet, whale: drawWhale, postcards: drawPostcards, jellies: drawJellies,
+const DRAW = { fleet: drawFleet, asteroids: drawAsteroids, station: drawStation, comet: drawComet, whale: drawWhale, postcards: drawPostcards,
   blackhole: drawBlackhole, wormhole: drawWormhole, koi: drawKoi, giant: drawGiant, suncage: drawSunCage, cassette: drawCassette, diner: drawDiner };
 
 let nearest = null, cardTimer = 0;
