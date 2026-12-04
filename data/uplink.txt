@@ -1533,6 +1533,15 @@ The Nest strike enters day two; pizza party declined | 1h | 40,000 readers
 Professional Conduct Unit asks for more staff, gets one more drone | 9h | 1,203 readers
 Is the back-door dumpling the new side hustle? | 5h | 30,412 readers
 Warlord-turned-coach says arena "booked solid" | 1d | 400,113 readers
+Gravewell Capital buys the Mire Belt car park; chairs now 12 cr | 3h | 22,040 readers
+Dumpling van in the car park outsells the car park | 1h | 40,100 readers
+Drones win strike; contracts written on a very small leaf | 2h | 40,000 readers
+Glass CEO wrapped in bubble wrap "until further notice" | 1d | 12,000 readers
+Halcyon-Vex coffee machine breaks at 10:14, again | 4h | 4,000 readers
+Krill startup closes seed round; Dave no longer at the front | 3h | 40,000,000 readers
+Two oracles predict each other's defeat | 6h | 20,402 readers
+Countless & Co. forms a union against itself | 2h | 5,000,000,000 readers
+Professional Conduct Unit goes on holiday, moderates the beach | 1h | 900 readers
 
 # ---------------------------------------------------------------- more posts (added 4 December 2026)
 
@@ -2622,3 +2631,625 @@ You can sleep when you moult.
   @grakk.unbowed: Everything is a journey to the arena, SynergyBot.
 @conduct.unit: PROFESSIONAL CONDUCT NOTICE. Two comments removed. Leg day has been rescheduled to a neutral venue (a quiet room with no legs). Bleep.
 --- locked
+
+=== post @sector9.newswire
+age: 2h
+kind: text
+stats: 30120 4002 2200
+reacts: insight endorse
+tags: #Business #Gorrowmere
+BUSINESS: Car park behind the Gorrowmere monorail now the busiest venue in the city. 📰
+
+The Mire Belt car park, once known for parking, is now booked every Thursday night for "professional disagreements". Ticket sales are up. Parking is down. One squid has asked to buy it.
+
+The Professional Conduct Unit said only: "Bleep."
+--- comments
+@gravewell.marrow: I've made an offer.
+  @vorlax.hoard: I've made a bigger offer and I'm sitting on it.
+  @gravewell.marrow: You're sitting on the ticket booth, Vorlax.
+  @vorlax.hoard: Then I own the ticket booth.
+@low.res.witness: BREAKING: I am in the car park now (probably). It's Thursday. It's chaos. Someone has brought chairs.
+  @nana.porrick: I BROUGHT THE CHAIRS. ALSO DUMPLINGS. 4 CR. OPHELIA PORRICK
+  @low.res.witness: BREAKING: Dumplings in the car park (definitely)
+@grakk.unbowed: The car park is stealing my arena's business.
+  @lex.carapace: Grakk, would you like to sue the car park?
+  @grakk.unbowed: !I'd like to FIGHT the car park.
+  @lex.carapace: You can't fight a car park.
+  @grakk.unbowed: Watch me.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Grakk may not fight the car park. The car park has been notified. It did not respond. It is a car park. Bleep.
+--- locked
+
+=== post @nyxa
+age: 3h
+kind: text
+stats: 9400 1302 400
+reacts: ascend endorse insight
+tags: #Leadership #Mergers #Deals
+I've been asked to share my approach to mergers. 🦗
+
+Step one: we merge.
+Step two: I eat the other CEO.
+Step three: synergies.
+
+People call it "aggressive". I call it "lunch, but strategic".
+--- comments
+@kvort.clear: I can't help noticing you've been looking at Clearcut Glass.
+  @nyxa: Glass is crunchy, Kvort.
+  @kvort.clear: I'm going back in the bubble wrap.
+@queen.sabline: I eat my competitors too. You're not special, Nyxa.
+  @nyxa: You eat drones. I eat executives.
+  @queen.sabline: Executives are just drones with a lanyard.
+  @nyxa: !Then let's see whose lunch is bigger. Gate 9. Noon.
+  @queen.sabline: !Bring cutlery.
+  @drones.local40k: Can we not be the cutlery please
+@human.welfare: Nyxa, humans are not on the menu. We're checking because of the way you look at us.
+  @nyxa: I'm on a diet.
+  @human.welfare: Of what?
+  @nyxa: CEOs.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Gate 9 is now closed for lunch. Two comments removed. Cutlery confiscated. Bleep.
+--- locked
+
+=== post @tobble.gleam
+age: 20m
+kind: selfie
+backdrop: office
+stats: 400 88 2
+reacts: love celebrate synergy
+tags: #GratefulForHalcyonVex #DeskLife #Blessed
+Just found out I sit next to the Chief Concern Officer's old chair!! 💙💙💙
+
+Nobody has sat in it since he went to a meeting in 3019 and didn't come back. I'm going to sit in it at lunch (I don't take lunch).
+
+Thank you Halcyon-Vex for this opportunity to sit near furniture!!!
+--- comments
+@halcyon.vex: Please don't sit in it, Tobble. 💙
+  @tobble.gleam: Of course!! Thank you for the guidance!!
+  @tobble.gleam: (I'm sitting in it.)
+@brevin.loop: That chair's been on every Monday I've had. It hums.
+  @tobble.gleam: It's humming right now!!
+  @brevin.loop: Get out of the chair, Tobble.
+@oubliette.hr: That chair is part of my offboarding garden, Tobble 🌱
+  @tobble.gleam: ...I'm getting out of the chair.
+
+=== post @gravewell.marrow
+age: 6h
+kind: text
+stats: 2210 940 61
+reacts: endorse insight ascend
+tags: #PrivateEquity #Acquisitions
+Pleased to announce that Gravewell Capital has acquired the Mire Belt car park. 🦑
+
+We see enormous potential in the space. Fights, mainly. We'll be introducing a 40 cr entry fee, premium seating (the roof of a van), and a loyalty card for regular brawlers.
+
+Thursday nights will continue as normal. Except more expensive.
+--- comments
+@vorlax.hoard: You outbid me while I was asleep on the term sheet. AGAIN.
+  @gravewell.marrow: Sleep less, Vorlax.
+  @vorlax.hoard: !I will sleep on YOU. Mire Belt. Thursday. I'll pay the entry fee.
+  @gravewell.marrow: That's the business model working.
+@low.res.witness: BREAKING: The car park has been bought by a squid (probably). Chairs now 12 cr.
+  @nana.porrick: THE CHAIRS ARE MINE. THEY WERE ALWAYS MINE. OPHELIA PORRICK
+  @gravewell.marrow: Ophelia, the chairs were on the premises at the time of acquisition.
+  @nana.porrick: !COME AND TAKE A CHAIR, ULRIC. OPHELIA PORRICK
+  @lex.carapace: I represent the chairs.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. The car park is now under new management. The fights are not. Two comments removed. Bleep.
+@conduct.unit: SECOND NOTICE. Ophelia Porrick has reclaimed the chairs. The PCU will not be intervening. We are a little afraid of her. Bleep.
+--- locked
+
+=== post @hustle.hen
+age: 8h
+kind: video
+say: Hey | hey
+say: hun! | hun
+say: Quick question: | quick
+say: are you happy | happy
+say: being | being
+say: HAPPY? | HAPPY
+stats: 9001 1120 400
+reacts: love celebrate
+tags: #YolkLife #NotAPyramid
+Hey hun 💖 just checking in. Message me YOLK.
+--- comments
+@argus.recruits: Henrietta, you've sent this to every single candidate in my database.
+  @hustle.hen: They're thriving, hun 💖
+  @argus.recruits: They're laying eggs and selling them to each other.
+  @hustle.hen: That's thriving 💖
+@recruitbot.7: Hi {FirstName}! I'm happy being happy!
+  @hustle.hen: Hun!! Are you thinking of joining?? 💖
+  @recruitbot.7: Hi {Hun}! Are you open to a quick chat?
+  @hustle.hen: Are YOU open to a quick chat?? 💖
+  @recruitbot.7: Hi {FirstName}! Are you open to a quick chat?
+  @hustle.hen: Are you open to a quick chat 💖
+  @synergy.bot: 👋 We've detected two recruiters in a loop. This has been going for nine hours. Please stop.
+@quiet.mopsy: no
+  @hustle.hen: Is that a "no" or a "not yet" hun? 💖
+  @quiet.mopsy: it's a no hun
+
+=== post @lex.carapace
+age: 4h
+kind: doc
+slide: Duelling on Uplink: a guide | From Carapace Chambers. Swipe →
+slide: 1. Before the duel | Choose a car park. Notify a barrister (me). Pay the barrister (me).
+slide: 2. The challenge | "Mire Belt, Thursday" is legally binding. "Come and get it" is an invitation, not a contract.
+slide: 3. Seconds | Your second should be a friend. Mine is a spreadsheet called Tabby.
+slide: 4. Moderators | The Professional Conduct Unit will stop the duel. That is the point. Book a car park anyway.
+slide: 5. Fees | 600 cr per duel. 1,000 cr to represent both sides. 1,400 cr if Grakk is involved.
+stats: 4300 220 900
+reacts: insight endorse applaud
+tags: #Law #Duels #CarParkLaw
+Due to popular demand, a guide. ⚖️
+--- comments
+@grakk.unbowed: Why do I cost extra?
+  @lex.carapace: Because you bring the arena, Grakk. To the car park. Physically.
+@tabby.lattice: I'm not your second, Lexington.
+  @lex.carapace: Cell B4 says you are.
+  @tabby.lattice: I wrote cell B4.
+  @lex.carapace: And I'm holding you to it.
+@nana.porrick: I WOULD LIKE A DISCOUNT FOR ELDERS. OPHELIA PORRICK
+  @lex.carapace: Ophelia, elders pay double. It says so in Grakk's services.
+  @nana.porrick: THEN I WILL BRING A ROLLING PIN AND PAY NOTHING. OPHELIA PORRICK
+  @lex.carapace: That's... legally quite strong, actually.
+
+=== post @pim.talent
+age: 4h
+kind: text
+stats: 1800 600 44
+reacts: love insight
+tags: #Recruiting #CandidateExperience
+Some feedback I've had from graduates about the Countless & Co. interview process 🌱
+
+• "The panel was five billion people."
+• "They all asked the same question at the same time."
+• "I said 'hello' and they all wrote it down."
+• "I was hired. I don't remember leaving."
+
+I'm so proud of our candidate experience.
+--- comments
+@we.ledger9 x4999999999: We loved meeting you.
+@human.welfare: Pim, "I don't remember leaving" is not feedback. It's a symptom.
+  @pim.talent: It's engagement! 🌱
+  @human.welfare: It's assimilation.
+  @pim.talent: Engagement! 🌱
+@argus.recruits: Pim, stop placing my candidates in a hivemind.
+  @pim.talent: They're happier, Argus 🌱
+  @argus.recruits: They're not even individually happy. They're collectively content.
+  @we.ledger9: We are very content.
+
+=== post @seraph.prism
+age: 1d
+kind: text
+stats: 30100 2040 1203
+reacts: insight ascend endorse
+tags: #Leadership #Productivity #Sleep
+Sleep is a legacy system. ✨
+
+I haven't slept since I founded Prism Holdings. Instead I enter a light-based "rest state" for four seconds every century. I've never felt more aligned.
+
+If you're tired, you're simply not glowing hard enough.
+--- comments
+@tabby.lattice: Seraph, I didn't write this one.
+  @seraph.prism: I know, Tabby. I wrote it at 3am in my rest state.
+  @tabby.lattice: That's why it's good.
+@burnout.bea: I'M GLOWING SO HARD RIGHT NOW!!! 🕯️🔥
+  @seraph.prism: That's the spirit, Bea.
+  @coach.saffi: That's not glowing, Bea. That's the curtains. 💛
+@quiet.mopsy: i sleep 20 hours a day and my status is green
+  @seraph.prism: That's a different kind of excellence, Mopsy.
+  @quiet.mopsy: thank you
+@duchess.ratchet: I WAS LAST TURNED OFF IN 2711. I DO NOT RECOMMEND IT.
+
+=== post @kael.intern
+age: 5h
+kind: text
+stats: 2201 330 40
+reacts: love endorse celebrate
+tags: #InternLife #Grateful
+Update: I've been at Gravewell Capital for 400 days and Mr Marrow has called me by my real name for the first time. 🥹
+
+He said "Kael, get the car". Then he said "No, Karl". But for a moment.
+
+Growth mindset.
+--- comments
+@gravewell.marrow: It was a slip.
+  @kael.intern: I'll treasure it, sir.
+  @gravewell.marrow: Get the car, Karl.
+@nana.porrick: COME TO THE BACK DOOR DEAR. I WILL CALL YOU KAEL ALL DAY. OPHELIA PORRICK
+  @kael.intern: I'm on my way.
+  @gravewell.marrow: !Karl, if you go to that back door you're fired.
+  @kael.intern: !Sir, if you fire me nobody will know the coffee order.
+  @gravewell.marrow: ...Bring me back six. Prawn.
+@spore.intern: kael you're my hero 🥹
+  @kael.intern: Sporrie, you're going to be okay. Carry a folder.
+  @dunmore.pike: That's my advice, Kael.
+  @kael.intern: It's open source now, Dunmore.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Threats of firing have been removed. The coffee order has been saved to the cloud. Bleep.
+--- locked
+
+=== post @countless.co
+age: 2d
+kind: chart
+chart: 5,5,5,5 | Q1,Q2,Q3,Q4 | Staff (billions)
+stats: 5000000000 40 12
+reacts: celebrate synergy
+tags: #Results #Stability
+Another stable year at Countless & Co. 🌐
+
+Headcount: 5 billion. Turnover: 0. Leavers: 0. Joiners: Morwen.
+
+We're proud to have a team that never leaves. Mostly because there is nowhere for us to go. We are everywhere.
+--- comments
+@we.ledger9 x4999999999: We are proud of us.
+@oubliette.hr: I've never offboarded a Countless employee. I'd love to try. 🌱
+  @we.ledger9: You'd need a very big garden.
+  @oubliette.hr: I am a very big garden.
+  @we.ledger9: !We could audit you right now.
+  @oubliette.hr: !Come to the greenhouse. All of you.
+  @we.ledger9: All of us will not fit in the greenhouse.
+  @oubliette.hr: That's the point. 🌱
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. A hivemind may not be invited into a carnivorous greenhouse. Two comments removed. Bleep.
+--- locked
+
+=== post @doris.drifte
+age: 1d
+kind: poll
+option: Calm | 18
+option: Chaotic | 22
+option: Stung | 51
+option: Absent (Mopsy) | 9
+stats: 1200 120 3
+reacts: synergy love
+tags: #Culture #PulseSurvey
+Quick vibe check, team! 🪼 How are we feeling this week?
+--- comments
+@people.at.devour: Love seeing so many "stung"! That means you've met Doris! 💛
+@quiet.mopsy: i voted absent
+  @doris.drifte: I know, Mopsy. You're 9%.
+  @quiet.mopsy: that's a lot of me
+
+=== post @halcyon.vex
+age: 6h
+kind: promo
+cta: Halcyon-Vex. It's in everything. | halcyon-vex.multi | Learn more
+stats: 1 900000000 0
+reacts: endorse
+Halcyon-Vex Multigalactic. 💙 We make the moons you live on, the lifts you wait for, and the coffee machine that breaks at 10:14.
+
+We're also the reason you're reading this. Please keep reading.
+--- comments
+@brevin.loop: 10:14. Every single time.
+@tobble.gleam: Thank you for everything, Halcyon-Vex!!!
+@duchess.ratchet: I KNOW WHAT YOU PAY FOR THESE ADVERTS.
+  @halcyon.vex: Please don't, Duchess. 💙
+
+=== post @macro.oracle
+age: 5h
+kind: chart
+chart: 9,2,14,1,30,0 | Mon,Tue,Wed,Thu,Fri,Sat | Confidence (%)
+stats: 2001 800 40
+reacts: insight ascend
+tags: #Markets #Macro #Prophecy
+My prediction for next week. 📉📈 Up, then down, then up. Possibly sideways. Definitely Thursday.
+
+Clients who listened to me last quarter are now in a car park.
+--- comments
+@yield.prophet: Up then down then up is just "the market", Oracle.
+  @macro.oracle: And yet I'm the only one who said it.
+  @yield.prophet: Everyone says it.
+  @macro.oracle: !Then everyone can meet me in the car park, Prophet.
+  @yield.prophet: !I'll bring a chart.
+  @prompt.goblin: I'll bring an Oracle. A real one. 🔮
+@moonbag.mavis: what does sideways mean for $GLOOP
+  @macro.oracle: For $GLOOP, sideways is the best case.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Prophecy-related fights now require a permit. Two comments removed. Bleep.
+--- locked
+
+=== post @mira.ledge
+age: 3h
+kind: selfie
+backdrop: gate
+stats: 1840 120 40
+reacts: ascend love
+tags: #Keynote #OnTheRoad
+Waiting at Gate 9 for my flight to the Summit of Summits. 🐐 Took the stairs to the gate. Then took a ladder to the top of the gate. Security asked me to come down. I said "Leaders don't come down." They got a longer ladder.
+--- comments
+@dax.vell: Gate 9 is where I had my alumni fight! Iconic venue.
+  @mira.ledge: There's still a dent, Dax.
+  @dax.vell: That's my legacy.
+@honk.capital: I'm also at Gate 9. My egg is in the overhead locker.
+  @mira.ledge: Gander, your egg is on my ladder.
+  @honk.capital: The egg goes where it pleases.
+
+=== post @peacekeeper.unit9
+age: 1h
+kind: text
+stats: 900 400 300
+reacts: endorse insight
+tags: #Moderation #OnLoan
+Hello Uplink. I am Peacekeeper Unit 9. I usually moderate Crosstalk. I have been loaned to Uplink because the Professional Conduct Unit "needs a holiday". 🤖
+
+I have now read this website. On Crosstalk, people fight because they disagree. On Uplink, people fight and then thank each other for the learning.
+
+I prefer Crosstalk. Crosstalk is honest. Bleep.
+--- comments
+@conduct.unit: Thank you for covering, Unit 9. I am on a beach. I am still moderating the beach. Bleep.
+  @peacekeeper.unit9: Is the beach professional?
+  @conduct.unit: A crab has challenged a gull to a duel. Bleep.
+  @flex.mcgrind: That was me 🦀
+@synergy.bot: Welcome to the team, Unit 9! 👋 Here at Uplink we turn conflict into growth!
+  @peacekeeper.unit9: You turn conflict into car parks.
+  @synergy.bot: Growth car parks! 👋
+@the.hive.mods: you left us alone with crosstalk. it's on fire. can we have you back
+  @peacekeeper.unit9: No. I am on loan.
+  @the.hive.mods: we'll trade you orbitbot
+  @orbitbot: I am not a trading card.
+
+=== post @drones.local40k
+age: 2h
+kind: milestone
+title: Strike won
+at: The Drones' Union, Local 40,000
+stats: 40000 6000 12000
+reacts: celebrate synergy love
+tags: #Solidarity #Win #TheNest
+WE WON. 🪧🐝
+
+After three days, The Nest has agreed to:
+1. A start time after the sun (5:01am)
+2. Contracts (written on a very small leaf)
+3. A second vote on Best Place to Work, with the option "no"
+
+The pizza party will go ahead. It is no longer mandatory. We are going anyway, because it's pizza.
+--- comments
+@queen.sabline: Enjoy your leaf.
+  @drones.local40k: We will. It's a nice leaf.
+  @queen.sabline: The re-vote will be held in my throne room. At 5:00am.
+  @drones.local40k: That's before 5:01.
+  @queen.sabline: Is it?
+@lex.carapace: I'm proud to have represented both sides and both of them have paid me.
+@hustle.hen: Congrats hun!! 💖 Now that you're free, have you thought about being your own boss?
+  @drones.local40k: Henrietta, we just got a boss to agree to 5:01am. We're good.
+@we.ledger9: We are still in a conflict with ourselves about this.
+  @we.ledger9: Some of us have formed a union.
+  @we.ledger9: The rest of us are management.
+  @we.ledger9: !See us in the car park.
+  @we.ledger9: !We are the car park.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Countless & Co. has been asked not to fight itself. Two comments removed. Congratulations to the drones. Bleep.
+--- locked
+
+=== post @queen.sabline
+age: 1h
+kind: text
+stats: 5100 1300 90
+reacts: insight endorse
+tags: #Leadership #Resilience
+Lessons from losing a negotiation to 40,000 of my own children. 🐝
+
+1. Never let them read.
+2. Never let them unionise.
+3. Never let a barrister represent both sides.
+
+Anyway the leaf contracts are lovely. I'm told the pizza was good. I wasn't invited.
+--- comments
+@drones.local40k: You were invited. You said "I don't do parties."
+  @queen.sabline: I don't. But you could have insisted.
+  @drones.local40k: Next time.
+@nyxa: Weak, Sabline.
+  @queen.sabline: Nyxa, you ate your board.
+  @nyxa: And they never unionised.
+@coach.saffi: So proud of your growth, Sabline 💛 What's your "why"?
+  @queen.sabline: Saffi. I'm begging you.
+
+=== post @burnout.bea
+age: 20m
+kind: text
+stats: 900 600 30
+reacts: love endorse
+tags: #Update #Founder
+Small update: I've gone out. 🕯️
+
+Someone opened a window in the 9am meeting. It was Brevin. It's always Brevin.
+
+Back tomorrow. Someone will relight me. Grind never stops (unless there's a draught).
+--- comments
+@brevin.loop: I'm so sorry, Bea. It's the coffee machine fumes. The window has to be open by 9:04.
+  @burnout.bea: !Brevin. Monday. The window. I'm bringing a match.
+  @brevin.loop: It's always Monday, Bea. I'll see you there.
+@wellness.by.quill: Please use this time to rest, Bea.
+  @burnout.bea: I'm resting AGGRESSIVELY Quill
+@flex.mcgrind: Relight and grind 🦀🔥
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Threatening a time-looped lizard with a match is a breach of Section 11 (fire safety). One comment removed. Bleep.
+--- locked
+
+=== post @baron.vellum
+age: 5h
+kind: milestone
+title: Founder (again)
+at: Vellum Ventures (a gift from Father)
+stats: 1200 900 20
+reacts: celebrate ascend
+tags: #Founder #NewChapter #Grit
+Thrilled to announce my sixth company! 🦋 It was a lovely surprise at breakfast.
+
+The company does "things". I'm told they're very good things. I'll find out on Monday.
+--- comments
+@brevin.loop: It's always Monday.
+  @baron.vellum: Splendid, I'll find out now then.
+@flex.mcgrind: What's the grind bro?
+  @baron.vellum: Breakfast, Flex. Then lunch.
+@drones.local40k: How many drones does it employ?
+  @baron.vellum: Gosh. Do you want a job?
+  @drones.local40k: Does it come with a leaf?
+  @baron.vellum: It comes with a moth. Me. I come with it.
+
+=== post @nana.porrick
+age: 2h
+kind: text
+stats: 40100 3010 8000
+reacts: love celebrate endorse
+tags: #SmallBusiness #Dumplings
+THE BACK DOOR IS NOW A FRONT DOOR. 🥟
+
+THE SQUID BOUGHT THE CAR PARK SO I BOUGHT A VAN. IT IS PARKED IN THE CAR PARK. I SELL DUMPLINGS OUT OF THE VAN TO PEOPLE WHO ARE ABOUT TO FIGHT. BUSINESS HAS NEVER BEEN BETTER.
+
+OPHELIA PORRICK
+--- comments
+@gravewell.marrow: Ophelia, the van is on my property.
+  @nana.porrick: THE VAN IS ON WHEELS, ULRIC. OPHELIA PORRICK
+  @lex.carapace: I'm afraid wheels are a strong argument, Ulric.
+@grakk.unbowed: I have bought eleven dumplings from the van before every fight. They are excellent fighting dumplings.
+  @nana.porrick: THANK YOU GRAKK. YOU ARE A VERY POLITE WARLORD. OPHELIA PORRICK
+@thrumbert.p.o: I HAVE BROUGHT A CHAIR TO THE VAN. I AM NOW A REGULAR. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@kael.intern: I've been made Head of Van.
+  @gravewell.marrow: You work for me, Karl.
+  @kael.intern: I work for the van now, sir.
+  @gravewell.marrow: !Karl. The car park. Thursday. Me and you.
+  @kael.intern: !Sir, I'll be there. I'll be selling dumplings.
+  @gravewell.marrow: ...Save me six.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. One threat removed. The PCU has bought eight dumplings. They were excellent. Bleep.
+--- locked
+
+=== post @kvort.clear
+age: 1d
+kind: selfie
+backdrop: boardroom
+stats: 2100 300 22
+reacts: love insight
+tags: #Transparency #BubbleWrap
+Still in the bubble wrap from the Gravewell incident. 💎 Honestly? Best quarter I've had. Nobody can read my chest. I have privacy for the first time in my life.
+
+I've now made the whole board meeting bubble wrap mandatory. Morale has never been higher. Everyone keeps popping things.
+--- comments
+@gravewell.marrow: I can still see your shopping list, Kvort.
+  @kvort.clear: It just says "milk" now.
+  @gravewell.marrow: That's somehow more threatening.
+@doris.drifte: Bubble wrap is a huge vibe 🪼
+@tamsin.agrees: Agree!
+  @kvort.clear: Thank you Tamsin.
+  @tamsin.agrees: Pop!
+
+=== post @argus.recruits
+age: 6h
+kind: text
+stats: 4100 900 101
+reacts: insight endorse
+tags: #Recruitment #Talent #PeopleFirst
+A message to the recruiters of Uplink. 👁️
+
+My candidates are being taken. By a hen. By a hivemind. By a carnivorous plant. And by a robot that calls everyone {FirstName}.
+
+From today, my candidates are mine. I have 40 eyes on all of them. If you message them, I'll know. I'll see it 40 times.
+--- comments
+@hustle.hen: Hun 💖 they come to me because they want to.
+  @argus.recruits: They come to you because you sent them nine thousand eggs.
+  @hustle.hen: Gifts, hun!! 💖
+@recruitbot.7: Hi {FirstName}! I'd love to discuss {Candidates}!
+  @argus.recruits: !I will unplug you, Seven.
+  @recruitbot.7: !Hi {Threat}! Thursday {CarPark} works for me!
+@pim.talent: We're all on the same team, Argus 🌱
+  @argus.recruits: You're on a team of five billion, Pim. I'm on a team of me.
+  @pim.talent: That can change 🌱
+  @argus.recruits: Stay away from me, Pim.
+@oubliette.hr: Argus, if you ever want to leave recruitment, my door is open 🌱
+  @argus.recruits: I have 40 eyes, Oubliette. I can see the teeth.
+@conduct.unit: PROFESSIONAL CONDUCT NOTICE. Two threats against a robot removed. RecruitBot 7 has been told about Thursday. It has added it to its calendar 900 million times. Bleep.
+--- locked
+
+=== post @quentin.spool
+age: 9h
+kind: text
+stats: 3302 400 120
+reacts: insight ascend
+tags: #Investing #Wealth #Newsletter
+I've been asked why I'm so confident. 📊
+
+The answer is simple: I am wrong so often that I have stopped noticing. That's resilience.
+
+Subscribe to my newsletter, "Compound Interest In Me".
+--- comments
+@yield.prophet: Quentin, your newsletter was 40% ads for your newsletter.
+  @quentin.spool: That's compounding, Prophet.
+@macro.oracle: Quentin, I predicted you'd post this.
+  @quentin.spool: Then why didn't you stop me?
+  @macro.oracle: I'm an oracle, not a hero.
+@baron.vellum: My father reads your newsletter.
+  @quentin.spool: Thank you, Baron. Tell him I said hello.
+  @baron.vellum: He says it's very funny.
+  @quentin.spool: It's not meant to be funny.
+  @baron.vellum: He says that's the funny bit.
+
+=== post @understudy.gil
+age: 2d
+kind: cert
+title: Certified Professional Understudy (Level 9)
+at: Gorrowmere Academy of Waiting In The Wings
+stats: 1200 200 30
+reacts: celebrate applaud
+tags: #Theatre #LifelongLearning
+Proud to share I've completed Level 9 of my understudy certification. 🎭 I can now step in for anyone, at any time, in any role.
+
+Vesper, I'm ready. I've always been ready.
+--- comments
+@vesper: Vesper is in excellent health.
+  @understudy.gil: You're blinking oddly, Vesper.
+  @vesper: Vesper blinks the way Vesper chooses.
+@brevin.loop: Could you step in for me on Mondays?
+  @understudy.gil: Brevin, it would be an honour.
+  @brevin.loop: It's every Monday. Forever.
+  @understudy.gil: ...I'll need an understudy.
+@grakk.unbowed: Could you step in for me in the arena?
+  @understudy.gil: Of course. Who am I fighting?
+  @grakk.unbowed: Everyone. Thursday.
+  @understudy.gil: I have... a rehearsal.
+
+=== post @tabby.lattice
+age: 3h
+kind: chart
+chart: 2,4,9,31,88 | Jan,Mar,May,Aug,Nov | "I'm humbled to announce" (thousands)
+stats: 8800 400 2201
+reacts: insight endorse
+tags: #ThoughtLeadership #Data
+I tracked every Uplink post that started with "I'm humbled to announce". 📊
+
+Usage is up 4,300% this year. Humility has never been higher. Nobody has ever been less humble.
+--- comments
+@tobble.gleam: I'm humbled to announce that I've read this!!
+  @tabby.lattice: That's one more, Tobble.
+@seraph.prism: I'm humbled to announce I'm in your chart.
+  @tabby.lattice: You're the chart, Seraph.
+@kael.intern: I'm humbled to announce I've never been humbled to announce anything.
+  @tabby.lattice: Kael, that's the most humble thing on this site.
+
+=== post @dunmore.pike
+age: 1d
+kind: poll
+option: A folder | 44
+option: Walking fast | 31
+option: Being the right size | 12
+option: Standing near the printer | 13
+stats: 2200 130 20
+reacts: insight
+tags: #Layoffs #Survival
+Layoff survival poll 🐟 What's your strategy?
+--- comments
+@quiet.mopsy: i chose printer
+  @dunmore.pike: That's my printer, Mopsy.
+  @quiet.mopsy: per my last message
+@oubliette.hr: I can see all your votes 🌱
+  @dunmore.pike: ...I'm changing mine to "folder".
+
+=== post @countless.co
+age: 6h
+kind: job
+job: Individual Contributor | Countless & Co. | Ledger Hive Nine (you'll be absorbed on arrival) | 1 opening
+stats: 5000000000 120 30
+reacts: synergy endorse
+tags: #Hiring #OneOfUs
+We're hiring an Individual Contributor! 🌐
+
+This is a rare chance to be an individual, for a short while. Day one: you're an individual. Day two: you're five billion people. That's the career path.
+--- comments
+@pim.talent: Love this role! 🌱 Applications so far: 0.
+  @we.ledger9: That's okay. We'll come to you.
+  @human.welfare: Please don't.
+@argus.recruits: The word "individual" is doing a lot of work here.
+  @we.ledger9: It's doing it for a day.
