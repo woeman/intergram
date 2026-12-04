@@ -10,11 +10,12 @@ import { t as tr, tn, fmtNum } from './i18n.js';
 // degrees as written in uplink.txt; the code checks the English, the page shows the translation
 const deg = d => (d ? tr(d) : tr('3rd+'));
 import { headshotSVG, sceneSVG } from './headshot.js';
+import { registerSpace, talkHTML, fillAvatars, focusComment, setFaceMaker } from './talk.js';
 
 const BATCH = 8;
 let data = { profiles: {}, posts: [], news: [] };
 let signal = {}, cast = {}, onOpen = () => {};
-let view, feedEl, sentinel, built = false, queue = [], shown = 0, lastId = null;
+let view, feedEl, sentinel, talkSheet, built = false, queue = [], shown = 0, lastId = null;
 let reacted = load('upReacts', {}), connects = load('upConnects', {}), votes = load('upVotes', {}), reposts = load('upReposts', {});
 
 // ---------- people ----------
@@ -205,7 +206,7 @@ function commentsHTML(post) {
   const lock = post.locked ? `<p class="up-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>${tr('Comments closed by the Professional Conduct Unit. Please settle this offline. (Please don\'t.)')}</p>` : '';
   return `<div class="up-cmts"><small class="up-sort">${tr('Most relevant')} ▾${heated ? ` <span class="up-heat">🔥 ${tr('This conversation got heated')}</span>` : ''}</small>
     <ul>${commentHTML(comments[0])}</ul>
-    ${comments.length > 1 ? `<ul class="up-rest" hidden>${comments.slice(1).map(commentHTML).join('')}</ul><button type="button" class="up-loadmore" data-comments>${tn(more, 'Load {n} more comment', 'Load {n} more comments')}</button>` : ''}
+    ${comments.length > 1 ? `<ul class="up-rest" hidden>${comments.slice(1).map(commentHTML).join('')}</ul><button type="button" class="up-loadmore" data-loadmore>${tn(more, 'Load {n} more comment', 'Load {n} more comments')}</button>` : ''}
     <div class="up-after"${comments.length > 1 ? ' hidden' : ''}>${lock}</div></div>`;
 }
 
@@ -321,7 +322,7 @@ function stopVideo(el) {
   timers.delete(el);
   el.classList.remove('talking');
 }
-export function stopUplink() { for (const el of [...timers.keys()]) stopVideo(el); }
+export function stopUplink() { for (const el of [...timers.keys()]) stopVideo(el); if (talkSheet?.open) talkSheet.close(); }
 
 // ---------- sheets and toasts ----------
 let sheet, toastEl, toastTimer;
@@ -397,13 +398,12 @@ function onClick(e) {
     b.remove();
     return toast(tr("You didn't see that. The Professional Conduct Unit didn't see you see it."));
   }
-  if (t.closest('[data-comments]')) {
+  if (t.closest('[data-loadmore]')) {
     const rest = post.querySelector('.up-rest');
     if (rest?.hidden) { rest.hidden = false; post.querySelector('.up-loadmore')?.remove(); const a = post.querySelector('.up-after'); if (a) a.hidden = false; }
-    post.querySelector('.up-cmts')?.scrollIntoView({ block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
-    if (!post.querySelector('.up-cmts')) toast(tr('No comments yet. Everyone is waiting to see who comments first.'));
     return;
   }
+  if (t.closest('[data-comments]')) return openComments(id);
   if ((b = t.closest('[data-opt]'))) {
     const pollEl = b.closest('[data-poll]');
     if (votes[pollEl.dataset.poll] != null) return toast(tr('You already voted. On Uplink, opinions are final.'));
@@ -420,6 +420,30 @@ function onClick(e) {
     return;
   }
   if (t.closest('[data-start-post]')) return toast(tr('Guests from other dimensions can only read Uplink. Posting needs a work visa.'));
+}
+
+// ---------- comments: you can join in here too (js/talk.js and js/chatter.js do the rest) ----------
+// the scripted comments, as the comment sheet wants them: replies kept, removed ones shown as removed
+const baseOf = post => {
+  const one = (c, key) => ({ by: c.by,
+    text: c.removed ? tr('[removed by the moderators]') : c.times ? `${c.text} ${tr('(and {n} others said exactly the same thing)', { n: fmtNum(c.times) })}` : c.text,
+    votes: 3 + hash(post.id + key) % 400, replies: (c.replies || []).map((r, j) => one(r, key + '.' + j)) });
+  return (post.comments || []).map((c, i) => one(c, String(i)));
+};
+const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell'];
+
+function openComments(id, item) {
+  const post = data.posts.find(p => p.id === id);
+  if (!post) return;
+  const p = profile(post.by);
+  const first = post.text.split('\n')[0];
+  talkSheet.querySelector('.up-talk-body').innerHTML = `
+    <div class="up-talk-post">${avatarHTML(post.by, 40)}<div><b>${esc(p.name)}</b><small>${esc(p.headline || p.species || '')}</small>
+      <p>${richText(first.length > 220 ? first.slice(0, 219).trimEnd() + '…' : first)}</p></div></div>
+    ${talkHTML(`w:${id}`, { by: post.by, base: baseOf(post), placeholder: tr('Add a comment. Keep it professional (nobody else will).') })}`;
+  fillAvatars(talkSheet);
+  if (!talkSheet.open) talkSheet.showModal();
+  if (item) focusComment(talkSheet, item);
 }
 
 function updateGuest() {
@@ -444,13 +468,43 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   sheet.querySelector('[data-close]').addEventListener('click', () => sheet.close());
   sheet.addEventListener('click', e => { if (e.target === sheet) sheet.close(); else onClick(e); });
 
+  talkSheet = document.createElement('dialog');
+  talkSheet.className = 'sheet up-sheet up-talk-sheet';
+  talkSheet.setAttribute('aria-labelledby', 'up-talk-title');
+  talkSheet.innerHTML = `<header class="sheet-head"><h2 id="up-talk-title">${tr('Post')}</h2><button class="icon-btn" data-close aria-label="${tr('Close')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="up-talk-body"></div>`;
+  document.body.append(talkSheet);
+  talkSheet.querySelector('[data-close]').addEventListener('click', () => talkSheet.close());
+  talkSheet.addEventListener('click', e => {
+    if (e.target === talkSheet) return talkSheet.close();
+    const b = e.target.closest('[data-profile]');
+    if (b) openProfile(b.dataset.profile);
+  });
+
+  registerSpace(id => id.startsWith('w:'), id => {
+    const post = data.posts.find(p => p.id === id.slice(2));
+    if (!post) return null;
+    const people = [post.by, ...(post.comments || []).map(c => c.by)];
+    return { by: post.by, c: 'Uplink', where: tr('Uplink'), kind: 'work', title: tr("{name}'s post", { name: profile(post.by).name }),
+      base: baseOf(post), people, regulars: UPLINK_REGULARS.filter(h => (hash(post.id + h) % 3) === 0), link: item => `#/work/c/${post.id}${item ? '/' + item : ''}` };
+  });
+  // Uplink's own people get their painted headshots in comment sections too
+  setFaceMaker(h => {
+    const p = data.profiles[h];
+    if (!p?.look || cast[h]?.avatar) return null;
+    const el = document.createElement('span');
+    el.className = 'avatar hs-av';
+    el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = headshotSVG(p.look, h);
+    return el;
+  });
+
   toastEl = document.createElement('div');
   toastEl.className = 'up-toast';
   toastEl.setAttribute('role', 'status');
   document.body.append(toastEl);
 }
 
-export function showUplink() {
+export function showUplink(rest = []) {
   document.title = `${tr('Uplink')} · Intergram`;
   if (!built) {
     built = true;
@@ -475,5 +529,10 @@ export function showUplink() {
   } else {
     // coming back to the tab: restart any video on screen
     for (const v of feedEl.querySelectorAll('.up-video')) { vio.unobserve(v); vio.observe(v); }
+  }
+  // #/work/c/<post>/<comment>: open a post's comments straight at one comment (from a notification)
+  if (rest[0] === 'c' && rest[1]) {
+    history.replaceState(null, '', '#/work');
+    openComments(rest[1], rest[2]);
   }
 }

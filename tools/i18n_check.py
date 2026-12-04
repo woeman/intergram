@@ -23,7 +23,7 @@ FILES = ['themes.json', 'posts.json', 'forum.json', 'market.json', 'ads.json', '
 # Keep the same as TEXT_KEYS in js/i18n.js
 TEXT_KEYS = set(('title name blurb body text caption alt bio species condition where label '
                  'description brand tagline offer small headline price says quote slides options cta tags readers note ring chart '
-                 'reply back argue ask attack defend remove bye thread lines words call panels at job').split())
+                 'reply back argue ask attack defend remove bye thread galaxy dare meet hype warn lock ban after lines words call panels at job gawk heated').split())
 # names of people stay in English letters, like handles
 KEEP = re.compile(r'^(@[\w.]+|#?[\d.,:%+\-\s]*|[\d,]+ ?cr|https?://\S+)$')
 

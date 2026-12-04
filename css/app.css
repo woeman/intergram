@@ -784,6 +784,10 @@ body[data-tab="drift"] .topbar { background: transparent; backdrop-filter: none;
 .me-card .human-tag { margin: 0 4px 0 0; }
 .mod-tag { font: 700 10px var(--type); background: var(--psy3); color: #fff6e0; padding: 0 4px; letter-spacing: .08em; text-transform: uppercase; }
 .cmt-body p.mod-note { border: 1px dashed color-mix(in srgb, var(--psy3) 70%, var(--ink)); padding: 6px 9px; border-radius: 3px; background: color-mix(in srgb, var(--psy3) 18%, transparent); }
+/* the moderator bots: a warning sign, a padlock, a ban stamp, and the update from the car park */
+.cmt-body .mod-label { font: 700 10px var(--type); letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 3px; opacity: .85; }
+.cmt-body p.mod-ban { border-style: solid; border-width: 2px; transform: rotate(-.6deg); }
+.cmt-body p.mod-ban .mod-label { color: var(--psy2); opacity: 1; }
 .cmt.removed > .cmt-head .by { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
 .cmt.removed > .cmt-head .avatar { filter: grayscale(1) opacity(.5); }
 @media (max-height: 560px) { .dc-name { font-size: 28px; } .dc-sub { font-size: 12px; } }

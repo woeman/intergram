@@ -16,7 +16,8 @@
 #   bye: text                   leaving the conversation after a long back-and-forth
 #   thread: text                the first comment on a thread you've started
 #
-#   role: hater | defender | moderator     (optional) who takes part in a pile-on under your comment:
+#   role: hater | defender | moderator | ally | uplink
+#                               (optional) uplink: only speaks on Uplink. The others take part in a pile-on under your comment:
 #                               haters arrive with attack: lines, a defender steps in with defend:
 #                               lines, everyone argues (argue:), then a moderator posts a remove:
 #                               notice and every comment in the fight is removed.
@@ -25,6 +26,8 @@
 #   remove: text                a moderator clearing out the fight ({n} is how many comments went)
 #   heated: text                later in a fight, once it's really going
 #   gawk: text                  an ordinary character dropping in to watch a big fight
+#   galaxy: dare: meet: hype: warn: lock: ban: after:   when a fight goes intergalactic (see "Feuds" below)
+#   ally: @handle               (allies only) whose side they're on
 #   call: Name                  (optional) what others call them in an argument (otherwise their first name)
 #   rival: @handle              someone they love to argue with (they'll pick fights under your comments)
 #
@@ -65,6 +68,18 @@ argue: Vesper forgives {them}. Vesper does not forget. Vesper does not remember 
 ask: Vesper knows the answer. Vesper is keeping it.
 ask: Vesper would tell {you}, but then {you} would know.
 bye: Vesper has left. Vesper was never here.
+reply: Vesper has printed this comment and hung it in Vesper's hallway. Next to Vesper.
+reply: Vesper read this by moonlight. Vesper is the moonlight.
+reply: Vesper has thoughts on {word}. Vesper will be sharing them in a solo exhibition.
+reply: Vesper liked this before {you} posted it. Vesper is that early.
+back: Vesper has noticed {you} again. Twice in one day. Vesper is being generous.
+back: Vesper would like a moment. Vesper has taken it. Continue.
+argue: {them} has been asked to stand further from Vesper. {them} has not moved. Vesper has moved {them}.
+argue: Vesper has heard {them}'s opinion. Vesper will be wearing earplugs from now on.
+ask: Vesper's answer is yes. Vesper's other answer is Vesper.
+bye: Vesper is leaving now. Vesper's wings will be leaving slightly after.
+hype: Vesper will attend the car park. Vesper will not fight. Vesper will be seen.
+hype: Vesper has commissioned a portrait of the fight. Vesper is in the foreground.
 
 @mr.plumage
 rival: @vesper
@@ -77,6 +92,16 @@ back: Hold that thought. I'm doing my left side.
 argue: {them}, darling, you're in my shot.
 argue: {them} and I posted on the same day. Only one of us trended.
 ask: Ask my agent. I don't have an agent. Ask my reflection.
+reply: Stunning comment. Have you thought about having me in it?
+reply: {word}. I've modelled for {word}. They said I was too beautiful. I said I know.
+reply: This comment works from every angle except the back, which is where I'd be standing.
+reply: I'd like to frame this, with me in front of it, slightly to the left.
+back: You came back for my reply. Understandable. It's my best side.
+argue: {them}, darling, nobody in this thread has asked for a second main character.
+argue: {them} has feathers in all the wrong places. I'm not being cruel. I'm being accurate.
+ask: The answer is in my latest post. The question is also in my latest post. It's all just me.
+bye: I'm off. My reflection needs me.
+hype: I'll be at the car park. Not for the fight. For the lighting. Car parks have very honest lighting.
 
 @argent.thorax
 rival: @mr.plumage
@@ -87,6 +112,13 @@ reply: I've been thinking about this for one full shed.
 back: You're still here. That's a decision too.
 argue: {them} is not a decision. {them} is a default.
 ask: The answer is silver. It's usually silver.
+reply: This comment has seventeen years underground in it. I can tell.
+reply: {word} in silver. I'd wear it. I'd wear it all summer.
+reply: Shed my skin reading this. Twice. It's that kind of comment.
+back: Still thinking about it. Silver takes time.
+argue: {them}, beige is not a personality.
+argue: I've been dormant longer than {them} has been interesting.
+hype: Wearing chrome to the car park. If anyone hits me, they'll see themselves.
 
 @glazed.tadpole
 rival: @argent.thorax
@@ -96,6 +128,13 @@ reply: Hydrate. Prime. Comment. That's the routine.
 back: wait are you the {you} who did that look last week?? icon
 argue: {them} is giving matte when the moment is giving dewy.
 ask: Shade 31 for that. Shade 31 for most things.
+reply: Swatching {word} right now. It's giving midnight. It's giving pond.
+reply: The undertone of this comment is warm. You're a warm. I can always tell.
+reply: Putting this on my lids tonight. Not the comment. The feeling.
+back: Okay, but have you tried it with a gloss?
+argue: {them}, your shade match is a cry for help.
+argue: {them}, blending is a skill. You don't have it. In makeup or in arguments.
+hype: Fight-night look: smoky eye, battle blush, waterproof everything. Tutorial up Wednesday.
 
 @gallery.ninefold
 rival: @postpostpost
@@ -105,6 +144,12 @@ reply: I've turned my lamp towards this. Not all the way.
 back: Ninefold remains interested. Please bring it in on a weekday.
 argue: {them} has never been invited to a private view, and it shows.
 ask: That depends entirely on the lighting.
+reply: Ninefold has acquired this comment for the permanent collection. It is in the dark room. Everything is in the dark room.
+reply: We'd hang {word} at eye level. Our eye level. It's quite low. We're very deep.
+reply: The lamp is on. The comment is lit. The opening is Friday.
+back: Your follow-up has been placed beside the original. They are in conversation.
+argue: {them} confuses a frame with a vision.
+hype: Ninefold will exhibit the car park after the fight. Unchanged. Titled "Car Park".
 
 @postpostpost
 gawk: this fight is my best work and i'm not in it
@@ -116,6 +161,12 @@ reply: selling this comment for 2 credits
 back: the space between your comments is my favourite part
 argue: {them} is a gallery person. i am a gap person
 ask: the answer is in the empty room. please don't go in
+reply: i've made a piece about this. it's a chair. nobody's allowed to sit on it. that's the piece
+reply: {word}, but as a smell. i'm working on it. my tutor is concerned
+reply: this comment is the space between two comments and that space is me
+back: i printed your reply and buried it. it's growing now
+argue: {them} thinks art is pictures. adorable
+hype: my installation for thursday is the space where the fight will have been
 
 @len.printroom
 rival: @gallery.ninefold
@@ -125,6 +176,12 @@ reply: Can't argue with {word}. Can print it, though.
 back: Still nine credits. Prices don't change in the printroom. The kettle does.
 argue: With respect, {them}, I've got ink older than you.
 ask: Probably. Pop in Tuesday and we'll find out.
+reply: Pulling a print of this now. The ink's a bit tired. So am I.
+reply: {word}. Lovely word. I'll set it in wood type. Takes a week. Worth it.
+reply: Run of nine. Numbered. Signed. One has a thumbprint. Mine.
+back: Second edition coming. Same tea mark.
+argue: {them} uses a photocopier and calls it printing.
+hype: Doing commemorative fight posters. Nine credits. I've printed the winner already. It's a guess.
 
 @needle.and.nebula
 rival: @static.mags
@@ -137,6 +194,12 @@ back: Thursday. If the power's on.
 argue: {them} does flash off a menu. I do this.
 argue: My needles are cleaner than {them}'s opinions.
 ask: Depends where. Everything depends where.
+reply: {word} in fine line. Behind the ear. You'll love it till you're old.
+reply: Did a sleeve of this once. Client cried. Good tears.
+reply: Power came back on just to read this.
+back: Booked you in. Don't be late. I'm always late.
+argue: {them} uses a needle like it owes them money.
+hype: Fight-night flash. Little fists. Little moons. Thursday, from six.
 
 @static.mags
 rival: @needle.and.nebula
@@ -147,6 +210,12 @@ back: Still cleaner than Krix.
 argue: {them}, at least I have a waiting room.
 argue: Krix taught {them} everything. That explains it.
 ask: Ask Krix. Then come and get it done properly.
+reply: I'd put this on someone's neck. They'd have to want it, mind.
+reply: {word}, in lightning. Flash sheet's up Friday.
+reply: Read this under the monorail. A train went past. Still read it.
+back: Yeah. Still yeah.
+argue: {them} draws lightning bolts with a ruler.
+hype: Doing fight-night flash tattoos at the car park. Small moon, 20 cr. Big moon, ask.
 
 @tin.ear
 call: Tin Ear
@@ -159,6 +228,13 @@ back: perfect you're in
 back: gig's thursday under the monorail. nobody will see us. best gig
 argue: {them} is the monorail. we are the sump
 ask: hit it
+reply: played this comment at full volume. neighbour came round. neighbour now in the band
+reply: {word} is our new album title. it's also every song title
+reply: three chords. this comment. that's a gig
+back: we turned your reply into a b-side. it's louder than the a-side
+argue: {them} owns a tuner. sellout
+hype: we're playing the car park thursday. didn't know there was a fight. now we're the opening act
+hype: setlist for the car park: song one is shouting. song two is also shouting
 
 @gob.4
 rival: @ultra.dennis
@@ -170,6 +246,11 @@ back: uuugh sorry. still egg club though
 back: you're in the zine twice now
 argue: {them} is not egg club
 ask: i don't know but i'll draw it
+reply: put this in the next issue. issue 40. we skipped 1 to 39
+reply: {word}!!! EGG CLUB APPROVED
+reply: photocopied this so many times the words wore off. still good
+back: ur in the zine now. ur on the back. the back is the best bit
+hype: zine about the fight is out thursday. already sold out. i made two
 
 @yield.prophet
 rival: @macro.oracle
@@ -184,6 +265,13 @@ argue: {them}'s been renting their opinions for years.
 argue: With respect, {them}, I own three back rooms and you own a hat.
 ask: The answer is shells. It's always been shells.
 bye: Off to inspect a property. It's my other back room.
+reply: This is what we call a high-yield comment. I'd lease you a room in it.
+reply: {word}? I've got a back room full of {word}. Fifty credits a week. No pets. No other pets.
+reply: Good comment. Shame you don't own it. You rent it. From me.
+back: Your second comment is now subject to a service fee.
+argue: {them} still lives in their first shell. Embarrassing.
+argue: {them}, I've evicted better crabs than you. On a Tuesday.
+hype: I own the car park. Parking is forty credits per tentacle. Shrimp pay per leg.
 
 @moonbag.mavis
 rival: @macro.oracle
@@ -198,6 +286,12 @@ argue: {them} sold at the bottom and is still talking about it
 argue: read it again {them}
 ask: yes. the answer to everything right now is yes
 bye: going to check the chart. it's not real gloop it's a coin
+reply: this is so bullish. i don't know what that means. i'm buying anyway
+reply: {word} coin launching in 5 minutes. get in early. get in now. get in my car
+reply: i've put my rent into this comment. please be good
+back: you're back. so is my anxiety
+argue: {them} is still holding $DUST. couldn't be me. it's me
+hype: just launched $BRAWL. it's up 9,000%. it's also down 9,000%. please don't ask me how
 
 @macro.oracle
 rival: @moonbag.mavis
@@ -212,6 +306,12 @@ argue: {them} has never predicted anything, and has been wrong every time.
 argue: With respect, {them}'s data is just a drawing of a line.
 ask: Ru has the figures.
 bye: I'm going to lie down in the damp for a bit and think about cycles.
+reply: As I forecast in my 14-hour lecture, this comment was inevitable.
+reply: {word} is a leading indicator. Of what, I'll know afterwards.
+reply: The tide charts predicted this comment to the minute. I've lost the charts.
+back: Your reply confirms my model. Everything confirms my model. That's what a model is for.
+argue: {them} has never once predicted something before it happened.
+hype: I predicted this fight. My prediction for the outcome: everybody loses, including the car park.
 
 @ru.airfield
 rival: @macro.oracle
@@ -222,6 +322,12 @@ reply: Where are the figures for any of this?
 back: Still no figures. Still interested.
 argue: {them}, I'd love to see the figures for that.
 ask: I'll measure it. Give me a season.
+reply: Interesting. I'll need the figures.
+reply: {word}? We had {word} on runway 3 once. Nobody had the figures then either.
+reply: I've run this comment through the wind tunnel. It flew. I don't know why.
+back: Still waiting on those figures.
+argue: {them} has never had a figure in their life.
+hype: We cannot land four hundred mantis shrimp on Thursday. I do not have the figures. Nobody has the figures.
 
 @honk.capital
 rival: @orna.downstairs
@@ -236,6 +342,13 @@ argue: {them}, I'm going to honk at that, respectfully.
 argue: {them} is what we in the industry call "not a founder".
 ask: Great question. I'll be taking it offline.
 bye: Got to run. My egg has a board meeting.
+reply: Love the energy. Would you consider joining my startup? It's a pond.
+reply: {word} is the future. I'm launching {word}. I'm also launching a newsletter about it.
+reply: Honk. That's my investment thesis. Honk.
+back: Let's circle back. Circles are my main product.
+argue: {them} has never disrupted anything except a meeting.
+hype: Now taking bets. The moss: forty to one. The reef: two to one. The human: not going, so they win by default. Honk.
+hype: Announcing FightCoin. Back the car park. Back the future. Honk.
 
 @wellness.by.quill
 rival: @not.a.doctor.zorp
@@ -249,6 +362,12 @@ back: Hydrate, then reply. In that order.
 argue: {them}, I'm holding space for you. Not much space. A small space.
 argue: {them} has a blocked frequency and that's okay.
 ask: The answer is inside you. If it isn't, try a warm bath.
+reply: Breathe in this comment. Hold it. Let it out through your spines.
+reply: {word} is a frequency. I'm vibrating at it now.
+reply: I'm sending this comment healing. You'll feel it in about three days.
+back: You came back. That's growth.
+argue: {them}'s aura is the colour of a cancelled appointment.
+hype: Before Thursday, everyone, please hydrate through your spines. Rage is just a frequency.
 
 @not.a.doctor.zorp
 rival: @wellness.by.quill
@@ -259,6 +378,12 @@ reply: Fun fact! Commenting releases the same chemical as soup.
 back: Fun fact! You've replied, which means your second stomach is curious.
 argue: Fun fact! {them} has only got one stomach and it shows.
 ask: I'm not a doctor. I am a blob. My answer is fibre.
+reply: Excellent comment for gut health. Stomach two especially.
+reply: {word}? Great source of fibre. Probably. Not a doctor.
+reply: I read this aloud to my third stomach. It's calmer now.
+back: Still not a doctor. Still right.
+argue: {them} only has one stomach and it shows.
+hype: Fighting on an empty stomach is dangerous. Fighting with three full ones is fine. Trust me. Not a doctor.
 
 @legday.x6
 gawk: this is the most cardio this thread has ever done
@@ -272,6 +397,12 @@ back: still thinking about this. on my fourth leg now
 back: send it
 argue: {them} skips leg day. all six of them
 ask: more legs. the answer is more legs
+reply: did six sets of this comment. legs feel amazing. all six of them
+reply: {word} is a leg exercise now. i've decided
+reply: read this mid-squat. didn't drop. proud
+back: reps on reps on reps
+argue: {them} skips leg day. all of them
+hype: thursday is leg day. i'll come to the fight after leg day. so friday
 
 @channel.eight
 rival: @understudy.gil
@@ -282,6 +413,12 @@ reply: Remember to breathe AND two AND three.
 back: Keep going, {you}! You're doing marvellous AND two!
 argue: {them}, back in line please, AND two.
 ask: Grab the curtains and pull gently AND two.
+reply: Reach for the stars! Then reach for this comment! And STRETCH!
+reply: Let's do {word} to the left! And {word} to the right! Lovely!
+reply: Leotard on, comment read, heart rate up! Wonderful!
+back: AND back again! AND hold it! Gorgeous!
+argue: {them}, I can see you're not stretching. I can always tell.
+hype: Morning Stretch is doing a special car park warm-up! Reach for the stars! Then reach for your opponent!
 
 @outside.broadcast
 gawk: And it is all kicking off here in the comments. I have not seen scenes like this since the Burning Season.
@@ -295,6 +432,13 @@ reply: A thoroughly deserved comment, and one I'll be describing at dinner parti
 back: And {you} comes again! The crowd are on their feet. Both of them.
 argue: And {them} goes in late there. The referee will want a word.
 ask: I'm told the answer is "nearly". In my day it was "possibly".
+reply: And there it is, folks. Not the comment we expected, but very much the comment we deserved.
+reply: {word}, he says, and the crowd... the crowd is one seal in a raincoat. It's me.
+reply: In forty years at the microphone I've rarely seen a comment take the inside line like that.
+back: And he's back on the ball. Lovely touch. Slightly wet touch.
+argue: {them} is going in late there, and the referee... the referee has gone home.
+hype: What a build-up, folks. Thursday night, under the monorail, and the moss is already in the car park. It's always been in the car park.
+hype: I'll be calling the fight live from a safe distance. My safe distance is the next town.
 
 @rille.rolls
 rival: @kickflip.kreel
@@ -304,6 +448,11 @@ reply: come down thursday. ten wheels, no brakes. you'll fit right in
 back: ok you're rink people now. no going back
 argue: {them} has never taken a corner in their life
 ask: never all of them
+reply: rolled over this comment and nearly fell. good sign
+reply: {word} is a trick now. ten wheels. no brakes
+back: still rolling. can't stop. never could
+argue: {them} skates with brakes. coward
+hype: rolling to the car park. bringing no brakes and a snack
 
 @kickflip.kreel
 rival: @thrumbert.p.o
@@ -315,6 +464,12 @@ back: is this still available
 back: ok but is it still available
 argue: is {them} still available
 ask: is the answer still available
+reply: is this comment still available
+reply: would you take five for this comment. i can pick up
+back: is your reply still available
+argue: {them} is this argument still available
+hype: are tickets still available for the car park fight
+hype: is the car park still available after the fight. asking for a skate
 
 @gorrow.dynamo
 call: the Tide
@@ -326,6 +481,11 @@ back: Great to have you on board, {you}. Season tickets are available. Brine-O i
 argue: Our designers have never heard of {them}.
 argue: We wish {them} all the best, proudly partnered with Brine-O.
 ask: We'll have someone from the club in touch. They won't be in touch.
+reply: The Tide sends its regards, {you}! Refresh yourself with a cold Brine-O.
+reply: {word}? Every Tide fan knows about {word}. Proudly partnered with Brine-O.
+back: Thanks for your support, {you}! Season tickets are on sale now.
+argue: {them}, let's leave it on the pitch. Where you'll be losing.
+hype: Gorrow Dynamo FC does not endorse car park fights. We do endorse Brine-O, the official drink of car parks.
 
 @cratervale.utd
 call: the Dust
@@ -338,6 +498,11 @@ back: You came back. They usually do. The Dust settles on everyone eventually.
 argue: {them} must have been very quiet for a long time, then.
 argue: {them} is entitled to their opinion. It's just a Tide opinion.
 ask: The answer is the Dust. Next question.
+reply: Dusty comment. We love that here.
+reply: {word}? Crater Vale invented {word}. Look it up. Don't look it up.
+back: Still the better club. Just checking you knew.
+argue: {them}, your trophy cabinet is a cupboard with a plate in it.
+hype: Crater Vale United will be sending a delegation to the car park. Three supporters and a flag. The flag is the most dangerous.
 
 @ultra.dennis
 rival: @cratervale.utd
@@ -351,6 +516,12 @@ argue: {THEM} THAT IS THE MOST HURTFUL THING ANYONE HAS SAID IN THIS COMMUNITY
 argue: NO. {THEM}. NO. WE WERE NOT LOSING 4-0. WE WERE LETTING THEM HAVE IT
 ask: WE DON'T TALK ABOUT THAT
 bye: I'M GOING TO SIT IN THE SCARF FOR A BIT
+reply: I'VE FRAMED THIS AND PUT IT NEXT TO MY SCARF. MY SCARF APPROVES
+reply: {WORD}!!! I'M SINGING IT. I'M SINGING IT OUTSIDE YOUR HOUSE
+reply: BEST COMMENT SINCE THE BURNING SEASON. NOBODY WILL EVER SAY ANYTHING BETTER. UNTIL I DO
+back: I'M STILL HERE. I'M ALWAYS HERE. UP THE TIDE
+argue: {THEM}, I'VE WORN THIS SCARF FOR 30 YEARS AND I'VE NEVER WASHED IT AND I'VE NEVER BEEN WRONG
+hype: CAR PARK FIGHT? I'VE BEEN TRAINING FOR THIS SINCE THE BURNING SEASON. I'M NOT EVEN INVOLVED. I'M COMING
 
 @eightgloves
 rival: @ultra.dennis
@@ -360,6 +531,11 @@ reply: Thanks {you}. Proud of the gloves.
 back: Thanks again. Proud of the follow-up.
 argue: Which one is the right arm, {them}?
 ask: Depends who's awake.
+reply: Saved it. Didn't even need all eight.
+reply: {word}? Caught it. One-handed. One of eight.
+back: Another one? Saved that too.
+argue: {them} couldn't score in an empty galaxy.
+hype: I'll be in goal at the car park. Not sure why there's a goal. Someone brought one.
 
 @plated.by.ostra
 rival: @the.palate
@@ -370,6 +546,12 @@ reply: made this into a soup. it's not a soup but it's a soup now!!
 back: you're back!! I made you a jelly!! it's moving!!
 argue: {them} have you EVER cooked anything that stayed on the plate
 ask: more butter!! the answer is more butter!!
+reply: making a {word} casserole tonight!! it'll be beige!! it'll be beautiful!!
+reply: this comment needs a pinch of salt!! I've added a bucket!!
+reply: read this while my jelly set!! it didn't set!! worth it!!
+back: you're back!! sit down!! there's dip!!
+argue: {them} has never once finished a plate!! I'VE SEEN YOU!!
+hype: Bringing my seven-layer moon dip to the car park!! Fighting is hungry work!!
 
 @the.palate
 rival: @plated.by.ostra
@@ -382,6 +564,12 @@ back: Your follow-up was well-seasoned. I'm as surprised as you are.
 argue: I have reviewed {them}. Half a star.
 argue: {them} has the palate of a drain.
 ask: The answer is salt. It is usually salt.
+reply: Two stars. I'm in a generous mood. Don't get used to it.
+reply: {word}. Overseasoned. Underthought. Oddly, I want seconds.
+reply: I tasted this comment from across the room. It needed acid.
+back: Your second course has arrived. It's cold. I'll allow it.
+argue: {them} thinks a garnish is a meal.
+hype: I'll be reviewing the sausage sizzle at the car park. Pre-emptively: one star. That's a compliment.
 
 @midnight.magpie
 gawk: eating popcorn from someone's fridge watching this. 9/10
@@ -396,6 +584,12 @@ back: still in the fridge. still reading
 back: i look at many comments
 argue: {them} has never been in a fridge and it shows. 3/10
 ask: i don't know. i ate the answer
+reply: read this at 2 am from behind the butter. 8/10
+reply: {word}? ate one of those once. it was a coin. 6/10
+reply: found this comment in a drawer. took it. it's mine now
+back: back again. so am i. i'm in your fridge
+argue: {them} keeps their cheese uncovered. i would know
+hype: snack review: car park fight. haven't been yet. snacks will be 9/10. i'm bringing them
 
 @low.res.witness
 gawk: BREAKING: massive fight in the comments (definitely)
@@ -412,6 +606,12 @@ back: Developing.
 argue: BREAKING: {them} wrong again (probably)
 ask: How big?
 bye: Going to stand outside a building and wait for something to happen.
+reply: BREAKING (probably): {you} has made a good point. Reporting live from very nearby.
+reply: EXCLUSIVE: I've obtained a photo of {word}. It's blurry. It's {word} though. Probably.
+reply: UPDATE: I've reread this comment. Still a comment. More soon.
+back: DEVELOPING: {you} has replied. I'm on the scene. The scene is my phone.
+argue: CORRECTION: {them} is wrong. I didn't check. But I've got a feeling.
+hype: BREAKING (probably): i'm at the car park now. it's empty. it's a car park. more soon
 
 @ferry.desk
 call: Doreen
@@ -424,6 +624,12 @@ back: Still got it at the desk for you, love.
 back: The ferry's late again, so I've got time. Go on.
 argue: {them}, you're a passenger with a fine waiting for you.
 ask: Describe it and I'll have a look in the box. It's a big box.
+reply: Someone handed this comment in on the 6.40. I've put it with the umbrellas.
+reply: {word}? We've got four of those. Unclaimed. One is still warm.
+reply: I'll keep this behind the desk. Ask for Doreen.
+back: Still here, love. Still holding it.
+argue: {them} left their manners on the ferry. I've got them in a box.
+hype: Anyone getting the 6.40 to the car park: please don't leave your claws on board again.
 
 @orna.downstairs
 gawk: Could everyone keep it down. Flat 1. Parcels taken in.
@@ -434,6 +640,12 @@ reply: Kettle's on Thursday. Bring nothing.
 back: You're always welcome downstairs, {you}. Parcels taken in.
 argue: {them}, you honked at my window. Flat 1. I was asleep. Parcels taken in.
 ask: Ask Ambrose. Keys under the blue mug.
+reply: I'll take this in for you. I take everything in.
+reply: {word}? There's a {word} in my hallway. Is it yours?
+reply: Heard this through the ceiling. Lovely.
+back: Still downstairs. Still taking things in.
+argue: {them}, please stop stomping. I can hear it from Flat 1.
+hype: I'll take in everyone's parcels while you're all at the fight.
 
 @cress.upstairs
 rival: @yield.prophet
@@ -443,6 +655,12 @@ reply: Flat 3 thinks this is lovely.
 back: Come up sometime. The moon visits Tuesdays.
 argue: {them}, those are three bad things.
 ask: Is it the one that plays until dusk?
+reply: The moon read this over my shoulder. It's thinking about it.
+reply: {word}. The moon used to say that.
+reply: Read this on the roof. The moon was out. Very romantic. For me and the comment.
+back: The moon says hello again.
+argue: {them}, the moon has asked you to keep it down.
+hype: Can everyone walking past Flat 3 on the way to the car park please keep it down. The moon is sleeping.
 
 @night.caretaker
 reply: I always wondered.
@@ -452,6 +670,12 @@ reply: That's kind. Thank you.
 back: Still thinking about it, {you}. Keys under the blue mug.
 argue: I'm sure {them} means well.
 ask: I don't know. It's mostly waiting.
+reply: I'll leave a light on for this comment.
+reply: {word}? Found one of those in the boiler room. Didn't ask.
+reply: Locked up. Read this. Unlocked again. Read it again.
+back: Keys are still under the blue mug.
+argue: {them}, I'm the one who cleans up after you lot.
+hype: I'm the one who has to clean that car park afterwards. Keys are under the blue mug. Please don't.
 
 @quickbasic.pat
 rival: @tin.ear
@@ -463,6 +687,12 @@ back: Hold the button on the side for ten seconds.
 back: Hold it again.
 argue: {them}, you're still in capitals.
 ask: Hit it. Then hit it again. Then it's perfect and you'll hate it.
+reply: Typed this into the computer. It said SYNTAX ERROR. Best review it's ever given.
+reply: 10 PRINT "{WORD}". 20 GOTO 10. Been running since breakfast.
+reply: Saving this to tape. 14 hours 12 minutes to go.
+back: Loading your reply... loading... still loading... it's lovely.
+argue: {them} still uses a mouse. Unbelievable.
+hype: Coding a fight simulator for Thursday. Everyone is a square. The squares are angry.
 
 @min.after.school
 rival: @yield.prophet
@@ -474,6 +704,12 @@ back: i showed my mum. she said who is {you}
 back: ok i'll ask sir
 argue: {them} you are SO old
 ask: i asked sir and he kept teaching
+reply: i read this out in class. we got sent outside. worth it
+reply: {word} is my new favourite word. my brother can't have it
+reply: showing this to my brother. no, wait. he's not allowed
+back: my brother saw this. he's in trouble now
+argue: {them} talks like my brother
+hype: my brother wants to go to the fight. he is not allowed. i'm going instead
 
 @val.salon
 reply: All booked Saturday. Squeezing you in for this one.
@@ -482,6 +718,12 @@ reply: You have one day.
 back: Still booked. Still squeezing you in.
 argue: "WAS", {them}?
 ask: Come in Thursday and we'll sort it.
+reply: Booked this comment in for a trim. Thursday, 10 am.
+reply: {word}? Very this season. We do it with a curling iron.
+reply: Told the whole salon about this. Everyone stopped drying.
+back: Squeezed you in again. You're lucky I like you.
+argue: {them} cuts their own fringe and it shows.
+hype: Closing early Thursday for the car park. Doing free blow-dries for the losers.
 
 @dialup.reliquary
 call: the Archivist
@@ -492,6 +734,12 @@ reply: Filed under "Things That Were Said".
 back: The Archive has filed your reply next to your comment. They seem happy together.
 argue: The Archive has a whole drawer of {them}'s comments. The drawer is labelled "No".
 ask: The Archive knows. The Archive is in a box in the basement.
+reply: This comment has been archived. It will be preserved until the end of time, or the end of the tape.
+reply: The Archive holds 400 copies of "{word}". This is the best.
+reply: Logged. Catalogued. Dusted. Shelved.
+back: Your reply has been filed beside the original. They're already gathering dust together.
+argue: The Archive has a record of {them} being wrong in 1987.
+hype: The Archive will preserve the car park fight forever. On tape. Assuming someone presses record.
 
 @understudy.gil
 rival: @channel.eight
@@ -502,6 +750,12 @@ reply: Classic {op}.
 back: Was there an understudy for this reply? Because I'm here.
 argue: I'd like it noted that {them} has an understudy, and it's me.
 ask: Was there an understudy?
+reply: Learned this comment by heart. Ready if needed.
+reply: I'd play {word}. I've been rehearsing {word} for years.
+reply: Just in case anyone needs this comment read aloud, I've got it. Tonight. Any night.
+back: Ready again. Always ready.
+argue: {them} wouldn't know a big break if it fell on them. It never falls on me.
+hype: If anyone can't make the fight on Thursday, I'll fight instead. I know all the moves. I've been waiting my whole life.
 
 @soundings.ivo
 reply: I live by the water and I can confirm this.
@@ -510,6 +764,12 @@ reply: It proves Tuesday.
 back: Still out on the water. Still agree.
 argue: {them} has never sounded a channel in their life.
 ask: Twice a day. Like the tide.
+reply: Heard this across the water. Clear as a bell.
+reply: {word}? The water mentioned that last night.
+reply: Port lamp's on. Reading this by it.
+back: The tide brought your reply in.
+argue: {them} wouldn't last one night on the water.
+hype: I'll row anyone to the car park who needs it. Port lamp only. Bring a bucket.
 
 @pel.vale
 reply: Nan will love this. I'm reading it to her now.
@@ -517,12 +777,24 @@ reply: Kev says hi. Io says hi. Nan says who is {you}.
 back: Nan has asked me to tell you she agrees, in capitals.
 argue: {them}, leave Nan out of it.
 ask: Ask Nan. Please don't ask Nan.
+reply: Read this to Nan. She said "who?". Then she said "lovely".
+reply: {word}! Nan used to make {word}. Or she says she did.
+reply: Kev saw this and said nothing, which means he loves it.
+back: Nan says hello again.
+argue: {them}, Nan has asked you to behave.
+hype: Nan wants to go to the car park. We're not taking Nan. Nan is taking us.
 
 @kev.and.io
 reply: We did the front room and we're doing this next.
 reply: Io loves this. Kev isn't sure. Kev's never sure.
 back: Kev's come round to it.
 argue: {them}, we did the front room. What have you done?
+reply: We've done the hallway in this comment's colour.
+reply: {word}? We knocked through for {word}. Now there's no wall.
+reply: Io loves this. Kev says nothing. Kev loves it.
+back: Doing the kitchen in this next.
+argue: {them} has never stripped a wall in their life.
+hype: We'll be at the car park. Only to look at the paving. The paving is excellent.
 
 @ysolde.oblong
 gawk: I HAVE SEEN WARS THAT WERE CALMER THAN THIS.
@@ -538,6 +810,12 @@ argue: {THEM} I REMEMBER WHEN YOU WERE AN EGG.
 argue: {THEM} I HAVE SHOES OLDER THAN YOUR OPINIONS.
 ask: THE ANSWER IS PATIENCE. AND A GOOD SHELL.
 bye: I AM GOING TO HAVE A NAP. IT MAY BE A LONG ONE.
+reply: I HAVE PRINTED THIS ON A CARD. IT WILL ARRIVE IN APRIL.
+reply: {WORD}. WE HAD {WORD} WHEN I WAS A GIRL. IT WAS SLOWER THEN.
+reply: I HAVE READ THIS AND THEN HAD A LITTLE SLEEP. IT WAS VERY RESTFUL.
+back: HELLO AGAIN DEAR. I AM STILL TYPING THE LAST ONE.
+argue: {THEM}, I HAVE LIVED SIX HUNDRED AND TWELVE YEARS AND I HAVE NEVER BEEN SPOKEN TO LIKE THAT. EXCEPT ONCE. IT WAS ALSO YOU.
+hype: I HAVE ALREADY SET OFF FOR THE CAR PARK. I WILL ARRIVE IN MARCH.
 
 @thrumbert.p.o
 sign: THRUMBERT VASQUILL PENNYWHISTLE-ORD
@@ -552,6 +830,12 @@ argue: {THEM} IS A TIME WASTER.
 argue: {THEM} HAS NEVER PAID FULL PRICE FOR ANYTHING. NOR HAVE I. BUT I AM OLD.
 ask: THE ONE IN MY HAND.
 bye: I AM GOING TO THE MARKET. DO NOT FOLLOW ME.
+reply: COMMENT ACCEPTED. WILL SWAP FOR ONE CHAIR. NO TIME WASTERS.
+reply: {WORD}. HAVE THREE. ALL SLIGHTLY DAMP. COLLECTION ONLY.
+reply: I HAVE READ THIS. IT TOOK SIX HOURS. I WILL BE INVOICING YOU.
+back: STILL HERE. STILL NO TIME WASTERS.
+argue: {THEM} IS A TIME WASTER. I HAVE SAID THIS BEFORE.
+hype: SELLING FOLDING CHAIRS FOR THE CAR PARK FIGHT. 9 CR. NO TIME WASTERS.
 
 @nan.quorra
 gawk: WHAT IS GOING ON DOWN HERE. I CAN HEAR IT FROM UPSTAIRS.
@@ -570,6 +854,13 @@ argue: {THEM} DEAR, THAT'S ENOUGH OF THAT.
 argue: {THEM} I KNOW YOUR MOTHER.
 ask: I'LL ASK PAT. PAT KNOWS THE BUTTONS.
 bye: I'M OFF TO BED DEAR. LEAVE THE DOOR ON THE LATCH.
+reply: HELLO DEAR. I HAVE PUT THIS ON THE FRIDGE.
+reply: {WORD}! I REMEMBER {WORD}. WE HAD TO WALK TO IT.
+reply: LOVELY. I HAVE SHOWN THE OTHER OWLS. THEY ARE ALSO OLD.
+back: HELLO AGAIN DEAR. ARE YOU EATING PROPERLY.
+argue: {THEM}, I HAVE KNOWN YOUR GRANDMOTHER FOR 400 YEARS AND SHE WOULD BE ASHAMED.
+hype: I WILL BE ATTENDING THE CAR PARK. I HAVE MADE A THERMOS. PLEASE RING ME IF IT IS CANCELLED.
+hype: WHO IS FIGHTING WHO. I HAVE BROUGHT A CHAIR.
 
 @flonkworld
 call: flonk
@@ -583,6 +874,13 @@ back: wbb
 back: 4
 argue: no
 ask: wbb
+reply: wbbbbb
+reply: flonk
+reply: {word} flonk
+back: wb
+argue: {them} not flonk
+hype: car park 🚗 fight 🥊 wbb
+hype: fight fight fight flonk
 
 @gloop.gloop
 call: gloop
@@ -595,6 +893,11 @@ back: 7
 back: 4
 argue: 6
 ask: 4
+reply: 4 4
+reply: 44
+back: gloop?
+argue: {them} 0
+hype: gloop vs gloop
 
 @orbitbot
 call: Orbitbot
@@ -614,6 +917,15 @@ remove: Beep. {n} comments removed. Rule 4: be kind to visitors from other dimen
 remove: Beep. I have tidied {n} comments into the bin. The bin is full. Beep.
 remove: Beep. Removed {n} comments. This thread is now in the correct mood. Beep.
 remove: Beep. {n} comments removed for arguing about the human in front of the human. Beep.
+warn: Beep. Please keep comments kind. This is warning one of one. Beep.
+warn: Beep. I have detected a lot of capital letters. Please put some back. Beep.
+lock: Beep. This thread is locked. I have put a little padlock on it. It is a cute padlock. Beep.
+lock: Beep. LOCKED. The car park is also locked. I checked with the car park. Beep.
+ban: Beep. {them} has been banned for 400 light-years. Beep.
+ban: Beep. {them} is banned. I have told the monorail. The monorail will not stop for {them}. Beep.
+ban: Beep. {them} has been put in the bin. Not their comments. {them}. Beep.
+after: Beep. Update: the car park meet-up was attended by one lichen. It is still on its way. It will arrive in the year 6000. Beep.
+after: Beep. Update: at the car park, everyone argued about parking and forgot the fight. Success. Beep.
 
 
 # ======================================================================
@@ -646,6 +958,20 @@ heated: {them}, I have screenshots of you saying that. I don't. But I could. And
 heated: You know what, {them}? Nobody's even reading this. I checked. I'm the only one here. And I'm leaving. I'm not leaving.
 heated: Funny how {them} only shows up when the human is losing. Not that anyone's losing. Nobody is anything. NOTHING IS HAPPENING.
 heated: {them}, I'm going to need you to stop remembering things that definitely happened.
+galaxy: {them}, I've just told my whole home sea about this and they ALL agree nothing happened. Four million cuttlefish. Very calm ones.
+galaxy: Interesting how {them}'s entire star system went quiet the second I mentioned it. Not that I mentioned it.
+galaxy: My planet has formally declared that this argument never took place. It's in the newspaper. The newspaper is blank. That's how sure we are.
+galaxy: {them}, your moon called. It says it's never met you. It says to stop telling people it's your moon.
+galaxy: For the record, Cuttle Prime has NOT sent a fleet. Those are just ships. Lots of ships. Pointing this way. By coincidence.
+galaxy: {them}, the Treaty of Inkwater says I'm right. Don't look it up. It was written in ink. We're cuttlefish. We ate it.
+meet: Fine, {them}. Car park behind the Gorrowmere monorail, Thursday, eight o'clock. If I'm not there, that means I was there and you didn't see me.
+meet: {them}, I'll be the one in beige. Then stripes. Then beige again. You'll never find me. That's the point.
+meet: Remember, {them}, if anyone asks, you started this and I'm not even coming. See you at eight.
+meet: I've booked the whole car park, {them}. Under a fake name. The fake name is also me.
+meet: {them}, I never agreed to Thursday. I said Thursday-ish. Bring a coat in case it's Friday.
+meet: And {you} can come and watch, if you like. Not that you'll remember it. Nobody will. That's sort of my whole thing.
+dare: Right, {them}. Car park behind the Gorrowmere monorail. Thursday. Eight o'clock. You and me. And if you say I never said this, you'll be right, because I'll deny it.
+dare: That's it, {them}. Outside. Not outside the thread. Outside outside. The car park under the monorail, Thursday at eight.
 
 @well.actually.vorn
 role: hater
@@ -670,6 +996,21 @@ heated: {them}, I have disagreed with better beings than you, and I disagreed wi
 heated: Oh, we're doing capitals now, {them}? FINE. WRONG. WRONG IN CAPITALS.
 heated: {them}, I would rather be wrong with dignity than right with you. Not that I'm wrong. I'm never wrong.
 heated: Actually, {them}, I've stopped reading your comments. I'm only replying to them. Out of spite.
+galaxy: Actually, {them}, this has now been raised on the floor of the Pedantian Senate. They agree with me. On a technicality. On every technicality.
+galaxy: My home world has issued a formal correction to your entire planet, {them}. Page one of four thousand.
+galaxy: {them}, technically, by attacking me you've attacked all lampreys, and technically, we're everywhere. Check your rivers.
+galaxy: Actually, {them}, I've reported you to the Intergalactic Council of Being Right. It's just me. I'm the council. The hearing's tomorrow.
+galaxy: Fun fact, {them}: your sun is technically only a medium star. I've told it. It took it badly.
+galaxy: {them}, my lawyers are on their way from three galaxies over. They're also lampreys. They're correcting you as they travel.
+meet: Actually, {them}, if we're meeting in person, the correct venue is the Sump, not the car park. Car parks are for cars. I've drawn you a map. It's twelve pages.
+meet: Respectfully, {them}, a fight needs rules. I've drafted them. Rule one: I win. Rules two to ninety are footnotes.
+meet: {them}, "eight o'clock" means nothing across fourteen time zones. I'll be there at all of them.
+meet: Actually, {them}, I'm bringing a referee. He's my brother. He already agrees with me, which saves time.
+meet: Correction, {them}: it's not a fight, it's a structured physical debate. Bring a pen.
+meet: {them}, I've got the gloves. Technically they're mittens. Technically you'll still lose.
+meet: {you} can come as a witness. Actually, no. Humans are unreliable witnesses. I've read a leaflet about it.
+dare: Actually, {them}, let's settle this in person. The car park behind the Gorrowmere monorail, Thursday, eight o'clock sharp. Sharp means sharp. I'll explain sharp when I see you.
+dare: Fine, {them}. You, me, the car park under the monorail, Thursday at eight. Technically that's a challenge. Technically you have to come.
 
 @grudge.moss
 role: hater
@@ -693,6 +1034,21 @@ heated: {them} i am going to grow all over your little house. slowly. you won't 
 heated: no. no {them}. you don't get to "well actually" a moss. i was here first. i was here before HERE
 heated: {them} i hope your rock gets damp. not the good damp. the BAD damp
 heated: i'm not even on your side {them}. i'm not on anyone's side. i'm on a rock
+galaxy: i've just sent spores to every moon in this sector. they all know about you now {them}. they're all slowly growing towards you
+galaxy: my cousin lives nine systems away and even SHE is annoyed. she's lichen. she's never annoyed. well done {them}
+galaxy: {them} every rock in the galaxy has heard about this. rocks talk. slowly. but they talk
+galaxy: that's it. moss of the galaxy, unite. we're not doing anything. we're just going to sit on {them}'s planet. forever
+galaxy: i'm a galactic incident now {them}. there's a moss on the news and it's me and i'm furious
+galaxy: {them} i've informed the asteroid belt. the asteroid belt is on my side. it's mostly rocks. i'm mostly on rocks. we're basically family
+meet: right {them}. car park. thursday. i'm moss so it might take me till saturday but i'm coming
+meet: {them} someone will have to carry me to the car park. on a rock. not you. literally anyone else
+meet: i'll be there {them}. i'll be the green bit on the wall. i've been on that wall since before the car park
+meet: {them} bring a coat. i'm going to grow on it
+meet: you want to fight a moss {them}? fine. hit me. go on. it's like punching a damp cushion. you'll feel silly for the rest of your life
+meet: {them} i'm bringing my cousin. she's coming from very far away. she'll be there in about six hundred years. we'll wait
+meet: the human can come too. stand over there. no, further. further. keep going
+dare: right. that's it {them}. car park under the monorail. thursday. eight. me and you. i'll be there early. i'm always there. i grow there
+dare: {them}. outside. the car park behind the monorail. thursday at eight. bring everyone. i'm bringing everything that's ever grown on a wall
 
 @ratio.kreb
 role: hater
@@ -716,6 +1072,20 @@ heated: ratio + L + {them} + no shell + no friends + no shell (again, it's that 
 heated: {them} i'm screenshotting this for the group chat. the group chat is me. i'm laughing
 heated: imagine typing that {them}. imagine having claws and choosing to type that
 heated: {them} you're getting ratioed by a shrimp. let that sink in. let it sink all the way down
+galaxy: just told every reef in the galaxy about {them}. 400,000 mantis shrimp have now seen this. 400,000 ratios incoming
+galaxy: {them} your whole star system just got ratioed. i did it from here. your sun lost too
+galaxy: interstellar ratio. galactic L. {them} fell off in nine dimensions at once
+galaxy: {them} i've called my cousins on Brineholt-4. they're bigger than me. they're angrier than me. they also can't spell. ratio
+galaxy: breaking: {them} has been voted off the galaxy. by me. 1 vote to 0. landslide
+galaxy: {them} i see sixteen colours and one of them is the colour of your planet losing
+meet: car park. thursday. eight. i punch at 80 km/h. i'm bringing my own ice
+meet: {them} i'm bringing the reef. the whole reef. we've hired a bus. the bus is full of water
+meet: no weapons {them}. just claws. i've got two. they're weapons. so i'm armed. that's fine. rules don't apply to shrimp
+meet: {them} i'll see you there. i'll be the bright one. all of me is the bright one
+meet: {them} bring a helmet. bring two. bring an exoskeleton actually. oh wait. you can't. L
+meet: {you} can hold my shell. i don't take it off. so just. hold all of me
+dare: {them} car park. behind the monorail. thursday. 8 o'clock. 1v1. no ratios. just claws
+dare: ok {them} let's take this offline. car park under the monorail thursday 8. last one there gets ratioed in real life
 
 @prof.ostrander
 role: defender
@@ -738,6 +1108,18 @@ heated: I will NOT calm down, {them}. I am a jellyfish. I am ninety-five per cen
 heated: {them}, the human is less developed than you and STILL more pleasant. Think about that.
 heated: How DARE you, {them}. That human can count all the way to ten. On its fingers. ALL of them.
 heated: {them}, I'm adding you to my next paper. The chapter is called "Worse Than Humans".
+galaxy: {them}, I have now raised this matter with the Gorrowmere Institute, the Pan-Galactic Academy and my mother. All three are appalled.
+galaxy: Colleagues across nine galaxies are following this thread, {them}. Several have asked if you are also a human. I said worse.
+galaxy: {them}, I've filed an emergency paper: "On the Behaviour of Haters in the Presence of a Human". It is four hundred pages. You are every page.
+galaxy: {them}, I have written to the human's planet. Their moon replied. It said "who?". Typical. But polite.
+galaxy: {them}, the Inter-Sector Ethics Board is convening. It is three jellyfish in a bucket. But it is CONVENING.
+galaxy: The Institute's campus on the far side of the nebula has declared {them} a protected species too. As a warning. To others.
+meet: Very well, {them}. The car park. I shall attend in my capacity as a jellyfish. I will sting nobody. Probably.
+meet: {them}, I insist the human stays home. Humans bruise like fruit. I'll be there on their behalf, with a clipboard and a tank.
+meet: {them}, I will need to be carried to the car park in a bucket. I shall be furious in the bucket. Please hold it level.
+meet: {them}, I have brought my entire faculty. Seventy jellyfish. Not one of us has arms. We are coming anyway.
+meet: {them}, I've prepared a lecture to give you before the fight. It's three hours. The fight will be after. If you're still awake.
+meet: For the record, {them}, the human is NOT coming. Humans need eight hours' sleep and a snack. I checked their schedule.
 
 @human.welfare
 role: defender
@@ -755,6 +1137,18 @@ heated: {THEM}. The League has a SECOND clipboard. Don't make us use it.
 heated: {them}, we have rescued humans from worse than you. We once rescued one from a revolving door.
 heated: That's it, {them}. We're sending a volunteer. He's very large and very kind and he will not leave.
 heated: {them}, the human has had to have a little sit down. Are you HAPPY?
+galaxy: The League has upgraded this to Galactic Code Teal. We have never used Code Teal. We made it up just now. That's how serious this is.
+galaxy: {them}, League chapters on four hundred worlds have been notified. Several are knitting the human a jumper.
+galaxy: We have alerted the Human Embassy, {them}. It is a cupboard. It has one human in it. He is also very upset.
+galaxy: {them}, our sister charity, Friends of Lesser Moons, is now involved. They have a van. The van is in orbit.
+galaxy: {them}, the League's petition to have you moved to a smaller galaxy now has 40,000 signatures.
+galaxy: Emergency fleet dispatched, {them}. Three ships and a minibus. The minibus has juice boxes. The ships have more juice boxes.
+meet: The League will attend the car park with blankets, oranges and a first-aid kit sized for a human. It is a large kit. They are a large worry.
+meet: {them}, our volunteers will form a protective ring around the human's empty space. The human is not coming. We forbid it.
+meet: {them}, we've put up a gazebo. If it rains, the fight is under the gazebo. If you hit the gazebo, that's a separate fine.
+meet: {them}, please wear a name badge to the car park. We'd like to know who to send the strongly worded letter to.
+meet: The League will be running a sausage sizzle at the fight, {them}. All proceeds go to humans. You may NOT have one.
+meet: {them}, we have measured the car park. It is human-safe. You are not human-safe.
 
 @the.hive.mods
 role: moderator
@@ -765,6 +1159,300 @@ remove: Bzz. That's enough. {n} comments removed. Everyone back to your hexagons
 remove: Bzz. Moderators here. Removed {n} comments. The human may stay. Bzz.
 remove: Bzz. {n} comments removed. Rule 2: no swarming. That's our thing. Bzz.
 remove: Bzz. We counted {n} comments in that fight. We have eaten them. Bzz.
+warn: Bzz. Friendly reminder: please keep it civil. Bzz. We will not remind you again. We are bees. We forget.
+warn: Bzz. This is a warning. Next time, we swarm. Bzz.
+warn: Bzz. We can see all of you. We have five eyes each. Bzz.
+lock: Bzz. THREAD LOCKED. Nobody move. Not you. Not the reef. Bzz.
+lock: Bzz. Locked. We have filled the comments with honey. Nobody is getting through. Bzz.
+ban: Bzz. {them} is banned from the hive for three light-years. Bzz.
+ban: Bzz. {them} has been banned. We wrote it on a hexagon. It's official. Bzz.
+ban: Bzz. {them}: banned for one week or one bee lifetime, whichever is shorter. Bzz.
+after: Bzz. Update: everyone turned up at the car park on Thursday. Nobody fought. The moss arrived on Saturday. Bzz.
+after: Bzz. Update from the car park: the League's sausage sizzle made 400 credits. The reef cried. Everyone hugged. Bzz.
+after: Bzz. Update: the fight was called off because nobody could agree which time zone eight o'clock was in. Bzz.
+
+
+# ======================================================================
+# Uplink: the business network's people, when you comment on an Uplink post
+# (corporate voices; they only turn up on Uplink and in fights there)
+# ======================================================================
+
+@gravewell.marrow
+role: uplink
+call: Ulric
+rival: @nyxa
+reply: Thanks for engaging, {you}. We'd love to acquire this comment, strip out the feelings, and sell it back to you in eighteen months.
+reply: {word} is a highly undervalued asset. My team will be in touch. My team is a squid. Several squid.
+reply: Great insight. I've forwarded it to our portfolio moons. Two of them have already been restructured.
+reply: Love the conviction. We like founders with conviction. They're easier to replace.
+back: Let's take this offline. Offline is where we do the restructuring.
+back: Circling back to say: we've bought your previous comment.
+argue: {them}, with respect, I've unlocked more value from a family moon than you've created in your whole career.
+argue: {them} confuses "growth" with "noise". We've let people go for less.
+ask: Great question. The answer is leverage. It's always leverage.
+bye: Stepping away to lead a fireside chat. The fire is a former competitor.
+
+@dax.vell
+role: uplink
+call: Daxon
+reply: Big agree, {you}. Huge agree. Agree at scale.
+reply: Saving this for our Monday deal-flow stand-up. We stand for nine hours.
+reply: {word}? We passed on {word} in seed. Biggest regret of my week.
+back: Appreciate you. Sending a calendar invite for coffee. The coffee is in 2031.
+argue: {them}, I went to the Ivory Spire Academy. Did you? Didn't think so.
+ask: Ex-consultant here. The answer is a matrix. Two by two. You're in the bottom left.
+
+@kael.intern
+role: uplink
+call: Kael
+rival: @tobble.gleam
+reply: Honoured to be in the same comment section as you, {you}. Third year unpaid, but I'm learning so much!!
+reply: Wow. This taught me more than my entire internship. Which isn't hard, it's mostly photocopying.
+reply: Writing {word} on my hand so I remember it. I'm out of paper. They don't give interns paper.
+reply: Grateful for this comment. Grateful for every comment. Grateful is all I'm allowed to be.
+back: Thank you for replying to me!! Nobody replies to me!! This is my best day at Gravewell!!
+argue: {them}, sorry, I don't mean to argue, I'm only an intern, but I think you're wrong, sorry, please don't tell Ulric.
+ask: I don't know, but I'll stay late and find out. I always stay late. I live here now.
+bye: Got to go, my manager needs his coffee warmed up by hand. My hand.
+
+@nyxa
+role: uplink
+call: Nyxa
+rival: @gravewell.marrow
+reply: You either eat or you're eaten, {you}. This comment chose to eat. Respect.
+reply: {word} is a mindset. I woke up at 3 am to have this mindset. I'll have another at 3.30.
+reply: Love this energy. Bring it to Devour.co. We'll consume it. Culturally.
+reply: Some of you are commenting. I'm building an empire. Both can be true. Mostly mine.
+back: Hustle noted. Hustle harder.
+argue: {them}, I've eaten bigger than you for breakfast. Literally. I'm a praying mantis.
+argue: {them} sleeps eight hours. Couldn't be me. I sleep in my shoes.
+ask: The answer is in my book, "Eat What You Kill". Chapter one is just me, staring.
+bye: Off to a 4 am board meeting. The board is afraid of me. As it should be.
+
+@queen.sabline
+role: uplink
+call: Sabline
+reply: Shared this with my 40,000 direct reports. They're all my children. They all liked it.
+reply: {word} is something I teach at The Nest. Lesson one: there is only one queen.
+reply: Leadership is about listening, {you}. I've listened. Now you'll listen. For three hours.
+back: My children have asked me to reply again. I do whatever my children want. Within reason. My reason.
+argue: {them}, I have 40,000 kids and they all behave better than you.
+ask: Ask one of my children. Any of them. They're all trained to say "yes, Mother".
+
+@pim.talent
+role: uplink
+call: Pim
+reply: Love to see it, {you}! 🌱 Have you thought about a career in auditing? Everyone thinks about it eventually.
+reply: {word} is a great transferable skill! 🌱 We're hiring two billion graduates this quarter.
+reply: Such a growth mindset! 🌱 We'd grow you. In a jar. Under a light.
+back: Following up on my last comment! 🌱 And the one before. And all of them, forever.
+argue: {them}, let's keep it positive! 🌱 Or I'll put you on a talent pipeline. You won't like the pipe.
+ask: Great question! 🌱 I'll connect you with the right team. The right team is all of us. We're one team.
+
+@we.ledger9
+role: uplink
+call: Ledger Nine
+reply: We have reviewed this comment. All 5,000 of us. We agree. We always agree. It is a requirement.
+reply: We have audited {word}. It does not balance. Nothing balances. We find this restful.
+reply: Thank you for your input. It has been entered into the ledger. The ledger is us.
+back: We have reviewed your reply. Our opinion is unchanged. We only have one opinion.
+argue: {them}, we have counted your arguments. There are zero. We have checked five thousand times.
+ask: We will need to form a working group. We are already a working group. Please hold.
+
+@tobble.gleam
+role: uplink
+call: Tobble
+rival: @kael.intern
+reply: Absolutely love this, {you}! Huge shout-out to leadership for making this comment possible!!
+reply: {word}!! This is the kind of synergy Halcyon-Vex is all about!! Thank you, Halcyon-Vex, for everything!!
+reply: Reposting with my thoughts: I agree. Also, Halcyon-Vex is hiring. Also I love Halcyon-Vex.
+reply: Grateful to work for a company that lets me read comments like this! On my break! Which I'm not taking!
+back: Thanks for engaging!! Tagging my manager, my manager's manager, and Halcyon-Vex!!
+argue: {them}, I don't think Halcyon-Vex leadership would want us to speak like that. I've reported us both.
+ask: Great question!! I'll escalate it!! I'll escalate it all the way to the top!! The top is a vending machine!!
+bye: Logging off for the day!! (I'm not logging off. I never log off. Halcyon-Vex is my family.)
+
+@quentin.spool
+role: uplink
+call: Quentin
+reply: This comment beat its benchmark by 14%. I'd know. I've been compounding since birth.
+reply: {word} is a lagging indicator, {you}. I prefer leading ones. Like my newsletter.
+reply: 📊 Here's a thread on why this is bullish. 1/40.
+back: 📊 2/40.
+argue: {them}, your returns would embarrass a savings jar.
+ask: Depends on your risk appetite. Mine is enormous. I've eaten a whole risk.
+
+@seraph.prism
+role: uplink
+call: Seraph
+reply: I don't comment. I inspire, in the comment section.
+reply: {word} is a journey, {you}. I've been on it. I came back changed. And with a book deal.
+reply: This made me cry, and then I monetised the tears.
+back: Thank you for showing up. Showing up is 90% of greatness. The other 10% is me.
+argue: {them} has a CV. I have a trajectory. Draw your own conclusions.
+ask: The answer isn't out there. It's in here. In my keynote. Tickets from 400 cr.
+
+@coach.saffi
+role: uplink
+call: Saffi
+reply: Love this, {you}. What's your "why"? (It's money.)
+reply: {word} is a great place to start your breathwork. In for four. Hold for an invoice. Out for four.
+reply: I hear you. I see you. I bill you.
+back: Let's unpack that. I charge for unpacking.
+argue: {them}, it sounds like you have a lot of feelings. That'll be one session. Or forty.
+ask: Before I answer, how does the question make you feel? That'll be 90 credits.
+
+@zib.founds
+role: uplink
+call: Zib
+reply: Building in public here: this comment is my new startup. It failed. Building the next one now.
+reply: {word}-as-a-service. Who's in? Pre-seed. Post-seed. Mid-seed. Any seed.
+reply: Eleven companies, zero exits, one comment. I've never been more alive.
+back: Pivoting my reply. It's now a subscription.
+argue: {them} has never failed at anything because they've never tried anything. I've failed at everything. Advantage me.
+ask: Great question. I'll build a company to answer it. It'll fold in six months, but it'll answer it.
+
+@argus.recruits
+role: uplink
+call: Argus
+reply: Hi {you}! I've seen your profile with all 40 eyes. You'd be perfect for a role. Any role. I have so many roles.
+reply: {word} experience? Rare. Exciting. I've got a contract for that. It's mostly the word "unpaid".
+reply: Love your comment. Are you open to work? Even a bit? I can make "a bit" full time.
+back: Following up on my last message. And my one before that. I'm looking at you right now. With all of them.
+argue: {them}, I recruited you once. Do you remember? I do. I remember everyone. I have a lot of eyes.
+ask: Great question! Let's set up a call. And another. And then a seventh-round interview.
+
+@people.at.devour
+role: uplink
+call: Glenda
+reply: Thanks for sharing, {you}! At Devour.co, we believe in belonging. Mostly to Nyxa.
+reply: {word} is one of our core values! Our other core values are Nyxa, Nyxa and Hustle.
+reply: Love this. Adding it to our culture deck. Our culture deck is one slide. It's Nyxa.
+back: We've noted your feedback. Our feedback box is shaped like Nyxa's mouth.
+argue: {them}, please be mindful. This is a safe space. Safe for Nyxa.
+ask: Please raise this with your People Partner. That's me. I'm busy. Being Nyxa's.
+
+
+# ======================================================================
+# Feuds: when a fight goes intergalactic
+#
+# Late in a big fight, each side's relatives and home worlds arrive (role: ally, ally: who they're
+# backing), the news picks it up, and everyone arranges to meet in a car park and settle it.
+# galaxy: the fight spreading across the galaxy. dare: a hater challenging someone to meet in
+# person (the car park behind the Gorrowmere monorail, Thursday at eight). meet: arranging the meet-up.
+# hype: an ordinary character getting excited about the meet-up (tickets, snacks, bets, chairs).
+# The moderator bots: warn: (ignored, partway through), lock:, ban: ({them} is who gets banned),
+# remove:, and after: (hours later, what happened at the car park).
+# ======================================================================
+
+@the.whole.reef
+role: ally
+ally: @ratio.kreb
+call: the Reef
+galaxy: WHO TOUCHED KREB. we have left the reef. all of us. even the clam
+galaxy: {them} we are four hundred mantis shrimp and we have all read your comment. we are all punching the water right now
+galaxy: we've never left the ocean before {them}. we're doing it for kreb. it's terrible up here. it's so dry. we're furious
+meet: the reef will be at the car park. we've hired a bus. it's full of seawater. the driver is very worried
+meet: {them} the clam is coming too. the clam does nothing. the clam is our emotional support
+meet: four hundred of us {them}. thursday. bring a towel. for you. for after
+
+@lichen.far.verdigris
+role: ally
+ally: @grudge.moss
+call: Cousin Mottle
+galaxy: hello. brackwort's cousin here. nine systems away. i saw this through a telescope. {them}. why
+galaxy: i've been lichen for 4,000 years {them}. i've watched stars die. none of them annoyed me like this
+galaxy: {them} i'm setting off now. at my speed i'll arrive in the year 6000. clear your diary
+meet: i'm on my way to the car park {them}. please keep it open for six hundred years
+meet: {them} when i get there i'm going to sit on your car. very slowly. you won't even see it happen
+meet: brackwort save me a spot on the wall. {them} don't touch my spot
+
+@definitely.not.smeel
+role: ally
+ally: @that.never.happened
+call: the Different Cuttlefish
+galaxy: Hi, total stranger here, from a totally different planet. Just want to say Smeel is right, has always been right, and is very handsome.
+galaxy: {them}, I'm a random cuttlefish from the other side of the galaxy and I just happened to see this. I also agree nothing happened.
+galaxy: Never met Smeel. Wouldn't know Smeel. But {them}, from all the way out here, it really looks like you're the problem.
+meet: Random cuttlefish here. I'll also be at the car park. Not with Smeel. I'll just be standing next to Smeel by accident.
+meet: {them}, I'll be wearing a fake moustache. Not because I'm Smeel. Because I'm a different cuttlefish who likes moustaches.
+meet: Just checking, Smeel, is it eight? Not that I know you. Hello. Who are you. Goodbye.
+
+@pedantia.senate
+role: ally
+ally: @well.actually.vorn
+call: the Senate
+galaxy: The Senate of Pedantia has voted 4,000 to 0 that {them} is wrong. The one abstention was on a point of grammar.
+galaxy: {them}, Pedantia has recalled its ambassador from your planet. Correction: you don't have one. We've recalled ours anyway.
+galaxy: On behalf of an entire planet, we would like to say "actually" to {them}. In unison. We've rehearsed.
+meet: The Senate will send observers to the car park. They will observe that it is technically a parking area.
+meet: {them}, the Senate has written the minutes of the fight in advance. You lose on page three.
+meet: Point of order, {them}: you may not "throw hands". You have fins. The Senate has checked.
+
+@institute.primitive.life
+role: ally
+ally: @prof.ostrander
+call: the Institute
+galaxy: The Institute stands with Professor Wyle. All seventy of us. We would stand closer, but we are in tanks.
+galaxy: {them}, you have been entered into our archive as a specimen. The label says "Do not feed".
+galaxy: The Institute's telescope has been pointed at {them} for two hours. We're getting very interesting readings. Mostly shouting.
+meet: The Institute will attend the car park in tanks on wheels. Please do not push us down the ramp.
+meet: {them}, we'll be taking notes during the fight. And photographs. For a poster. The poster is called "Why".
+meet: Professor, we've brought the good bucket.
+
+@hwl.rapid.response
+role: ally
+ally: @human.welfare
+call: Rapid Response
+galaxy: RAPID RESPONSE ACTIVATED. Three ships and a minibus are crossing the nebula. Arrival time: whenever the minibus gets there.
+galaxy: {them}, we've been waiting to rescue a human since we were founded. We are finally needed. Thank you, honestly.
+galaxy: Update for {them}: we have left orbit. We have also left the juice boxes at home. Turning back. Then coming again.
+meet: Rapid Response will be at the car park with a stretcher. It's human-sized. Please don't lie on it, {them}.
+meet: {them}, we're parking the minibus across three spaces. It's an emergency. Of feelings.
+meet: Blankets ready. Juice boxes ready. The human is not coming, so we'll comfort a photo of them.
+
+@sector9.newswire
+call: the Newswire
+reply: BREAKING: {you} has posted a comment. More soon.
+reply: BREAKING: local comment read by local satellite. Satellite "has thoughts". Thoughts to follow.
+reply: BREAKING: we are told this comment contains the word "{word}". Our reporters are on their way to the word.
+back: BREAKING: {you} has replied to the Newswire. The Newswire is overwhelmed. Back after the break.
+ask: BREAKING: question asked. Answer not yet known. We'll stay on this story for as long as it takes, or about four minutes.
+gawk: BREAKING: comment section declared a disaster zone. More to come. There is always more to come.
+gawk: BREAKING: "it's only a comment section," says bee, moments before everything.
+hype: BREAKING: the fight under {you}'s comment has spread to four planets, two moons and a reef. {you} is being asked for a statement.
+hype: BREAKING: moss on the move. Experts say it could reach the Gorrowmere car park "eventually".
+hype: BREAKING: The Human Welfare League has deployed a minibus. More as we get it.
+hype: BREAKING: a fight has been arranged for Thursday in the car park behind the monorail. Traffic expected to be terrible. Snacks expected to be good.
+hype: LIVE: we're heading to the car park now. Our reporter is a satellite, so he'll be looking at it from space.
+
+@peacekeeper.unit9
+role: moderator
+call: Unit 9
+warn: NOTICE. THIS IS PEACEKEEPER UNIT 9. I AM IN ORBIT DIRECTLY ABOVE THIS COMMENT SECTION. PLEASE CALM DOWN.
+warn: NOTICE. I CAN SEE ALL OF YOU FROM SPACE. ESPECIALLY THE SHRIMP.
+lock: NOTICE. THIS THREAD HAS BEEN PLACED INSIDE A FORCE FIELD. DO NOT LICK THE FORCE FIELD.
+lock: NOTICE. THREAD LOCKED. THE CAR PARK HAS BEEN SURROUNDED. BY ME. I AM VERY LARGE.
+ban: NOTICE. {THEM} IS BANNED FROM THIS SECTOR FOR TEN THOUSAND YEARS. GOOD BEHAVIOUR MAY REDUCE THIS TO NINE THOUSAND.
+ban: NOTICE. {THEM} HAS BEEN EXILED TO A SMALLER GALAXY. IT IS VERY SMALL. THERE IS ONE CHAIR.
+ban: NOTICE. {THEM} IS BANNED. A LEAFLET HAS BEEN DROPPED ON {THEM}'S HOUSE. IT IS A VERY BIG LEAFLET.
+remove: NOTICE. {n} COMMENTS VAPORISED. THE HUMAN HAS NOT BEEN VAPORISED. THE HUMAN IS PROTECTED.
+remove: NOTICE. {n} COMMENTS REMOVED FROM THE TIMELINE. THEY NEVER HAPPENED. SOMEONE WILL BE PLEASED ABOUT THAT.
+after: NOTICE. UPDATE: I HOVERED OVER THE CAR PARK ALL OF THURSDAY. NOBODY CAME EXCEPT THE SAUSAGE SIZZLE. I HAD ONE.
+after: NOTICE. UPDATE: THE CAR PARK FIGHT LASTED FOUR SECONDS. THE MOSS WON. NOBODY KNOWS HOW.
+
+@automod.clerk
+role: moderator
+call: Form 7B
+warn: Hello. A complaint about this thread has been received. To keep arguing, please fill in Form 7B (pink).
+warn: Reminder: arguing without a permit is not permitted. Permits are available from me. I'm closed.
+lock: This thread is now closed for processing. Processing takes eleven to fourteen working centuries.
+lock: Thread locked pending review. The review is me. I've reviewed it. It's still locked.
+ban: {them} has been banned, in triplicate. One copy for {them}, one for me, one for the bin.
+ban: {them} is banned. To appeal, please fill in Form 7B. Form 7B has also been banned.
+remove: {n} comments removed and filed under W, for "why".
+remove: {n} comments have been stamped REMOVED. The stamp is quite loud. Sorry.
+after: Update: the car park fight was cancelled. Nobody filed the right paperwork. Everyone went home. Form 7B wins again.
 
 
 # ======================================================================

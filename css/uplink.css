@@ -317,3 +317,15 @@
 .up-lock { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; font: 12.5px/1.4 var(--type);
   color: var(--ink); background: rgba(0,0,0,.28); border: 1px solid var(--up-line); }
 .up-lock svg { width: 18px; height: 18px; flex: none; color: var(--psy2); }
+
+/* comments on an Uplink post: a dark sheet (like the Signal viewer) with the post at the top and the usual comment section below */
+.up-talk-sheet { width: min(640px, calc(100% - 24px)); background: linear-gradient(color-mix(in srgb, var(--bg) 88%, transparent), var(--bg)), var(--marble) center / cover, var(--bg); color: var(--ink); }
+.up-talk-sheet .sheet-head { border-bottom-color: var(--line); }
+.up-talk-sheet .icon-btn { color: var(--ink); }
+.up-talk-post { display: flex; gap: 10px; align-items: flex-start; padding: 4px 0 12px; border-bottom: 1px solid var(--line, rgba(0,0,0,.15)); }
+.up-talk-post b { display: block; }
+.up-talk-post small { display: block; opacity: .7; font-size: 12px; line-height: 1.3; }
+.up-talk-post p { margin: 6px 0 0; font-size: 14px; line-height: 1.4; }
+.avatar.hs-av { background: none; overflow: hidden; padding: 0; }
+.avatar.hs-av > svg { display: block; width: 100%; height: 100%; }
+.talk .avatar.hs-av svg.hs { stroke: rgba(25,18,12,.5); stroke-width: .5; }

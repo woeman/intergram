@@ -35,7 +35,7 @@ function route() {
   if (active === 'forum') showForum(rest);
   if (active === 'market') showMarket(rest);
   if (active === 'feed') { document.title = 'Intergram'; feedShown(); if (rest[0] === 'p') openFromLink(rest); }
-  if (active === 'work') showUplink(); else stopUplink();
+  if (active === 'work') showUplink(rest); else stopUplink();
   if (active === 'drift') { document.title = `${t('Drift')} · Intergram`; startDrift(); } else stopDrift();
   window.scrollTo(0, scrolls[lastHash] || 0);
 }
