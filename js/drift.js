@@ -653,7 +653,8 @@ const KINDS = ['fleet', 'asteroids', 'station', 'comet', 'whale', 'postcards', '
 const FIXED = { '0,0': 'fleet', '1,0': 'asteroids', '-1,0': 'postcards', '0,-1': 'whale', '1,1': 'station', '-1,1': 'diner',
   '0,1': 'comet', '-1,-1': 'blackhole', '1,-1': 'koi', '2,0': 'diner', '-2,0': 'wormhole', '0,2': 'giant', '0,-2': 'suncage',
   '-2,1': 'cassette', '2,-1': 'wormhole', '-1,2': 'koi', '2,1': 'blackhole' };
-const NAMES = ['Marrowgate', 'Pennywhistle', 'Quorra', 'Oblong', 'Fitch', 'Unwin', 'Ord', 'Vale', 'Gorrow', 'Brine'];
+const NAMES = ['Marrowgate', 'Pennywhistle', 'Quorra', 'Oblong', 'Fitch', 'Unwin', 'Ord', 'Vale', 'Gorrow', 'Brine',
+  'Medlar', 'Porrick', 'Velm', 'Tarn', 'Mire', 'Coil', 'Ambrose', 'Hallidane', 'Sump', 'Dust'];
 
 function pieceAt(cx, cy) {
   const r = rng(seedOf(cx, cy, 11));
@@ -666,22 +667,42 @@ function pieceAt(cx, cy) {
 }
 
 // A place name and a line underneath, shown as a caption card as you pass.
+// Each kind of sight has a few lines; the same place always gets the same one.
 function label(p) {
   const r = rng(p.seed), n = NAMES[Math.floor(r() * NAMES.length)], k = 1 + Math.floor(r() * 900);
+  const pick = list => list[Math.floor(r() * list.length)];
   return {
-    fleet: [tr('The {n} Reach', { n }), tr('A fleet skirmish. Nobody is winning.')],
-    asteroids: [tr('Field {k}', { k }), tr('Asteroids. The rocks will move for you.')],
-    station: [`${n.toUpperCase()}-${k}`, tr('Derelict station. Closed for renovations since forever.')],
-    comet: [tr('Comet {n}', { n }), tr('Passing through, as usual.')],
-    whale: [tr('The Big Quiet'), tr('A very large whale. It is not bothered by you.')],
-    postcards: [tr('Dead Letter Drift'), tr('Lost postcards. Tap one to read it.')],
-    blackhole: [tr('{n} Deep', { n }), tr('A black hole. Even the light here has given up.')],
-    wormhole: [tr('The Plughole'), tr('A wormhole. It goes somewhere. Nobody has come back to say where.')],
-    koi: [tr('Twin Koi'), tr('Two fish, circling each other since before the stars.')],
-    giant: [tr('The Sleeper'), tr('Something very old is dreaming here. Fly quietly.')],
-    suncage: [tr('The Lantern'), tr('Someone built a cage around a star. Nobody knows who, or why.')],
-    cassette: [tr('Side B'), tr('A lost mixtape, still rewinding after all these years.')],
-    diner: [tr('The Last Stop'), tr('A diner on a rock. Open all night, every night, forever.')],
+    fleet: [tr('The {n} Reach', { n }), pick([tr('A fleet skirmish. Nobody is winning.'), tr('Two fleets, one disagreement. It started over parking.'),
+      tr('A battle that has been going since before the ceasefire. Nobody told them.'), tr('The Ember fleet and the Tide fleet. Both claim this bit of nothing.'),
+      tr('Shots fired. Mostly at the scenery.')])],
+    asteroids: [tr('Field {k}', { k }), pick([tr('Asteroids. The rocks will move for you.'), tr('A field of rocks with very good manners.'),
+      tr('Each of these rocks has a name. Ysolde named most of them.'), tr('Loose rubble from a moon that tried too hard.'),
+      tr('Mind the big one. It is fine. It is just big.')])],
+    station: [`${n.toUpperCase()}-${k}`, pick([tr('Derelict station. Closed for renovations since forever.'), tr('Last inspected in 2911. Failed on biscuits.'),
+      tr('A research station. The research was about naps.'), tr('The lights are still on. Nobody pays the bill.'),
+      tr('Someone left the kettle on board. It is still warm.')])],
+    comet: [tr('Comet {n}', { n }), pick([tr('Passing through, as usual.'), tr('Running late. It always is.'),
+      tr('Last seen over Gorrowmere. Next seen whenever it likes.'), tr('Possibly a bowling ball from Medlar Lanes.'),
+      tr('Make a wish. It is not listening, but make one.')])],
+    whale: [tr('The Big Quiet'), pick([tr('A very large whale. It is not bothered by you.'), tr('It has been swimming here since before swimming.'),
+      tr('Somewhere inside it, a lamp is on. Somebody lives there.'), tr('It sings once a century. You just missed it.'),
+      tr('The whale has seen many travellers. It remembers none of them fondly or otherwise.')])],
+    postcards: [tr('Dead Letter Drift'), pick([tr('Lost postcards. Tap one to read it.'), tr('Post that never arrived. Tap one; it is yours now.'),
+      tr('Postcards from the 6.40, still looking for an address. Tap to read.'), tr('Wish you were here. Somebody was. Tap one.')])],
+    blackhole: [tr('{n} Deep', { n }), pick([tr('A black hole. Even the light here has given up.'), tr('Everything goes in. The Archive would like a copy first.'),
+      tr('Do not lean over the edge. Several people have.'), tr('The quietest place in the sky. It is very good at listening.')])],
+    wormhole: [tr('The Plughole'), pick([tr('A wormhole. It goes somewhere. Nobody has come back to say where.'), tr('Possibly a shortcut to the away ground. Dennis took it once.'),
+      tr('It hums in a key nobody has named.'), tr('Out the other side is either next week or Tuesday.')])],
+    koi: [tr('Twin Koi'), pick([tr('Two fish, circling each other since before the stars.'), tr('They have never once caught up. They are not trying to.'),
+      tr('One is a little faster. The other has never mentioned it.')])],
+    giant: [tr('The Sleeper'), pick([tr('Something very old is dreaming here. Fly quietly.'), tr('It has been asleep since the Second Comma. Let it lie.'),
+      tr('If it wakes up, it will want breakfast. Fly on.')])],
+    suncage: [tr('The Lantern'), pick([tr('Someone built a cage around a star. Nobody knows who, or why.'), tr('A star kept like a night light. It seems content.'),
+      tr('The cage has a little door. Nobody has the key. Doreen might.')])],
+    cassette: [tr('Side B'), pick([tr('A lost mixtape, still rewinding after all these years.'), tr('The good side. It came out of the box and kept going.'),
+      tr('Somebody wind it back with a pencil. Gently.')])],
+    diner: [tr('The Last Stop'), pick([tr('A diner on a rock. Open all night, every night, forever.'), tr('Cherry pie, never the apple. The booth by the window is taken.'),
+      tr('Coffee adequate. Wallpaper on fire. Two stars.'), tr('The waiter has been pouring the same tea since 2840.')])],
   }[p.kind];
 }
 
