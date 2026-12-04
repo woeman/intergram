@@ -268,24 +268,43 @@ function guestHTML() {
 
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
+// Posts seen on earlier visits, most recent first. A new visit starts with posts that aren't on
+// this list, then the ones seen longest ago, so the feed never opens on the same post twice.
+let seen = null;
+function markSeen(id) {
+  seen ||= [];
+  const i = seen.indexOf(id);
+  if (i >= 0) seen.splice(i, 1);
+  seen.unshift(id);
+  seen.length = Math.min(seen.length, Math.max(8, data.posts.length - 12));
+}
+function freshFirst(list) {
+  seen = (load('upSeen', []) || []).filter(id => typeof id === 'string');
+  const age = new Map(seen.map((id, i) => [id, i]));
+  return list.map((p, i) => ({ p, k: age.has(p.id) ? 1e6 - age.get(p.id) : i - 1e6 })).sort((a, b) => a.k - b.k).map(x => x.p);
+}
+
 function nextBatch() {
   const out = [];
   for (let i = 0; i < BATCH; i++) {
     if (!queue.length) {
       queue = shuffle(data.posts);
-      if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
+      if (!shown) queue = freshFirst(queue);                     // a new visit opens on posts you haven't seen lately
+      else if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
     }
     // keep the same author from posting twice in a row
     const lastBy = data.posts.find(x => x.id === lastId)?.by;
     const k = queue.findIndex(x => x.by !== lastBy);
     const post = queue.splice(k > 0 ? k : 0, 1)[0];
     lastId = post.id;
+    markSeen(post.id);
     out.push(postHTML(post));
     shown++;
     if (shown % 10 === 4) out.push(peopleHTML());
     if (shown % 12 === 8) out.push(`<div class="up-inline-news">${newsHTML()}</div>`);
   }
   feedEl.insertAdjacentHTML('beforeend', out.join(''));
+  save('upSeen', seen);
   for (const v of feedEl.querySelectorAll('.up-video:not([data-watched])')) watchVideo(v);
 }
 
@@ -430,7 +449,10 @@ const baseOf = post => {
     votes: 3 + hash(post.id + key) % 400, replies: (c.replies || []).map((r, j) => one(r, key + '.' + j)) });
   return (post.comments || []).map((c, i) => one(c, String(i)));
 };
-const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell'];
+const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell',
+  '@grakk.unbowed', '@hustle.hen', '@lex.carapace', '@drones.local40k', '@tamsin.agrees', '@osric.bmt', '@nana.porrick', '@quiet.mopsy', '@spore.intern', '@dunmore.pike',
+  '@tabby.lattice', '@vorlax.hoard', '@brevin.loop', '@glacia.mor', '@krill.collective', '@oubliette.hr', '@baron.vellum', '@prompt.goblin', '@ambassador.oom', '@burnout.bea',
+  '@augustus.slyme', '@recruitbot.7', '@doris.drifte', '@mira.ledge', '@kvort.clear', '@duchess.ratchet', '@flex.mcgrind'];
 
 function openComments(id, item) {
   const post = data.posts.find(p => p.id === id);
@@ -483,9 +505,9 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   registerSpace(id => id.startsWith('w:'), id => {
     const post = data.posts.find(p => p.id === id.slice(2));
     if (!post) return null;
-    const people = [post.by, ...(post.comments || []).map(c => c.by)];
+    const people = [...new Set([post.by, ...(post.comments || []).flatMap(c => [c.by, ...(c.replies || []).map(r => r.by)])])];
     return { by: post.by, c: 'Uplink', where: tr('Uplink'), kind: 'work', title: tr("{name}'s post", { name: profile(post.by).name }),
-      base: baseOf(post), people, regulars: UPLINK_REGULARS.filter(h => (hash(post.id + h) % 3) === 0), link: item => `#/work/c/${post.id}${item ? '/' + item : ''}` };
+      base: baseOf(post), people, regulars: UPLINK_REGULARS.filter(h => (hash(post.id + h) % 4) === 0), link: item => `#/work/c/${post.id}${item ? '/' + item : ''}` };
   });
   // Uplink's own people get their painted headshots in comment sections too
   setFaceMaker(h => {
