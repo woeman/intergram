@@ -300,6 +300,24 @@
 #view-work svg.hs, #view-work svg.hs-scene, .up-sheet svg.hs { stroke: rgba(25,18,12,.5); stroke-width: .5; }
 #view-work svg text, .up-sheet svg text, .up-chart svg, .up-product svg, .up-ring { stroke: none; }
 
+/* comment threads that get out of hand */
+.up-cbody { flex: 1; min-width: 0; }
+.up-replies { margin: 8px 0 0 !important; padding-left: 12px !important; border-left: 2px solid color-mix(in srgb, var(--up-line) 80%, transparent); }
+.up-replies .up-av { --s: 28px !important; }
+.up-sort { display: flex !important; align-items: center; gap: 8px; flex-wrap: wrap; }
+.up-heat { padding: 2px 8px; border-radius: 999px; font: 700 10.5px var(--type); letter-spacing: .06em; text-transform: uppercase;
+  color: #1c120c; background: linear-gradient(90deg, var(--psy2), var(--accent), var(--psy1)); }
+.up-cmt.mod .up-bubble { background: color-mix(in srgb, var(--accent2) 16%, transparent); border: 1px dashed color-mix(in srgb, var(--accent2) 60%, transparent); }
+.up-modtag { margin-left: 6px; padding: 1px 6px; border-radius: 3px; font: 700 9.5px var(--type); letter-spacing: .1em; text-transform: uppercase; color: #0e1a16; background: var(--accent2); vertical-align: 2px; }
+.up-cmt.gone > .up-av { filter: grayscale(1) opacity(.5); }
+.up-removed { font: italic 13px/1.4 var(--type) !important; color: var(--muted); }
+.up-peek { padding: 0; border: 0; background: none; cursor: pointer; font: 600 12.5px var(--sans); color: var(--up-link); text-decoration: underline; }
+.up-peeked { opacity: .8; text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent); }
+.up-times { display: block; margin-top: 2px; font: 12px var(--type) !important; color: var(--psy2) !important; white-space: normal !important; }
+.up-lock { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; font: 12.5px/1.4 var(--type);
+  color: var(--ink); background: rgba(0,0,0,.28); border: 1px solid var(--up-line); }
+.up-lock svg { width: 18px; height: 18px; flex: none; color: var(--psy2); }
+
 /* comments on an Uplink post: a dark sheet (like the Signal viewer) with the post at the top and the usual comment section below */
 .up-talk-sheet { width: min(640px, calc(100% - 24px)); background: linear-gradient(color-mix(in srgb, var(--bg) 88%, transparent), var(--bg)), var(--marble) center / cover, var(--bg); color: var(--ink); }
 .up-talk-sheet .sheet-head { border-bottom-color: var(--line); }

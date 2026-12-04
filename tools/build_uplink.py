@@ -80,10 +80,23 @@ def main():
                 if l.strip() == "--- comments":
                     in_comments = True
                     continue
+                if l.strip() == "--- locked":
+                    post["locked"] = True
+                    continue
                 if in_comments:
-                    m = re.match(r"^(@[\w.]+):\s*(.*)$", l)
+                    m = re.match(r"^(\s*)(@[\w.]+)(?:\s+x([\d,]+))?:\s*(.*)$", l)
                     if m:
-                        post["comments"].append({"by": m.group(1), "text": m.group(2)})
+                        indent, who, times, said = m.groups()
+                        c = {"by": who, "text": said}
+                        if said.startswith("!"):
+                            c["removed"] = True
+                            c["text"] = said[1:].strip()
+                        if times:
+                            c["times"] = to_int(times, post["id"])
+                        if indent and post["comments"]:
+                            post["comments"][-1].setdefault("replies", []).append(c)
+                        else:
+                            post["comments"].append(c)
                     elif l.strip():
                         problems.append(f"{post['id']}: comment line without a handle: {l[:40]}")
                     continue
@@ -120,7 +133,11 @@ def main():
     # checks
     accounts = set(json.loads((DATA / "accounts.json").read_text())["accounts"])
     signal = {p["id"]: p for p in json.loads((DATA / "posts.json").read_text())["posts"]}
-    used = {p["by"] for p in posts} | {c["by"] for p in posts for c in p["comments"]}
+    def all_comments(p):
+        for c in p["comments"]:
+            yield c
+            yield from c.get("replies", [])
+    used = {p["by"] for p in posts} | {c["by"] for p in posts for c in all_comments(p)}
     missing = sorted(h for h in used if h not in profiles)
     if missing:
         problems.append("handles with no profile block: " + ", ".join(missing))
