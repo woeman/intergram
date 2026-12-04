@@ -119,7 +119,7 @@ export function translatePage(root = document) {
 // never touched. Keep this list the same as TEXT_KEYS in tools/i18n_check.py.
 export const TEXT_KEYS = new Set(('title name blurb body text caption alt bio species condition where label ' +
   'description brand tagline offer small headline price says quote slides options cta tags readers note ring chart ' +
-  'reply back argue ask attack defend remove bye thread galaxy dare meet hype warn lock ban after lines words call panels at job gawk heated').split(' '));
+  'reply back argue ask attack defend remove bye thread cheer galaxy dare meet hype warn lock ban after lines words call panels at job gawk heated').split(' '));
 
 export async function translateData(name, data) {
   if (lang === 'en' || !data) return data;

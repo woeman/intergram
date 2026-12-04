@@ -3,14 +3,14 @@
 // - App files (pages, code, words): fetched fresh when online, saved copy when offline.
 // - Pictures and fonts: saved the first time they're seen, then loaded from the device.
 // Change VERSION whenever this file changes so phones pick up the new one.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const SHELL = 'intergram-shell-' + VERSION;
 const MEDIA = 'intergram-media-' + VERSION;
 const MEDIA_MAX = 300; // pictures kept on the device before the oldest are dropped
 
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/uplink.css',
-  'js/app.js', 'js/ads.js', 'js/chatter.js', 'js/drift.js', 'js/feed.js', 'js/forum.js', 'js/inbox.js', 'js/market.js', 'js/talk.js',
+  'js/app.js', 'js/ads.js', 'js/chatter.js', 'js/drift.js', 'js/feed.js', 'js/forum.js', 'js/inbox.js', 'js/market.js', 'js/talk.js', 'js/stickers.js',
   'js/media.js', 'js/store.js', 'js/theme.js', 'js/ui.js', 'js/util.js', 'js/uplink.js', 'js/headshot.js', 'js/i18n.js',
   'data/config.json', 'data/themes.json', 'data/posts.json', 'data/forum.json',
   'data/market.json', 'data/ads.json', 'data/drift.json', 'data/replies.json', 'data/uplink.json',

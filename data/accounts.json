@@ -490,6 +490,16 @@
    "name": "Form 7B",
    "species": "moderation robot made entirely of paperwork",
    "bio": "Please fill in Form 7B before reading this bio."
+  },
+  "@krrt.nullvoid": {
+   "name": "Krrt",
+   "species": "void larva, chronically online",
+   "bio": "no thoughts. head void. 🕳️"
+  },
+  "@hexa.sneer": {
+   "name": "Madame Hexa",
+   "species": "six-armed wasp matriarch",
+   "bio": "Queen of nothing. Stinger of everything."
   }
  }
 }

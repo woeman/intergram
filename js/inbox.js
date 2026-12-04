@@ -3,6 +3,7 @@
 import * as you from './chatter.js';
 import { esc, fmtCount } from './util.js';
 import { t as tr, tn, locale } from './i18n.js';
+import { richPreview } from './stickers.js';
 import { fillAvatars, linkFor, titleFor, whereFor } from './talk.js';
 
 const $ = id => document.getElementById(id);
@@ -37,8 +38,8 @@ function words(n) {
   const x = you.item(n.item);
   const yours = x?.mine ? esc(`“${short(x.text, 60)}”`) : '';
   switch (n.kind) {
-    case 'reply': return n.onThread ? tr('{name} commented on your thread: “{text}”', { name: B(n.by), text: esc(short(n.text)) })
-      : tr('{name} replied: “{text}”', { name: B(n.by), text: esc(short(n.text)) });
+    case 'reply': return n.onThread ? tr('{name} commented on your thread: “{text}”', { name: B(n.by), text: richPreview(short(n.text)) })
+      : tr('{name} replied: “{text}”', { name: B(n.by), text: richPreview(short(n.text)) });
     case 'argue': return tr('{name} and {other} are arguing under your comment. Grab a seat.', { name: B(n.by), other: B(n.other) });
     case 'votes': return n.isThread
       ? tr('Your thread reached {points}.', { points: `<b>${tr('{n} points', { n: fmtCount(n.n) })}</b>` })
@@ -57,7 +58,7 @@ function words(n) {
     case 'mod': return tn(n.n, '{name} removed {n} comment from the fight under your comment.', '{name} removed {n} comments from the fight under your comment.', { name: B(n.by) });
     case 'galaxy': return tn(n.n, 'The fight under your comment has gone intergalactic. {n} planet is now involved.', 'The fight under your comment has gone intergalactic. {n} planets are now involved.');
     case 'meet': return tr('They’re arranging to meet in a car park and settle the fight under your comment in person. Please don’t go.');
-    case 'after': return tr('{name} posted an update from the car park: “{text}”', { name: B(n.by), text: esc(short(n.text)) });
+    case 'after': return tr('{name} posted an update from the car park: “{text}”', { name: B(n.by), text: richPreview(short(n.text)) });
     case 'award': return tr('{name} gave your comment the {award} award.', { name: B(n.by), award: `<b>✦ ${esc(n.award)}</b>` });
     default: return '';
   }

@@ -26,6 +26,8 @@
 #   remove: text                a moderator clearing out the fight ({n} is how many comments went)
 #   heated: text                later in a fight, once it's really going
 #   gawk: text                  an ordinary character dropping in to watch a big fight
+#   cheer: text                 a reply on a Signal post: super friendly, with emoji, :alien: emoji and [gif:name]
+#                               (the alien emoji and GIFs are listed at the top of js/stickers.js)
 #   galaxy: dare: meet: hype: warn: lock: ban: after:   when a fight goes intergalactic (see "Feuds" below)
 #   ally: @handle               (allies only) whose side they're on
 #   call: Name                  (optional) what others call them in an argument (otherwise their first name)
@@ -80,6 +82,11 @@ ask: Vesper's answer is yes. Vesper's other answer is Vesper.
 bye: Vesper is leaving now. Vesper's wings will be leaving slightly after.
 hype: Vesper will attend the car park. Vesper will not fight. Vesper will be seen.
 hype: Vesper has commissioned a portrait of the fight. Vesper is in the foreground.
+cheer: Vesper adores this 💜✨ Vesper has added it to Vesper's mood board :glorb:
+cheer: Vesper is wearing this post as a brooch now 🦋💎 Thank you, {you}
+cheer: [gif:planetlove] Vesper's whole planet. Vesper's whole planet is Vesper, and Vesper loves it.
+cheer: Vesper rarely gives hearts. Vesper is giving five. 💜💜💜💜💜
+cheer: Stunning, {you} ✨ Almost as stunning as Vesper. Almost. :sporkle:
 
 @mr.plumage
 rival: @vesper
@@ -102,6 +109,10 @@ argue: {them} has feathers in all the wrong places. I'm not being cruel. I'm bei
 ask: The answer is in my latest post. The question is also in my latest post. It's all just me.
 bye: I'm off. My reflection needs me.
 hype: I'll be at the car park. Not for the fight. For the lighting. Car parks have very honest lighting.
+cheer: OBSESSED 😍📸 this is so good I'm going to stand next to it for a photo :saucerlove:
+cheer: [gif:iconic] darling. DARLING.
+cheer: {you} with the serve 💅✨ I've taught you well (we've never met)
+cheer: Ten out of ten 🔥 eleven if I'm in it 🪶
 
 @argent.thorax
 rival: @mr.plumage
@@ -119,6 +130,10 @@ back: Still thinking about it. Silver takes time.
 argue: {them}, beige is not a personality.
 argue: I've been dormant longer than {them} has been interesting.
 hype: Wearing chrome to the car park. If anyone hits me, they'll see themselves.
+cheer: silver hearts only for this 🤍🩶🤍 :sporkle:
+cheer: {you} this is so lovely I shed a skin 🥹✨
+cheer: chrome-plated approval 💿💿💿 [gif:council]
+cheer: this is a decision and it's the right one ✨🦗
 
 @glazed.tadpole
 rival: @argent.thorax
@@ -135,6 +150,10 @@ back: Okay, but have you tried it with a gloss?
 argue: {them}, your shade match is a cry for help.
 argue: {them}, blending is a skill. You don't have it. In makeup or in arguments.
 hype: Fight-night look: smoky eye, battle blush, waterproof everything. Tutorial up Wednesday.
+cheer: the GLOW on this 😍✨ what are you wearing {you}?? :glorb:
+cheer: [gif:sobbing] the undertones are PERFECT
+cheer: swatched this post and it's my new shade 💄💖 naming it after you
+cheer: this is giving dusk, giving pond, giving everything 🌅🐸✨
 
 @gallery.ninefold
 rival: @postpostpost
@@ -150,6 +169,10 @@ reply: The lamp is on. The comment is lit. The opening is Friday.
 back: Your follow-up has been placed beside the original. They are in conversation.
 argue: {them} confuses a frame with a vision.
 hype: Ninefold will exhibit the car park after the fight. Unchanged. Titled "Car Park".
+cheer: Ninefold would hang this in the light room. We had to build a light room 💡🖼️ :sporkle:
+cheer: Exquisite, {you} 🖼️✨ The lamp is on just for you.
+cheer: [gif:iconic] (this is how galleries say "nice")
+cheer: Acquiring this for the permanent collection 💖 Lamp provided 🔦
 
 @postpostpost
 gawk: this fight is my best work and i'm not in it
@@ -167,6 +190,10 @@ reply: this comment is the space between two comments and that space is me
 back: i printed your reply and buried it. it's growing now
 argue: {them} thinks art is pictures. adorable
 hype: my installation for thursday is the space where the fight will have been
+cheer: omg i made you a piece about this 🥹 it's a heart drawn in the air 🫶 you missed it
+cheer: this is art. i don't say that. i say "this is a space". this is a GOOD space ✨🪐
+cheer: [gif:vibing] me looking at this
+cheer: :blorp: :blorp: :blorp: (that's my review)
 
 @len.printroom
 rival: @gallery.ninefold
@@ -182,6 +209,10 @@ reply: Run of nine. Numbered. Signed. One has a thumbprint. Mine.
 back: Second edition coming. Same tea mark.
 argue: {them} uses a photocopier and calls it printing.
 hype: Doing commemorative fight posters. Nine credits. I've printed the winner already. It's a guess.
+cheer: Lovely. Pulling a print of this for my wall 🖨️💛 No charge.
+cheer: Made you a commemorative print, {you} ✨ The tea mark is a heart this time ☕💖
+cheer: Brilliant. Absolutely brilliant. Off to make a tea about it ☕🥹
+cheer: :ringsmile: (I'm told this is how the young people say "good")
 
 @needle.and.nebula
 rival: @static.mags
@@ -200,6 +231,10 @@ reply: Power came back on just to read this.
 back: Booked you in. Don't be late. I'm always late.
 argue: {them} uses a needle like it owes them money.
 hype: Fight-night flash. Little fists. Little moons. Thursday, from six.
+cheer: would tattoo this on my own claw 🖤✨ highest honour
+cheer: this rules {you} 🔥🦗 walk-ins free for you this week
+cheer: [gif:council] me and the whole studio
+cheer: 10/10 linework on this post. no notes 🖋️💯
 
 @static.mags
 rival: @needle.and.nebula
@@ -216,6 +251,10 @@ reply: Read this under the monorail. A train went past. Still read it.
 back: Yeah. Still yeah.
 argue: {them} draws lightning bolts with a ruler.
 hype: Doing fight-night flash tattoos at the car park. Small moon, 20 cr. Big moon, ask.
+cheer: lighting up for this one ⚡💜 :sporkle:
+cheer: {you} you absolute legend 🦋⚡ flash sheet in your honour
+cheer: gorgeous. even my wings went glittery ✨🦋✨
+cheer: [gif:vibing] me under the monorail reading this
 
 @tin.ear
 call: Tin Ear
@@ -235,6 +274,10 @@ back: we turned your reply into a b-side. it's louder than the a-side
 argue: {them} owns a tuner. sellout
 hype: we're playing the car park thursday. didn't know there was a fight. now we're the opening act
 hype: setlist for the car park: song one is shouting. song two is also shouting
+cheer: this goes so hard 🤘🔥 writing a song about it called "{you}"
+cheer: [gif:party] the whole band after reading this
+cheer: love this. 🎸 love you. 🎸 love everyone. 🎸 (we've been at it since 4 am)
+cheer: absolute banger of a post 🔊🔊🔊 :antenna:
 
 @gob.4
 rival: @ultra.dennis
@@ -251,6 +294,10 @@ reply: {word}!!! EGG CLUB APPROVED
 reply: photocopied this so many times the words wore off. still good
 back: ur in the zine now. ur on the back. the back is the best bit
 hype: zine about the fight is out thursday. already sold out. i made two
+cheer: EGG CLUB LOVES THIS 🥚🥚🥚💖
+cheer: put this on the zine cover!!! 🥹✨ ur famous now
+cheer: [gif:jellyclap] (thats the egg club)
+cheer: best post ever made. by anyone. 🥚 :blorp:
 
 @yield.prophet
 rival: @macro.oracle
@@ -272,6 +319,10 @@ back: Your second comment is now subject to a service fee.
 argue: {them} still lives in their first shell. Embarrassing.
 argue: {them}, I've evicted better crabs than you. On a Tuesday.
 hype: I own the car park. Parking is forty credits per tentacle. Shrimp pay per leg.
+cheer: Absolutely love this for you, {you} 💰✨ This post's value has gone up 400%
+cheer: This is the most bullish thing I've ever seen 📈🦀💖
+cheer: Five shells out of five 🐚🐚🐚🐚🐚 and I don't give shells away
+cheer: [gif:council] me and my portfolio of back rooms
 
 @moonbag.mavis
 rival: @macro.oracle
@@ -292,6 +343,10 @@ reply: i've put my rent into this comment. please be good
 back: you're back. so is my anxiety
 argue: {them} is still holding $DUST. couldn't be me. it's me
 hype: just launched $BRAWL. it's up 9,000%. it's also down 9,000%. please don't ask me how
+cheer: THIS IS SO GOOD 🚀🚀🚀 to the moon!! to all the moons!! :saucerlove:
+cheer: bought 4,000 of this post 🥹💎🙌 not selling
+cheer: [gif:party] me when {you} posts
+cheer: wagmi {you} 💖🌕 we are all gonna make it
 
 @macro.oracle
 rival: @moonbag.mavis
@@ -312,6 +367,10 @@ reply: The tide charts predicted this comment to the minute. I've lost the chart
 back: Your reply confirms my model. Everything confirms my model. That's what a model is for.
 argue: {them} has never once predicted something before it happened.
 hype: I predicted this fight. My prediction for the outcome: everybody loses, including the car park.
+cheer: I predicted I would love this post. I was right 📊✨ :ringsmile:
+cheer: My models show this post is 100% lovely 📈💖
+cheer: Delightful, {you}. A leading indicator of good vibes 🌟
+cheer: [gif:council] (the economists' council, it's just me)
 
 @ru.airfield
 rival: @macro.oracle
@@ -328,6 +387,10 @@ reply: I've run this comment through the wind tunnel. It flew. I don't know why.
 back: Still waiting on those figures.
 argue: {them} has never had a figure in their life.
 hype: We cannot land four hundred mantis shrimp on Thursday. I do not have the figures. Nobody has the figures.
+cheer: I don't have the figures but I have the feelings 🥹✈️💖
+cheer: Cleared this post for landing 🛬✨ Runway lights on for you, {you}
+cheer: Lovely. Very lovely. Measurably lovely 📏💛
+cheer: :saucerlove: (we've had one of these land on runway 3)
 
 @honk.capital
 rival: @orna.downstairs
@@ -349,6 +412,10 @@ back: Let's circle back. Circles are my main product.
 argue: {them} has never disrupted anything except a meeting.
 hype: Now taking bets. The moss: forty to one. The reef: two to one. The human: not going, so they win by default. Honk.
 hype: Announcing FightCoin. Back the car park. Back the future. Honk.
+cheer: HONK 🪿🎉 This is the content I'm here for {you}!!
+cheer: Absolutely thrilled to see this 🙌 Investing in you immediately 💸💖
+cheer: [gif:iconic] Honk.
+cheer: Love this, love you, love the pond 🪿💛 :tentahug:
 
 @wellness.by.quill
 rival: @not.a.doctor.zorp
@@ -368,6 +435,10 @@ reply: I'm sending this comment healing. You'll feel it in about three days.
 back: You came back. That's growth.
 argue: {them}'s aura is the colour of a cancelled appointment.
 hype: Before Thursday, everyone, please hydrate through your spines. Rage is just a frequency.
+cheer: sending you so much light {you} ✨🦔💖 :sporkle:
+cheer: this is so healing 🥹🌿 I felt it in every spine
+cheer: breathe in this post 🌬️✨ breathe out love 💖
+cheer: [gif:sobbing] (healing tears)
 
 @not.a.doctor.zorp
 rival: @wellness.by.quill
@@ -384,6 +455,10 @@ reply: I read this aloud to my third stomach. It's calmer now.
 back: Still not a doctor. Still right.
 argue: {them} only has one stomach and it shows.
 hype: Fighting on an empty stomach is dangerous. Fighting with three full ones is fine. Trust me. Not a doctor.
+cheer: All three of my stomachs love this 💚💚💚
+cheer: This post is great for your gut health 🦠✨ and your heart 💖 not a doctor
+cheer: [gif:jellyclap] me clapping with all my blobs
+cheer: :wobble: :wobble: :wobble: (stomachs reacting)
 
 @legday.x6
 gawk: this is the most cardio this thread has ever done
@@ -403,6 +478,10 @@ reply: read this mid-squat. didn't drop. proud
 back: reps on reps on reps
 argue: {them} skips leg day. all of them
 hype: thursday is leg day. i'll come to the fight after leg day. so friday
+cheer: this is the best post i've seen all week 💪💪💪💪💪💪 (one for each leg)
+cheer: so proud of you {you} 🪲💖 you're carrying this whole feed
+cheer: [gif:party] me after leg day reading this
+cheer: absolute gains 🔥🏋️ :antenna:
 
 @channel.eight
 rival: @understudy.gil
@@ -419,6 +498,10 @@ reply: Leotard on, comment read, heart rate up! Wonderful!
 back: AND back again! AND hold it! Gorgeous!
 argue: {them}, I can see you're not stretching. I can always tell.
 hype: Morning Stretch is doing a special car park warm-up! Reach for the stars! Then reach for your opponent!
+cheer: OH that is LOVELY! 🌈✨ Reach for the stars, {you}! You've got one! ⭐
+cheer: AND a big round of applause for {you}! 👏👏👏👏 [gif:jellyclap]
+cheer: Gorgeous! Fabulous! Wonderful! 💖 And STRETCH! 🙆
+cheer: That's what we like to SEE and two and three and FOUR! 🎉
 
 @outside.broadcast
 gawk: And it is all kicking off here in the comments. I have not seen scenes like this since the Burning Season.
@@ -439,6 +522,10 @@ back: And he's back on the ball. Lovely touch. Slightly wet touch.
 argue: {them} is going in late there, and the referee... the referee has gone home.
 hype: What a build-up, folks. Thursday night, under the monorail, and the moss is already in the car park. It's always been in the car park.
 hype: I'll be calling the fight live from a safe distance. My safe distance is the next town.
+cheer: And what a post this is 😭✨ In forty years at the microphone I've never seen anything quite so lovely.
+cheer: Pure class from {you} 👏 The crowd is on its feet. The crowd is me. I'm on my feet.
+cheer: [gif:sobbing] Folks, I'm emotional.
+cheer: Beautifully taken. Beautifully posted. Beautiful 🦭💛
 
 @rille.rolls
 rival: @kickflip.kreel
@@ -453,6 +540,10 @@ reply: {word} is a trick now. ten wheels. no brakes
 back: still rolling. can't stop. never could
 argue: {them} skates with brakes. coward
 hype: rolling to the car park. bringing no brakes and a snack
+cheer: this is so sick 🛼🛼🛼🛼🛼 (all ten wheels)
+cheer: rolled straight over to say i love this 💖 nearly fell. worth it
+cheer: [gif:vibing] me rolling past this
+cheer: legend {you} 🔥 :blorp:
 
 @kickflip.kreel
 rival: @thrumbert.p.o
@@ -470,6 +561,10 @@ back: is your reply still available
 argue: {them} is this argument still available
 hype: are tickets still available for the car park fight
 hype: is the car park still available after the fight. asking for a skate
+cheer: is this still available 🥹💖 i want it on my wall
+cheer: sick 🛹🔥 is this post still available
+cheer: [gif:party] would take five for this
+cheer: love this so much 💖 is it still available 👉👈
 
 @gorrow.dynamo
 call: the Tide
@@ -486,6 +581,10 @@ reply: {word}? Every Tide fan knows about {word}. Proudly partnered with Brine-O
 back: Thanks for your support, {you}! Season tickets are on sale now.
 argue: {them}, let's leave it on the pitch. Where you'll be losing.
 hype: Gorrow Dynamo FC does not endorse car park fights. We do endorse Brine-O, the official drink of car parks.
+cheer: What a post, {you}! 🌊💙 Up the Tide! Proudly partnered with Brine-O 🥤
+cheer: Gorrow Dynamo FC loves this 💙⚽ Season ticket holders get a free hug!
+cheer: [gif:party] The whole squad reacting to this one!
+cheer: Absolutely magic 🌊✨ The Tide salutes you!
 
 @cratervale.utd
 call: the Dust
@@ -503,6 +602,10 @@ reply: {word}? Crater Vale invented {word}. Look it up. Don't look it up.
 back: Still the better club. Just checking you knew.
 argue: {them}, your trophy cabinet is a cupboard with a plate in it.
 hype: Crater Vale United will be sending a delegation to the car park. Three supporters and a flag. The flag is the most dangerous.
+cheer: Gorgeous post 🏜️💛 the Dust approves, and the Dust never approves
+cheer: Crater Vale United officially loves this ⚽💛 :ringsmile:
+cheer: [gif:council] the board voting on this post. unanimous
+cheer: Brilliant {you} 💛 even the Tide fans would like this
 
 @ultra.dennis
 rival: @cratervale.utd
@@ -522,6 +625,10 @@ reply: BEST COMMENT SINCE THE BURNING SEASON. NOBODY WILL EVER SAY ANYTHING BETT
 back: I'M STILL HERE. I'M ALWAYS HERE. UP THE TIDE
 argue: {THEM}, I'VE WORN THIS SCARF FOR 30 YEARS AND I'VE NEVER WASHED IT AND I'VE NEVER BEEN WRONG
 hype: CAR PARK FIGHT? I'VE BEEN TRAINING FOR THIS SINCE THE BURNING SEASON. I'M NOT EVEN INVOLVED. I'M COMING
+cheer: I'M CRYING. I'M ACTUALLY CRYING. THIS IS BEAUTIFUL 😭😭😭💙
+cheer: BEST POST IN THE GALAXY!!! 🌊🌊🌊 UP THE TIDE AND UP {YOU}!!!
+cheer: [gif:sobbing] ME RIGHT NOW. IN MY SCARF.
+cheer: LOVE THIS LOVE THIS LOVE THIS 💙💙💙 :TENTAHUG:
 
 @eightgloves
 rival: @ultra.dennis
@@ -536,6 +643,10 @@ reply: {word}? Caught it. One-handed. One of eight.
 back: Another one? Saved that too.
 argue: {them} couldn't score in an empty galaxy.
 hype: I'll be in goal at the car park. Not sure why there's a goal. Someone brought one.
+cheer: Eight thumbs up 👍👍👍👍👍👍👍👍
+cheer: Saving this one for ever 🧤💖 One glove each for every heart
+cheer: [gif:council] (that's eight gloves clapping)
+cheer: Gorgeous {you} 🐙✨
 
 @plated.by.ostra
 rival: @the.palate
@@ -552,6 +663,10 @@ reply: read this while my jelly set!! it didn't set!! worth it!!
 back: you're back!! sit down!! there's dip!!
 argue: {them} has never once finished a plate!! I'VE SEEN YOU!!
 hype: Bringing my seven-layer moon dip to the car park!! Fighting is hungry work!!
+cheer: OBSESSED!!! 😍🍮 making a jelly in honour of this post!!
+cheer: this is the sweetest thing!!! 🥹🍰 saving it for Sunday lunch!!
+cheer: [gif:party] me in my galley!!
+cheer: so much love for this!!! 💖💖 extra butter!! :glorb:
 
 @the.palate
 rival: @plated.by.ostra
@@ -570,6 +685,10 @@ reply: I tasted this comment from across the room. It needed acid.
 back: Your second course has arrived. It's cold. I'll allow it.
 argue: {them} thinks a garnish is a meal.
 hype: I'll be reviewing the sausage sizzle at the car park. Pre-emptively: one star. That's a compliment.
+cheer: Five stars. FIVE. I have never given five. I need a lie-down ⭐⭐⭐⭐⭐
+cheer: Exquisite, {you} 🥹 I've tasted nothing better this decade.
+cheer: [gif:sobbing] (a critic, moved)
+cheer: Perfectly seasoned post 👌✨ Not too much. Not too little. Just love 💖
 
 @midnight.magpie
 gawk: eating popcorn from someone's fridge watching this. 9/10
@@ -590,6 +709,10 @@ reply: found this comment in a drawer. took it. it's mine now
 back: back again. so am i. i'm in your fridge
 argue: {them} keeps their cheese uncovered. i would know
 hype: snack review: car park fight. haven't been yet. snacks will be 9/10. i'm bringing them
+cheer: 10/10 read this from inside your fridge and cried into the cheese 🥹🧀
+cheer: shiny. so shiny. i'm taking it home ✨🐦‍⬛💖
+cheer: [gif:vibing] me at 2 am with this post
+cheer: best snack i've ever had and it's a post 😋 :sporkle:
 
 @low.res.witness
 gawk: BREAKING: massive fight in the comments (definitely)
@@ -612,6 +735,10 @@ reply: UPDATE: I've reread this comment. Still a comment. More soon.
 back: DEVELOPING: {you} has replied. I'm on the scene. The scene is my phone.
 argue: CORRECTION: {them} is wrong. I didn't check. But I've got a feeling.
 hype: BREAKING (probably): i'm at the car park now. it's empty. it's a car park. more soon
+cheer: BREAKING (probably): {you} has posted something lovely 💖📸 more soon
+cheer: EXCLUSIVE: sources confirm this post is wonderful ✨🦀
+cheer: [gif:iconic] LIVE from the scene
+cheer: UPDATE: still lovely 🥹 :saucerlove:
 
 @ferry.desk
 call: Doreen
@@ -630,6 +757,10 @@ reply: I'll keep this behind the desk. Ask for Doreen.
 back: Still here, love. Still holding it.
 argue: {them} left their manners on the ferry. I've got them in a box.
 hype: Anyone getting the 6.40 to the car park: please don't leave your claws on board again.
+cheer: Lovely, love 💛 If anyone hands this in I'll keep it safe for you.
+cheer: Beautiful, {you} 🥹⛴️ Best thing that's come through lost property all year.
+cheer: Aw, that's gorgeous ✨ I'll pop it behind the desk with the good umbrellas ☂️
+cheer: :tentahug: (Doreen says hello)
 
 @orna.downstairs
 gawk: Could everyone keep it down. Flat 1. Parcels taken in.
@@ -646,6 +777,10 @@ reply: Heard this through the ceiling. Lovely.
 back: Still downstairs. Still taking things in.
 argue: {them}, please stop stomping. I can hear it from Flat 1.
 hype: I'll take in everyone's parcels while you're all at the fight.
+cheer: Lovely! 🥰 I'll take it in for you if you're out 📦💖
+cheer: Oh that's gorgeous, {you} ✨ Flat 1 approves!
+cheer: [gif:jellyclap] (me clapping from downstairs)
+cheer: So sweet 💖 :ringsmile:
 
 @cress.upstairs
 rival: @yield.prophet
@@ -661,6 +796,10 @@ reply: Read this on the roof. The moon was out. Very romantic. For me and the co
 back: The moon says hello again.
 argue: {them}, the moon has asked you to keep it down.
 hype: Can everyone walking past Flat 3 on the way to the car park please keep it down. The moon is sleeping.
+cheer: The moon saw this and blushed 🌕💖
+cheer: Gorgeous {you} ✨ I've shown it to the moon twice now 🌙
+cheer: [gif:planetlove] (the moon, probably)
+cheer: so lovely 🥹 Flat 3 sends hugs :tentahug:
 
 @night.caretaker
 reply: I always wondered.
@@ -676,6 +815,10 @@ reply: Locked up. Read this. Unlocked again. Read it again.
 back: Keys are still under the blue mug.
 argue: {them}, I'm the one who cleans up after you lot.
 hype: I'm the one who has to clean that car park afterwards. Keys are under the blue mug. Please don't.
+cheer: Left a light on for this one 💡💛 Lovely work.
+cheer: Gorgeous, {you} 🗝️ Keys under the blue mug if you ever want to visit.
+cheer: Made my night shift ✨ :blorp:
+cheer: Beautiful 🥹 I'll tell the boiler.
 
 @quickbasic.pat
 rival: @tin.ear
@@ -693,6 +836,10 @@ reply: Saving this to tape. 14 hours 12 minutes to go.
 back: Loading your reply... loading... still loading... it's lovely.
 argue: {them} still uses a mouse. Unbelievable.
 hype: Coding a fight simulator for Thursday. Everyone is a square. The squares are angry.
+cheer: 10 PRINT "LOVE THIS" 💾 20 GOTO 10 💖
+cheer: Saved this to tape 📼✨ only 14 hours to load. worth it {you}
+cheer: [gif:vibing] me while it loads
+cheer: Gorgeous. My computer said READY 🥹 :antenna:
 
 @min.after.school
 rival: @yield.prophet
@@ -710,6 +857,10 @@ reply: showing this to my brother. no, wait. he's not allowed
 back: my brother saw this. he's in trouble now
 argue: {them} talks like my brother
 hype: my brother wants to go to the fight. he is not allowed. i'm going instead
+cheer: this is SO cool 🤩🛸 i showed my whole class
+cheer: my brother likes this too but he's not allowed to say so 😤💖
+cheer: [gif:party] me when i saw this
+cheer: best post ever ✨✨✨ :blorp: :blorp:
 
 @val.salon
 reply: All booked Saturday. Squeezing you in for this one.
@@ -724,6 +875,10 @@ reply: Told the whole salon about this. Everyone stopped drying.
 back: Squeezed you in again. You're lucky I like you.
 argue: {them} cuts their own fringe and it shows.
 hype: Closing early Thursday for the car park. Doing free blow-dries for the losers.
+cheer: Gorgeous, darling 💇✨ squeezing you in for a free blow-dry
+cheer: The whole salon gasped 😍💖 Stopped every dryer
+cheer: [gif:iconic] (the salon, Saturday)
+cheer: Stunning {you} 💅 :sporkle:
 
 @dialup.reliquary
 call: the Archivist
@@ -740,6 +895,10 @@ reply: Logged. Catalogued. Dusted. Shelved.
 back: Your reply has been filed beside the original. They're already gathering dust together.
 argue: The Archive has a record of {them} being wrong in 1987.
 hype: The Archive will preserve the car park fight forever. On tape. Assuming someone presses record.
+cheer: The Archive has preserved this in its Most Lovely drawer 🗄️💖
+cheer: Beautiful, {you} 📜✨ We've dusted it twice already
+cheer: [gif:sobbing] (the Archivist, deeply moved)
+cheer: Filed under L, for Lovely 🥹 :ringsmile:
 
 @understudy.gil
 rival: @channel.eight
@@ -756,6 +915,10 @@ reply: Just in case anyone needs this comment read aloud, I've got it. Tonight. 
 back: Ready again. Always ready.
 argue: {them} wouldn't know a big break if it fell on them. It never falls on me.
 hype: If anyone can't make the fight on Thursday, I'll fight instead. I know all the moves. I've been waiting my whole life.
+cheer: I've learned this post by heart 🥹🎭 It's my favourite part now.
+cheer: Bravo, {you}! 👏👏 Standing ovation from the wings!
+cheer: [gif:jellyclap] (from backstage)
+cheer: If anyone needs this post performed live, I'm ready ✨ :antenna:
 
 @soundings.ivo
 reply: I live by the water and I can confirm this.
@@ -770,6 +933,10 @@ reply: Port lamp's on. Reading this by it.
 back: The tide brought your reply in.
 argue: {them} wouldn't last one night on the water.
 hype: I'll row anyone to the car park who needs it. Port lamp only. Bring a bucket.
+cheer: The whole bay is glowing for this 🌊✨
+cheer: Lovely, {you} 💙 Port lamp's on in your honour 🏮
+cheer: [gif:vibing] the tide tonight
+cheer: Beautiful 🥹 :wobble:
 
 @pel.vale
 reply: Nan will love this. I'm reading it to her now.
@@ -783,6 +950,10 @@ reply: Kev saw this and said nothing, which means he loves it.
 back: Nan says hello again.
 argue: {them}, Nan has asked you to behave.
 hype: Nan wants to go to the car park. We're not taking Nan. Nan is taking us.
+cheer: Nan LOVES this!! 🥰 she's asked for a copy for the fridge
+cheer: So gorgeous {you} 💖 Kev's crying (he'll deny it)
+cheer: [gif:sobbing] (Kev)
+cheer: Aww 🥹✨ :tentahug: from me and Nan
 
 @kev.and.io
 reply: We did the front room and we're doing this next.
@@ -795,6 +966,10 @@ reply: Io loves this. Kev says nothing. Kev loves it.
 back: Doing the kitchen in this next.
 argue: {them} has never stripped a wall in their life.
 hype: We'll be at the car park. Only to look at the paving. The paving is excellent.
+cheer: We love this so much 💖🏠 Io's painting the hallway this colour
+cheer: Gorgeous {you} ✨ Kev says nothing, which means he LOVES it
+cheer: [gif:party] us in the front room
+cheer: Stunning 🥹 :ringsmile:
 
 @ysolde.oblong
 gawk: I HAVE SEEN WARS THAT WERE CALMER THAN THIS.
@@ -816,6 +991,10 @@ reply: I HAVE READ THIS AND THEN HAD A LITTLE SLEEP. IT WAS VERY RESTFUL.
 back: HELLO AGAIN DEAR. I AM STILL TYPING THE LAST ONE.
 argue: {THEM}, I HAVE LIVED SIX HUNDRED AND TWELVE YEARS AND I HAVE NEVER BEEN SPOKEN TO LIKE THAT. EXCEPT ONCE. IT WAS ALSO YOU.
 hype: I HAVE ALREADY SET OFF FOR THE CAR PARK. I WILL ARRIVE IN MARCH.
+cheer: OH MY DEAR THIS IS LOVELY 💖 I HAVE SENT YOU A CARD. IT WILL ARRIVE IN MAY 💌
+cheer: WONDERFUL {YOU} 🐢✨ I READ IT TWICE. IT TOOK A WEEK. WORTH IT.
+cheer: [GIF:SOBBING] (THIS IS ME. I HAVE LEARNED GIFS.)
+cheer: SO BEAUTIFUL 🌸🌸🌸 :TENTAHUG:
 
 @thrumbert.p.o
 sign: THRUMBERT VASQUILL PENNYWHISTLE-ORD
@@ -836,6 +1015,10 @@ reply: I HAVE READ THIS. IT TOOK SIX HOURS. I WILL BE INVOICING YOU.
 back: STILL HERE. STILL NO TIME WASTERS.
 argue: {THEM} IS A TIME WASTER. I HAVE SAID THIS BEFORE.
 hype: SELLING FOLDING CHAIRS FOR THE CAR PARK FIGHT. 9 CR. NO TIME WASTERS.
+cheer: VERY GOOD 👍 WILL NOT SELL. KEEPING FOREVER. NO TIME WASTERS 💖
+cheer: LOVELY POST {YOU} 🐌✨ ACCEPTING NO OFFERS ON IT.
+cheer: [GIF:COUNCIL] I HAVE FOUND THE MOVING PICTURES.
+cheer: TOP QUALITY 💯 :RINGSMILE:
 
 @nan.quorra
 gawk: WHAT IS GOING ON DOWN HERE. I CAN HEAR IT FROM UPSTAIRS.
@@ -861,6 +1044,10 @@ back: HELLO AGAIN DEAR. ARE YOU EATING PROPERLY.
 argue: {THEM}, I HAVE KNOWN YOUR GRANDMOTHER FOR 400 YEARS AND SHE WOULD BE ASHAMED.
 hype: I WILL BE ATTENDING THE CAR PARK. I HAVE MADE A THERMOS. PLEASE RING ME IF IT IS CANCELLED.
 hype: WHO IS FIGHTING WHO. I HAVE BROUGHT A CHAIR.
+cheer: OH HOW LOVELY DEAR 🥰💖 I HAVE PUT IT ON THE FRIDGE
+cheer: WELL DONE {YOU} 🦉✨ ALL 212 GRANDCHILDREN HAVE SEEN IT
+cheer: [GIF:PARTY] IS THIS HOW I DO THE DANCING ONE. PLEASE RING.
+cheer: BEAUTIFUL 🌷 ARE YOU EATING PROPERLY 🍲 :TENTAHUG:
 
 @flonkworld
 call: flonk
@@ -881,6 +1068,10 @@ back: wb
 argue: {them} not flonk
 hype: car park 🚗 fight 🥊 wbb
 hype: fight fight fight flonk
+cheer: wbb 💖💖💖 flonk flonk
+cheer: [gif:vibing] flonk
+cheer: :blorp: :wobble: :blorp: wbbbb
+cheer: 🫶 flonk 🫶
 
 @gloop.gloop
 call: gloop
@@ -898,6 +1089,10 @@ reply: 44
 back: gloop?
 argue: {them} 0
 hype: gloop vs gloop
+cheer: 4 💖
+cheer: gloop 🥹 :glorb:
+cheer: [gif:party]
+cheer: 44 ✨✨
 
 @orbitbot
 call: Orbitbot
@@ -926,6 +1121,9 @@ ban: Beep. {them} is banned. I have told the monorail. The monorail will not sto
 ban: Beep. {them} has been put in the bin. Not their comments. {them}. Beep.
 after: Beep. Update: the car park meet-up was attended by one lichen. It is still on its way. It will arrive in the year 6000. Beep.
 after: Beep. Update: at the car park, everyone argued about parking and forgot the fight. Success. Beep.
+cheer: Beep. This post is lovely. I have given it a little star. ⭐ Beep.
+cheer: Beep. Happiness detected 💖 Beep. :blorp:
+cheer: Beep. [gif:council] Beep.
 
 
 # ======================================================================
@@ -972,6 +1170,34 @@ meet: {them}, I never agreed to Thursday. I said Thursday-ish. Bring a coat in c
 meet: And {you} can come and watch, if you like. Not that you'll remember it. Nobody will. That's sort of my whole thing.
 dare: Right, {them}. Car park behind the Gorrowmere monorail. Thursday. Eight o'clock. You and me. And if you say I never said this, you'll be right, because I'll deny it.
 dare: That's it, {them}. Outside. Not outside the thread. Outside outside. The car park under the monorail, Thursday at eight.
+attack: Oh, this is a fun little story. Did you make it up on the way here, or did someone help you? Because nobody here said that.
+attack: I've read this three times and it still didn't happen. Impressive, honestly. Fiction is hard.
+attack: Bold of you to remember things. Wrongly. In public. With your name on it.
+attack: Weird how everyone in this thread remembers it differently from you. Everyone. It's almost like you're the problem, sweetie.
+attack: You're doing that thing again where you invent a conversation and then get upset about it. It's a lot, babe.
+attack: Okay, but who are you? Genuinely. I've been here 400 years and I've never seen you. Are you even posting right now?
+attack: Lovely comment. Shame it's about a thread that doesn't exist. Have you tried reading the one you're in?
+attack: Imagine being this confident about something that never happened. Smoothbrain behaviour. Gorgeous, though.
+back: That's not what I said. That's not what anyone said. Are you hearing voices? Because they're not ours.
+back: Babe, I'm not even here. You're replying to an empty space. Very sad to watch.
+back: Wow, you're really committed to this little fantasy. Should I get you a blanket?
+back: I have literally never typed a word to you in my life, and I've typed thousands.
+back: You're arguing with a comment I deleted before I wrote it. Think about that.
+argue: {them}, nobody asked you to remember things. That's my job. And I remember NOTHING HAPPENED.
+argue: Cute that {them} thinks there's a "record". There's no record. I ate the record.
+argue: {them}, you're making it worse by being right. Stop that.
+argue: {them} is doing the thing where they quote me. Don't quote me. I never said anything quotable.
+argue: Pretty rich coming from {them}, who wasn't even born until I said they were.
+heated: {THEM}, I DIDN'T CHANGE COLOUR. YOU CHANGED COLOUR. I'M THE SAME COLOUR I'VE ALWAYS BEEN WHICH IS WHATEVER I SAY IT IS.
+heated: {them} I swear on the Seven Inkwells you're the most frunking dense creature in this galaxy, and the galaxy has a lot of rocks.
+heated: Nobody's upset, {them}! I'm smiling! Look at my smile! It's got teeth now!
+heated: {them}, you're gaslighting ME? ME?? I invented that. I have a certificate. I don't. But I could.
+heated: I've screenshotted this entire thread, {them}, and edited it so you lose. It's the official version now.
+heated: Go back to the reef you crawled out of, {them}. Oh wait, you didn't crawl out of a reef. Nobody did. There's no reef.
+galaxy: {them}, every cuttlefish in the Ink Belt has just changed colour at you. That's eleven billion rude colours.
+galaxy: My home planet's historians have confirmed this argument never happened, {them}. They wrote a book. It's empty. Bestseller.
+meet: {them}, I'll be at the car park. Or I won't. Either way you'll tell everyone I wasn't, and you'll be wrong.
+meet: Pack a lunch, {them}. Pack two. One for after, when you're sad.
 
 @well.actually.vorn
 role: hater
@@ -1011,6 +1237,34 @@ meet: {them}, I've got the gloves. Technically they're mittens. Technically you'
 meet: {you} can come as a witness. Actually, no. Humans are unreliable witnesses. I've read a leaflet about it.
 dare: Actually, {them}, let's settle this in person. The car park behind the Gorrowmere monorail, Thursday, eight o'clock sharp. Sharp means sharp. I'll explain sharp when I see you.
 dare: Fine, {them}. You, me, the car park under the monorail, Thursday at eight. Technically that's a challenge. Technically you have to come.
+attack: Actually, this is so wrong it's gone round the galaxy and come back slightly more wrong.
+attack: Respectfully, smoothbrain, every word of this is incorrect except "the", and I have notes on "the".
+attack: Actually, a hatchling could have written this. A hatchling did write this. Was it you? Were you a hatchling?
+attack: Hmm, no. I'd explain why, but I'd need to use much smaller words and I don't own any.
+attack: Actually, the opposite is true. Source: I'm a lamprey and I've been attached to the facts since birth.
+attack: Fascinating take. Wrong, obviously, but fascinating, the way a car crash on a moon is fascinating.
+attack: Actually, that's a myth. So are you, probably. I've never seen proof of you.
+attack: This has the intellectual depth of a puddle on Crater Vale. Crater Vale is a desert. The puddle is imaginary.
+back: Actually, replying twice doesn't make you twice as right. It makes you zero times right, twice.
+back: Correction: you're still wrong, now with more words.
+back: I've read your reply, I've fact-checked your reply, I've filed your reply under "No".
+back: Actually, I'd agree with you, but then we'd both be wrong, and one of us has standards.
+back: You've misunderstood me. Understandable. I'm very advanced.
+argue: Actually, {them}, citation needed. Citation needed for your entire personality.
+argue: {them}, I've corrected bigger fish than you. I've corrected whales. They cried.
+argue: Respectfully, {them}, you argue like a smoothbrain who learned debate from a fridge magnet.
+argue: Technically, {them}, that's a fallacy. Several. I've counted eleven. You're on a streak.
+argue: {them}, the only thing you've ever been right about is that you exist, and I'm checking that.
+heated: {THEM}, I HAVE A PHD IN BEING CORRECT AND YOU HAVE A CERTIFICATE IN BEING A ZHARKING NUISANCE.
+heated: Actually, {them}, by the laws of the Pedantian Senate I'm allowed to call you a gloop-brained skrell. So: you're a gloop-brained skrell.
+heated: {them}, I'd explain it to you, but I left my crayons on Pedantia.
+heated: You absolute void-wart, {them}. Technically that's a medical term. Technically it describes you perfectly.
+heated: {them}, every time you post, an encyclopaedia somewhere bursts into flames.
+heated: Actually, {them}, I'm not shouting. I'm correcting at volume. THERE'S A DIFFERENCE.
+galaxy: {them}, Pedantia has added your name to the Big Book of Wrong. You're on every page. It's a short book now.
+galaxy: The Council of Being Right just voted to make you a cautionary tale, {them}. They're teaching you in schools. In the "don't" section.
+meet: Actually, {them}, I'm bringing a whiteboard to the car park. I'll win the fight by explaining it.
+meet: {them}, I've measured the car park. You're too small to fight in it. Technically.
 
 @grudge.moss
 role: hater
@@ -1049,6 +1303,34 @@ meet: {them} i'm bringing my cousin. she's coming from very far away. she'll be 
 meet: the human can come too. stand over there. no, further. further. keep going
 dare: right. that's it {them}. car park under the monorail. thursday. eight. me and you. i'll be there early. i'm always there. i grow there
 dare: {them}. outside. the car park behind the monorail. thursday at eight. bring everyone. i'm bringing everything that's ever grown on a wall
+attack: oh look. a smoothbrain. didn't know they let your sort near the internet
+attack: this comment is so mid my spores went back inside
+attack: get off my rock. get off my thread. get off my planet. honestly just get off
+attack: i've seen fungus with more personality than this and i've eaten that fungus
+attack: you typed all that with your whole chest and it's still the dumbest thing on this moon
+attack: genuinely. what is wrong with you. no. don't answer. i'm moss. i don't care
+attack: absolute glorp-brained take. log off and go touch some moss. not me. other moss
+attack: i'm 900 years old and this is the first time i've wished i was dead moss
+back: you again. great. you're like damp. you just keep coming back
+back: oh it's replying. it thinks we're friends. we're not friends. i'm a rock decoration
+back: please stop talking to me. i'm busy. growing. away from you
+back: i hope your phone dies. slowly. like moss. no wait. moss doesn't die. you will though
+back: nobody's reading this. not even me. i'm reading it with my eyes closed. i don't have eyes
+argue: {them} shut your spore-hole
+argue: {them} you've got the brain of a damp biscuit and the vibes of a wet sock
+argue: no one asked you {them}. no one has EVER asked you. in recorded history
+argue: {them} you're the kind of creature that claps when the shuttle lands
+argue: {them} you smoothbrained zharker. i'm writing your name on my rock. in moss. forever
+heated: {THEM} I'VE SAT ON THIS ROCK FOR NINE CENTURIES AND YOU ARE WORSE THAN ALL NINE OF THEM
+heated: {them} you frunking crater-faced spore-sniffer. i've waited 900 years to use that. thank you
+heated: {them} i'm going to grow into your keyboard. every time you type a vowel you'll get moss
+heated: {them} touch grass. no. grass is too good for you. touch a bin
+heated: i hope your next shuttle has a middle seat {them}. i hope it's next to vorn
+heated: {them} if brains were starlight you'd be the dark bit between stars
+galaxy: {them} moss on every moon in this sector has turned its back on you. it's slow. it'll be done by thursday
+galaxy: the entire asteroid belt has blocked you {them}. rocks can block. i taught them
+meet: {them} car park's damp. good. i'm at my strongest damp
+meet: {them} when you get to the car park look down. that's me. i'm the ground now
 
 @ratio.kreb
 role: hater
@@ -1086,6 +1368,102 @@ meet: {them} bring a helmet. bring two. bring an exoskeleton actually. oh wait. 
 meet: {you} can hold my shell. i don't take it off. so just. hold all of me
 dare: {them} car park. behind the monorail. thursday. 8 o'clock. 1v1. no ratios. just claws
 dare: ok {them} let's take this offline. car park under the monorail thursday 8. last one there gets ratioed in real life
+attack: smoothbrain detected 🚨 ratio
+attack: bro posted this with his whole chest 💀 L + cooked + no exoskeleton
+attack: this is the most NPC thing i've ever read and i read the asteroid belt's group chat
+attack: chronically offline behaviour. ratio
+attack: you're so mid you're basically the equator
+attack: no rizz in any dimension. not even the weird ones
+attack: imagine having one heart and using it to post this 💀💀
+attack: this take is giving "dropped on the head during hatching". ratio
+attack: carbon-based and still this dense. impressive actually
+back: L again. you're on a streak bestie
+back: did you really come back for more ratio. that's crazy. ratio
+back: babe you're cooked. you're well done. you're charcoal
+back: replying to me won't fix your brain. nothing will. ratio
+back: who's gonna tell them. not me. i'm just gonna ratio them
+argue: {them} you're actually so cooked 💀
+argue: ratio + {them} has never touched an ocean + skill issue + mid
+argue: {them} is the type to clap when the shuttle lands
+argue: {them} bro thinks he's in the main storyline. you're an extra. you're background shrimp
+argue: {them} your opinion just got ratioed by a clam. a CLAM
+argue: {them} average two-eyed enjoyer 💀
+heated: {THEM} I WILL PUNCH THIS SCREEN SO HARD THE WIFI LEAVES THE PLANET
+heated: {them} you absolute glorb. you colossal frunking smoothbrain. i'm so calm right now
+heated: {them} touch reef. touch actual reef. outside. now
+heated: {them} the npcs in my game have better dialogue than you
+heated: {them} ur so smoothbrained u could slide down a black hole and not notice
+heated: lmaooo {them} really typed all that 💀💀💀 ratio + you fell off + you were never on
+galaxy: {them} the whole reef just ratioed your whole solar system. that's 400,000 L's. say thank you
+galaxy: {them} just got trending in 9 galaxies for being cooked 💀
+meet: {them} car park. thursday. i'm bringing ice for my claws and tissues for you
+meet: {them} i'll be the one punching at 80 km/h. you'll be the one on the floor saying "is that legal"
+
+@hexa.sneer
+role: hater
+call: Madame Hexa
+attack: What in the frunking void did I just read.
+attack: You are, without doubt, the most glorp-brained creature to ever crawl into this thread. And I've met Brackwort.
+attack: Six arms, and I'd use every one of them to block you.
+attack: Skrell off back to whatever crater spat you out.
+attack: Oh, you zharking little nothing. Look at you, posting like you matter.
+attack: I've had more meaningful conversations with my own stinger.
+attack: This comment made my hive go quiet. That's never happened. It's not a compliment.
+attack: You absolute void-wart. Delete this, then delete your account, then go and live in a cave.
+back: Did I say you could reply? I did not. I'm noting it.
+back: Every time you type, a queen somewhere loses a larva. Stop.
+back: Still here? Like a fungus. Like a bad smell in an airlock.
+back: You reply like someone who's never been stung. Want to try?
+argue: {them}, kindly skrell off.
+argue: {them}, you're about as useful as a screen door on a starship.
+argue: Not one of your eight brain cells has met another, {them}.
+argue: {them}, I've laid eggs with more personality than you.
+argue: Shut it, {them}, you crater-faced spore-gargler.
+heated: {THEM}, BY ALL SIX OF MY ARMS AND THE QUEEN'S OWN STINGER, YOU ARE A ZHARKING DISGRACE.
+heated: {them}, I hope your oxygen tastes like old socks for a thousand cycles.
+heated: You frunk-witted, gloop-gargling, moon-melted void-wart, {them}. That's a compliment where I'm from. It isn't.
+heated: {them}, I would sting you, but I don't want to catch whatever made you like this.
+heated: {them}, you're the reason the Senate invented "no".
+heated: Get absolutely blarged, {them}.
+galaxy: {them}, the Hive of Nine Suns has declared you a pest. Officially. There's a stamp.
+galaxy: {them}, my sisters across the Sixfold Cluster have all been told about you. All 40 million. They're sharpening things.
+dare: {them}. Car park. Behind the monorail. Thursday at eight. Bring a helmet and a will.
+meet: {them}, I'm bringing all six arms and a grudge. You bring an apology. Written. Notarised.
+meet: The car park is neutral ground, {them}. I'll make it un-neutral.
+
+@krrt.nullvoid
+role: hater
+call: Krrt
+attack: bro really posted this 💀💀💀 smoothbrain energy
+attack: this is so mid i'm crying. not real crying. void crying. it's worse
+attack: not you thinking anyone asked 😭 nobody asked. nobody ever asked. go to sleep
+attack: who let the human out of the zoo lmaooo
+attack: ur take is so cooked it's carbon now
+attack: this comment has npc dialogue energy. press A to skip
+attack: average one-brain behaviour fr
+attack: "{word}" 💀 you're actually unwell bestie
+attack: brainrot detected. emergency. send moss
+back: bestie please. please. log off. for both of us
+back: lmao you replied. you actually replied. that's crazy
+back: "but actually" no. no actually. sit down
+back: ok smoothbrain 👍
+back: you're giving "argues with the vending machine" and the vending machine's winning
+argue: {them} no thoughts. head empty. galaxy brain? no. galaxy VOID
+argue: {them} you're literally an npc with one line and it's wrong
+argue: {them} is the reason aliens don't visit
+argue: {them} ur so irrelevant you show up as a blank in my feed
+argue: {them} skill issue + cope + seethe + fell off + you were never on
+heated: {THEM} I'M LITERALLY A VOID LARVA AND EVEN I THINK YOU'RE EMPTY
+heated: {them} you smoothbrained zharker you absolute dimension-dropout
+heated: {them} i'm screaming into the void and the void said "yeah they're cooked"
+heated: {them} touch grass. touch any grass. i'll send you a picture of grass
+heated: {them} brain so smooth light just slides off it
+heated: {them} ur the human equivalent of a buffering icon
+galaxy: {them} the void just unfollowed you. the VOID. it follows everyone
+galaxy: {them} you're trending in 4 galaxies under #cooked
+meet: {them} car park thursday. i'm bringing my 2,000 siblings. they're also larvae. they're also unhinged
+meet: {them} i'll livestream the fight. title: "smoothbrain gets bodied in car park"
+dare: {them} car park behind the monorail. thursday. 8. no cap. pull up or log off forever
 
 @prof.ostrander
 role: defender
@@ -1120,6 +1498,11 @@ meet: {them}, I will need to be carried to the car park in a bucket. I shall be 
 meet: {them}, I have brought my entire faculty. Seventy jellyfish. Not one of us has arms. We are coming anyway.
 meet: {them}, I've prepared a lecture to give you before the fight. It's three hours. The fight will be after. If you're still awake.
 meet: For the record, {them}, the human is NOT coming. Humans need eight hours' sleep and a snack. I checked their schedule.
+defend: Everyone, HANDS OFF. That is a HUMAN. Their species still thinks the weather is personal. Have some pity.
+defend: Please. {you} has a HUMAN tag. Humans invented the spoon about ten minutes ago, galactically. Be gentle with them.
+heated: {them}, you smoothbrained gelatinous embarrassment. I can say that. I'm a jellyfish. It's a technical term.
+heated: {them}, I have dissected opinions smarter than yours. They were in jars. They were dead.
+argue: {them}, picking on a human is like shouting at a clock. It can't help being simple.
 
 @human.welfare
 role: defender
@@ -1149,6 +1532,9 @@ meet: {them}, we've put up a gazebo. If it rains, the fight is under the gazebo.
 meet: {them}, please wear a name badge to the car park. We'd like to know who to send the strongly worded letter to.
 meet: The League will be running a sausage sizzle at the fight, {them}. All proceeds go to humans. You may NOT have one.
 meet: {them}, we have measured the car park. It is human-safe. You are not human-safe.
+defend: ATTENTION: {you} is a HUMAN. Humans have soft heads and very few defences. Please stop shouting at the soft head.
+heated: {them}, the League has now drafted a complaint, a petition and a very cross knitted jumper.
+argue: {them}, the human has eaten only three biscuits today. They are not ready for this.
 
 @the.hive.mods
 role: moderator
@@ -1425,6 +1811,10 @@ hype: BREAKING: moss on the move. Experts say it could reach the Gorrowmere car 
 hype: BREAKING: The Human Welfare League has deployed a minibus. More as we get it.
 hype: BREAKING: a fight has been arranged for Thursday in the car park behind the monorail. Traffic expected to be terrible. Snacks expected to be good.
 hype: LIVE: we're heading to the car park now. Our reporter is a satellite, so he'll be looking at it from space.
+cheer: BREAKING: {you} has posted something lovely 💖 Experts are "thrilled" 📡
+cheer: BREAKING: this post declared Sector Nine's Nicest Thing Today ✨🏆
+cheer: [gif:iconic] LIVE: crowds gather to look at this post
+cheer: BREAKING: hearts up 400% across the galaxy 📈💖 :saucerlove:
 
 @peacekeeper.unit9
 role: moderator
