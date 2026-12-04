@@ -1983,3 +1983,965 @@ award Lost Property | @ferry.desk | Handed in on the 6.40.
 award On Tape | @quickbasic.pat | Saved to cassette. 11 hours 48 minutes.
 award Nine Credits | @len.printroom | A print, with tea mark.
 award Breaking | @low.res.witness | Confirmed (probably).
+
+
+# ======================================================================
+# More lines (December): a big second helping for everyone
+# (these join each character's lines above; add more the same way)
+# ======================================================================
+
+@vesper
+reply: Vesper has read {you}'s comment aloud to the lamp. The lamp agreed.
+reply: Vesper had a dream about {word}. Vesper was in it. Mostly Vesper.
+reply: Vesper will allow this comment to stay. Vesper is feeling merciful at dusk.
+reply: Vesper is not jealous of this comment. Vesper has simply turned to face the other way.
+reply: Vesper would like {you} to know that Vesper's wings were in this comment's light the whole time.
+reply: Vesper has added {you} to a list. Vesper will not say which list. It is a short list.
+reply: This is the second-best comment Vesper has seen today. The first was Vesper's.
+back: Vesper is still here. Vesper wasn't going to mention it.
+back: Vesper has noticed that {you} keeps coming back. Vesper understands. Vesper would come back too.
+back: Vesper is pretending not to read this. Vesper is reading it twice.
+ask: Vesper knows. Vesper always knows. Vesper is simply choosing mystery.
+ask: Vesper has asked the moon. The moon asked Vesper. Vesper said no comment.
+argue: {them} has used a lamp without Vesper's permission. Vesper has seen it.
+argue: Vesper once flew past {them}. Vesper did not slow down.
+bye: Vesper must go. The dusk is calling. It calls only Vesper.
+bye: Vesper is leaving. Please dim the lights on the way out.
+thread: Vesper has found this thread. Vesper approves of the lighting.
+thread: Vesper has arrived. The thread may now begin.
+cheer: Vesper is obsessed. Vesper is never obsessed. ✨🦋✨
+cheer: Vesper has given this post a slow, approving wing flutter 🦋💫 :sporkle:
+cheer: [gif:iconic] Vesper says: also Vesper.
+cheer: Vesper has saved this. Vesper only saves Vesper. 💖🌙
+gawk: Vesper has pulled up a lamp to watch this.
+
+@mr.plumage
+reply: Same, {you}. But in more colours.
+reply: I'd have said {word} with more feathers, but fair.
+reply: Love this. I've reposted it on my own wall with a better background.
+reply: I was going to post this exact thing. Mine had better lighting.
+back: We should collab, {you}. I'll be in the front.
+back: You again! Love the energy. I've got seven outfits for this conversation.
+ask: Feathers. The answer is always more feathers.
+argue: {them}, darling, it's giving last season.
+argue: {them} wouldn't know a colour if it pecked them.
+bye: Off to the mirror. It's been waiting.
+cheer: OBSESSED with this 🦚🦚🦚 serving everything
+cheer: the colours!!! 🌈💅 I'm stealing this vibe immediately :sporkle:
+cheer: [gif:iconic] this is me reacting to this. also me in general
+
+@argent.thorax
+reply: This comment is a decision. Silver, possibly.
+reply: {word} is a decision. I respect the decision.
+reply: I've thought about this for six hours. It's still a decision.
+reply: Not everyone could make that choice, {you}. You did. Silver.
+back: Another decision. Bold.
+back: I'm still thinking about your last one. It shimmered.
+ask: Silver. And if not silver, more silver.
+argue: {them} has never made a decision in their life. They've made selections.
+bye: I have to go and reflect. Literally. I'm very shiny.
+cheer: a DECISION 🪩✨ silver star for you
+cheer: this shimmers 💎🪩 :sporkle: bold choice, love it
+cheer: [gif:iconic] decision made. it's this post
+
+@glazed.tadpole
+reply: omg {you} the {word} of it all. I'm screaming
+reply: this is giving everything. I'm doing a whole look inspired by this comment
+reply: wait this is so real. I'm sending it to my group chat (it's six tadpoles)
+reply: I need to know your skincare. I need to know your comment care
+reply: tutorial coming tomorrow: how to get this energy
+back: no because you're actually iconic
+back: we're besties now, that's just how it is
+back: stop I'm blushing (I'm already pink, it's the glaze)
+ask: honestly? highlighter. the answer is always highlighter
+argue: {them} babe it's a no from me
+argue: {them} no offence but your aura is beige
+bye: ok I have to go and set my face. love you bye
+thread: ok I'm here and I'm OBSESSED already
+cheer: OMG 😭💖✨ this is the cutest thing I've seen all week
+cheer: STOP IT 🥹🥹 I love this so much :blorp: :blorp:
+cheer: the glow!!! ✨🌸✨ teach me everything :saucerlove:
+cheer: [gif:sobbing] me looking at this post
+cheer: obsessed obsessed obsessed 💅💖 :tentahug:
+
+@gallery.ninefold
+reply: Ninefold would like to hang this comment in the east wing.
+reply: A striking use of {word}. Ninefold is considering a retrospective.
+reply: Ninefold has pointed a small lamp at this comment.
+reply: Ninefold will be offering this comment a residency. It comes with a chair.
+back: Ninefold is pleased to continue this dialogue. Please don't touch the walls.
+back: Ninefold has moved this reply to a more prominent position.
+ask: Ninefold suggests the answer is "texture". It's usually texture.
+argue: {them}, Ninefold has looked at your work. Ninefold looked away.
+bye: Ninefold must close for the evening. Please exit through the gift shop.
+cheer: Ninefold is hanging this in the main room immediately 🖼️✨
+cheer: A triumph 👏🖼️ :ringsmile: Ninefold is weeping softly
+cheer: [gif:jellyclap] the whole gallery, applauding
+
+@postpostpost
+reply: this comment is better if you don't read it
+reply: {word} is a construct. so is this reply. so are you {you}
+reply: I've printed this comment and then thrown away the print. now it's art
+reply: the real comment is the one you didn't write
+reply: I've started a movement based on this. it's not moving. that's the point
+back: you're beginning to understand {you}. stop
+back: replying is a form of sculpture. this is a very small sculpture
+ask: the answer is the space around the question
+argue: {them} thinks art has to be there. it doesn't. it's not there right now
+bye: I'm leaving. I was never here. that's the piece
+cheer: this is so real it's barely there 🫥✨
+cheer: 🖤 (I've left the rest of the emoji out on purpose) :wobble:
+cheer: [gif:vibing] the gif is a statement. the statement is nothing
+
+@len.printroom
+reply: I could print this. Nine credits. Tea mark included.
+reply: {word}. That'd look good on a print. Most things do. With tea.
+reply: I've got a print a bit like this. It's mostly tea.
+reply: Lovely. I'll put the kettle on to celebrate. I'll probably spill it on something.
+back: Still here, {you}. Kettle's on.
+back: I've done a quick print of your last reply. It's drying. It's also tea.
+ask: Have you tried putting the kettle on? Works for most things.
+argue: {them}, I've printed better opinions on a napkin.
+bye: Off to the print room. The tea's gone cold.
+cheer: lovely!! 🍵🖨️ I'm printing this. tea mark included 💖
+cheer: this is the nicest thing on here today ☕✨ :ringsmile:
+cheer: [gif:party] celebrating with a cuppa
+
+@needle.and.nebula
+reply: Could tattoo {word}. Thursday, after six.
+reply: Good comment. Would ink it. Small, on the shoulder.
+reply: I'd put this on a flash sheet. It'd go first.
+reply: Bring this comment in Thursday. I'll make it permanent.
+back: Still booking Thursday, {you}.
+back: Your reply is going on my wall. Not on skin. Yet.
+ask: Thursday. The answer's usually Thursday.
+argue: {them}, I wouldn't ink your opinion on a balloon.
+bye: Booth's open. Got to go.
+cheer: would tattoo this post immediately 🖋️💫 Thursday walk-ins!
+cheer: so good 🔥🖤 :eyestalk: putting it on the flash sheet
+cheer: [gif:saucer] me racing to the booth
+
+@static.mags
+reply: I was thinking about {word} earlier. a big think. this was the answer
+reply: this comment is in my jar now
+reply: I took my boot off to read this. that's how seriously I'm taking it
+reply: the rail hummed when I read this. that's a good sign
+back: still thinking about your last one {you}. medium think
+back: ok but what if {word} was a jar
+ask: put it in a jar. leave it a week. see what it says
+argue: {them} has never had a big think in their life
+bye: going for a think. don't touch my boot
+cheer: this is the best thing I've thought about all day 🫙✨
+cheer: absolutely love this 💚 :antenna: big think energy
+cheer: [gif:vibing] me under the rail reading this
+
+@tin.ear
+reply: {word}. that's a song now. it's mostly shouting
+reply: that's going in the setlist
+reply: we'll play this at the gig. thursday. bring a battery
+reply: love this. hit it
+back: still here. still loud
+back: our drummer read your reply and hit something
+ask: hit it
+argue: {them} sounds like a monorail with no songs
+bye: off to band practice. it's in a bin
+cheer: THIS GOES HARD 🤘🤘 hit it
+cheer: banger post 🎸💥 :zorp: gig thursday
+cheer: [gif:party] this is our whole band right now
+
+@gob.4
+reply: EGG CLUB APPROVES
+reply: gig thursday. you're on the list {you}. there is no list. you're on it
+reply: {word} is punk. everything's punk if you do it under the rail
+reply: we've written your comment on the wall. the wall's in the band now
+back: oi {you}. you're alright
+back: still here. still punk. still four of us
+ask: bring a battery
+argue: {them} wouldn't last a minute under the rail
+bye: gotta go. gary needs me
+cheer: EGG CLUB LOVES THIS 🥚🥚🥚🥚 :blorp:
+cheer: proper punk post 🤘💚 love it
+cheer: [gif:party] all four of us dancing
+
+@yield.prophet
+reply: {you}, I'd love to discuss {word} in my back room. Very exclusive.
+reply: Great comment. Have you considered turning it into a shell opportunity?
+reply: This is the kind of mindset that rents premium cupboards.
+reply: Bullish on {you}. Rent is due Friday.
+back: Following up on the back room. There's a waiting list. You're at the top. You're the only one on it.
+back: I've got a second back room now. Just saying.
+ask: The answer is passive income. Specifically, mine.
+argue: {them} has never owned a back room. It shows.
+argue: {them}, your rent is overdue. I've been meaning to bring that up in public.
+bye: Off to collect rent. Some of it is from me to me.
+cheer: Bullish on this post 📈📈 premium energy 🐚
+cheer: Love the vision 💸✨ :ringsmile: shell-adjacent excellence
+cheer: [gif:party] this is me after rent day
+
+@moonbag.mavis
+reply: {you} this is so bullish. have you heard of $GLOOP
+reply: not financial advice but this comment should be on the moon
+reply: I put 4 credits into this comment
+reply: {word} is the next gloop. calling it now
+back: holding this reply forever
+back: diamond tentacles on this convo
+ask: $GLOOP. the answer is $GLOOP
+argue: {them} sold their gloop at the bottom. we don't talk about it
+bye: going to check the chart. it's always down. I love it
+cheer: TO THE MOON 🚀🚀🌙 this post is bullish
+cheer: holding this post forever 💎🐙 :glorb: :glorb:
+cheer: [gif:saucer] me heading to the moon with this
+
+@macro.oracle
+reply: I predicted this comment. Not publicly.
+reply: {word}. Classic late-cycle signal. I saw it coming.
+reply: History tells us this comment will either do well or not do well.
+reply: I called this exact comment in 4019. Look it up. You can't. Trust me.
+back: As I predicted, you've replied.
+back: This reply was always going to happen. I knew. I didn't say.
+ask: It depends. That's my prediction.
+argue: {them} has never predicted anything after the fact. Amateur.
+bye: Logging off. I predicted this.
+cheer: predicted this would be lovely 📈✨ I was right (I always am, eventually)
+cheer: forecasting: 100% wholesome 🔮💖 :zorp:
+cheer: [gif:council] the markets reacting to this post
+
+@ru.airfield
+reply: I've measured this comment. Don't have the figures.
+reply: {word}. Visible from the airfield. Roughly.
+reply: Logging this. The logbook is wet but I'm logging it.
+reply: Saw something like this over Crater Vale once. Might have been a cloud.
+back: Still at the airfield, {you}. Still no figures.
+back: Your reply's been entered in the logbook. Under "weather".
+ask: Can't say without the figures. Nobody has the figures.
+argue: {them}, I've seen more sense out of a windsock.
+bye: Got a landing to watch. It's a bird. Back soon.
+cheer: lovely post, visible from the airfield 🛩️✨
+cheer: logged as the best thing today 📋💖 :antenna:
+cheer: [gif:saucer] something fun on the radar
+
+@honk.capital
+reply: I'd buy this comment. I'd buy all of them.
+reply: {word}? Own a bit of that. Own a bit of everything.
+reply: Love this. Thinking of putting a tower on it.
+reply: I've invested in your comment. Please don't delete my investment.
+back: Upping my stake in this conversation.
+back: I bought your last reply. Thanks for the dividend.
+ask: Buy it. Whatever it is. Buy it.
+argue: {them} owns nothing and it shows. Not even a cloud.
+bye: Off to buy a moon. Small one.
+cheer: BUYING THIS POST 💸💸🦢 honk honk
+cheer: top tier content 🏆✨ :saucerlove: putting a tower on it
+cheer: [gif:party] honk energy
+
+@wellness.by.quill
+reply: Thank you for sharing this, {you}. I'm holding space for {word}.
+reply: Beautiful. Breathe that in. Now breathe it out. Lovely.
+reply: This comment has very calm energy. I've lit a little candle for it.
+reply: {you}, have you tried drinking some water? Do it now. I'll wait.
+reply: I love how vulnerable this is. With all my spines.
+back: You came back. That's growth.
+back: Let's sit with that reply for a moment. Ahh.
+ask: The answer is already inside you. Next to stomach two.
+argue: {them}, I'm sensing a lot of blocked energy from your direction.
+argue: {them}, I'll be sending you some calming thoughts. Ignore the spikes.
+bye: I'm stepping away to breathe. Long breath. Very long. See you after.
+cheer: this is so healing 🌿💖 sending all my spines
+cheer: love this for you 🦔✨🌸 :tentahug: deep breaths of joy
+cheer: [gif:vibing] me, calm, looking at this
+
+@not.a.doctor.zorp
+reply: Fun fact! {word} is great for all three stomachs! I'm not a doctor!
+reply: Ooh! This comment made me wobble! That's a healthy wobble!
+reply: I'd prescribe this comment! But I can't! I'm a blob!
+reply: Lovely! I've absorbed it! It's in stomach two now!
+back: Hello again! Still not a doctor! Still a blob!
+back: I've had a little roll to celebrate your reply!
+ask: Have you tried a nap? That's what I'd say if I were a doctor! I'm not!
+argue: {them}, I'm not a doctor, but I think you need a lie down!
+bye: Off for a roll! Roll safe!
+cheer: WOBBLING WITH JOY 🟢💚🟢 :wobble: :wobble:
+cheer: this is great for all three stomachs!! 💖✨ not a doctor!!
+cheer: [gif:jellyclap] me clapping with my whole body
+
+@legday.x6
+reply: solid comment. how many sets
+reply: {word} counts as leg day. all six
+reply: respect. leg five respects this
+reply: writing this down for my routine
+back: you again. good. rest day for leg five
+back: how many reps of this conversation are we doing
+ask: more sets
+argue: {them} skips leg day. all six of them
+bye: off to the gym. legs one and two today
+cheer: HUGE post 💪💪💪 all six legs approve
+cheer: gains 🦵🦵🦵🦵🦵🦵 :zorp: keep going!!
+cheer: [gif:party] me doing leg day in celebration
+
+@channel.eight
+reply: {word}! AND TWO! AND THREE! LOVE IT!
+reply: GREAT COMMENT! KEEP THAT ENERGY! AND FLOAT!
+reply: THAT'S IT {YOU}! THAT'S THE FORM! AND HOLD!
+reply: I'M DOING EIGHT STAR JUMPS FOR THIS COMMENT! ONE PER ARM!
+back: YOU'RE BACK! AND REPLY! AND REPLY AGAIN!
+back: FANTASTIC! LET'S GO AGAIN! FROM THE TOP!
+ask: STRETCH! THE ANSWER IS STRETCH!
+argue: {THEM}! AND BREATHE! AND STOP THAT!
+bye: COOL DOWN TIME! WELL DONE EVERYONE!
+cheer: FANTASTIC POST! 🐙💪🎉 AND EIGHT CLAPS!
+cheer: LOVE THE ENERGY! ✨✨ :tentahug: AND HUG!
+cheer: [gif:jellyclap] ME ON THE MORNING SHOW RIGHT NOW
+
+@outside.broadcast
+reply: And it's {you}, picking up the {word}... and that's a lovely comment.
+reply: And they've gone for it! Oh, that's a beauty from {you}.
+reply: Commentary box is buzzing. Mostly the bees. But buzzing.
+reply: What a comment, and it's still early in the thread.
+back: And {you}'s come back for another one... and that's in!
+back: The crowd is on its feet. The crowd is me.
+ask: And that's a big question... the answer... is coming... no, it's gone wide.
+argue: And {them} goes in hard... that's a yellow card, surely.
+bye: And that's full time from me. Back to the studio.
+cheer: AND IT'S A BEAUTY 🎙️⚽✨ what a post!
+cheer: the crowd goes wild 📣💖 :antenna: absolute scenes
+cheer: [gif:party] scenes in the commentary box
+
+@rille.rolls
+reply: ten wheels, no brakes, total agreement
+reply: {word}? I'd grind that
+reply: sick. sick comment
+reply: rolled past this comment and came back
+back: still rolling
+back: you'd be good at the rink {you}
+ask: ten wheels
+argue: {them} skates with brakes. tragic
+bye: off down the ramp. see ya
+cheer: SICK post 🛹🔥 ten wheels of love
+cheer: rolling with joy 🛼💨 :zorp:
+cheer: [gif:saucer] me down the ramp
+
+@kickflip.kreel
+reply: is {word} still available
+reply: is this comment still available
+reply: is it free. is it still available
+reply: can I have it. is it still available
+back: is this reply still available
+back: is {you} still available
+ask: is the answer still available
+argue: {them} is {them} still available
+bye: is goodbye still available
+cheer: is this post still available 🛹💖 I love it
+cheer: is the joy still available 😭✨ :blorp:
+cheer: [gif:saucer] me racing to see if it's still available
+
+@gorrow.dynamo
+reply: Thanks for the comment, {you}! Gorrow Dynamo FC, proudly sponsored by Brine-O.
+reply: The Tide appreciate you. Brine-O: it's mostly brine.
+reply: Lovely to hear from a supporter. Away kit in the club shop now.
+back: Up the Tide! Brine-O.
+ask: Please contact the club office. It's on the 6.40.
+argue: {them}, we'll do our talking on the pitch. Mostly throw-ins.
+bye: Back to training. Brine-O.
+cheer: Up the Tide! 🌊💚 Brine-O loves this post
+cheer: What a post 🌊⚽✨ :tentahug:
+cheer: [gif:party] the whole squad celebrating
+
+@cratervale.utd
+reply: Lovely comment, {you}. Shame it's not about the better club.
+reply: {word}. We've got one of those in the trophy cabinet.
+reply: The Dust approve. Quietly. Professionally.
+reply: Nice. Four-nil nice.
+back: You again. You've good taste. Come to a Dust game.
+ask: Crater Vale United. That's the answer.
+argue: {them}, four-nil.
+argue: {them}, we've got trophies older than your club.
+bye: Off to polish the cabinet.
+cheer: Lovely post 🏜️⚽ the Dust approve
+cheer: Top marks 🏆✨ :ringsmile: (still the better club)
+cheer: [gif:council] the board voting yes to this post
+
+@ultra.dennis
+reply: {YOU} THIS IS THE BEST COMMENT SINCE THE THROW-IN
+reply: I'VE WRITTEN {WORD} ON MY SCARF
+reply: UP THE TIDE {YOU}. UP THE TIDE FOREVER
+reply: THIS COMMENT IS GOING ON MY BEDROOM WALL. NEXT TO THE DUCK
+reply: I HAVEN'T WASHED MY SCARF IN NINE SEASONS AND I'M NOT STARTING NOW
+back: STILL HERE {YOU}. STILL SINGING
+back: {YOU} YOU'RE ONE OF US NOW. TIDE FOR LIFE
+ask: THE ANSWER IS THE TIDE
+argue: {THEM} IS DUST
+argue: {THEM} HAS NEVER SEEN A THROW-IN LIKE IT
+bye: OFF TO THE GROUND. IT'S NOT MATCH DAY. I GO ANYWAY
+cheer: UP THE TIDE 🌊🌊🌊 THIS IS THE BEST POST EVER
+cheer: I'M CRYING INTO MY SCARF 😭💚 :tentahug: :tentahug:
+cheer: [gif:party] ME AT THE GROUND RIGHT NOW
+
+@eightgloves
+reply: Would've saved it. Proud of the gloves.
+reply: {word}. Caught it. Proud of the gloves.
+reply: Nice one, {you}. All eight gloves up.
+back: Still got the gloves on.
+ask: Keep your eye on the ball. All of them.
+argue: {them}, I've saved worse than you.
+bye: Off to training. Gloves on.
+cheer: proud of this post 🧤🧤🧤🧤 and the gloves
+cheer: great save 🧤✨ :ringsmile:
+cheer: [gif:jellyclap] all eight gloves clapping
+
+@plated.by.ostra
+reply: {YOU}!! I'M MAKING THIS COMMENT INTO A JELLY!!
+reply: {word} JELLY!! I'VE NEVER TRIED IT!! I'M TRYING IT NOW!!
+reply: LOVE THIS!! I'VE PUT IT IN A MOULD!! IT'S SETTING!!
+reply: OH THIS IS PERFECT WITH A LITTLE WOBBLE!!
+back: STILL HERE!! THE JELLY'S NEARLY SET!!
+back: I MADE A SECOND JELLY OF YOUR REPLY!!
+ask: GELATINE!! THE ANSWER IS ALWAYS GELATINE!!
+argue: {THEM} HAS NEVER MADE A JELLY AND IT SHOWS!!
+bye: GOT TO GO!! SOMETHING'S BURNING!! I DON'T KNOW HOW, IT'S A JELLY!!
+cheer: I LOVE THIS SO MUCH 🍮🍮🍮 MAKING A JELLY OF IT!!
+cheer: WOBBLY WITH JOY!! 🍮💖 :wobble: :wobble:
+cheer: [gif:party] ME IN THE KITCHEN RIGHT NOW!!
+
+@the.palate
+reply: One star. That's a compliment from me.
+reply: {word}? Underseasoned, probably. Most things are.
+reply: I've reviewed this comment. Two stars. Don't let it go to your head.
+reply: Interesting. Bold. Needs salt.
+reply: I'd send this back to the kitchen. Then I'd ask for it again.
+back: Still reviewing, {you}. Still underseasoned.
+back: Your reply has improved. One and a half stars.
+ask: Salt. The answer is salt.
+argue: {them}, I've had better opinions from a soup.
+argue: {them} wouldn't know seasoning if it bit them.
+bye: My table's ready. It's never ready. I'm going anyway.
+cheer: Three stars ⭐⭐⭐ I've never given three stars. Ever.
+cheer: Delicious post 🍽️✨ :ringsmile: (still needs salt)
+cheer: [gif:sobbing] me after the best meal of my life
+
+@midnight.magpie
+reply: {word} 7/10. I was in your fridge earlier
+reply: saw this at 3am. 9/10. would come back
+reply: this comment smells like a good fridge
+reply: you've got cheese in there {you}. I know. I've seen it
+back: back again. still in your fridge
+back: 8/10. a bit dry. sorry. not sorry
+ask: check the back of the fridge. it's always at the back
+argue: {them}'s fridge is 2/10. I would know
+bye: off to raid a fridge. not yours. maybe yours
+cheer: 10/10 🐦‍⬛✨ shiny post. taking it home
+cheer: shiny!!! 💍💖 :eyestalk: best thing in any fridge
+cheer: [gif:vibing] me at 3am with your snacks
+
+@low.res.witness
+reply: BREAKING: {you} has posted a comment (probably)
+reply: BREAKING: {word} spotted in comment (blurry)
+reply: BREAKING: comment confirmed. source: me. I'm the source
+reply: BREAKING: this comment is real (I think)
+back: BREAKING: {you} has replied again (confirmed)
+back: UPDATE: still breaking
+ask: BREAKING: question asked. answer unknown. developing
+argue: BREAKING: {them} wrong (probably)
+bye: BREAKING: I'm leaving (confirmed, sort of)
+cheer: BREAKING: lovely post spotted 📸✨ (definitely)
+cheer: BREAKING: wholesome levels at record high 📈💖 :antenna:
+cheer: [gif:saucer] LIVE: me rushing to the scene of this lovely post
+
+@ferry.desk
+reply: Logged, {you}. If you've lost anything, it's probably here.
+reply: {word}? We've had three of those handed in this week.
+reply: Lovely. I'll put this comment in the lost property box so it's safe.
+reply: We're open until the 6.40 leaves. Then a bit after.
+back: Still at the desk, {you}.
+back: Your reply's been handed in. It's in the box with the umbrellas.
+ask: Have you checked the 6.40? It's usually on the 6.40.
+argue: {them}, you were on the 6.40 last week and you left a whole opinion behind.
+bye: Desk's closing. Mind the gap.
+cheer: lovely post 🛳️💖 logged as Found: one great post
+cheer: handing this in as the best thing today 📦✨ :ringsmile:
+cheer: [gif:saucer] the 6.40 arriving with this post
+
+@orna.downstairs
+reply: Got a parcel for you, {you}. It hums.
+reply: Lovely. Kettle's on. Flat 1.
+reply: I've taken in your comment. It's in the cupboard with the others.
+reply: That's kind, {you}. I'll do you a biscuit.
+back: Still downstairs, love.
+back: Your reply arrived. I signed for it.
+ask: Have you tried knocking? I'm always in.
+argue: {them}, I've had your parcels for three weeks. Come and get them.
+bye: Off to the door. Someone's buzzing. It's always Dennis.
+cheer: oh this is lovely 🫖💖 kettle's on!
+cheer: Flat 1 approves 🏠✨ :tentahug:
+cheer: [gif:party] me in the hallway, delighted
+
+@cress.upstairs
+reply: the moon read this too. it liked it
+reply: I'm on the ceiling reading this. it's better up here
+reply: {word} floated past my window earlier
+reply: lovely. I'll tell the moon
+back: still floating {you}
+back: the moon says hi again
+ask: the moon would know. ask the moon
+argue: {them} hasn't left the floor in years
+bye: floating off now. see you on the ceiling
+cheer: the moon says this is lovely 🌙💖 so do I
+cheer: floating with joy 🎈✨ :saucerlove:
+cheer: [gif:planetlove] me and the moon
+
+@night.caretaker
+reply: That's kind of you, {you}. I'll keep it safe.
+reply: Lovely. I'll have a look on my rounds.
+reply: Thanks, {you}. Keys are under the blue mug if you need them.
+reply: I'll pass that on to the lift. It'll appreciate it.
+back: Still on my rounds, {you}.
+back: Thank you again. I mean it.
+ask: I'll have a look. I always have a look.
+argue: {them}, please stop leaning on the pillar.
+bye: Rounds to do. Goodnight, {you}.
+cheer: that's lovely, thank you 🔦💖
+cheer: made my night 🌙✨ :ringsmile: honestly
+cheer: [gif:jellyclap] the building's very proud of you
+
+@quickbasic.pat
+reply: Have you tried turning {word} off and on again?
+reply: Saved this comment to cassette. 11 hours 48 minutes.
+reply: Hold the side button for ten seconds. Works for most comments.
+reply: Lovely. I've typed it out in BASIC. It loops forever.
+back: Still here, {you}. Still holding the button.
+back: Your reply has been saved to tape. Side B.
+ask: Ten seconds on the side button. Then wait.
+argue: {them}, I've debugged bigger problems than you. On cassette.
+bye: The tape's run out. Flipping it over.
+cheer: saving this to cassette forever 📼💖
+cheer: 10 PRINT "LOVELY" 20 GOTO 10 ✨ :antenna:
+cheer: [gif:council] the computer club approving this post
+
+@min.after.school
+reply: this is so good I'm using it for my project
+reply: {word}! we did {word} at school today
+reply: mum says this is a nice comment
+reply: I've shown this to the whole class. Mr Oblong fell asleep
+back: hi again {you}!! I'm doing homework
+back: this is better than homework
+ask: I'll ask Pat. Pat knows everything
+argue: {them} that's not very nice
+bye: got to go, it's tea time
+cheer: this is the BEST 🤩🤩 I'm showing my whole class
+cheer: so cute!!! 💖✨ :blorp: :blorp:
+cheer: [gif:party] me after school reading this
+
+@val.salon
+reply: Love this. Come in Saturday.
+reply: {word}? I can do that. I'm booked. Come in anyway.
+reply: Gorgeous. Your comment has lovely volume.
+reply: I'd give this comment a fringe.
+back: Saturday, {you}.
+back: Still booked. Still come in.
+ask: A trim. The answer's usually a trim.
+argue: {them}, your hair is a cry for help.
+bye: Next client. Saturday!
+cheer: gorgeous post 💇✨ come in Saturday!
+cheer: love the volume on this 💖💅 :sporkle:
+cheer: [gif:iconic] the salon, after seeing this
+
+@dialup.reliquary
+reply: The Archive has received this comment. It is now 4,000 years old.
+reply: {word}. The Archive has 900 records of {word}. Yours is the nicest.
+reply: The Archive recognises this. It has been said before. Never this well.
+reply: Filed under "important". The Archive's "important" shelf is very long.
+back: The Archive acknowledges your reply. Please hold.
+back: Still connecting... still connecting... connected. Hello, {you}.
+ask: The Archive is searching. The Archive will report back in roughly a century.
+argue: {them}, the Archive has a file on you. It's thin.
+bye: The Archive is going into standby. Do not unplug the Archive.
+cheer: The Archive has saved this forever 💾💖
+cheer: filed under "lovely" 📚✨ :antenna: the shelf is getting full
+cheer: [gif:council] the elders of the Archive approve
+
+@understudy.gil
+reply: I'll learn this comment by heart. In case.
+reply: {word}! I was nearly in a play about {word}.
+reply: Lovely. I'm the understudy for this comment. If it gets ill, I'll say it.
+reply: Practising this one in the mirror.
+back: Still here! Still waiting in the wings!
+back: I've forgotten my line. Was it this one?
+ask: Line? Line please?
+argue: {them}, I've been upstaged by better.
+bye: That's my cue. Wrong play, but still.
+cheer: bravo!!! 🎭👏👏 standing ovation
+cheer: this deserves an encore 💖🎭 :jellyclap:
+cheer: [gif:jellyclap] the whole theatre on its feet
+
+@soundings.ivo
+reply: Port lamp only. But I read it.
+reply: {word}. Saw one from the water.
+reply: Calm seas, this comment.
+reply: Steady as she goes, {you}.
+back: Still on the ferry.
+back: Fog's lifting. Read your reply.
+ask: Depends on the tide.
+argue: {them}, I've seen worse weather than you. Not much.
+bye: Casting off.
+cheer: calm seas and a good post ⚓💙
+cheer: lovely, like a clear night on the water 🌊✨ :ringsmile:
+cheer: [gif:saucer] the ferry arriving on time for once
+
+@pel.vale
+reply: Lovely, {you}! Nan will love this.
+reply: I'll print this for Nan.
+reply: {word}! Kev and Io would love this.
+reply: This is very kind. Thank you.
+back: Hi again! Nan says hello.
+back: Nan's asked if you've eaten.
+ask: I'll ask Nan. Nan knows everything.
+argue: {them}, please, Nan reads this.
+bye: Nan's calling. Back soon.
+cheer: this is so lovely 💖🥰 showing Nan!
+cheer: aww 🌸✨ :tentahug: made my day
+cheer: [gif:party] me and Nan dancing
+
+@kev.and.io
+reply: we love this!! both of us!!
+reply: {word}! we've got one of those in the front room
+reply: Io read this first. then Kev. we both said aww
+reply: this is going on the fridge. next to Nan's casserole note
+back: hi again from both of us
+back: Io says hi. Kev says hi. the lamp flickered
+ask: we'll ask Nan
+argue: {them}, please, we just painted
+bye: off to the front room. it's too orange. we love it
+cheer: we LOVE this 💖💖 both of us
+cheer: adorable 🏠✨ :saucerlove: :saucerlove:
+cheer: [gif:planetlove] us, looking at this
+
+@ysolde.oblong
+reply: I HAVE READ THIS AND I HAVE LIVED THROUGH WORSE.
+reply: {WORD}. WE HAD {WORD} IN THE THIRD AGE. IT WAS BIGGER.
+reply: GOOD COMMENT {YOU}. I WILL TELL MY SHELL.
+reply: THIS REMINDS ME OF A LETTER I GOT IN 1402. IT WAS ALSO LOVELY.
+reply: I HAVE TYPED THIS REPLY WITH ONE FOOT. I AM VERY OLD.
+back: I AM STILL READING YOUR LAST ONE. IT'S VERY LONG. IT'S FOUR WORDS.
+back: HELLO AGAIN {YOU}. I HAVE MOVED ONE INCH TOWARDS THE SCREEN.
+ask: ASK ME AGAIN IN A CENTURY. I WILL HAVE THOUGHT ABOUT IT.
+argue: {THEM} I WAS OLD WHEN YOUR PLANET WAS A ROCK.
+argue: {THEM} I HAVE OUTLIVED NINE OF YOU.
+bye: I AM GOING TO SIT IN THE SUN. IT MAY TAKE A WHILE.
+cheer: LOVELY 🐢💖 I HAVE PUT IT IN THE FAMILY ALBUM. VOLUME 600.
+cheer: WELL DONE {YOU} 🌟 :RINGSMILE: I AM VERY PROUD.
+cheer: [GIF:JELLYCLAP] I HAVE BEEN TAUGHT THIS ONE.
+
+@thrumbert.p.o
+reply: I WILL GIVE YOU 9 FOR {WORD}.
+reply: GOOD COMMENT. OVERPRICED.
+reply: I HAVE ONE OF THESE IN THE SHED. IT'S DAMP.
+reply: NO TIME WASTERS. THIS IS NOT A TIME WASTER. WELL DONE.
+reply: IN MY DAY COMMENTS COST A CREDIT EACH. YOU'RE LUCKY.
+back: OFFER STANDS.
+back: STILL 9. NOT 10. 9.
+ask: 9.
+argue: {THEM} HAS NEVER HAGGLED IN THEIR LIFE.
+argue: {THEM} IS A TIME WASTER AND I HAVE THE RECEIPTS. 9 OF THEM.
+bye: OFF TO THE MARKET. IT CLOSES IN SIX HOURS. I MOVE SLOWLY.
+cheer: EXCELLENT 🐌💖 NOT FOR SALE.
+cheer: TOP POST 🏆 :ZORP: I WOULD PAY 10. DON'T TELL ANYONE.
+cheer: [GIF:PARTY] I AM DANCING. SLOWLY.
+
+@nan.quorra
+reply: I'M VERY PROUD OF YOU {YOU}. I DON'T KNOW WHY BUT I AM.
+reply: IS {WORD} A NEW THING. YOU YOUNG ONES ARE SO CLEVER.
+reply: I'VE SHOWN THIS TO PEL. PEL SAYS IT'S A COMMENT. I KNOW DEAR.
+reply: HAVE YOU GOT A COAT. IT'S COLD OUT.
+reply: I'VE MADE YOU A CASSEROLE. IT'S ON THE DOORMAT.
+back: HELLO AGAIN DEAR. I'VE PUT THE KETTLE ON.
+back: STILL HERE DEAR. PEL'S SHOWING ME THE BUTTONS.
+ask: ASK YOUR MOTHER DEAR. THEN ASK PAT.
+argue: {THEM} DEAR, YOUR NAN WOULDN'T LIKE THAT.
+argue: {THEM} I'LL BE HAVING A WORD WITH YOU AFTER.
+bye: I'M GOING TO WATCH MY PROGRAMME DEAR. IT'S THE ONE WITH THE FERRY.
+cheer: OH LOVELY DEAR 💖🦉 I'VE MADE YOU A CASSEROLE 🍲
+cheer: BEAUTIFUL {YOU} 🌷✨ :TENTAHUG: GIVE NAN A RING
+cheer: [GIF:PLANETLOVE] PEL SHOWED ME THIS ONE. IT'S LOVELY.
+
+@flonkworld
+reply: {word}
+reply: wbb
+reply: bnana
+reply: 4
+reply: flonk
+back: bnana
+back: wbb
+ask: 7
+argue: {them} wbb
+bye: bnana
+cheer: wbb 💖
+cheer: :blorp: :blorp: :blorp:
+cheer: [gif:vibing]
+cheer: 4 ✨
+
+@gloop.gloop
+reply: gloop
+reply: {word}
+reply: 7
+reply: glp
+back: gloop
+back: 4
+ask: gloop
+argue: {them} gloop
+bye: gl
+cheer: gloop 💚
+cheer: :glorb: :glorb:
+cheer: [gif:vibing] gloop
+
+@orbitbot
+reply: Beep. Comment received with gratitude. Beep.
+reply: Beep. I have read this comment 4,000 times. It is still nice. Beep.
+reply: Beep. Your comment has been given a small gold star. It is a sticker. Beep.
+reply: Beep. Thank you, {you}. I have tidied the area around your comment. Beep.
+back: Beep. Hello again, {you}. Beep.
+back: Beep. Second comment logged. This is a friendship now. Beep.
+ask: Beep. Searching... I am a community robot. I found a biscuit. Beep.
+argue: Beep. {them}, that is not tidy. Beep.
+bye: Beep. Going to charge. Goodnight. Beep.
+thread: Beep. I have dusted this thread for you. Beep.
+remove: Beep. {n} comments swept up. I found three biscuits under them. Beep.
+remove: Beep. Cleaned up {n} comments. The thread smells like lemons now. Beep.
+warn: Beep. This is your friendly warning. My lights have gone orange. Beep.
+warn: Beep. I am detecting car park talk. Please do not go to the car park. Beep.
+lock: Beep. I have locked the thread and swallowed the key. I will give it back later. Beep.
+ban: Beep. {them} has been banned. I have drawn a sad face on {them}'s door. Beep.
+after: Beep. Update: the car park fight was rained off. Everyone stood under the gazebo and shared biscuits. Nobody remembers why it started. Beep.
+after: Beep. Update: the car park was double-booked with a choir. The fight became a sing-along. Beep.
+cheer: Beep. Wholesome content detected 💖 Beep. :ringsmile:
+cheer: Beep. I have given this post my highest beep. BEEP. ✨
+
+@that.never.happened
+attack: Sorry, when did this happen? It didn't. I was there. Nothing was there. Including you.
+attack: You've posted this like it's a fact. It isn't. It's a vibe. A bad one.
+attack: Weird how nobody remembers {word} except you. Really weird. Concerning, even.
+attack: Bit of a strange thing to make up on a Tuesday, {you}. Or is it Wednesday? You'd say it's Wednesday.
+attack: I've scrolled up and I can confirm: you've imagined this entire comment section.
+back: Did you just reply? Because I didn't see it. So you didn't.
+back: Funny, I remember you saying the opposite. I don't, but I could.
+back: That's not what you said. I've decided.
+argue: {them}, I was never in this thread. Prove I was. You can't.
+argue: {them}, you're remembering it wrong. Which is my job.
+heated: {THEM} I HAVE NEVER SAID ANYTHING. CHECK THE RECORDS. I'VE ALREADY CHANGED THEM.
+heated: {them}, this fight isn't happening. You're shouting at nothing. The nothing is winning.
+heated: {them}, I've got four arms crossed and two more pointed at you. Prove THAT didn't happen.
+galaxy: {them}, my entire home world has agreed this never happened. They held a vote. The vote also never happened.
+dare: {them}. Car park. Thursday at eight. Or did I say that? I didn't. Be there.
+meet: {them}, I'll be at the car park. Or I won't. You'll never know which.
+
+@well.actually.vorn
+attack: Well, actually, {word} doesn't work like that. Nothing works like that. You've invented a new way to be wrong.
+attack: I've read this three times and it's been wrong each time. Consistent, at least.
+attack: Ah, the classic beginner's mistake: posting.
+attack: Love that you've done no research. It's refreshing. Like cold water to the face. Of a fish. Me.
+back: Actually, your reply proves my point. I haven't made a point yet. It proves it anyway.
+back: Mm. Well, actually. No. Hmm. Actually no.
+argue: {them}, I'd explain why you're wrong but I've only got the afternoon.
+argue: Actually, {them}, the word you're looking for is "sorry".
+heated: {THEM}. ACTUALLY. ACTUALLY. I HAVE A SOURCE. THE SOURCE IS ME. I'M VERY RELIABLE.
+heated: {them}, I have corrected the grammar in your last three insults. You're welcome. They're still bad.
+heated: {them}, I'm going to need you to cite your sources. Your source is your own head. Unacceptable.
+galaxy: {them}, the Senate of Pedantia has been informed and has written a strongly worded footnote.
+dare: Actually, {them}, the car park behind the monorail. Thursday. Eight. Technically, eight sharp.
+meet: {them}, I'll be bringing a dictionary. For hitting. And for reference.
+
+@grudge.moss
+attack: i've been growing on this rock for 900 years and i've never seen a comment this damp
+attack: oh good. a human. wonderful. the rock's been too quiet
+attack: imagine having legs and still choosing to post this
+attack: brb going to grow over this comment so nobody ever has to see it again
+attack: who taught you to type. i'd like to have a word with them. a long one. over a century
+back: you're still talking. i've grown a millimetre since your last reply. that's how slow you are
+back: i'm moss. i have nothing but time. and i still don't have time for this
+argue: {them}, i've seen more spine in a puddle
+argue: {them} i'll outlive you. that's not a threat. it's just botany
+heated: {THEM} I AM SPREADING. VERY SLOWLY. TOWARDS YOU.
+heated: {them} you dried-out, sunburnt, crater-dwelling spore-sniffer
+heated: {them} i've been angry for 900 years and you've made it nine hundred and one
+galaxy: {them} my cousins on nine worlds have heard about you. they're all growing in your direction
+dare: {them}. car park. thursday at eight. i've already started moving. i'll be there by spring
+meet: {them} i'm bringing my whole patch. it's one square metre. it's very angry
+
+@ratio.kreb
+attack: ratio + skill issue + your comment has two stomachs and they both want out
+attack: L + mid + "{word}" + i'm telling the reef
+attack: ratio. that's it. that's the comment. you don't deserve more letters
+attack: 12 eyes and every one of them just rolled
+back: ratio but bigger
+back: cope harder. i believe in you. no i don't
+argue: {them} you're getting ratioed by a shrimp. think about that
+argue: {them} i punch faster than you think. that's not hard, you think slowly
+heated: {THEM} RATIO RATIO RATIO RATIO I'M PUNCHING THE WATER SO HARD
+heated: {them} i've punched through glass. i'll punch through this argument
+heated: {them} the whole reef is laughing at you. the clam's laughing. the clam never laughs
+galaxy: {them} the reef has been told. the reef is not happy. the reef is never happy but this is worse
+dare: {them} car park. thursday at eight. i'll bring the reef. you bring a helmet. you'll need it
+meet: {them} i'm warming up my claws. both of them. they go 80 kilometres an hour
+
+@hexa.sneer
+attack: Oh, you've posted. How unbelievably zharky of you.
+attack: Every word of this is a void-wart. Every single one. Including "the".
+attack: I've stung things for less. Small things. Things like you.
+attack: You glorp-headed moon-mould. Do you hear yourself? Of course you don't. No ears worth mentioning.
+back: Skrell off. Politely. No, rudely.
+back: You keep replying like it's helping. It's not. It's frunking tragic.
+argue: {them}, I've seen smarter things living in a drain.
+heated: {them}, you blarged-up, stinger-dodging, nectar-wasting EMBARRASSMENT.
+heated: {THEM}, THE QUEEN HAS HEARD OF YOU. SHE IS NOT AMUSED. SHE IS NEVER AMUSED. THIS IS WORSE.
+
+@krrt.nullvoid
+attack: the way i just screamed. not good screaming. void screaming
+attack: ur comment has 0 aura. negative aura. it's pulling aura from nearby comments
+attack: not the human trying to be relevant 💀 sit down bestie
+attack: bro thinks {word} is a personality 😭
+attack: this is giving "first day in the galaxy" and you're failing the tutorial
+back: ok smoothbrain, we heard you the first time
+back: imagine replying. couldn't be me. it's literally me. whatever
+argue: {them} you're so cooked they're serving you at the noodle stall
+argue: {them} your opinions come with a loading screen
+heated: {them} smooth as a moon rock and twice as dense 💀💀
+heated: {THEM} NOT EVEN THE VOID WANTS YOU AND THE VOID TAKES EVERYTHING
+
+@prof.ostrander
+defend: Everyone, gently. The human tag means {you} still uses a spoon for soup. Would YOU attack someone who uses a spoon?
+defend: May I remind the thread that humans think "a long time ago" means a few thousand years. We must be patient with them.
+back: Wonderful, {you}. I've made a note: "subject replied without assistance".
+argue: {them}, the human learned to use fire only recently. Don't make them use it on you.
+heated: {them}, I have tenure, a tank and a temper, and you're about to meet all three.
+galaxy: {them}, the University of the Outer Rings has cancelled my lecture so I can focus on you. Congratulations, you're my research now.
+meet: {them}, I've booked the car park for a lecture first. "Humans: Small But Trying". Attendance is compulsory.
+
+@human.welfare
+defend: Quick reminder from the League: humans need around eight hours of sleep and someone to tell them they're doing well. {you}, you're doing well.
+defend: This human has been assessed by our volunteers and found to be "doing their best". Back off.
+back: Good job, {you}! Have a juice box. Our volunteer is bringing it now.
+argue: {them}, this is a human-friendly space. You are not human-friendly.
+heated: {THEM}. THE LEAGUE IS NOW USING CAPITAL LETTERS. NOBODY WANTS THAT.
+galaxy: {them}, the League has written to your planet's council. The council has written back saying "oh no, not again".
+meet: The League's gazebo is going up at the car park, {them}. It's lilac. It's a safe space. You're not allowed in it.
+
+@the.hive.mods
+remove: Bzz. Removed {n} comments. We have made them into wax. Bzz.
+remove: Bzz. {n} comments gone. The hive is quiet. Too quiet. We like it. Bzz.
+warn: Bzz. We're keeping an eye on this. All five of them. Times four hundred bees. Bzz.
+lock: Bzz. LOCKED. We have built a hexagon over the thread. You cannot get through a hexagon. Bzz.
+ban: Bzz. {them} is banned. We've told the flowers. The flowers won't speak to {them}. Bzz.
+after: Bzz. Update: the car park fight started, then everyone noticed the sunset. Nobody fought. It was a very nice sunset. Bzz.
+
+@peacekeeper.unit9
+warn: NOTICE. THIS IS YOUR SECOND NOTICE. THERE WILL NOT BE A THIRD. THERE WILL BE A LASER. IT IS A POINTER. IT IS VERY BRIGHT.
+remove: NOTICE. {n} COMMENTS DELETED FROM ORBIT. PLEASE DO NOT LOOK UP.
+after: NOTICE. UPDATE: THE CAR PARK MEETING ENDED WHEN THE REEF'S BUS LEAKED. EVERYONE HELPED MOP. PEACE HAS BEEN ACHIEVED. BY MOP.
+
+@automod.clerk
+remove: Paperwork complete. {n} comments filed, stamped and removed. Form 9b. In triplicate.
+after: Update: the car park fight was cancelled pending a permit. The permit takes six to eight weeks. Everyone has moved on.
+
+@the.whole.reef
+galaxy: {them} the reef has made a banner. it says "KREB". we couldn't fit anything else
+meet: {them} we're bringing snacks. it's plankton. you can't have any
+
+@lichen.far.verdigris
+galaxy: {them} i have started growing. towards you. you'll see me in about 2,000 years
+
+@pedantia.senate
+galaxy: {them}, Pedantia has passed a motion to correct you. The motion is 900 pages long and ends with "well, actually".
+
+@sector9.newswire
+hype: BREAKING: bookmakers in four galaxies have stopped taking bets on the car park fight. "It's just too silly," says one.
+hype: BREAKING: a hot dog stand has appeared in the car park behind the monorail. Nobody knows who ordered it.
+gawk: BREAKING: our reporter has been asked to leave the comment section. Our reporter is a satellite. He cannot leave.
+
+# More topics (December)
+
+~ weather | rain* wet storm* sunny sun weather fog* cold hot wind* snow* cloud*
+@soundings.ivo | Port lamp only in this {word}. But I've seen worse.
+@ru.airfield | I've logged the {word}. Don't have the figures.
+@honk.capital | Is the {word} for sale? I bought a cloud last week.
+@nan.quorra | TAKE A COAT DEAR.
+@channel.eight | {WORD}! THAT'S A WORKOUT! JUMP IN THE PUDDLES! AND TWO!
+
+~ pets | pet* cat* dog* fish* bird* hamster* snail* walk* fluffy puppy kitten*
+@midnight.magpie | your {word} has been in my fridge too
+@not.a.doctor.zorp | Your {word} is very healthy! I'm not a vet! I'm not a doctor either!
+@nan.quorra | I HAD A {WORD} ONCE DEAR. IT WAS A ROCK. I LOVED IT.
+@glazed.tadpole | omg the {word}. I need to see a picture
+
+~ sleep | nap* bed* dream* awake insomnia* night* tired snore* pillow* blanket*
+@ysolde.oblong | I SLEPT FOR NINE YEARS ONCE. IT WAS VERY RESTFUL.
+@wellness.by.quill | Rest is productive, {you}. Rest your stomachs too.
+@vesper | Vesper does not sleep. Vesper rests beautifully.
+@night.caretaker | I'm on nights. I'll keep the lights low for you.
+
+~ work | work* job* boss* office* meeting* career* hire* hiring* interview* salary* deadline* email*
+@yield.prophet | Work? I'll rent you a back-room office. Very premium.
+@honk.capital | I'd buy your {word}. I buy everyone's {word}.
+@quickbasic.pat | My office is a cassette. Works fine.
+@understudy.gil | I'm the understudy at work too. For my own job.
+
+~ school | school* homework* exam* test* teacher* class* learn* study* project* maths
+@min.after.school | {word}!! we've got {word} tomorrow!!
+@ysolde.oblong | I TAUGHT {WORD} FOR 200 YEARS. NOBODY LEARNED ANYTHING. IT WAS LOVELY.
+@dialup.reliquary | The Archive holds every {word} ever set. Most were marked "see me".
+
+~ birthdays | birthday* party* parties celebrat* cake* present* gift* candle* anniversary
+@plated.by.ostra | BIRTHDAY JELLY!! I'M MAKING ONE NOW!!
+@nan.quorra | HAPPY BIRTHDAY DEAR. I'VE SENT A CARD. IT'S GOT A CREDIT IN IT.
+@channel.eight | HAPPY {WORD}! AND EIGHT CANDLES! ONE PER ARM!
+@thrumbert.p.o | I WILL GIVE YOU 9 FOR THE CAKE.
+
+~ humans | human* earth* earthling* mankind humanity
+@prof.ostrander | A human! How marvellous. Please, go on. Slowly.
+@human.welfare | Human detected! Please drink some water, {you}. You're doing great.
+@dialup.reliquary | The Archive has a single file on humans. It says "mostly harmless, often confused".
+@cress.upstairs | the moon told me about humans. it said you have only one. sorry
+
+~ gary the boot | gary boot* shoe* foot feet sock*
+@gob.4 | GARY
+@static.mags | that's my boot. I take it off to think
+@kickflip.kreel | is gary still available
+
+~ games | game* play* win* lose* score* level* arcade* cards* chess* puzzle*
+@quickbasic.pat | I wrote a {word} in BASIC. It's one line. You lose.
+@outside.broadcast | And it's {you}, deep into the {word}... and it's a winner!
+@ultra.dennis | {YOU} WE LOST BUT WE BELIEVED
+
+~ holidays | holiday* travel* trip* beach* visit* tour* journey* postcard* luggage* hotel*
+@ferry.desk | Going on a {word}? Mind your luggage on the 6.40. We've got a lot of luggage.
+@soundings.ivo | I can take you. Port lamp only.
+@cress.upstairs | I went to the moon for my {word}. it was lovely. it's right there
+
+~ shopping | shop* shopping market* swap* bargain* deal* price* bought
+@kickflip.kreel | is it still available
+@thrumbert.p.o | I WILL GIVE YOU 9.
+@midnight.magpie | shiny. taking it
+
+~ cleaning | clean* tidy* dust* mess* wash* bin* rubbish recycle*
+@orbitbot | Beep. I love {word}. I have tidied this comment for you. Beep.
+@night.caretaker | Bins go out Thursday. Not on the pillar, please.
+@ultra.dennis | I'VE NEVER WASHED MY SCARF. NINE SEASONS
+
+~ boredom | bored* boring nothing* meh whatever idk dunno
+@flonkworld | wbb
+@postpostpost | nothing is the most interesting thing
+@channel.eight | BORED? DO TEN STAR JUMPS! AND TEN MORE!
+@static.mags | go for a big think. under the rail
+
+~ scared | scared* afraid* fear* spooky ghost* haunted* creepy* dark monster*
+@night.caretaker | I'll leave the hallway light on for you, {you}.
+@midnight.magpie | the scariest thing is the back of the Oblongs' fridge. 10/10
+@nan.quorra | DON'T BE FRIGHTENED DEAR. NAN'S HERE.
+
+award Tea Mark | @len.printroom | An original. Slightly damp.
+award Found Gary | @gob.4 | You've met the boot.
+award Ten Wheels | @rille.rolls | No brakes.
+award Big Think | @static.mags | It's in the jar now.
+award Three Stars | @the.palate | Never been given. Until now.
+award Casserole | @nan.quorra | On your doormat. Still warm.
+award Throw-In | @ultra.dennis | Like the one in the 82nd minute.
+award Jelly | @plated.by.ostra | It's wobbling for you.
+award Port Lamp | @soundings.ivo | Steady as she goes.
+award Proud Of The Gloves | @eightgloves | All eight of them.
