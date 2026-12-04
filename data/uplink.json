@@ -11710,9 +11710,9 @@
    "age": "2d",
    "kind": "chart",
    "chart": [
-    "0,0,0,0,0",
-    "Co.1,Co.3,Co.6,Co.9,Co.11",
-    "Exits"
+    "1,3,6,9,11,0",
+    "Co.1,Co.3,Co.6,Co.9,Co.11,Exits",
+    "Companies started (and exits)"
    ],
    "stats": [
     2002,
@@ -11729,7 +11729,7 @@
     "#Honesty",
     "#Founder"
    ],
-   "text": "Radical transparency: here's my track record. 📉\n\nI'm sharing this because founders don't talk enough about the flat line. The flat line is where I live. It's lovely. It's very calm. Nothing surprises you on the flat line.\n\nCompany 12 is going to change it. Probably. I'll keep you posted. Publicly. Failing."
+   "text": "Radical transparency: here's my track record. 📉 Eleven companies. Look at the last bar. That's the exits.\n\nI'm sharing this because founders don't talk enough about the flat line. The flat line is where I live. It's lovely. It's very calm. Nothing surprises you on the flat line.\n\nCompany 12 is going to change it. Probably. I'll keep you posted. Publicly. Failing."
   },
   {
    "id": "u152",
