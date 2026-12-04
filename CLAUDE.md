@@ -113,4 +113,14 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 - The owner asked to "comment on anything in the app". `js/talk.js` draws a comment section for any "space": Crosstalk threads (`t001`, local `u...`), Signal posts (`p:<postId>`, in the post viewer) and Swap Orbit listings (`m:<listingId>`). Each module registers its space with `registerSpace(match, get)`; a new place to comment means one more registration. Links: `#/feed/p/<post>/<comment>`, `#/market/m/<id>/<comment>`.
 - Haters are sarcastic (the owner asked for "really sarcastic"). In Crosstalk, pile-ons are long, heated arguments (the owner asked for "a lot of replies" and "really heated"): about 20 to 30 rounds that heat up in stages (`heated:` lines, capitals at the peak, a `seethe` style on the comments), a second defender, onlookers (`gawk:` lines), then the moderators remove the lot. Elsewhere fights are shorter (3 to 6 rounds) and happen less often.
 - Uplink (the visitor's own posts) gets comments once its pull request is merged.
-- Translation (Chinese, Japanese, Vietnamese) is handled in a separate thread. Character lines are in `data/replies.txt`; interface wording in `js/talk.js` and `js/inbox.js` is still in code.
+- Interface wording in `js/talk.js` and `js/inbox.js` goes through `t()` from `js/i18n.js`, like the rest of the app.
+
+## Languages (added 4 December 2026)
+- English, Simplified Chinese, Japanese and Vietnamese. The switcher is on the About screen; the choice is saved as `intergram:lang` and the page reloads.
+- `js/i18n.js`: `t('English text', {vars})` for interface wording, `tn()` for counts, and `translateData(name, data)` swaps text fields in data files (the `TEXT_KEYS` list, kept the same in `tools/i18n_check.py`).
+- Tables live in `data/i18n/<lang>/`: `ui.json` plus one per data file (posts, forum, market, ads, replies, uplink, themes), keyed by the English. A blank entry shows the English, so new English writing never breaks a language; it just shows in English until translated.
+- After changing any English text, run `python3 tools/i18n_check.py --update` to add blank entries, then translate them. Without `--update` it reports what's missing.
+- Voices carry over: elders write stiff formal Chinese, katakana telegram Japanese and capitals in Vietnamese, and sign in Latin letters; Dennis shouts with ！！ in Chinese and Japanese; Vesper stays third person; Kreel asks 还在吗 / まだありますか / còn không ạ; Pinch says 速报…（大概） / 速報…（たぶん） / TIN NÓNG… (chắc vậy).
+- Handles, names, hashtags and "cr" stay in Latin letters. Feed names: Signal 信号 / シグナル / Tín Hiệu, Crosstalk 串台 / クロストーク / Nhiễu Sóng, Swap Orbit 换物轨道 / スワップ軌道 / Chợ Quỹ Đạo, Uplink 高升 / アップリンク / Thăng Tiến, Drift 漂流 / ドリフト / Trôi Dạt.
+- Topic words in `replies` tables can list alternatives with `|` (keep the English first); Chinese and Japanese alternatives match anywhere in the visitor's text.
+- Vietnamese uses the Vietnamese subsets of Fraunces and Space Mono; Chinese and Japanese use the system fonts.
