@@ -114,6 +114,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .issue { font: 700 10px/1.1 var(--type); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-left: auto; text-align: right; }
 .issue b { display: block; color: var(--accent); font-weight: 700; }
 .icon-btn { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+@media (max-width: 379px) { .topbar { gap: 4px; } .issue { display: none; } .bell { margin-left: auto; } .wordmark { font-size: 24px; } }
 .icon-btn:hover { background: color-mix(in srgb, var(--ink) 10%, transparent); }
 
 /* ---------- tabs: cassette-deck keys. Bottom bar on phones, rail on wide screens ---------- */

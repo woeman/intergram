@@ -185,8 +185,29 @@ function ctaHTML(post) {
 
 function commentHTML(c) {
   const p = profile(c.by);
-  return `<li class="up-cmt">${avatarHTML(c.by, 34)}<div class="up-bubble"><button type="button" class="up-cname" data-profile="${esc(c.by)}">${esc(p.name)}</button>
-    <small>${esc(p.headline || p.species || '')}</small><p>${richText(c.text)}</p></div></li>`;
+  const mod = p.mod === 'yes';
+  const body = c.removed
+    ? `<p class="up-removed">${tr('Removed by the Professional Conduct Unit for breaching the Uplink Code of Conduct.')} <button type="button" class="up-peek">${tr('Read it anyway')}</button></p><p class="up-peeked" hidden>${richText(c.text)}</p>`
+    : `<p>${richText(c.text)}</p>`;
+  const times = c.times ? `<small class="up-times">${tr('and {n} others said exactly the same thing', { n: fmtNum(c.times) })}</small>` : '';
+  const replies = c.replies?.length ? `<ul class="up-replies">${c.replies.map(commentHTML).join('')}</ul>` : '';
+  return `<li class="up-cmt${mod ? ' mod' : ''}${c.removed ? ' gone' : ''}">${avatarHTML(c.by, 34)}<div class="up-cbody"><div class="up-bubble">
+    <button type="button" class="up-cname" data-profile="${esc(c.by)}">${esc(p.name)}</button>${mod ? `<span class="up-modtag">${tr('Moderator')}</span>` : ''}
+    <small>${esc(p.headline || p.species || '')}</small>${body}${times}</div>${replies}</div></li>`;
+}
+
+const countComments = list => list.reduce((n, c) => n + 1 + (c.replies?.length || 0), 0);
+
+function commentsHTML(post) {
+  const comments = post.comments || [];
+  if (!comments.length) return '';
+  const heated = comments.some(c => profile(c.by).mod === 'yes' || c.replies?.some(r => profile(r.by).mod === 'yes'));
+  const more = countComments(comments.slice(1));
+  const lock = post.locked ? `<p class="up-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>${tr('Comments closed by the Professional Conduct Unit. Please settle this offline. (Please don\'t.)')}</p>` : '';
+  return `<div class="up-cmts"><small class="up-sort">${tr('Most relevant')} ▾${heated ? ` <span class="up-heat">🔥 ${tr('This conversation got heated')}</span>` : ''}</small>
+    <ul>${commentHTML(comments[0])}</ul>
+    ${comments.length > 1 ? `<ul class="up-rest" hidden>${comments.slice(1).map(commentHTML).join('')}</ul><button type="button" class="up-loadmore" data-loadmore>${tn(more, 'Load {n} more comment', 'Load {n} more comments')}</button>` : ''}
+    <div class="up-after"${comments.length > 1 ? ' hidden' : ''}>${lock}</div></div>`;
 }
 
 // ---------- a post ----------
@@ -220,8 +241,7 @@ function postHTML(post) {
       <button type="button" data-repost aria-pressed="${rp}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h11l-3-3M19 14v2a2 2 0 0 1-2 2H6l3 3"/></svg><span>${rp ? tr('Reposted') : tr('Repost')}</span></button>
       <button type="button" data-toast="${tr("Messages can't cross dimensions, so this one stays with you.")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6z"/></svg><span>${tr('Send')}</span></button>
     </div>
-    ${comments.length ? `<div class="up-cmts"><small class="up-sort">${tr('Most relevant')} ▾</small><ul>${comments.slice(0, 1).map(commentHTML).join('')}</ul>
-      ${comments.length > 1 ? `<ul class="up-rest" hidden>${comments.slice(1).map(commentHTML).join('')}</ul><button type="button" class="up-loadmore" data-comments>${tn(comments.length - 1, 'Load {n} more comment', 'Load {n} more comments')}</button>` : ''}</div>` : ''}
+    ${commentsHTML(post)}
   </article>`;
 }
 
@@ -372,6 +392,17 @@ function onClick(e) {
     if (reposts[id]) toast(tr('Reposted to your 0 connections. Bold move.'));
     return;
   }
+  if ((b = t.closest('.up-peek'))) {
+    const li = b.closest('.up-cmt');
+    li.querySelector('.up-peeked').hidden = false;
+    b.remove();
+    return toast(tr("You didn't see that. The Professional Conduct Unit didn't see you see it."));
+  }
+  if (t.closest('[data-loadmore]')) {
+    const rest = post.querySelector('.up-rest');
+    if (rest?.hidden) { rest.hidden = false; post.querySelector('.up-loadmore')?.remove(); const a = post.querySelector('.up-after'); if (a) a.hidden = false; }
+    return;
+  }
   if (t.closest('[data-comments]')) return openComments(id);
   if ((b = t.closest('[data-opt]'))) {
     const pollEl = b.closest('[data-poll]');
@@ -392,7 +423,13 @@ function onClick(e) {
 }
 
 // ---------- comments: you can join in here too (js/talk.js and js/chatter.js do the rest) ----------
-const baseOf = post => (post.comments || []).map((c, i) => ({ by: c.by, text: c.text, votes: 3 + hash(post.id + i) % 400, replies: [] }));
+// the scripted comments, as the comment sheet wants them: replies kept, removed ones shown as removed
+const baseOf = post => {
+  const one = (c, key) => ({ by: c.by,
+    text: c.removed ? tr('[removed by the moderators]') : c.times ? `${c.text} ${tr('(and {n} others said exactly the same thing)', { n: fmtNum(c.times) })}` : c.text,
+    votes: 3 + hash(post.id + key) % 400, replies: (c.replies || []).map((r, j) => one(r, key + '.' + j)) });
+  return (post.comments || []).map((c, i) => one(c, String(i)));
+};
 const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell'];
 
 function openComments(id, item) {

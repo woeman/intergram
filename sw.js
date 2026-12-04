@@ -3,7 +3,7 @@
 // - App files (pages, code, words): fetched fresh when online, saved copy when offline.
 // - Pictures and fonts: saved the first time they're seen, then loaded from the device.
 // Change VERSION whenever this file changes so phones pick up the new one.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = 'intergram-shell-' + VERSION;
 const MEDIA = 'intergram-media-' + VERSION;
 const MEDIA_MAX = 300; // pictures kept on the device before the oldest are dropped
