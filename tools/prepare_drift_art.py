@@ -11,6 +11,12 @@ Two kinds of picture come in:
   away, green light spilling onto the edges is removed, and the picture is cropped to its shape,
   saved as WebP with a see-through background.
 
+New pictures can also be named by kind, and are then picked up without being listed below:
+  glow-<name>.png   painted on black          -> <name>.webp, screen blended
+  cut-<name>.png    see-through or on green   -> <name>.webp, cut out
+  tile-<name>.png   a repeating sky layer     -> <name>.webp
+Anything else not listed in ART is skipped.
+
 The source folder is never changed. Needs Pillow and numpy; the video needs ffmpeg.
 """
 import os
@@ -34,7 +40,7 @@ ART = {
     '10.jpeg': ('blackhole', 'glow', 1100),
     '11.jpeg': ('wormhole', 'glow', 900),
     '12.jpeg': ('starwhale', 'glow', 1100),
-    '13.jpeg': ('jelly-swarm', 'glow', 900),
+    # 13.jpeg (jellyfish) left out: the owner dropped the jellyfish, 4 December 2026
     '14.jpeg': ('koi', 'glow', 900),
     '15.jpeg': ('sleeping-giant', 'glow', 900),
     '16.jpeg': ('comet', 'glow', 800),
@@ -102,6 +108,11 @@ def border_connected(mask):
 
 
 def solid(im, side):
+    if im.mode in ('RGBA', 'LA') or 'transparency' in im.info:
+        rgba = im.convert('RGBA')
+        if np.asarray(rgba)[..., 3].min() < 250:          # already see-through (ChatGPT can do this): just crop
+            box = rgba.getchannel('A').point(lambda v: 255 if v > 10 else 0).getbbox()
+            return fit(rgba.crop(box) if box else rgba, side)
     a = np.asarray(im.convert('RGB')).astype(np.float32)
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
     key = g - np.maximum(r, b)                      # how much greener than it is red or blue
@@ -135,7 +146,15 @@ def main():
     src = os.path.expanduser(sys.argv[1])
     dst = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), '..', 'media', 'drift')
     os.makedirs(dst, exist_ok=True)
-    for name, (out, kind, side) in ART.items():
+    jobs = dict(ART)
+    sizes = {'glow': 1100, 'solid': 760, 'tile': 1024}
+    for f in sorted(os.listdir(src)):
+        stem, ext = os.path.splitext(f)
+        pre, _, rest = stem.partition('-')
+        if ext.lower() in ('.png', '.jpg', '.jpeg', '.webp') and rest and pre in ('glow', 'cut', 'tile') and f not in jobs:
+            kind = {'cut': 'solid'}.get(pre, pre)
+            jobs[f] = (rest, kind, sizes[kind])
+    for name, (out, kind, side) in jobs.items():
         p = os.path.join(src, name)
         if not os.path.exists(p):
             print('missing', name, '->', out)
