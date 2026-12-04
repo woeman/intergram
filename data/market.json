@@ -2288,6 +2288,2339 @@
      ]
     }
    ]
+  },
+  {
+   "id": "m050",
+   "title": "Ring of keys (nobody knows what the little one opens)",
+   "price": 0,
+   "condition": "Older than the desk",
+   "seller": "@ferry.desk",
+   "where": "Lost property, 6.40 ferry, lower deck",
+   "posted": "1d",
+   "pic": "s051:0",
+   "body": "These keys have been at the desk longer than I have. If you know what the little one opens, please come and tell me. I'm not selling them. I just need to know.",
+   "chats": [
+    {
+     "with": "@soundings.ivo",
+     "messages": [
+      {
+       "by": "@soundings.ivo",
+       "text": "Doreen, the little one opens the old tide gauge on the shelf."
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "Ivo. Are you sure?"
+      },
+      {
+       "by": "@soundings.ivo",
+       "text": "I've got the other one. They match."
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "I'm going to need to sit down."
+      },
+      {
+       "by": "@soundings.ivo",
+       "text": "I'll bring the gauge Thursday."
+      }
+     ]
+    },
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the little key still available"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "It's not for sale, Kreel."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "ok what about the big ones"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "Also not for sale."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "cool just checking"
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m051",
+   "title": "Small orange suitcase (has feet, comes when called)",
+   "price": 0,
+   "condition": "Lively",
+   "seller": "@ferry.desk",
+   "where": "Baggage carousel 2, 6.40 ferry",
+   "posted": "3d",
+   "pic": "s084:0",
+   "body": "Free to its owner. The test is simple: call it. If it comes, it's yours. Several people have tried. It has not come. It is waiting for someone.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "SUITCASE. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "It didn't move, Ysolde."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "SUITCASE COME HERE. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "Still nothing."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I WILL WAIT. I AM GOOD AT WAITING. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "So is the suitcase."
+      }
+     ]
+    },
+    {
+     "with": "@understudy.gil",
+     "messages": [
+      {
+       "by": "@understudy.gil",
+       "text": "Hi! I'm not the owner, but if the owner can't make it, I could be called instead?"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "That's not how it works, Gil."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "It never is."
+      }
+     ]
+    }
+   ],
+   "label": "free"
+  },
+  {
+   "id": "m052",
+   "title": "Ferry in a bottle (glue still going off)",
+   "price": 30,
+   "condition": "Nearly finished",
+   "seller": "@ferry.desk",
+   "where": "Lost property, 6.40 ferry",
+   "posted": "5h",
+   "pic": "s084:2",
+   "body": "A little car ferry in a bottle, with a queue of cars. Unclaimed for a year. The peach car has to stay in until the glue goes off. Proceeds go to the desk biscuit tin.",
+   "chats": [
+    {
+     "with": "@quickbasic.pat",
+     "messages": [
+      {
+       "by": "@quickbasic.pat",
+       "text": "How long does the glue take?"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "Longer than the car would like."
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "I'll wait. I'm used to waiting. My programmes take 11 hours."
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "Then you'll get on with the glue."
+      }
+     ]
+    },
+    {
+     "with": "@thrumbert.p.o",
+     "messages": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "4 CREDITS. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "It's for the biscuit tin, Thrumbert."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "5 THEN. I LIKE BISCUITS. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m053",
+   "title": "Print: the aunt with tea (Denise won't have her in the hall)",
+   "price": 14,
+   "condition": "Printed slowly",
+   "seller": "@quickbasic.pat",
+   "where": "Flat 2, Coil Street",
+   "posted": "2d",
+   "pic": "s053:4",
+   "body": "Violet dot print of my aunt with her tea. Took the printer four hours. Denise won't have it in the hall because people keep saying hello to it. It will say hello back if you leave the light on. It won't, actually. People just think it does.",
+   "chats": [
+    {
+     "with": "@nan.quorra",
+     "messages": [
+      {
+       "by": "@nan.quorra",
+       "text": "HELLO. NAN"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "Hello Quorra."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "NOT YOU. THE AUNT. NAN"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "She can't hear you, Quorra. It's a print."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I WILL BUY HER. SHE LOOKS LONELY. NAN"
+      }
+     ]
+    },
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the aunt still available"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "The print is, yes."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "what about the real one"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "Please don't."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m054",
+   "title": "Colander (used for catching things in a game)",
+   "price": 6,
+   "condition": "Dented on one side",
+   "seller": "@quickbasic.pat",
+   "where": "Flat 2, Coil Street",
+   "posted": "6h",
+   "pic": null,
+   "body": "Real colander. I used it to work out how the jumping game should feel, by catching things in it while bouncing on the bed. Denise says it has to go. The game is staying.",
+   "chats": [
+    {
+     "with": "@plated.by.ostra",
+     "messages": [
+      {
+       "by": "@plated.by.ostra",
+       "text": "omg can I use it for the moon jelly?? it's very hard to drain a moon!!"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "It's yours. It's caught worse."
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "what has it caught"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "A cushion. A sock. A small part of the ceiling."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m055",
+   "title": "Print: listening station at low tide",
+   "price": 9,
+   "condition": "Tea mark (this one isn't mine)",
+   "seller": "@len.printroom",
+   "where": "The print room behind the market, Gorrowmere",
+   "posted": "1d",
+   "pic": "s060:0",
+   "body": "Six of these. Nine each. The one with the tea mark is mine and isn't for sale. This one has a tea mark too, but it's not my tea, so it's for sale.",
+   "chats": [
+    {
+     "with": "@gallery.ninefold",
+     "messages": [
+      {
+       "by": "@gallery.ninefold",
+       "text": "Len, we'd like all six for the north wall."
+      },
+      {
+       "by": "@len.printroom",
+       "text": "Nine each."
+      },
+      {
+       "by": "@gallery.ninefold",
+       "text": "We were thinking of an exhibition fee instead."
+      },
+      {
+       "by": "@len.printroom",
+       "text": "Nine each, Ondine."
+      },
+      {
+       "by": "@gallery.ninefold",
+       "text": "Fifty-four, then."
+      },
+      {
+       "by": "@len.printroom",
+       "text": "Lovely. I'll wrap them."
+      }
+     ]
+    },
+    {
+     "with": "@soundings.ivo",
+     "messages": [
+      {
+       "by": "@soundings.ivo",
+       "text": "Is the horn still there? The real one?"
+      },
+      {
+       "by": "@len.printroom",
+       "text": "Was last week. Tide got it in the afternoon."
+      },
+      {
+       "by": "@soundings.ivo",
+       "text": "I'll go and listen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m056",
+   "title": "Print: night wash under the big stairs",
+   "price": 9,
+   "condition": "Good",
+   "seller": "@len.printroom",
+   "where": "The print room behind the market, Gorrowmere",
+   "posted": "1d",
+   "pic": "s060:1",
+   "body": "The big stairs on the cold side, the night wash going on underneath. Blue ink. Nine each. Six of them. One went to Ivo already.",
+   "chats": [
+    {
+     "with": "@thrumbert.p.o",
+     "messages": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "4. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@len.printroom",
+       "text": "9."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "4 AND A HALF. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@len.printroom",
+       "text": "9, Thrumbert. It's been 9 since 3019."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "AND I HAVE ASKED SINCE 3019. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m057",
+   "title": "Comic panel prints (both for 16)",
+   "price": 16,
+   "condition": "Off-register (on purpose)",
+   "seller": "@len.printroom",
+   "where": "The print room behind the market, Gorrowmere",
+   "posted": "4d",
+   "pic": "s031:0",
+   "body": "The ring box and the ostrich courier. 9 each or both for 16. Ysolde got a deal at 15 and I haven't stopped hearing about it.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "I WILL TAKE TWO MORE AT 15. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@len.printroom",
+       "text": "Two more sets is 32, Ysolde."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "30. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@len.printroom",
+       "text": "...Fine."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I KNEW IT. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    }
+   ],
+   "was": 18
+  },
+  {
+   "id": "m058",
+   "title": "Flash: the storm off the shoals",
+   "price": 60,
+   "condition": "On the wall",
+   "seller": "@needle.and.nebula",
+   "where": "Under the monorail, bay 3 (Thursday, power permitting)",
+   "posted": "2d",
+   "pic": "s083:1",
+   "body": "Storm curling round four islands. Do it anywhere with room for weather. Walk-ins Thursday if the power's on. Bring a battery to be safe.",
+   "chats": [
+    {
+     "with": "@static.mags",
+     "messages": [
+      {
+       "by": "@static.mags",
+       "text": "That's my storm, Krix."
+      },
+      {
+       "by": "@needle.and.nebula",
+       "text": "There are lots of storms, Mags."
+      },
+      {
+       "by": "@static.mags",
+       "text": "Four islands. Lilac. I did that in spring."
+      },
+      {
+       "by": "@needle.and.nebula",
+       "text": "Then you were copying the weather. Same as me."
+      }
+     ]
+    },
+    {
+     "with": "@nan.quorra",
+     "messages": [
+      {
+       "by": "@nan.quorra",
+       "text": "I WOULD LIKE THIS ON MY SHELL. NAN"
+      },
+      {
+       "by": "@needle.and.nebula",
+       "text": "You're an owl, Quorra."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I HAVE A SHELL. I KEEP IT IN THE HALL. NAN"
+      },
+      {
+       "by": "@needle.and.nebula",
+       "text": "I'll come round with the gun."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "PLEASE RING FIRST. NAN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m059",
+   "title": "Flash: the drive-in eye",
+   "price": 55,
+   "condition": "Clean lines, cleaner needles",
+   "seller": "@static.mags",
+   "where": "Upstairs from the noodle vent (buzz twice)",
+   "posted": "1d",
+   "pic": "s078:0",
+   "body": "The eye from the drive-in. Booking now. My needles are cleaner than the street, my power is always on, and my waiting room has a chair. Just saying.",
+   "chats": [
+    {
+     "with": "@gob.4",
+     "messages": [
+      {
+       "by": "@gob.4",
+       "text": "can you do it smaller. like egg sized"
+      },
+      {
+       "by": "@static.mags",
+       "text": "Egg-sized, yes. Where?"
+      },
+      {
+       "by": "@gob.4",
+       "text": "on the egg club patch"
+      },
+      {
+       "by": "@static.mags",
+       "text": "On the patch?"
+      },
+      {
+       "by": "@gob.4",
+       "text": "on the patch"
+      },
+      {
+       "by": "@static.mags",
+       "text": "Bring the patch."
+      }
+     ]
+    },
+    {
+     "with": "@needle.and.nebula",
+     "messages": [
+      {
+       "by": "@needle.and.nebula",
+       "text": "Is the chair in your waiting room the one you took from my booth?"
+      },
+      {
+       "by": "@static.mags",
+       "text": "I found it under the monorail."
+      },
+      {
+       "by": "@needle.and.nebula",
+       "text": "It was IN my booth. Under the monorail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m060",
+   "title": "Bass player (WANTED)",
+   "price": 0,
+   "condition": "Any condition",
+   "seller": "@tin.ear",
+   "where": "Under the monorail, Saturdays",
+   "posted": "2h",
+   "pic": "s067:1",
+   "body": "bass player still wanted. bring your own lead. the one that picks up weather if you point it at the window does not count. we know about that one. we've heard the forecast",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "I HAVE A BASS. IT WAS A FISH. 40. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@tin.ear",
+       "text": "we need a person ysolde"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I CAN PLAY IT. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@tin.ear",
+       "text": "...can you"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I WILL ARRIVE ON SATURDAY. NOT THIS SATURDAY. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    },
+    {
+     "with": "@eightgloves",
+     "messages": [
+      {
+       "by": "@eightgloves",
+       "text": "I can play bass with four arms and keep goal with the other four."
+      },
+      {
+       "by": "@tin.ear",
+       "text": "you're hired"
+      },
+      {
+       "by": "@eightgloves",
+       "text": "Proud of the lads."
+      },
+      {
+       "by": "@tin.ear",
+       "text": "which lads"
+      },
+      {
+       "by": "@eightgloves",
+       "text": "You lads. From now on."
+      }
+     ]
+    }
+   ],
+   "label": "wanted"
+  },
+  {
+   "id": "m061",
+   "title": "Mixtape, side B loose (all of it)",
+   "price": 3,
+   "condition": "Everywhere",
+   "seller": "@kickflip.kreel",
+   "where": "rink car park",
+   "posted": "1d",
+   "pic": "s056:0",
+   "body": "skate mixtape. side a fine. side b came out. it's in the box, the car, my bag and i think the vent. take it all. bring a pencil",
+   "chats": [
+    {
+     "with": "@quickbasic.pat",
+     "messages": [
+      {
+       "by": "@quickbasic.pat",
+       "text": "Wind it back slowly with a pencil. Side B usually forgives you."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "pat ur a legend"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "Is it still available?"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "wait that's my line"
+      }
+     ]
+    },
+    {
+     "with": "@rille.rolls",
+     "messages": [
+      {
+       "by": "@rille.rolls",
+       "text": "is the bass drop song on it"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "it was on side b"
+      },
+      {
+       "by": "@rille.rolls",
+       "text": "so it's in the vent"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "it's in the vent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m062",
+   "title": "Egg club patch (NOT FOR SALE, just showing)",
+   "price": 0,
+   "condition": "Still got it",
+   "seller": "@gob.4",
+   "where": "under the monorail",
+   "posted": "1w",
+   "pic": "s071:0",
+   "body": "not selling. just showing. egg club since forever. if you ask how much i will leave",
+   "chats": [
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the patch still available"
+      },
+      {
+       "by": "@gob.4",
+       "text": "i said"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "EGG CLUB"
+      },
+      {
+       "by": "@gob.4",
+       "text": "egg club"
+      }
+     ]
+    },
+    {
+     "with": "@nan.quorra",
+     "messages": [
+      {
+       "by": "@nan.quorra",
+       "text": "HOW MUCH FOR THE PATCH. NAN"
+      },
+      {
+       "by": "@gob.4",
+       "text": "i'm leaving"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I WILL BRING EGGS. NAN"
+      },
+      {
+       "by": "@gob.4",
+       "text": "...ok you can look at it"
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m063",
+   "title": "Hinge (unboxed, from a set of boxes)",
+   "price": 400,
+   "condition": "New in many boxes",
+   "seller": "@yield.prophet",
+   "where": "The back room of my shell",
+   "posted": "2d",
+   "pic": "s026:1",
+   "body": "Selling the hinge. Not because I need the credits. Because I want you to understand what a hinge can do for your portfolio. It comes in a box, inside a box, inside a box. Each box is worth more than the last. You're buying the boxes. The hinge is a bonus. Not financial advice. Financial destiny.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "3. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "Ysolde, it's 400."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "3 AND I WILL KEEP THE BOXES. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "The boxes are the asset, Ysolde."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "THAT IS WHY I WANT THEM. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "...You understand finance."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I HAVE BEEN ALIVE FOR 612 YEARS. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    },
+    {
+     "with": "@moonbag.mavis",
+     "messages": [
+      {
+       "by": "@moonbag.mavis",
+       "text": "can i buy half the hinge"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "You can't buy half a hinge, Mavis."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "fractional hinge ownership. we're so early"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m064",
+   "title": "Five rings (one on loan, do not sell that one)",
+   "price": 90,
+   "condition": "Glamorous",
+   "seller": "@moonbag.mavis",
+   "where": "The cosy end of Gorrowmere",
+   "posted": "8h",
+   "pic": "s012:0",
+   "body": "four rings, each with a tiny planet in it. the fifth is on loan till the tide comes back so you can look but not have. selling bc rent. not bc i've stopped believing. i'll buy them back at the top",
+   "chats": [
+    {
+     "with": "@glazed.tadpole",
+     "messages": [
+      {
+       "by": "@glazed.tadpole",
+       "text": "Mavis!! the lilac one!! is that the one from my palette shoot"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "yes it was on loan to you too"
+      },
+      {
+       "by": "@glazed.tadpole",
+       "text": "how is it on loan to both of us"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "it's on loan to everyone. that's the yield"
+      }
+     ]
+    },
+    {
+     "with": "@macro.oracle",
+     "messages": [
+      {
+       "by": "@macro.oracle",
+       "text": "The fourth ring remains overbought."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "buy it then"
+      },
+      {
+       "by": "@macro.oracle",
+       "text": "I'm not a buyer. I'm an oracle."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "so you're broke"
+      },
+      {
+       "by": "@macro.oracle",
+       "text": "I'm early."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m065",
+   "title": "Savoury jelly space station (bring a plate)",
+   "price": 15,
+   "condition": "Set",
+   "seller": "@val.salon",
+   "where": "The salon, Coil Street (Sunday 11, or the bit between Lin and her dad)",
+   "posted": "4h",
+   "pic": "s082:0",
+   "body": "The jelly station from the hall. Olives, ham and something I won't name. Made two. Second one is going spare. You bring the plate, and you bring the plate BACK.",
+   "chats": [
+    {
+     "with": "@the.palate",
+     "messages": [
+      {
+       "by": "@the.palate",
+       "text": "Are the olives load-bearing?"
+      },
+      {
+       "by": "@val.salon",
+       "text": "They are, Aurelio."
+      },
+      {
+       "by": "@the.palate",
+       "text": "Then I'll take it. Two stars in advance."
+      },
+      {
+       "by": "@val.salon",
+       "text": "You can keep your stars, love. Just bring the plate back."
+      }
+     ]
+    },
+    {
+     "with": "@midnight.magpie",
+     "messages": [
+      {
+       "by": "@midnight.magpie",
+       "text": "i'll collect at 2am"
+      },
+      {
+       "by": "@val.salon",
+       "text": "The salon's closed at 2am Corvin."
+      },
+      {
+       "by": "@midnight.magpie",
+       "text": "that's never stopped me"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m066",
+   "title": "Glass dish, OVAL (FOUND, now selling the round one by accident)",
+   "price": 0,
+   "condition": "Found",
+   "seller": "@val.salon",
+   "where": "The salon, Coil Street",
+   "posted": "2h",
+   "pic": null,
+   "body": "UPDATE: found the oval dish. Quorra had it. She thought it was hers. Now Denise wants to know where the round one is, and I think I've put it in this listing by accident. Denise, it's in the hall cupboard. I haven't sold it. Stop messaging me.",
+   "chats": [
+    {
+     "with": "@nan.quorra",
+     "messages": [
+      {
+       "by": "@nan.quorra",
+       "text": "I HAVE BROUGHT THE OVAL DISH BACK. NAN"
+      },
+      {
+       "by": "@val.salon",
+       "text": "Thank you love."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I HAVE ALSO BROUGHT A ROUND ONE. IS IT DENISE'S. NAN"
+      },
+      {
+       "by": "@val.salon",
+       "text": "Quorra."
+      }
+     ]
+    }
+   ],
+   "label": "taken"
+  },
+  {
+   "id": "m067",
+   "title": "Puppet rocket (all the string)",
+   "price": 20,
+   "condition": "Launched once",
+   "seller": "@orna.downstairs",
+   "where": "Flat 1 (parcels taken in)",
+   "posted": "2d",
+   "pic": "s028:1",
+   "body": "Mr Penhallow's puppet rocket from craft night. He's done with it now his grandson's seen it go up. All the string is included, including some of mine that wasn't string. Proceeds to the biscuit fund. Not the soft ones.",
+   "chats": [
+    {
+     "with": "@understudy.gil",
+     "messages": [
+      {
+       "by": "@understudy.gil",
+       "text": "Hi Orna! Is there a puppet understudy role with the rocket? I'm very good with string."
+      },
+      {
+       "by": "@orna.downstairs",
+       "text": "It's just a rocket, Gil."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Does it ever need someone to take over? Mid-launch?"
+      },
+      {
+       "by": "@orna.downstairs",
+       "text": "...I'll ask Mr Penhallow."
+      }
+     ]
+    },
+    {
+     "with": "@tavi.and.lin",
+     "messages": [
+      {
+       "by": "@tavi.and.lin",
+       "text": "can we use it in the shed show. we'll pay two pebbles"
+      },
+      {
+       "by": "@orna.downstairs",
+       "text": "Lovely. Two pebbles and a show for Mr Penhallow."
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "deal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m068",
+   "title": "Shed planetarium curtain (hand sewn)",
+   "price": 0,
+   "condition": "Starry",
+   "seller": "@tavi.and.lin",
+   "where": "The shed, behind the tower",
+   "posted": "3d",
+   "pic": "s068:1",
+   "body": "we made a new curtain so the old one can go. it has the stars on. some are buttons. will swap for a better torch",
+   "chats": [
+    {
+     "with": "@quickbasic.pat",
+     "messages": [
+      {
+       "by": "@quickbasic.pat",
+       "text": "I have a torch that makes a little planet on the ceiling."
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "SWAP"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "It needs four batteries."
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "we have two pebbles"
+      },
+      {
+       "by": "@quickbasic.pat",
+       "text": "That'll do."
+      }
+     ]
+    }
+   ],
+   "label": "swap"
+  },
+  {
+   "id": "m069",
+   "title": "Drawing of Kit's socks (on the satellite dish)",
+   "price": 0,
+   "condition": "Drawn",
+   "seller": "@pel.vale",
+   "where": "Kev's, front room",
+   "posted": "1d",
+   "pic": "s080:2",
+   "body": "Kit wanted his socks drawn. I drew them. Kit then decided he didn't want the drawing, he wanted the socks. Drawing free to anyone who likes stripes.",
+   "chats": [
+    {
+     "with": "@nan.quorra",
+     "messages": [
+      {
+       "by": "@nan.quorra",
+       "text": "I WOULD LIKE THE DRAWING. AND THE SOCKS. NAN"
+      },
+      {
+       "by": "@pel.vale",
+       "text": "Nan the socks are Kit's."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I WILL KNIT HIM NEW ONES. WITH MORE STRIPES. NAN"
+      },
+      {
+       "by": "@pel.vale",
+       "text": "...He'll love that actually."
+      }
+     ]
+    }
+   ],
+   "label": "free"
+  },
+  {
+   "id": "m070",
+   "title": "Papier-mâché moth (parade spare)",
+   "price": 25,
+   "condition": "Slightly rained on",
+   "seller": "@medlar.lanes",
+   "where": "Medlar Lanes, back door by lane 6",
+   "posted": "2d",
+   "pic": "s062:1",
+   "body": "Spare moth from the old parade. Needs propping. Smells faintly of the bread they used to make round the corner. We've had it in the back since forever. It isn't Vesper. People have asked.",
+   "chats": [
+    {
+     "with": "@vesper",
+     "messages": [
+      {
+       "by": "@vesper",
+       "text": "It is not Vesper."
+      },
+      {
+       "by": "@medlar.lanes",
+       "text": "That's what I said."
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper is saying it louder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m071",
+   "title": "Copper whisking bowl (arm not included)",
+   "price": 18,
+   "condition": "Loved",
+   "seller": "@plated.by.ostra",
+   "where": "My galley!! (Gorrowmere Dome, flat 9)",
+   "posted": "6h",
+   "pic": "s009:0",
+   "body": "Upgrading to a bigger bowl because the moon jelly now serves twelve!! This one has whisked more moons than I can count. Comes with a little dent from when Grelt headbutted it. Love you!!",
+   "chats": [
+    {
+     "with": "@midnight.magpie",
+     "messages": [
+      {
+       "by": "@midnight.magpie",
+       "text": "does it come with custard"
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "Corvin you already TOOK the custard"
+      },
+      {
+       "by": "@midnight.magpie",
+       "text": "allegedly"
+      }
+     ]
+    },
+    {
+     "with": "@legday.x6",
+     "messages": [
+      {
+       "by": "@legday.x6",
+       "text": "i want it for curls"
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "it's a BOWL bran"
+      },
+      {
+       "by": "@legday.x6",
+       "text": "it's a weight if you believe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m072",
+   "title": "Bus shelter on a rock (with lamp)",
+   "price": 2000,
+   "condition": "Remote",
+   "seller": "@moonbag.mavis",
+   "where": "Asteroid belt, stop 9",
+   "posted": "1w",
+   "pic": "s041:3",
+   "body": "i was stuck in traffic so long i bought the bus shelter. it has a lamp. the bus has never come. this is a long-term hold. selling to free up capital for $GLOOP",
+   "chats": [
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the bus shelter still available"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "YES"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "cool"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "do you want it"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "no just checking"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "we're so early kreel"
+      }
+     ]
+    },
+    {
+     "with": "@cress.upstairs",
+     "messages": [
+      {
+       "by": "@cress.upstairs",
+       "text": "Our moon sat in that shelter last week! It said the lamp's lovely."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "tell it the shelter's for sale"
+      },
+      {
+       "by": "@cress.upstairs",
+       "text": "It doesn't have credits, Mavis. It's a moon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m073",
+   "title": "Chess board with a stone (it's still his turn)",
+   "price": 0,
+   "condition": "Mid-game",
+   "seller": "@ru.airfield",
+   "where": "The airfield station",
+   "posted": "2w",
+   "pic": "s061:2",
+   "body": "Not selling. Posting so the stone's owner knows I haven't moved anything. It is his turn. It has been his turn since spring. I don't have the figures on when he'll move.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "THE STONE IS MY COUSIN. HE IS THINKING. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@ru.airfield",
+       "text": "How long does he usually think?"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "ONE GAME TOOK 1,100 YEARS. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@ru.airfield",
+       "text": "I'll put the kettle on."
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m074",
+   "title": "Shell, one careful owner (612 years)",
+   "price": 0,
+   "condition": "Lived in",
+   "seller": "@ysolde.oblong",
+   "where": "The old shell, Gorrowmere North",
+   "posted": "2d",
+   "pic": null,
+   "body": "I AM NOT SELLING MY SHELL. I AM WEARING IT. PEOPLE KEEP ASKING. THIS IS SO YOU CAN STOP. YSOLDE MARROWGATE OBLONG",
+   "chats": [
+    {
+     "with": "@yield.prophet",
+     "messages": [
+      {
+       "by": "@yield.prophet",
+       "text": "Ysolde, have you considered letting out the back?"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "THERE IS SOMEONE IN THE BACK. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "Are they paying?"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "HE IS A BARNACLE CALLED FRANK. HE PAYS IN SILENCE. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "That's not yield, Ysolde."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "IT IS VERY GOOD SILENCE. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    },
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the shell still available"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I AM IN IT. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "oh. sorry ysolde"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "YOU ARE FORGIVEN. YOU ARE STILL BANNED. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m075",
+   "title": "Brother's keys (not for the car)",
+   "price": 6,
+   "condition": "Jangly",
+   "seller": "@thrumbert.p.o",
+   "where": "The hutch, Lower orbit",
+   "posted": "1d",
+   "pic": null,
+   "body": "THESE ARE THE KEYS THAT CAME WITH THE CAR THAT ARE NOT FOR THE CAR. THEY ARE FOR MY BROTHER. MY BROTHER HAS BEEN GONE SINCE 1611. IF YOU FIND HIM THE KEYS WILL WORK. NO TIME WASTERS. THRUMBERT VASQUILL PENNYWHISTLE-ORD",
+   "chats": [
+    {
+     "with": "@low.res.witness",
+     "messages": [
+      {
+       "by": "@low.res.witness",
+       "text": "BREAKING: snail's brother missing since 1611 (probably). Any leads?"
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "HE WENT LEFT. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@low.res.witness",
+       "text": "Just left?"
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "WITH THE RIGHT HALF OF THE THRUSTER. SO ONLY LEFT. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@low.res.witness",
+       "text": "DEVELOPING."
+      }
+     ]
+    },
+    {
+     "with": "@ferry.desk",
+     "messages": [
+      {
+       "by": "@ferry.desk",
+       "text": "Thrumbert, three of those keys are the ferry's."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "THEN THE FERRY TOOK MY BROTHER. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@ferry.desk",
+       "text": "The ferry didn't take anyone. Please bring them back."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "I WILL BRING THEM IN SPRING. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m076",
+   "title": "Bowls club jacket (very green)",
+   "price": 10,
+   "condition": "Worn every Tuesday since 1290",
+   "seller": "@nan.quorra",
+   "where": "The bowls club, ask for Nan",
+   "posted": "3d",
+   "pic": null,
+   "body": "SELLING MY OLD BOWLS JACKET. IT IS VERY GREEN. THE CLUB SAYS I HAVE TO WEAR THE NEW ONE. THE NEW ONE IS ALSO VERY GREEN. I CANNOT TELL THE DIFFERENCE. LOVE NAN QUORRA FITCH-UNWIN",
+   "chats": [
+    {
+     "with": "@argent.thorax",
+     "messages": [
+      {
+       "by": "@argent.thorax",
+       "text": "The green is a decision. I respect it."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "THANK YOU DEAR. ARE YOU THE SILVER ONE. NAN"
+      },
+      {
+       "by": "@argent.thorax",
+       "text": "Always."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "YOU WOULD LOOK LOVELY IN GREEN. NAN"
+      },
+      {
+       "by": "@argent.thorax",
+       "text": "Never."
+      }
+     ]
+    },
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the jacket still available"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "YES DEAR. 10. NAN"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "cool"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "DO YOU BOWL. NAN"
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "i skate"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "THAT IS JUST BOWLING YOURSELF. NAN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m077",
+   "title": "Lucky plant (do not let it die)",
+   "price": 0,
+   "condition": "Thriving, thank goodness",
+   "seller": "@ultra.dennis",
+   "where": "Kev's ship (he's watering it)",
+   "posted": "1d",
+   "pic": null,
+   "body": "NOT SELLING. POSTING SO EVERYONE KNOWS THE PLANT IS ALIVE. IF ANYONE SEES KEV NOT WATERING IT TELL ME. THE TIDE HAVE NOT LOST SINCE TUESDAY. UP THE TIDE",
+   "chats": [
+    {
+     "with": "@kev.and.io",
+     "messages": [
+      {
+       "by": "@kev.and.io",
+       "text": "watering it now dennis"
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "PHOTO"
+      },
+      {
+       "by": "@kev.and.io",
+       "text": "i'm watering it, i can't hold the camera"
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "IO CAN HOLD THE CAMERA"
+      },
+      {
+       "by": "@kev.and.io",
+       "text": "io is at work dennis"
+      }
+     ]
+    },
+    {
+     "with": "@cratervale.utd",
+     "messages": [
+      {
+       "by": "@cratervale.utd",
+       "text": "Lovely plant. Shame about the back four."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "DON'T LOOK AT THE PLANT"
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m078",
+   "title": "Rain cape (for Bug)",
+   "price": 0,
+   "condition": "Bug's",
+   "seller": "@vesper",
+   "where": "Vesper's dressing room",
+   "posted": "6h",
+   "pic": null,
+   "body": "Vesper is not selling Bug's rain cape. Vesper is posting it so you know it exists.",
+   "chats": [
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the cape still available"
+      },
+      {
+       "by": "@vesper",
+       "text": "Bug is wearing it."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "is bug still available"
+      },
+      {
+       "by": "@vesper",
+       "text": "No."
+      }
+     ]
+    },
+    {
+     "with": "@glazed.tadpole",
+     "messages": [
+      {
+       "by": "@glazed.tadpole",
+       "text": "VESPER what's the cape colour called, it's giving Late Afternoon"
+      },
+      {
+       "by": "@vesper",
+       "text": "It is called Bug's."
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m079",
+   "title": "Microphone (might be for sale)",
+   "price": 400,
+   "condition": "Sung into",
+   "seller": "@vesper",
+   "where": "Vesper's dressing room",
+   "posted": "1d",
+   "pic": null,
+   "body": "Vesper said might. Vesper is now saying might, with a price.",
+   "chats": [
+    {
+     "with": "@understudy.gil",
+     "messages": [
+      {
+       "by": "@understudy.gil",
+       "text": "Vesper, I'd love it. I can't afford it. But I'd love it."
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper knows."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Could I just hold it?"
+      },
+      {
+       "by": "@vesper",
+       "text": "For one minute."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "!!!!!"
+      },
+      {
+       "by": "@vesper",
+       "text": "Not this minute."
+      }
+     ]
+    },
+    {
+     "with": "@tin.ear",
+     "messages": [
+      {
+       "by": "@tin.ear",
+       "text": "does it pick up weather"
+      },
+      {
+       "by": "@vesper",
+       "text": "It picks up Vesper."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m080",
+   "title": "Ticket to my one-gecko show (front row)",
+   "price": 2,
+   "condition": "Rehearsed",
+   "seller": "@understudy.gil",
+   "where": "My flat, Coil Street (the stage is the kitchen)",
+   "posted": "4d",
+   "pic": null,
+   "body": "I've been an understudy for eleven years, so I've learned every part. Tonight, in my kitchen, I'm doing all of them. At once. Two credits gets you the chair. There is one chair.",
+   "chats": [
+    {
+     "with": "@vesper",
+     "messages": [
+      {
+       "by": "@vesper",
+       "text": "Vesper will attend."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "!!!!!!!!!!"
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper will sit at the back."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "There's only one chair, it's at the front."
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper will sit at the back of the chair."
+      }
+     ]
+    },
+    {
+     "with": "@outside.broadcast",
+     "messages": [
+      {
+       "by": "@outside.broadcast",
+       "text": "I'd like to commentate the performance, Gil. For posterity."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Basil, that would be an honour."
+      },
+      {
+       "by": "@outside.broadcast",
+       "text": "And he's into the second act, and he is also the second act."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m081",
+   "title": "Weathervane (doesn't commit)",
+   "price": 20,
+   "condition": "Undecided",
+   "seller": "@outside.broadcast",
+   "where": "The commentary box, Gorrowmere Grounds",
+   "posted": "2d",
+   "pic": null,
+   "body": "Our old weathervane, retired after declining to commit to a direction for forty seasons. A fine companion. It will not tell you where the wind is going, but it will listen.",
+   "chats": [
+    {
+     "with": "@ru.airfield",
+     "messages": [
+      {
+       "by": "@ru.airfield",
+       "text": "I'll take it. It's the only instrument I've met that agrees with me."
+      },
+      {
+       "by": "@outside.broadcast",
+       "text": "You'll get on, Ru."
+      },
+      {
+       "by": "@ru.airfield",
+       "text": "Does it have the figures?"
+      },
+      {
+       "by": "@outside.broadcast",
+       "text": "Nobody has the figures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m082",
+   "title": "Six-wheeled skate, right one (to go with the left)",
+   "price": 0,
+   "condition": "Any",
+   "seller": "@rille.rolls",
+   "where": "The rink",
+   "posted": "1d",
+   "pic": null,
+   "body": "ysolde has the left. i need the right. ten legs, need all the wheels. will pay in rink tokens",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "I DO NOT HAVE THE RIGHT. THE RIGHT WENT WITH MY HUSBAND. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@rille.rolls",
+       "text": "where did he go"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "TO THE RINK. IN 1402. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@rille.rolls",
+       "text": "i'll check the lockers"
+      }
+     ]
+    }
+   ],
+   "label": "wanted"
+  },
+  {
+   "id": "m083",
+   "title": "Sandwich toaster (one side works)",
+   "price": 8,
+   "condition": "Half",
+   "seller": "@midnight.magpie",
+   "where": "inside your fridge, 2am",
+   "posted": "3h",
+   "pic": null,
+   "body": "toasts one side. the other side remembers toast. good for people who like to flip it. collected from a kitchen i won't name. it was ostra's. don't tell ostra",
+   "chats": [
+    {
+     "with": "@plated.by.ostra",
+     "messages": [
+      {
+       "by": "@plated.by.ostra",
+       "text": "CORVIN"
+      },
+      {
+       "by": "@midnight.magpie",
+       "text": "oh hi"
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "THAT IS MY TOASTER"
+      },
+      {
+       "by": "@midnight.magpie",
+       "text": "it's for sale now. it's moved on. it's growing"
+      }
+     ]
+    },
+    {
+     "with": "@the.palate",
+     "messages": [
+      {
+       "by": "@the.palate",
+       "text": "Half a toaster for eight. That's about right."
+      },
+      {
+       "by": "@midnight.magpie",
+       "text": "thank you aurelio"
+      },
+      {
+       "by": "@the.palate",
+       "text": "It was not a compliment."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m084",
+   "title": "Leg day log (52 weeks, all of them leg day)",
+   "price": 0,
+   "condition": "Sweaty",
+   "seller": "@legday.x6",
+   "where": "the gym by the monorail",
+   "posted": "1w",
+   "pic": null,
+   "body": "my training diary for the year. every entry says LEGS. some say LEGS (ALL SIX). free to anyone who needs motivation. or a doorstop",
+   "chats": [
+    {
+     "with": "@wellness.by.quill",
+     "messages": [
+      {
+       "by": "@wellness.by.quill",
+       "text": "Bran, have you considered an entry that says REST?"
+      },
+      {
+       "by": "@legday.x6",
+       "text": "i considered it. i did legs instead"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "That's the most honest thing you've ever written."
+      }
+     ]
+    }
+   ],
+   "label": "free"
+  },
+  {
+   "id": "m085",
+   "title": "Gratitude crystals (six, one for each worry)",
+   "price": 36,
+   "condition": "Charged in moonlight",
+   "seller": "@wellness.by.quill",
+   "where": "The healing room, Coil Street",
+   "posted": "2d",
+   "pic": null,
+   "body": "Six crystals to hold while you breathe through your spines. Each one absorbs a different worry. The orange one has been absorbing mine for years and needs a holiday.",
+   "chats": [
+    {
+     "with": "@not.a.doctor.zorp",
+     "messages": [
+      {
+       "by": "@not.a.doctor.zorp",
+       "text": "Fun fact! Crystals go straight to your second stomach if eaten. Please don't eat them!"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "Thank you Zorp. Please don't eat them, everyone."
+      },
+      {
+       "by": "@not.a.doctor.zorp",
+       "text": "I ate one."
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "Zorp."
+      },
+      {
+       "by": "@not.a.doctor.zorp",
+       "text": "It was the orange one. I feel very relaxed!!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m086",
+   "title": "Stomach map (all three, laminated)",
+   "price": 5,
+   "condition": "Wipe clean",
+   "seller": "@not.a.doctor.zorp",
+   "where": "My clinic (it's my kitchen)",
+   "posted": "1d",
+   "pic": null,
+   "body": "A map of all three of my stomachs, laminated! Very handy if you're also a blob. Not medical advice. Please see a professional blob.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "I HAVE ONE STOMACH. IS THIS USEFUL. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@not.a.doctor.zorp",
+       "text": "Fun fact! Two-thirds of it is a bonus!!"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "2 CREDITS FOR THE BONUS. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m087",
+   "title": "Highlighter, Glow Of A Distant Moon (one swatch used)",
+   "price": 14,
+   "condition": "Swatched once (eye 2 of 14)",
+   "seller": "@glazed.tadpole",
+   "where": "My vanity!! (Gorrowmere East)",
+   "posted": "5h",
+   "pic": null,
+   "body": "the moon one!! swatched once on eye 2 and decided it's more of an eye 9 shade, and eye 9 is still shy 😭 basically new. vibes immaculate",
+   "chats": [
+    {
+     "with": "@vesper",
+     "messages": [
+      {
+       "by": "@vesper",
+       "text": "Vesper wore that moon before it was a highlighter."
+      },
+      {
+       "by": "@glazed.tadpole",
+       "text": "VESPER you wore the actual moon??"
+      },
+      {
+       "by": "@vesper",
+       "text": "Briefly."
+      }
+     ]
+    },
+    {
+     "with": "@argent.thorax",
+     "messages": [
+      {
+       "by": "@argent.thorax",
+       "text": "Is it silver?"
+      },
+      {
+       "by": "@glazed.tadpole",
+       "text": "it's more of a pearl"
+      },
+      {
+       "by": "@argent.thorax",
+       "text": "Then no."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m088",
+   "title": "Cape (long, feathered, for stepping off trams)",
+   "price": 220,
+   "condition": "Dramatic",
+   "seller": "@mr.plumage",
+   "where": "The tram stop, platform 2",
+   "posted": "2d",
+   "pic": null,
+   "body": "For stepping off trams in. I step off a lot of trams. I have more capes than trams.",
+   "chats": [
+    {
+     "with": "@argent.thorax",
+     "messages": [
+      {
+       "by": "@argent.thorax",
+       "text": "We wore the same cape."
+      },
+      {
+       "by": "@mr.plumage",
+       "text": "We wore the same week. The cape was mine."
+      },
+      {
+       "by": "@argent.thorax",
+       "text": "It was ours."
+      },
+      {
+       "by": "@mr.plumage",
+       "text": "It was mine. You stood next to it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m089",
+   "title": "Seat cushion, North Stand (row J, damp)",
+   "price": 3,
+   "condition": "Damp",
+   "seller": "@gorrow.dynamo",
+   "where": "Gorrow Dynamo FC club shop",
+   "posted": "3d",
+   "pic": null,
+   "body": "Official Tide seat cushion, row J. Slightly damp, as is tradition at the North Stand. Proudly partnered with Brine-O. #UpTheTide",
+   "chats": [
+    {
+     "with": "@cratervale.utd",
+     "messages": [
+      {
+       "by": "@cratervale.utd",
+       "text": "Is it damp from the rain or from the tears?"
+      },
+      {
+       "by": "@gorrow.dynamo",
+       "text": "It's the North Stand. It's always both."
+      }
+     ]
+    },
+    {
+     "with": "@ultra.dennis",
+     "messages": [
+      {
+       "by": "@ultra.dennis",
+       "text": "ROW J IS MY ROW. WHO IS SELLING MY CUSHION"
+      },
+      {
+       "by": "@gorrow.dynamo",
+       "text": "It's a spare, Dennis."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THERE ARE NO SPARES. THAT CUSHION KNOWS ME"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m090",
+   "title": "Away-end scarf (dusty, smells like a quarry)",
+   "price": 12,
+   "condition": "Authentic",
+   "seller": "@cratervale.utd",
+   "where": "Crater Vale United club shop, by the quarry gates",
+   "posted": "1d",
+   "pic": null,
+   "body": "Crater Vale United away scarf. Comes pre-dusted from the quarry. Wash it and you lose the luck, and the colour, and probably the scarf.",
+   "chats": [
+    {
+     "with": "@ultra.dennis",
+     "messages": [
+      {
+       "by": "@ultra.dennis",
+       "text": "I'LL BUY IT JUST TO BURY IT"
+      },
+      {
+       "by": "@cratervale.utd",
+       "text": "Lovely. 12 credits."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "...THAT'S THE SAME AS BUYING IT"
+      },
+      {
+       "by": "@cratervale.utd",
+       "text": "Yes Dennis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m091",
+   "title": "Goalkeeping gloves, set of eight (one on the wrong arm)",
+   "price": 40,
+   "condition": "Used in a cup final",
+   "seller": "@eightgloves",
+   "where": "Training ground, Gorrow Dynamo",
+   "posted": "2d",
+   "pic": null,
+   "body": "Eight gloves. Different glove for every arm. One of them has always been on the wrong arm and I don't know which. Proud of the lads. Proud of the gloves.",
+   "chats": [
+    {
+     "with": "@ultra.dennis",
+     "messages": [
+      {
+       "by": "@ultra.dennis",
+       "text": "IT'S THE SIXTH ONE. I SAID THIS IN PRESEASON"
+      },
+      {
+       "by": "@eightgloves",
+       "text": "Thanks, Dennis."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "SELL IT TO ME. I'LL KEEP IT IN MY SHOE"
+      },
+      {
+       "by": "@eightgloves",
+       "text": "You'll lose it in the rain again."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THAT IS HOW YOU KEEP THINGS IN THIS CLUB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m092",
+   "title": "Two pebbles (show money)",
+   "price": 2,
+   "condition": "Smooth",
+   "seller": "@tavi.and.lin",
+   "where": "The shed, behind the tower",
+   "posted": "1d",
+   "pic": null,
+   "body": "two pebbles. we got them back after the show. we're selling them so we can buy a ticket to our own show. it's two pebbles",
+   "chats": [
+    {
+     "with": "@min.after.school",
+     "messages": [
+      {
+       "by": "@min.after.school",
+       "text": "wait i can buy the pebbles with pebbles?"
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "yes"
+      },
+      {
+       "by": "@min.after.school",
+       "text": "so i'd still have two pebbles"
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "yes"
+      },
+      {
+       "by": "@min.after.school",
+       "text": "this is the best shop"
+      }
+     ]
+    },
+    {
+     "with": "@macro.oracle",
+     "messages": [
+      {
+       "by": "@macro.oracle",
+       "text": "The pebble economy is overheating."
+      },
+      {
+       "by": "@tavi.and.lin",
+       "text": "go away fennimore"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m093",
+   "title": "Moon jelly mould (planet with rings)",
+   "price": 0,
+   "condition": "Wobbly",
+   "seller": "@plated.by.ostra",
+   "where": "My galley!! (Gorrowmere Dome, flat 9)",
+   "posted": "2d",
+   "pic": null,
+   "body": "the ringed planet mould!! swap for a mould shaped like a smaller planet because Grelt keeps screaming at the big one 😭",
+   "chats": [
+    {
+     "with": "@the.palate",
+     "messages": [
+      {
+       "by": "@the.palate",
+       "text": "I have a mould shaped like one pea."
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "AURELIO YES"
+      },
+      {
+       "by": "@the.palate",
+       "text": "It's an inferior mould."
+      },
+      {
+       "by": "@plated.by.ostra",
+       "text": "SWAP!!"
+      },
+      {
+       "by": "@the.palate",
+       "text": "...Very well."
+      }
+     ]
+    }
+   ],
+   "label": "swap"
+  },
+  {
+   "id": "m094",
+   "title": "Old tapes, unlabelled (some may be weddings)",
+   "price": 0,
+   "condition": "Unknown",
+   "seller": "@dialup.reliquary",
+   "where": "The Archive, lower stacks",
+   "posted": "4d",
+   "pic": null,
+   "body": "Forty unlabelled tapes found behind the stacks. Some may be weddings. Some may be weather. One is definitely a long hound. We have kept a copy of all of them. Free to good homes, or to people who can tell us what's on them.",
+   "chats": [
+    {
+     "with": "@pel.vale",
+     "messages": [
+      {
+       "by": "@pel.vale",
+       "text": "Is one of them Nan's wedding? It was 1301."
+      },
+      {
+       "by": "@dialup.reliquary",
+       "text": "Tape 19 has a lot of capitals."
+      },
+      {
+       "by": "@pel.vale",
+       "text": "That's Nan."
+      }
+     ]
+    },
+    {
+     "with": "@flonkworld",
+     "messages": [
+      {
+       "by": "@flonkworld",
+       "text": "tp 4"
+      },
+      {
+       "by": "@dialup.reliquary",
+       "text": "Tape 4 is yours. It's just a banana."
+      },
+      {
+       "by": "@flonkworld",
+       "text": "🍌"
+      }
+     ]
+    }
+   ],
+   "label": "free"
+  },
+  {
+   "id": "m095",
+   "title": "Accordion strap (dusk-coloured)",
+   "price": 7,
+   "condition": "Worn",
+   "seller": "@val.salon",
+   "where": "The salon, Coil Street",
+   "posted": "2d",
+   "pic": null,
+   "body": "Desmond's spare strap. He's had a new one since Thursday. It's dusk-coloured, which means by the end of the evening you won't see it at all.",
+   "chats": [
+    {
+     "with": "@thrumbert.p.o",
+     "messages": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "3. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@val.salon",
+       "text": "It's Desmond's, Thrumbert. Seven."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "I DO NOT HAVE AN ACCORDION. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@val.salon",
+       "text": "Then why are you buying the strap?"
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "TO BE READY. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m096",
+   "title": "Cone (not for sale, permit pending)",
+   "price": 0,
+   "condition": "Exhibited",
+   "seller": "@gallery.ninefold",
+   "where": "Ninefold, second queue",
+   "posted": "1w",
+   "pic": null,
+   "body": "The cone is on loan from the council and cannot be sold. We are listing it so that everyone who has asked can see the answer in writing. The answer is the cone.",
+   "chats": [
+    {
+     "with": "@ysolde.oblong",
+     "messages": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "HOW MUCH. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@gallery.ninefold",
+       "text": "It's not for sale, Ysolde."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "HOW MUCH IF IT WAS. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@gallery.ninefold",
+       "text": "Priceless."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "4. YSOLDE MARROWGATE OBLONG"
+      }
+     ]
+    },
+    {
+     "with": "@postpostpost",
+     "messages": [
+      {
+       "by": "@postpostpost",
+       "text": "the listing is the work"
+      },
+      {
+       "by": "@gallery.ninefold",
+       "text": "Juno, please."
+      },
+      {
+       "by": "@postpostpost",
+       "text": "i've already reposted it as a piece"
+      }
+     ]
+    }
+   ],
+   "label": "not for sale"
+  },
+  {
+   "id": "m097",
+   "title": "Bread tin bass strings (rubber bands, assorted)",
+   "price": 1,
+   "condition": "Twangy",
+   "seller": "@tin.ear",
+   "where": "under the monorail",
+   "posted": "1d",
+   "pic": null,
+   "body": "spare rubber bands for anyone with a bread tin. plink. pnnng. donk. one battery or one credit",
+   "chats": [
+    {
+     "with": "@gob.4",
+     "messages": [
+      {
+       "by": "@gob.4",
+       "text": "i have a battery"
+      },
+      {
+       "by": "@tin.ear",
+       "text": "deal"
+      },
+      {
+       "by": "@gob.4",
+       "text": "it's half a battery"
+      },
+      {
+       "by": "@tin.ear",
+       "text": "you get half the bands"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m098",
+   "title": "Room above the lanes (smells of bread)",
+   "price": 70,
+   "condition": "Warm",
+   "seller": "@medlar.lanes",
+   "where": "Medlar Lanes, upstairs",
+   "posted": "3d",
+   "pic": null,
+   "body": "Room to let above the lanes. Smells of bread from the old bakery round the corner. You'll hear pins from about ten till late. Mick's boots are in the wardrobe. They're not included. He's coming back for them.",
+   "chats": [
+    {
+     "with": "@kickflip.kreel",
+     "messages": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the room still available"
+      },
+      {
+       "by": "@medlar.lanes",
+       "text": "It is, Kreel."
+      },
+      {
+       "by": "@kickflip.kreel",
+       "text": "is mick still available"
+      },
+      {
+       "by": "@medlar.lanes",
+       "text": "Mick is never available."
+      }
+     ]
+    },
+    {
+     "with": "@yield.prophet",
+     "messages": [
+      {
+       "by": "@yield.prophet",
+       "text": "Have you considered letting out the wardrobe separately?"
+      },
+      {
+       "by": "@medlar.lanes",
+       "text": "It's got Mick's boots in it, Pell."
+      },
+      {
+       "by": "@yield.prophet",
+       "text": "Then Mick is your tenant. Charge Mick."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
