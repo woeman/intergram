@@ -9,7 +9,8 @@ import { esc, hash, fmtCount, reducedMotion, ageShort } from './util.js';
 import { t as tr, tn, fmtNum } from './i18n.js';
 // degrees as written in uplink.txt; the code checks the English, the page shows the translation
 const deg = d => (d ? tr(d) : tr('3rd+'));
-import { headshotSVG, sceneSVG } from './headshot.js';
+import { headshotSVG } from './headshot.js';   // company letter badges only: no drawn faces on Uplink
+import { bench } from './chatter.js';
 import { registerSpace, talkHTML, fillAvatars, focusComment, setFaceMaker } from './talk.js';
 
 const BATCH = 8;
@@ -29,7 +30,7 @@ function avatarHTML(h, size = 48) {
   const p = profile(h);
   let face;
   if (p.photo && !cast[h]?.avatar) face = photoHTML(p);
-  else if (p.look && !cast[h]?.avatar) face = headshotSVG(p.look, h);
+  else if (p.look?.logo && !cast[h]?.avatar) face = headshotSVG(p.look, h);
   else { const el = avatarEl(h); el.className = 'avatar'; face = el.outerHTML; }
   const square = p.degree === 'Company' ? ' sq' : '';
   let ring = '';
@@ -89,7 +90,6 @@ function signalPic(ref) {
   return item ? { post, item } : null;
 }
 
-const GATE_SKIN = `<g opacity=".85"><path d="M4 125c0-14 4-26 9-30 4-3 7 2 10 0 3 5 3 16 1 30z" fill="#ead9b4" stroke="#b49c6c" stroke-width=".6"/><path d="M8 104q6 3 12-1M7 112q7 3 15-1" stroke="#b49c6c" stroke-width=".5" fill="none"/></g>`;
 
 function chartSVG([vals, labels, title]) {
   const v = vals.split(',').map(Number), l = labels.split(',');
@@ -126,13 +126,13 @@ function mediaHTML(post, p) {
       <img src="${esc(url(item.src))}" alt="${esc(item.alt || '')}" loading="lazy" decoding="async" width="${item.w}" height="${item.h}">${credit}</button>`;
   }
   if (k === 'selfie') {
-    const alt = post.backdrop === 'gate' ? tr('{name}, {species}, smiling for the camera at a spaceport gate, next to an old shed skin.', p) : tr('{name}, {species}, smiling for the camera.', p);
-    return `<div class="up-scene" role="img" aria-label="${esc(alt)}">${sceneSVG(p.look || {}, post.by, post.backdrop, post.backdrop === 'gate' ? GATE_SKIN : '', true)}</div>`;
+    const alt = tr('{name}, {species}, smiling for the camera.', p);
+    return p.photo ? `<figure class="up-photo" role="img" aria-label="${esc(alt)}">${photoHTML(p, true)}</figure>` : '';
   }
   if (k === 'video') {
     const first = post.says?.[0] || ['', ''];
     return `<div class="up-video" data-video="${post.id}" role="img" aria-label="${esc(tr('Video of {name} talking to camera. Subtitles: {subs}', { name: p.name, subs: (post.says || []).map(s => s[0]).join(' ') }))}">
-      ${post.img ? `<img class="hs hs-photo" src="${esc(url(post.img))}" alt="" loading="lazy" decoding="async" width="720" height="720">` : p.photo ? photoHTML(p, true) : sceneSVG(p.look || {}, post.by, post.by === '@seraph.prism' ? 'office' : 'studio')}
+      ${post.img ? `<img class="hs hs-photo" src="${esc(url(post.img))}" alt="" loading="lazy" decoding="async" width="720" height="720">` : p.photo ? photoHTML(p, true) : ''}
       <span class="up-big" aria-hidden="true">${esc(first[1])}</span>
       <span class="up-sub" aria-hidden="true">${esc(first[0])}</span>
       <span class="up-vbtns"><button type="button" class="up-vbtn" data-cc aria-label="${tr('Subtitles')}" aria-pressed="true">${tr('CC')}</button>
@@ -165,11 +165,6 @@ function mediaHTML(post, p) {
     const n = post.slides?.length || 0;
     return `<div class="up-doc"><div class="up-slides" tabindex="0" aria-label="${tr('Slides, {n} pages', { n })}">${(post.slides || []).map(([h, t], i) => `
       <section class="up-slide${i === 0 ? ' cover' : ''}"><span class="pg">${i + 1} / ${n}</span><h4>${esc(h)}</h4><p>${esc(t)}</p><span class="mark">${esc(p.name)}</span></section>`).join('')}</div></div>`;
-  }
-  if (k === 'meme') {
-    return `<div class="up-meme">${(post.panels || []).map(([t, a, b, look], i) => `
-      <div class="up-panel">${sceneSVG(Object.fromEntries((look || '').split(' ').filter(Boolean).map(x => x.split('='))), post.id + i, 'studio')}
-      <div class="cap"><span class="mt">${esc(t)}</span><span class="mb">${esc(a)}<br>${esc(b)}</span></div></div>`).join('')}</div>`;
   }
   if (k === 'job' && post.job) {
     const [title, co, where, openings] = post.job;
@@ -259,8 +254,10 @@ function postHTML(post) {
 }
 
 // ---------- extras woven into the feed ----------
+// The visitor has no picture: a plain signal badge, not a drawn face
+const GUEST_BADGE = `<span class="avatar up-guest-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M8 8a5.5 5.5 0 0 0 0 8M16 8a5.5 5.5 0 0 1 0 8M5.2 5.2a9.5 9.5 0 0 0 0 13.6M18.8 5.2a9.5 9.5 0 0 1 0 13.6"/></svg></span>`;
 function peopleHTML() {
-  const people = Object.keys(data.profiles).filter(h => data.profiles[h].look && !data.profiles[h].look.logo && !data.profiles[h].degree?.startsWith('1st'));
+  const people = Object.keys(data.profiles).filter(h => data.profiles[h].photo && !cast[h]?.avatar && !data.profiles[h].degree?.startsWith('1st'));
   const pick = shuffle(people).slice(0, 6);
   return `<section class="up-people" aria-label="${tr('People you may know')}"><h3>${tr('People you may know')}</h3><small>${tr("From your dimension's neighbouring dimensions")}</small>
     <div class="up-pcards">${pick.map(h => { const p = profile(h); return `<div class="up-pcard">${avatarHTML(h, 72)}
@@ -273,7 +270,7 @@ function newsHTML() {
 }
 
 function guestHTML() {
-  return `<section class="up-guest"><span class="up-av" style="--s:64px">${headshotSVG({ head: 'round', skin: '#d8b49a', eyes: 2, eyesize: .8, mouth: 'flat', suit: '#5a6b7a', shirt: '#e6e1d6' }, 'guest')}</span>
+  return `<section class="up-guest"><span class="up-av" style="--s:64px">${GUEST_BADGE}</span>
     <strong>${tr('Guest from a lesser dimension')}</strong><small>${tr('Human (visiting) · Sector Nine')}</small>
     <dl><dt>${tr('Profile viewers')}</dt><dd>${fmtNum(4000)}</dd><dt>${tr('Connections')}</dt><dd>0</dd><dt>${tr('Endorsements')}</dt><dd data-endorse-count>0</dd></dl>
     <p>${tr('Every one of your profile viewers was Argus.')}</p></section>`;
@@ -462,10 +459,22 @@ const baseOf = post => {
     votes: 3 + hash(post.id + key) % 400, replies: (c.replies || []).map((r, j) => one(r, key + '.' + j)) });
   return (post.comments || []).map((c, i) => one(c, String(i)));
 };
-const UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell',
+let UPLINK_REGULARS = ['@tobble.gleam', '@we.ledger9', '@kael.intern', '@coach.saffi', '@zib.founds', '@argus.recruits', '@pim.talent', '@seraph.prism', '@quentin.spool', '@people.at.devour', '@dax.vell',
   '@grakk.unbowed', '@hustle.hen', '@lex.carapace', '@drones.local40k', '@tamsin.agrees', '@osric.bmt', '@nana.porrick', '@quiet.mopsy', '@spore.intern', '@dunmore.pike',
   '@tabby.lattice', '@vorlax.hoard', '@brevin.loop', '@glacia.mor', '@krill.collective', '@oubliette.hr', '@baron.vellum', '@prompt.goblin', '@ambassador.oom', '@burnout.bea',
   '@augustus.slyme', '@recruitbot.7', '@doris.drifte', '@mira.ledge', '@kvort.clear', '@duchess.ratchet', '@flex.mcgrind'];
+
+// Uplink shows no drawn characters (Will, 4 December 2026). Someone with neither a headshot photo
+// nor a Signal avatar stays off Uplink, with their posts and comments, until a photo arrives
+// (add photo: to their profile in uplink.txt and they come back). Company letter badges stay.
+const pictured = h => !!(cast[h] || data.profiles[h]?.photo || data.profiles[h]?.look?.logo);
+function onlyPictured() {
+  const keep = c => pictured(c.by);
+  data.posts = data.posts.filter(p => pictured(p.by) && p.kind !== 'meme' && !(p.kind === 'selfie' && !p.img && !profile(p.by).photo))
+    .map(p => ({ ...p, comments: (p.comments || []).filter(keep).map(c => c.replies ? { ...c, replies: c.replies.filter(keep) } : c) }));
+  UPLINK_REGULARS = UPLINK_REGULARS.filter(pictured);
+  bench(Object.keys(data.profiles).filter(h => !pictured(h)));
+}
 
 function openComments(id, item) {
   const post = data.posts.find(p => p.id === id);
@@ -491,6 +500,7 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   data = d;
   for (const p of signalPosts) signal[p.id] = p;
   cast = castAccounts || {};
+  onlyPictured();
   onOpen = open || onOpen;
   view = document.getElementById('view-work');
   view.addEventListener('click', onClick);
@@ -525,11 +535,11 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   // Uplink's own people get their painted headshots in comment sections too
   setFaceMaker(h => {
     const p = data.profiles[h];
-    if (!(p?.look || p?.photo) || cast[h]?.avatar) return null;
+    if (!(p?.look?.logo || p?.photo) || cast[h]?.avatar) return null;
     const el = document.createElement('span');
     el.className = 'avatar hs-av';
     el.setAttribute('aria-hidden', 'true');
-    el.innerHTML = p.photo ? photoHTML(p) : headshotSVG(p.look, h);
+    el.innerHTML = p.photo ? photoHTML(p) : headshotSVG(p.look, h);   // look here is always a company badge
     return el;
   });
 
@@ -549,7 +559,7 @@ export function showUplink(rest = []) {
         <header class="up-mast">
           <div class="up-brand"><svg class="up-emblem" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="22" rx="17" ry="6.5" transform="rotate(-18 20 22)"/><path d="M20 30V9M13.5 15.5L20 9l6.5 6.5"/></svg>
             <span><b>${tr('Uplink')}</b><small>${tr('The professional network for every dimension')}</small></span></div>
-          <button type="button" class="up-start" data-start-post><span class="up-av" style="--s:40px">${headshotSVG({ head: 'round', skin: '#d8b49a', eyes: 2, eyesize: .8, mouth: 'flat', suit: '#5a6b7a', shirt: '#e6e1d6' }, 'guest')}</span><span>${tr('Start a post, guest')}</span></button>
+          <button type="button" class="up-start" data-start-post><span class="up-av" style="--s:40px">${GUEST_BADGE}</span><span>${tr('Start a post, guest')}</span></button>
         </header>
         <div class="up-feed" aria-live="off"></div>
         <div class="up-sentinel" aria-hidden="true"></div>
