@@ -8,6 +8,7 @@ import { load, save } from './store.js';
 import { esc, fmtCount, ageWords, ageShort, reducedMotion } from './util.js';
 import { t as tr, tn } from './i18n.js';
 import * as you from './chatter.js';
+import { richComment, stickerBarHTML, insertSticker } from './stickers.js';
 
 let votes = load('votes', {});
 const spaces = [];   // { match(id), get(id) }
@@ -114,7 +115,7 @@ function commentHTML(c, key, depth) {
       ${foldBtn(c.by, n)}
     </div>
     <div class="cmt-body">
-      <p>${esc(c.text)}</p>
+      <p>${richComment(c.text)}</p>
       <div class="cmt-acts">${voteBox(key, votesBase, true)}${replyBtn(c.by)}</div>
     </div>
     ${n + local.length ? `<ul class="cmts">${replies.map((r, i) => commentHTML(r, `${key}.${i}`, depth + 1)).join('')}${local.map(x => localHTML(x, depth + 1)).join('')}</ul>` : ''}
@@ -150,7 +151,7 @@ function localHTML(x, depth) {
     </div>
     <div class="cmt-body">
       ${x.gone ? `<p class="gone">${tr('[withdrawn: the signal was pulled back before it reached Gorrowmere]')}</p>`
-        : gone ? `<p class="gone">${esc(tr('[removed by {name}]', { name: gone.by }))}</p>` : `<p${MODMOODS.has(x.mood) ? ` class="mod-note mod-${x.mood}"` : ''}>${modLabel(x.mood)}${esc(x.text)}</p>`}
+        : gone ? `<p class="gone">${esc(tr('[removed by {name}]', { name: gone.by }))}</p>` : `<p${MODMOODS.has(x.mood) ? ` class="mod-note mod-${x.mood}"` : ''}>${modLabel(x.mood)}${richComment(x.text)}</p>`}
       ${awarded ? `<p class="award-note">${tr('{name} gave this the {award} award: {note}', { name: esc(x.award.by), award: `<b>${esc(x.award.name)}</b>`, note: esc(x.award.note) })}</p>` : ''}
       <div class="cmt-acts">
         ${gone ? '' : mine ? ownScore(x.id, pts) : voteBox(x.id, you.score(x), true, true)}
@@ -171,6 +172,7 @@ function composerHTML(parent, { reply = false, label = '', placeholder = tr('Add
       <button type="button" class="link-btn" data-identity>${tr('Change')}</button>
     </label>
     <textarea name="text" rows="${reply ? 2 : 3}" maxlength="600" required placeholder="${reply ? tr('Say something back…') : esc(placeholder)}" aria-label="${esc(reply ? tr('Your reply to {name}', { name: label }) : tr('Your comment'))}"></textarea>
+    ${stickerBarHTML()}
     <div class="composer-row">
       <small class="hint">${tr('Stays on this device. Replies arrive over time.')}</small>
       ${reply ? `<button type="button" class="text-btn" data-cancel>${tr('Cancel')}</button>` : ''}
@@ -235,6 +237,10 @@ function onClick(e) {
   if (!talk) return;
   const r = e.target.closest('[data-reply]');
   if (r) { openReply(r); return; }
+  const st = e.target.closest('[data-insert]');
+  if (st) { insertSticker(st); return; }
+  const gt = e.target.closest('[data-gif-toggle]');
+  if (gt) { const row = gt.closest('form').querySelector('.gif-row'); row.hidden = !row.hidden; gt.setAttribute('aria-expanded', String(!row.hidden)); return; }
   const x = e.target.closest('[data-cancel]');
   if (x) { x.closest('form').remove(); return; }
   const w = e.target.closest('[data-withdraw]');

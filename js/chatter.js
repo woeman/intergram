@@ -34,7 +34,7 @@ let world = null;                                  // helpers from forum.js: thr
 const listeners = new Set();
 let lastTick = Date.now();
 
-function blank() { return { me: null, items: [], threads: [], notes: [], piles: {}, seen: 0, seq: 0 }; }
+function blank() { return { me: null, items: [], threads: [], notes: [], piles: {}, seen: 0, seq: 0, recent: [] }; }
 const persist = () => save(KEY, S);
 const now = () => Date.now();
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -118,7 +118,11 @@ function wordsOf(text) {
   return (String(text).match(/[\p{L}\p{N}'’$-]+/gu) || []).map(w => w.replace(/^['’-]+|['’-]+$/g, '')).filter(Boolean);
 }
 
+// alien emoji and GIF codes (:blorp:, [gif:party]) aren't words anyone should quote back
+const noStickers = text => String(text || '').replace(/\[gif:[a-z]+\]|:[a-z]+:/gi, ' ');
+
 function bestWord(text) {
+  text = noStickers(text);
   // Picking out an interesting word only works in English; in other languages the {word} lines
   // wait for a topic word (see topicHits).
   if (currentLang() !== 'en') return null;
@@ -146,11 +150,20 @@ function fill(line, ctx, voice) {
 
 function lineFor(handle, mood, ctx, used) {
   const v = V.voices[handle] || {};
-  const order = { back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], attack: ['attack'], defend: ['defend'], remove: ['remove'], heated: ['heated', 'argue'], gawk: ['gawk'], galaxy: ['galaxy', 'heated', 'argue'], meet: ['meet', 'galaxy', 'heated', 'argue'], dare: ['dare'], hype: ['hype', 'gawk'], warn: ['warn'], lock: ['lock'], ban: ['ban'], after: ['after'], reply: ['reply'] }[mood] || ['reply'];
+  const order = ({ back: ['back', 'reply'], ask: ['ask', 'reply'], argue: ['argue'], bye: ['bye'], thread: ['thread', 'reply'], attack: ['attack'], defend: ['defend'], remove: ['remove'], heated: ['heated', 'argue'], gawk: ['gawk'], galaxy: ['galaxy', 'heated', 'argue'], meet: ['meet', 'galaxy', 'heated', 'argue'], dare: ['dare'], hype: ['hype', 'gawk'], warn: ['warn'], lock: ['lock'], ban: ['ban'], after: ['after'], reply: ['reply'], cheer: ['cheer', 'reply'] }[mood] || ['reply']).slice();
+  // on Signal everyone is lovely: friendly cheer: lines (emoji, alien emoji, GIFs) come first
+  if (ctx.kind === 'post' && ['reply', 'back', 'ask', 'thread'].includes(mood)) order.unshift('cheer');
+  const recent = new Set(S.recent || []);
   for (const m of order) {
     // each written line is used once per thread, however its blanks were filled in
     const options = (v[m] || []).filter(l => !used.has(l)).map(l => [l, fill(l, ctx, v)]).filter(([, t]) => t && !used.has(t));
-    if (options.length) { const [raw, text] = pick(options); used.add(raw); return text; }
+    if (!options.length) continue;
+    // and lines you've seen lately, anywhere, wait their turn while there are fresh ones
+    const fresh = options.filter(([raw]) => !recent.has(raw));
+    const [raw, text] = pick(fresh.length ? fresh : options);
+    used.add(raw);
+    S.recent = [...(S.recent || []).filter(l => l !== raw), raw].slice(-700);
+    return text;
   }
   return null;
 }
@@ -160,6 +173,7 @@ function lineFor(handle, mood, ctx, used) {
 // characters, or with a space in them, are looked for anywhere in the text.
 const CJK = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;
 function topicHits(text) {
+  text = noStickers(text);
   const ws = wordsOf(text);
   const low = String(text).toLowerCase();
   const hits = [];
@@ -445,7 +459,7 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   const question = /\?\s*$|\?\s/.test(mine.text);
   const hits = topicHits(mine.text);
   const word = bestWord(mine.text);
-  const ctx = { you: me().handle, word, op: info.op, c: info.c };
+  const ctx = { you: me().handle, word, op: info.op, c: info.c, kind: info.kind };
   const chosen = [];   // { by, text, mood }
   const taken = new Set();
   const add = (by, text, mood) => { if (by && text && !taken.has(by) && !isMe(by)) { taken.add(by); used.add(text); chosen.push({ by, text, mood }); } };
@@ -483,7 +497,8 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   // 1b. anyone who always turns up in a place (Kreel, at the market)
   for (const g of info.guests || []) if (chance(.85)) add(g, lineFor(g, question ? 'ask' : 'reply', ctx, used), 'reply');
   // 2. topics your comment touched on
-  for (const h of hits.sort(() => Math.random() - .5).slice(0, chance(.35) ? 2 : 1)) {
+  const friendly = info.kind === 'post';   // Signal: warm, emoji-heavy, and lots of it
+  for (const h of hits.sort(() => Math.random() - .5).slice(0, friendly ? (chance(.3) ? 1 : 0) : chance(.35) ? 2 : 1)) {
     const options = h.topic.lines.filter(l => !taken.has(l.by) && !isMe(l.by));
     const l = options.length && pick(options);
     if (l) add(l.by, fill(l.text, { ...ctx, word: h.word }, V.voices[l.by]), 'topic');
@@ -492,8 +507,8 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
   if (info.op && V.voices[info.op] && chance(rootish ? .6 : .35)) add(info.op, lineFor(info.op, question ? 'ask' : 'reply', ctx, used), 'reply');
   // 4. others in the thread or community
   const crowd = [...info.people, ...info.regulars].filter(h => !taken.has(h));
-  for (const pr of [.9, .55, .3]) {
-    if (!crowd.length || chosen.length >= 4 || (chosen.length >= 2 && !chance(pr))) break;
+  for (const pr of friendly ? [.97, .85, .7, .55, .4] : [.9, .55, .3]) {
+    if (!crowd.length || chosen.length >= (friendly ? 6 : 4) || (chosen.length >= 2 && !chance(pr))) break;
     const h = crowd.splice(Math.floor(Math.random() * crowd.length), 1)[0];
     add(h, lineFor(h, question ? 'ask' : 'reply', ctx, used), 'reply');
   }
@@ -511,11 +526,11 @@ function planResponses(mine, { parentItem, parentBase, rootish }) {
     at += gapAfter(i);
     const r = charReply({ thread: mine.thread, parent: mine.id, by: c.by, text: c.text, at, to: mine.by, mood: c.mood });
     addNote({ at, kind: 'reply', thread: mine.thread, item: r.id, by: c.by, text: c.text });
-    if (c.mood !== 'bye' && c.mood !== 'cameo' && argued < 1 && chance(.32)) argued += planArgument(r, info, used) ? 1 : 0;
+    if (c.mood !== 'bye' && c.mood !== 'cameo' && argued < 1 && chance(friendly ? .08 : .32)) argued += planArgument(r, info, used) ? 1 : 0;
   });
   // Sometimes the haters find you. Always on your very first comment.
   const firstEver = S.items.filter(i => i.mine).length === 1;
-  if (firstEver || chance(info.kind === 'forum' ? .55 : .35)) planPileOn(mine, { ...ctx }, used, mine.at + rnd(25, 50) * 1e3, info.kind);
+  if ((firstEver && !friendly) || chance(info.kind === 'forum' ? .55 : friendly ? .12 : .35)) planPileOn(mine, { ...ctx }, used, mine.at + rnd(25, 50) * 1e3, info.kind);
   const boost = 1 + hits.length * 0.4 + Math.min(mine.text.length / 240, 0.8);
   mine.parentBy = addressed;
   planVotes(mine, boost, false);
