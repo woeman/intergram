@@ -177,7 +177,7 @@ def build_ads():
 
 
 # ---------- replies to the visitor's own comments ----------
-MOODS = ("reply", "back", "argue", "ask", "bye", "thread", "attack", "defend", "remove", "heated", "gawk")
+MOODS = ("reply", "back", "argue", "ask", "bye", "thread", "attack", "defend", "remove", "heated", "gawk", "galaxy", "dare", "meet", "hype", "warn", "lock", "ban", "after")
 
 
 def build_replies():
@@ -208,12 +208,12 @@ def build_replies():
         elif cur is not None and ":" in l:
             k, _, text = l.partition(":")
             k = k.strip()
-            if k in ("sign", "rival", "call", "role"):
+            if k in ("sign", "rival", "call", "role", "ally"):
                 cur[k] = text.strip()
             elif k in MOODS:
                 cur.setdefault(k, []).append(text.strip())
             else:
-                problems.append(f"{where}: '{k}' should be one of sign, call, rival, role, " + ", ".join(MOODS))
+                problems.append(f"{where}: '{k}' should be one of sign, call, rival, role, ally, " + ", ".join(MOODS))
         else:
             problems.append(f"{where}: can't read '{l[:50]}'")
     for h, v in voices.items():
@@ -225,6 +225,9 @@ def build_replies():
 
 def main():
     accounts = set(json.loads((DATA / "accounts.json").read_text())["accounts"]) if (DATA / "accounts.json").exists() else set()
+    # Uplink's own people (data/uplink.json) can speak in comment sections too
+    if (DATA / "uplink.json").exists():
+        accounts |= set(json.loads((DATA / "uplink.json").read_text()).get("profiles", {}))
     forum, market, ads, replies = build_forum(), build_market(), build_ads(), build_replies()
 
     def walk(cs):
@@ -234,7 +237,7 @@ def main():
     used = {t["by"] for t in forum["threads"]} | {h for t in forum["threads"] for h in walk(t["comments"])}
     used |= {a["by"] for a in ads["ads"] if a.get("by")}
     used |= {l["seller"] for l in market["listings"]} | {m["by"] for l in market["listings"] for c in l["chats"] for m in c["messages"]}
-    used |= {v["rival"] for v in replies["voices"].values() if v.get("rival")}
+    used |= {v[k] for v in replies["voices"].values() for k in ("rival", "ally") if v.get(k)}
     used |= set(replies["voices"]) | {x["by"] for t in replies["topics"] for x in t["lines"]} | {a["by"] for a in replies["awards"]}
     unknown = sorted(h for h in used - accounts if h)
     if unknown:
@@ -249,7 +252,7 @@ def main():
     print(f"Swap Orbit: {len(market['listings'])} listings, {sum(len(l['chats']) for l in market['listings'])} chats, "
           f"{sum(len(c['messages']) for l in market['listings'] for c in l['chats'])} messages")
     print(f"Ads: {len(ads['ads'])}")
-    print(f"Replies: {len(replies['voices'])} voices, {sum(len(x) for v in replies['voices'].values() for k, x in v.items() if k not in ('sign', 'rival', 'call', 'role'))} lines, "
+    print(f"Replies: {len(replies['voices'])} voices, {sum(len(x) for v in replies['voices'].values() for k, x in v.items() if k not in ('sign', 'rival', 'call', 'role', 'ally'))} lines, "
           f"{len(replies['topics'])} topics, {len(replies['awards'])} awards")
     for p in problems:
         print("warning:", p)

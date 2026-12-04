@@ -55,6 +55,9 @@ function words(n) {
     case 'defend': return tr('{name} stepped in to defend you. Apparently it’s because you’re human.', { name: B(n.by) });
     case 'heated': return tr('The fight under your comment is getting really heated. {n} comments and counting.', { n: n.n });
     case 'mod': return tn(n.n, '{name} removed {n} comment from the fight under your comment.', '{name} removed {n} comments from the fight under your comment.', { name: B(n.by) });
+    case 'galaxy': return tn(n.n, 'The fight under your comment has gone intergalactic. {n} planet is now involved.', 'The fight under your comment has gone intergalactic. {n} planets are now involved.');
+    case 'meet': return tr('They’re arranging to meet in a car park and settle the fight under your comment in person. Please don’t go.');
+    case 'after': return tr('{name} posted an update from the car park: “{text}”', { name: B(n.by), text: esc(short(n.text)) });
     case 'award': return tr('{name} gave your comment the {award} award.', { name: B(n.by), award: `<b>✦ ${esc(n.award)}</b>` });
     default: return '';
   }
@@ -86,7 +89,7 @@ function openInbox() {
   const seen = you.seenAt();
   box.innerHTML = list.length
     ? list.slice(0, 150).map(n => `<li class="${n.kind}${n.at > seen ? ' new' : ''}"><a href="${link(n)}">
-        ${n.by ? `<span class="av-slot" data-av="${esc(n.by)}"></span>` : `<span class="glyph" aria-hidden="true">${n.kind === 'ratio' ? '▼' : n.kind === 'heated' ? '!' : '▲'}</span>`}
+        ${n.by ? `<span class="av-slot" data-av="${esc(n.by)}"></span>` : `<span class="glyph" aria-hidden="true">${n.kind === 'ratio' ? '▼' : n.kind === 'heated' ? '!' : n.kind === 'galaxy' ? '✺' : n.kind === 'meet' ? '⚑' : '▲'}</span>`}
         <span class="txt">${words(n)}<small>${esc(when(n.at))} · ${esc(short(titleFor(n.thread), 50))}</small></span>
       </a></li>`).join('')
     : `<li class="none">${tr('Nothing yet. Comment in any Crosstalk thread and the locals will get back to you. Some are quick. Some are 612 years old.')}</li>`;
@@ -105,6 +108,8 @@ function announce({ notes, away }) {
     const l = c('like'); if (l) bits.push(tn(l, '{n} like', '{n} likes'));
     const a = c('award'); if (a) bits.push(tn(a, 'an award', '{n} awards'));
     const g = c('argue'); if (g) bits.push(tn(g, 'an argument', '{n} arguments'));
+    const gx = c('galaxy'); if (gx) bits.push(tn(gx, 'an intergalactic feud', '{n} intergalactic feuds'));
+    const mt = c('meet'); if (mt) bits.push(tn(mt, 'a car park showdown being planned', '{n} car park showdowns being planned'));
     const m = c('mod'); if (m) bits.push(tn(m, 'a moderator clean-up', '{n} moderator clean-ups'));
     const v = c('votes'); if (v) bits.push(tr('more points'));
     let list = bits[0] || tr('news');

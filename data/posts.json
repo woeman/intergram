@@ -445,6 +445,51 @@
    "name": "The Moderators",
    "species": "a hive of very tired bees",
    "bio": "We keep Crosstalk tidy. We would like a nap."
+  },
+  "@the.whole.reef": {
+   "name": "The Reef",
+   "species": "four hundred mantis shrimp and a clam",
+   "bio": "someone touched kreb. we are on our way. we are slow on land."
+  },
+  "@lichen.far.verdigris": {
+   "name": "Cousin Mottle",
+   "species": "lichen from a moon nine systems away",
+   "bio": "brackwort's cousin. older. further away. grumpier."
+  },
+  "@definitely.not.smeel": {
+   "name": "A Completely Different Cuttlefish",
+   "species": "cuttlefish (unrelated)",
+   "bio": "Never met Smeel. Smeel is great, though. Very handsome."
+  },
+  "@pedantia.senate": {
+   "name": "The Senate of Pedantia",
+   "species": "a whole planet of lampreys",
+   "bio": "Correcting the galaxy since the Second Comma."
+  },
+  "@institute.primitive.life": {
+   "name": "The Institute of Primitive Life",
+   "species": "seventy jellyfish in a lecture hall",
+   "bio": "Gorrowmere Institute. Studying lesser life since before your planet cooled."
+  },
+  "@hwl.rapid.response": {
+   "name": "Human Welfare League Rapid Response",
+   "species": "three small ships and a minibus",
+   "bio": "We have blankets. We have juice boxes. We are coming."
+  },
+  "@sector9.newswire": {
+   "name": "Sector Nine Newswire",
+   "species": "news satellite with no off switch",
+   "bio": "BREAKING since the beginning of time."
+  },
+  "@peacekeeper.unit9": {
+   "name": "Peacekeeper Unit 9",
+   "species": "moderation drone the size of a small moon",
+   "bio": "KEEPING THE PEACE. BY FORCE IF NEEDED. MOSTLY WITH LEAFLETS."
+  },
+  "@automod.clerk": {
+   "name": "Form 7B",
+   "species": "moderation robot made entirely of paperwork",
+   "bio": "Please fill in Form 7B before reading this bio."
   }
  },
  "posts": [

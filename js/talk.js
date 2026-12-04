@@ -122,6 +122,13 @@ function commentHTML(c, key, depth) {
 }
 
 // A comment that lives on this device: one of yours, or a character answering you.
+// what the moderator bots post: a warning, a lock, a ban, the clean-up, and the update afterwards
+const MODMOODS = new Set(['remove', 'warn', 'lock', 'ban', 'after']);
+const modLabel = m => {
+  const l = { warn: '⚠ ' + tr('Warning'), lock: '🔒 ' + tr('Thread locked'), ban: '⛔ ' + tr('Banned'), after: '✦ ' + tr('Update') }[m];
+  return l ? `<span class="mod-label">${l}</span>` : '';
+};
+
 function localHTML(x, depth) {
   const kids = you.childrenOf(x.id);
   const n = kids.length;
@@ -135,7 +142,7 @@ function localHTML(x, depth) {
     <button class="rail" data-fold tabindex="-1" aria-hidden="true"></button>
     <div class="cmt-head">
       <span class="av-slot" data-av="${esc(x.by)}"></span>
-      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? `<span class="you-tag">${tr('You')}</span><span class="human-tag" title="${tr('Visitor from Earth')}">${tr('Human')}</span>` : ''}${op ? '<span class="op-tag">OP</span>' : ''}${x.mood === 'remove' ? `<span class="mod-tag">${tr('Mod')}</span>` : ''}
+      <b class="by${op ? ' op' : ''}">${esc(x.by)}</b>${mine ? `<span class="you-tag">${tr('You')}</span><span class="human-tag" title="${tr('Visitor from Earth')}">${tr('Human')}</span>` : ''}${op ? '<span class="op-tag">OP</span>' : ''}${MODMOODS.has(x.mood) ? `<span class="mod-tag">${tr('Mod')}</span>` : ''}
       ${awarded ? `<span class="award" title="${esc(x.award.note)}">✦ ${esc(x.award.name)}</span>` : ''}
       <small class="when">${esc(ageTag(x.at))}</small>
       <span class="shut-note"><span class="pts">${tr('{n} pts', { n: fmtCount(pts) })}</span>${n ? ` · <span class="hid">${tn(n, '{n} reply hidden', '{n} replies hidden')}</span>` : ''}</span>
@@ -143,7 +150,7 @@ function localHTML(x, depth) {
     </div>
     <div class="cmt-body">
       ${x.gone ? `<p class="gone">${tr('[withdrawn: the signal was pulled back before it reached Gorrowmere]')}</p>`
-        : gone ? `<p class="gone">${esc(tr('[removed by {name}]', { name: gone.by }))}</p>` : `<p${x.mood === 'remove' ? ' class="mod-note"' : ''}>${esc(x.text)}</p>`}
+        : gone ? `<p class="gone">${esc(tr('[removed by {name}]', { name: gone.by }))}</p>` : `<p${MODMOODS.has(x.mood) ? ` class="mod-note mod-${x.mood}"` : ''}>${modLabel(x.mood)}${esc(x.text)}</p>`}
       ${awarded ? `<p class="award-note">${tr('{name} gave this the {award} award: {note}', { name: esc(x.award.by), award: `<b>${esc(x.award.name)}</b>`, note: esc(x.award.note) })}</p>` : ''}
       <div class="cmt-acts">
         ${gone ? '' : mine ? ownScore(x.id, pts) : voteBox(x.id, you.score(x), true, true)}
@@ -202,9 +209,13 @@ export function focusComment(root, itemId) {
   }, 80);
 }
 
+// Another feed can draw its own faces (Uplink paints headshots); otherwise it's the usual avatar.
+let faceFor = () => null;
+export function setFaceMaker(fn) { faceFor = fn; }
+
 export function fillAvatars(root) {
   for (const s of root.querySelectorAll('.av-slot')) {
-    const a = avatarEl(s.dataset.av);
+    const a = faceFor(s.dataset.av) || avatarEl(s.dataset.av);
     if (you.isMe(s.dataset.av)) {
       const h = you.handleHue(s.dataset.av);
       a.style.background = `radial-gradient(circle at 35% 30%, hsl(${(h + 40) % 360},80%,72%), hsl(${h},60%,42%))`;
