@@ -13,7 +13,10 @@ const KEY = 'crosstalk';
 const MIN = 60e3, HOUR = 60 * MIN;
 const MILESTONES = [10, 25, 50, 100, 250, 500, 1000, 2500];
 // Haters, defenders and the bee moderators only turn up in pile-ons, never as ordinary replies.
-const ordinary = h => !!V.voices[h] && (!V.voices[h].role || h === '@orbitbot');
+// characters kept off the page for now (Uplink people without a photo): they never speak up
+const benched = new Set();
+export const bench = handles => { for (const h of handles) benched.add(h); };
+const ordinary = h => !!V.voices[h] && !benched.has(h) && (!V.voices[h].role || h === '@orbitbot');
 const CAMEOS = ['@kickflip.kreel', '@flonkworld', '@gloop.gloop', '@orbitbot', '@low.res.witness', '@vesper'];
 const STOP = new Set(('the and but for not you your yours are was were this that with have has had they them their there here ' +
   'what when where which who why how just like really very about would could should will shall from into onto than then ' +
@@ -208,7 +211,7 @@ function threadInfo(threadId) {
   const t = world.thread(threadId);
   const local = S.items.filter(i => i.thread === threadId && !i.mine).map(i => i.by);
   // Uplink's corporate people (role: uplink) only speak up on Uplink
-  const ok = t?.kind === 'work' ? h => ordinary(h) || V.voices[h]?.role === 'uplink' : ordinary;
+  const ok = t?.kind === 'work' ? h => ordinary(h) || (V.voices[h]?.role === 'uplink' && !benched.has(h)) : ordinary;
   const people = [...new Set([...(t?.people || []), ...local])].filter(ok);
   return { op: t?.by, c: t?.c, kind: t?.kind || 'forum', guests: (t?.guests || []).filter(ok), people, regulars: (t?.regulars || world.regulars(t?.c) || []).filter(ok) };
 }
@@ -221,7 +224,8 @@ function gapAfter(i) {
 }
 
 function rivalFor(handle, people) {
-  const r = V.voices[handle]?.rival;
+  let r = V.voices[handle]?.rival;
+  if (benched.has(r)) r = null;
   if (r && V.voices[r] && chance(.7)) return r;
   const others = people.filter(p => p !== handle && V.voices[p]?.argue);
   return others.length ? pick(others) : (r && V.voices[r] ? r : null);
