@@ -28,7 +28,8 @@ export function profile(h) {
 function avatarHTML(h, size = 48) {
   const p = profile(h);
   let face;
-  if (p.look && !cast[h]?.avatar) face = headshotSVG(p.look, h);
+  if (p.photo && !cast[h]?.avatar) face = photoHTML(p);
+  else if (p.look && !cast[h]?.avatar) face = headshotSVG(p.look, h);
   else { const el = avatarEl(h); el.className = 'avatar'; face = el.outerHTML; }
   const square = p.degree === 'Company' ? ' sq' : '';
   let ring = '';
@@ -39,6 +40,12 @@ function avatarHTML(h, size = 48) {
       <text font-size="10.5" font-weight="700" fill="#fff" letter-spacing="1.2"><textPath href="#${id}" startOffset="${p.ring.length > 8 ? 4 : 12}%">#${esc(p.ring.replace(/ /g, ' '))}</textPath></text></svg>`;
   }
   return `<span class="up-av${square}" style="--s:${size}px">${face}${ring}</span>`;
+}
+
+// A real headshot picture (photo: in uplink.txt). Decorative: the name always sits beside it.
+function photoHTML(p, large = false) {
+  const src = large ? p.photo.replace(/([^/]+)$/, 'large/$1') : p.photo;
+  return `<img class="hs hs-photo" src="${esc(url(src))}" alt="" loading="lazy" decoding="async" width="${large ? 900 : 288}" height="${large ? 900 : 288}">`;
 }
 
 function connectLabel(p) {
@@ -119,7 +126,7 @@ function mediaHTML(post, p) {
   if (k === 'video') {
     const first = post.says?.[0] || ['', ''];
     return `<div class="up-video" data-video="${post.id}" role="img" aria-label="${esc(tr('Video of {name} talking to camera. Subtitles: {subs}', { name: p.name, subs: (post.says || []).map(s => s[0]).join(' ') }))}">
-      ${sceneSVG(p.look || {}, post.by, post.by === '@seraph.prism' ? 'office' : 'studio')}
+      ${p.photo ? photoHTML(p, true) : sceneSVG(p.look || {}, post.by, post.by === '@seraph.prism' ? 'office' : 'studio')}
       <span class="up-big" aria-hidden="true">${esc(first[1])}</span>
       <span class="up-sub" aria-hidden="true">${esc(first[0])}</span>
       <span class="up-vbtns"><button type="button" class="up-vbtn" data-cc aria-label="${tr('Subtitles')}" aria-pressed="true">${tr('CC')}</button>
@@ -512,11 +519,11 @@ export function initUplink(d, signalPosts, castAccounts, open) {
   // Uplink's own people get their painted headshots in comment sections too
   setFaceMaker(h => {
     const p = data.profiles[h];
-    if (!p?.look || cast[h]?.avatar) return null;
+    if (!(p?.look || p?.photo) || cast[h]?.avatar) return null;
     const el = document.createElement('span');
     el.className = 'avatar hs-av';
     el.setAttribute('aria-hidden', 'true');
-    el.innerHTML = headshotSVG(p.look, h);
+    el.innerHTML = p.photo ? photoHTML(p) : headshotSVG(p.look, h);
     return el;
   });
 

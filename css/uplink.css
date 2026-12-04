@@ -327,5 +327,11 @@
 .up-talk-post small { display: block; opacity: .7; font-size: 12px; line-height: 1.3; }
 .up-talk-post p { margin: 6px 0 0; font-size: 14px; line-height: 1.4; }
 .avatar.hs-av { background: none; overflow: hidden; padding: 0; }
-.avatar.hs-av > svg { display: block; width: 100%; height: 100%; }
+.avatar.hs-av > svg, .avatar.hs-av > img { display: block; width: 100%; height: 100%; }
+/* real headshot pictures */
+img.hs-photo { object-fit: cover; background: #5d6a78; }
+.up-video img.hs-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform-origin: 50% 35%; }
+.up-video.talking img.hs-photo { animation: up-push 14s ease-in-out infinite alternate; }
+@keyframes up-push { from { transform: scale(1.02); } to { transform: scale(1.12) translateY(1.5%); } }
+@media (prefers-reduced-motion: reduce) { .up-video.talking img.hs-photo { animation: none; } }
 .talk .avatar.hs-av svg.hs { stroke: rgba(25,18,12,.5); stroke-width: .5; }
