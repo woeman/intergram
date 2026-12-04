@@ -444,6 +444,365 @@
    "headline": "Vesper.",
    "degree": "Following",
    "followers": "1,100,000"
+  },
+  "@conduct.unit": {
+   "name": "Professional Conduct Unit",
+   "species": "moderator drone, model PCU-9",
+   "headline": "Keeping Uplink professional since the last time it wasn't | Bleep",
+   "degree": "Company",
+   "followers": "1",
+   "mod": "yes",
+   "look": {
+    "head": "hex",
+    "skin": "#9aa5ad",
+    "eyes": "1",
+    "eyesize": "1.7",
+    "mouth": "flat",
+    "suit": "#2c3440",
+    "shirt": "#2c3440",
+    "antennae": "2",
+    "glow": "1",
+    "turtleneck": "1"
+   }
+  },
+  "@synergy.bot": {
+   "name": "SynergyBot",
+   "species": "community wellbeing automaton",
+   "headline": "Reminding everyone we're all on the same team | Tone set to \"firm\"",
+   "degree": "Company",
+   "followers": "40",
+   "mod": "yes",
+   "look": {
+    "head": "round",
+    "skin": "#e9c46a",
+    "eyes": "2",
+    "eyesize": "1.2",
+    "mouth": "grin",
+    "suit": "#3a7a8a",
+    "shirt": "#3a7a8a",
+    "turtleneck": "1",
+    "antennae": "2",
+    "glow": "1"
+   }
+  },
+  "@orbitbot": {
+   "headline": "On secondment from Crosstalk. Beep.",
+   "degree": "Following",
+   "followers": "9,000",
+   "mod": "yes"
+  },
+  "@the.hive.mods": {
+   "headline": "On loan to Uplink for the afternoon. We would like a nap.",
+   "degree": "Following",
+   "followers": "12,000",
+   "mod": "yes"
+  },
+  "@grakk.unbowed": {
+   "name": "Grakk the Unbowed",
+   "species": "retired space warlord",
+   "headline": "Former Warlord of the Ninth Fleet | Now: leadership coach | Conquest is just change management | Arena available for hire",
+   "degree": "3rd+",
+   "followers": "400,113",
+   "services": [
+    {
+     "name": "Lead Like You Mean It (Or Else), bootcamp",
+     "price": "2,000 cr"
+    },
+    {
+     "name": "Arena hire, per hour",
+     "price": "300 cr"
+    },
+    {
+     "name": "Professional refereeing of your duel",
+     "price": "150 cr"
+    },
+    {
+     "name": "Group rate for elders",
+     "price": "double"
+    }
+   ],
+   "look": {
+    "head": "round",
+    "skin": "#7c8b5a",
+    "eyes": "2",
+    "eyesize": ".9",
+    "brow": "1",
+    "mouth": "grin",
+    "suit": "#3a2a20",
+    "shirt": "#3a2a20",
+    "frill": "1",
+    "tie": "#a83a2a"
+   }
+  },
+  "@hustle.hen": {
+   "name": "Henrietta Brood",
+   "species": "hen",
+   "headline": "Mumpreneur of 400 | Diamond Yolk Executive at Yolk & Co. | Be your own boss (I'm your boss) | It's not a pyramid, it's a nest 💖",
+   "degree": "2nd",
+   "followers": "9,000",
+   "services": [
+    {
+     "name": "Yolk & Co. starter kit (an egg, and a dream)",
+     "price": "400 cr"
+    },
+    {
+     "name": "One-to-one \"Hey hun\" coaching",
+     "price": "120 cr"
+    },
+    {
+     "name": "Join my team",
+     "price": "free (then 400 cr)"
+    }
+   ],
+   "look": {
+    "head": "round",
+    "skin": "#f0e2c4",
+    "eyes": "2",
+    "beak": "#e3a23a",
+    "mouth": "flat",
+    "suit": "#d46a8c",
+    "shirt": "#ffffff",
+    "pearls": "1",
+    "hair": "frills",
+    "haircol": "#c4302b"
+   }
+  },
+  "@lex.carapace": {
+   "name": "Lexington Carapace KC",
+   "species": "armadillo barrister",
+   "headline": "Barrister | I'll see you in court (I live there) | Defamation, duels and dumplings",
+   "degree": "3rd+",
+   "followers": "6,600",
+   "services": [
+    {
+     "name": "Representing one side of your duel",
+     "price": "600 cr"
+    },
+    {
+     "name": "Representing both sides (recommended)",
+     "price": "1,000 cr"
+    },
+    {
+     "name": "Reading your rolling pin",
+     "price": "80 cr"
+    }
+   ],
+   "look": {
+    "head": "tall",
+    "skin": "#a89478",
+    "eyes": "2",
+    "eyesize": ".8",
+    "glasses": "1",
+    "mouth": "flat",
+    "suit": "#1e1e24",
+    "shirt": "#ffffff",
+    "tie": "#ffffff",
+    "segments": "1"
+   }
+  },
+  "@drones.local40k": {
+   "name": "The Drones' Union, Local 40,000",
+   "species": "trade union",
+   "headline": "Representing the 40,000 drones of The Nest | We were never given the option. We're taking it.",
+   "degree": "Company",
+   "followers": "40,000",
+   "look": {
+    "logo": "DU",
+    "logocol": "#8a5a1a"
+   }
+  },
+  "@tamsin.agrees": {
+   "name": "Tamsin Glee",
+   "species": "budgerigar",
+   "headline": "Agree! | Thought follower | Commenting \"Agree\" since 3019",
+   "degree": "2nd",
+   "followers": "88,000",
+   "look": {
+    "head": "round",
+    "skin": "#7bd36b",
+    "eyes": "2",
+    "beak": "#e8d27a",
+    "mouth": "flat",
+    "suit": "#3a7ad6",
+    "shirt": "#ffffff"
+   }
+  },
+  "@osric.bmt": {
+   "name": "Osric Fenwhistle",
+   "species": "owl",
+   "headline": "Partner at Bramble, Mortimer & Thrush | I'll need to circle back on that | Strategy is just guessing in a nice font",
+   "degree": "3rd+",
+   "followers": "21,400",
+   "services": [
+    {
+     "name": "Strategy review",
+     "price": "90,000 cr"
+    },
+    {
+     "name": "Circling back",
+     "price": "4,000 cr per circle"
+    },
+    {
+     "name": "Restructure (and un-restructure next year)",
+     "price": "1,200,000 cr"
+    }
+   ],
+   "look": {
+    "head": "round",
+    "skin": "#8a6a4a",
+    "eyes": "2",
+    "eyesize": "1.5",
+    "beak": "#d9b25a",
+    "brow": "1",
+    "suit": "#2a2a3a",
+    "shirt": "#ffffff",
+    "tie": "#6a2a3a"
+   }
+  },
+  "@nana.porrick": {
+   "name": "Ophelia \"Nana\" Porrick",
+   "species": "pangolin, aged 412",
+   "headline": "DUMPLINGS SINCE 2711. CHIEF HERITAGE OFFICER (SIX WEEKS). BACK DOOR OPEN THURSDAYS.",
+   "degree": "2nd",
+   "followers": "30,000",
+   "look": {
+    "head": "round",
+    "skin": "#b89a7a",
+    "eyes": "2",
+    "eyesize": ".8",
+    "glasses": "1",
+    "mouth": "smile",
+    "hair": "bun",
+    "haircol": "#e8e2d6",
+    "suit": "#6a3a4a",
+    "shirt": "#f2e6d6",
+    "wrinkles": "1",
+    "pearls": "1"
+   }
+  },
+  "@quiet.mopsy": {
+   "name": "Mopsy Languor",
+   "species": "sloth",
+   "headline": "Senior Associate (quietly) at Halcyon-Vex | Status green since 3020 | Camera off",
+   "degree": "3rd+",
+   "followers": "3",
+   "look": {
+    "head": "round",
+    "skin": "#a08a6a",
+    "eyes": "2",
+    "eyesize": ".7",
+    "mouth": "flat",
+    "suit": "#5a5a5a",
+    "shirt": "#5a5a5a",
+    "hoodie": "1"
+   }
+  },
+  "@spore.intern": {
+   "name": "Sporrie",
+   "species": "puffball mushroom",
+   "headline": "gen spore | marketing intern at devour.co | no cap this is my first job",
+   "degree": "3rd+",
+   "followers": "12",
+   "look": {
+    "head": "dome",
+    "skin": "#e8d8b8",
+    "eyes": "2",
+    "mouth": "smile",
+    "suit": "#8ac4a0",
+    "shirt": "#8ac4a0",
+    "hoodie": "1"
+   }
+  },
+  "@dunmore.pike": {
+   "name": "Dunmore Pike",
+   "species": "pike",
+   "headline": "Survived 14 rounds of layoffs | Expert in looking busy | Open to staying exactly where I am",
+   "degree": "2nd",
+   "followers": "1,400",
+   "look": {
+    "head": "tall",
+    "skin": "#7a9a6a",
+    "eyes": "2",
+    "mouth": "flat",
+    "suit": "#3a4a5a",
+    "shirt": "#e0e6ea",
+    "tie": "#3a6a4a"
+   }
+  },
+  "@tabby.lattice": {
+   "name": "Tabby Lattice",
+   "species": "sentient spreadsheet",
+   "headline": "Ghostwriter for 9,000 executives | None of them have read their own posts | Cells merged",
+   "degree": "3rd+",
+   "followers": "2,200",
+   "look": {
+    "head": "hex",
+    "skin": "#cfe6cf",
+    "hive": "1",
+    "eyes": "2",
+    "mouth": "smile",
+    "suit": "#2e6b3e",
+    "shirt": "#ffffff"
+   }
+  },
+  "@vorlax.hoard": {
+   "name": "Vorlax Thrane",
+   "species": "dragon",
+   "headline": "General Partner at Hoard Ventures | We don't invest, we sit on it | Pre-seed to pre-everything",
+   "degree": "3rd+",
+   "followers": "310,000",
+   "look": {
+    "head": "tall",
+    "skin": "#b03a2e",
+    "eyes": "2",
+    "brow": "1",
+    "mouth": "smirk",
+    "frill": "1",
+    "suit": "#1e1e1e",
+    "shirt": "#e9cf8a",
+    "tie": "#e9cf8a"
+   }
+  },
+  "@dust.ultra": {
+   "name": "Grit McCandless",
+   "species": "rock beetle",
+   "headline": "Crater Vale United till I'm dust | Senior Quarry Supervisor | Quarry gates, 6am, every day",
+   "degree": "3rd+",
+   "followers": "700",
+   "look": {
+    "head": "round",
+    "skin": "#8a7a6a",
+    "eyes": "2",
+    "brow": "1",
+    "mouth": "grin",
+    "suit": "#c9a64a",
+    "shirt": "#3a2a1a"
+   }
+  },
+  "@ultra.dennis": {
+   "headline": "TIDE FAN SINCE SEASON ONE. SENIOR SCARF. MY BOSS MADE ME JOIN THIS.",
+   "degree": "3rd+",
+   "followers": "300"
+  },
+  "@gorrow.dynamo": {
+   "headline": "Official account of Gorrow Dynamo FC, the Tide | Proudly partnered with Brine-O",
+   "degree": "Company",
+   "followers": "2.1M"
+  },
+  "@cratervale.utd": {
+   "headline": "Official account of Crater Vale United, the Dust | The other club. The better one.",
+   "degree": "Company",
+   "followers": "1.9M"
+  },
+  "@not.a.doctor.zorp": {
+   "headline": "Gut health for all three of you | Not a doctor | Medical advice (not)",
+   "degree": "3rd+",
+   "followers": "40,000"
+  },
+  "@night.caretaker": {
+   "headline": "Night caretaker, Gorrowmere Playhouse | Keys under the blue mug",
+   "degree": "3rd+",
+   "followers": "15"
   }
  },
  "posts": [
@@ -654,16 +1013,150 @@
      "text": "So inspiring to watch this deal close from the inside 🙌 (I was inside the dumpling steamer. Doing diligence.)"
     },
     {
-     "by": "@tobble.gleam",
-     "text": "Congratulations Ulric! Halcyon-Vex owns the other 61% of the Mire Belt so we're neighbours!!"
+     "by": "@nana.porrick",
+     "text": "I AM NANA PORRICK. I WAS NOT ASKED. I WAS TOLD ABOUT THIS ON A NAPKIN. THEN THE NAPKIN WAS ALSO SOLD. OPHELIA PORRICK",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Thank you for your feedback, Ophelia. We value our heritage partners."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "I AM NOT A PARTNER. I AM A NANA. OPHELIA PORRICK"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "Noted. We'll update your title to Heritage Nana (Interim)."
+      }
+     ]
     },
     {
      "by": "@nan.quorra",
-     "text": "MY GRANDSON TOOK ME TO PORRICK'S FOR MY 500TH. WHAT HAVE YOU DONE. QUORRA FITCH-UNWIN"
+     "text": "MY GRANDSON TOOK ME TO PORRICK'S FOR MY 500TH. WHAT HAVE YOU DONE. QUORRA FITCH-UNWIN",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "I REMEMBER YOUR 500TH QUORRA. YOU HAD THE PRAWN ONES. OPHELIA PORRICK"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I STILL DREAM ABOUT THEM. QUORRA FITCH-UNWIN"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "The prawn ones have been discontinued as part of menu optimisation."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "SAY THAT TO MY FACE. QUORRA FITCH-UNWIN"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "I'm happy to set up a call."
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I SAID FACE. QUORRA FITCH-UNWIN"
+      }
+     ]
     },
     {
-     "by": "@gravewell.marrow",
-     "text": "Thank you for your feedback, Quorra. We've passed it to the value team."
+     "by": "@thrumbert.p.o",
+     "text": "I HAVE EATEN AT PORRICK'S EVERY THURSDAY FOR 300 YEARS. MR MARROW I WILL BE AT THE MIRE BELT CAR PARK ON THURSDAY AT NOON. COME ALONE. BRING ALL YOUR TENTACLES. THRUMBERT VASQUILL PENNYWHISTLE-ORD",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Is this a meeting request? I can do 12:15 for fifteen minutes."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "NO. IT IS A FIGHT. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "Understood. I'll get Karl to send an invite."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "Invite sent! 📅 \"Fight (Thrumbert x Ulric)\", Mire Belt car park, level 2. Please bring your own lunch."
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I WILL ALSO ATTEND. I AM LEAVING NOW, SO I SHOULD BE THERE BY THURSDAY. NOT THIS THURSDAY. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I WILL BRING MY GRANDSON. HE IS 300 AND HAS A BAD KNEE BUT HE IS VERY TALL. QUORRA FITCH-UNWIN"
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "A car park is no place for a reckoning. My arena seats 40,000 and has a snack bar. 300 cr an hour, referee included.",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Grakk, do you do a group rate? There may be several elders."
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "For elders I double it. They take a while to arrive."
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "I REFUSE TO PAY TO FIGHT. I HAVE NEVER PAID TO FIGHT. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "That is why you have never fought in an arena, Thrumbert."
+      }
+     ]
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "As counsel for Mr Marrow, I must advise that \"COME ALONE\" and \"BRING ALL YOUR TENTACLES\" are contradictory instructions and therefore unenforceable.",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "I HAVE A ROLLING PIN. IS THAT ENFORCEABLE. OPHELIA PORRICK"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "I would need to see the rolling pin."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "YOU WILL SEE THE ROLLING PIN, LEXINGTON. YOU WILL SEE IT VERY CLOSE. OPHELIA PORRICK",
+       "removed": true
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "Is that a threat?"
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "IT IS A ROLLING PIN. OPHELIA PORRICK"
+      }
+     ]
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Congratulations Ulric! Halcyon-Vex owns the other 61% of the Mire Belt so we're neighbours!!",
+     "replies": [
+      {
+       "by": "@halcyon.vex",
+       "text": "We also own 61% of the car park. Please keep it professional. 💙"
+      }
+     ]
+    },
+    {
+     "by": "@kael.intern",
+     "text": "Update: I have made 40 placards that say JUSTICE FOR DUMPLINGS and 1 that says GO ULRIC. I don't know which side I'm on. I'm a larva.",
+     "removed": true
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Section 9.4 of the Uplink Code of Conduct: duels, brawls, rumbles and \"settling it outside\" may not be arranged on a professional network. Section 9.5: nor on level 2. Two comments removed. The car park has been told. This conversation is closed. Bleep."
     }
    ],
    "age": "2d",
@@ -683,6 +1176,7 @@
     "#ValueCreation",
     "#FamilyBusiness"
    ],
+   "locked": true,
    "text": "Delighted to announce that Gravewell Capital has completed its acquisition of Nana Porrick's Dumpling House, a beloved family moon in the Mire Belt, est. 2711. 🥟\n\nNana built something truly special: forty generations of loyal customers, recipes passed down by hand, a dining room where everyone knows your name.\n\nWe see enormous potential to unlock value.\n\nOver the next quarter we'll be streamlining the menu (to one dumpling), modernising the dining room (removing it) and moving the recipes into the cloud (selling them). Nana will stay on as Chief Heritage Officer for six weeks, after which she will be a much-loved story we tell on our website.\n\nExcited for this next chapter. 🙏"
   },
   {
@@ -695,15 +1189,43 @@
     },
     {
      "by": "@moonbag.mavis",
-     "text": "bought more $GLOOP to show i'm not scared"
+     "text": "bought more $GLOOP to show i'm not scared",
+     "replies": [
+      {
+       "by": "@quentin.spool",
+       "text": "Mavis, that's the opposite of what the post says"
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "bought more again"
+      }
+     ]
     },
     {
-     "by": "@quentin.spool",
-     "text": "Mavis, that's the opposite of what the post says"
-    },
-    {
-     "by": "@moonbag.mavis",
-     "text": "bought more again"
+     "by": "@macro.oracle",
+     "text": "Quentin, this meme is mine. I made it in 3011. You've added a tortoise.",
+     "replies": [
+      {
+       "by": "@quentin.spool",
+       "text": "Memes can't be owned, Fennimore. Only compounded."
+      },
+      {
+       "by": "@macro.oracle",
+       "text": "I'll compound you."
+      },
+      {
+       "by": "@quentin.spool",
+       "text": "Is that a threat or a strategy?"
+      },
+      {
+       "by": "@macro.oracle",
+       "text": "Both. That's called diversification."
+      },
+      {
+       "by": "@quentin.spool",
+       "text": "Then I'm hedging. See you never."
+      }
+     ]
     }
    ],
    "age": "6h",
@@ -832,19 +1354,160 @@
    "comments": [
     {
      "by": "@coach.saffi",
-     "text": "Love this energy Sabline!! What's your \"why\"?"
-    },
-    {
-     "by": "@queen.sabline",
-     "text": "Fear."
+     "text": "Love this energy Sabline!! What's your \"why\"?",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "Fear."
+      }
+     ]
     },
     {
      "by": "@understudy.gil",
-     "text": "My morning routine is waiting by the phone in case the lead is ill. Eleven years now. Open to work."
+     "text": "My morning routine is waiting by the phone in case the lead is ill. Eleven years now. Open to work.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "Noted on your file, Gil."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "I don't work for you."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Noted on your file, Gil."
+      }
+     ]
+    },
+    {
+     "by": "@drones.local40k",
+     "text": "On behalf of 40,000 drones: we were not consulted about the performance plan, the 3am start, or being \"hired\" two minutes after hatching.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "You were consulted. I consulted myself on your behalf. It went well."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "As of 4:05 this morning, The Nest is on strike. 🪧"
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "You can't strike. It's not in your contract."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "We don't have contracts. That's the first thing on the list."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Then the list is also not in your contract."
+      }
+     ]
     },
     {
      "by": "@queen.sabline",
-     "text": "Noted on your file, Gil."
+     "text": "Any drone who isn't at their cell by 3am tomorrow will be reassigned to Wax.",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "Nobody wants to go to Wax, Sabline."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Then be at your cells."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "We'll be at the gates. With signs. 🪧"
+      }
+     ]
+    },
+    {
+     "by": "@nyxa",
+     "text": "Sabline, I'm hiring. Send the strikers to me.",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "We've read your posts, Nyxa. No thank you."
+      },
+      {
+       "by": "@people.at.devour",
+       "text": "We'd love to welcome you to the Devour.co family! 💛 Our onboarding is excellent. It's the same as our offboarding."
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "In my day we broke strikes with a fleet. These days I simply offer my arena. Sabline, drones: Saturday, 3am, winner keeps The Nest.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "3am suits me. I'm always up."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "We'll be there at 9, like normal insects."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Then you'll find me waiting at the gates with my stinger, a clipboard and 40,000 performance reviews.",
+       "removed": true
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "All 40,000 of us will be bringing a chair. We are going to sit down. That's the whole strike."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Sitting is not a strategy."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "It's been working for the Elders for 600 years."
+      }
+     ]
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "The Drones' Union may wish to know that I am available, and that I have never lost a case against a wasp. (I have never had a case against a wasp.)"
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "Agree with who, Tamsin?"
+      },
+      {
+       "by": "@tamsin.agrees",
+       "text": "Yes!"
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Hi team! 👋 SynergyBot here. It looks like this conversation is heading towards \"fisticuffs at the hive gates\". Let's take a breath together and remember we're all on the same team.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "We are not."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "We are literally not. That's what a strike is."
+      },
+      {
+       "by": "@synergy.bot",
+       "text": "Then let's remember we're all on two different teams! 👋"
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Industrial action is welcome on Uplink. Industrial combat is not. One comment removed for \"stinger\". This conversation is closed. Bleep."
     }
    ],
    "age": "9h",
@@ -864,6 +1527,7 @@
     "#Leadership",
     "#Hustle"
    ],
+   "locked": true,
    "text": "My 3am routine, since a few of you asked: 🐝\n\n3:00 Wake up. Don't stretch. Stretching is for people who plan to relax.\n3:05 Cold plunge (liquid nitrogen).\n3:20 Gratitude journal. Today I'm grateful for my 40,000 direct reports, who are all my children, and who are all, as of this morning, on a performance plan.\n3:30 Lay 200 eggs. Hire them.\n4:00 Sting one thing I'm afraid of.\n4:05 Breakfast: a vision board.\n\nPeople say I'm \"intense\". I say I'm a queen in a world of drones. Literally. Most of my staff are drones. It's on their name tags.\n\nWhat's YOUR morning routine? Comment below. I'll be reading them all and making notes on your file."
   },
   {
@@ -1081,19 +1745,120 @@
    "comments": [
     {
      "by": "@understudy.gil",
-     "text": "This is me. That's my harp. That's my van."
+     "text": "This is me. That's my harp. That's my van.",
+     "replies": [
+      {
+       "by": "@zib.founds",
+       "text": "Grateful for the reminder that we're all the same story 🙏"
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "No, it's literally me. It's my photo."
+      },
+      {
+       "by": "@zib.founds",
+       "text": "Love this energy Gil. Let's connect."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Please take it down."
+      },
+      {
+       "by": "@zib.founds",
+       "text": "Taking things down isn't really in my DNA. I'm a builder."
+      }
+     ]
     },
     {
-     "by": "@zib.founds",
-     "text": "Grateful for the reminder that we're all the same story 🙏"
+     "by": "@vesper",
+     "text": "Vesper knows this van. Vesper has been in this van. Neither of you was driving."
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Mr Mardle, if you'd like to pursue this, image theft carries a penalty of up to 40 cr or one (1) harp.",
+     "replies": [
+      {
+       "by": "@zib.founds",
+       "text": "He can have the harp. I can't play it."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "IT IS ALREADY MY HARP"
+      }
+     ]
     },
     {
      "by": "@understudy.gil",
-     "text": "No, it's literally me. It's my photo."
+     "text": "Zib. The Gorrowmere Playhouse. Stage door. Tomorrow, after the matinée. I have rehearsed a sword fight 4,019 times and never once performed it.",
+     "replies": [
+      {
+       "by": "@zib.founds",
+       "text": "Is this a pitch meeting?"
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "It's a duel, Zib. Bring a sword. Or a harp. I don't care. Tonight, at last, I go on.",
+       "removed": true
+      },
+      {
+       "by": "@zib.founds",
+       "text": "Love the commitment. I'll bring a deck."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "A sword deck?"
+      },
+      {
+       "by": "@zib.founds",
+       "text": "A pitch deck. Twelve slides. You won't survive slide 7."
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper will be in the box. Vesper will be ready if needed."
+      }
+     ]
     },
     {
-     "by": "@zib.founds",
-     "text": "Love this energy Gil. Let's connect."
+     "by": "@grakk.unbowed",
+     "text": "A stage-door duel is a fine tradition. I will referee. I have refereed 900 duels and been in 4,000.",
+     "replies": [
+      {
+       "by": "@understudy.gil",
+       "text": "Thank you Grakk. Do you need an understudy referee?"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "I have never needed an understudy for anything."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Nobody ever does."
+      }
+     ]
+    },
+    {
+     "by": "@moonbag.mavis",
+     "text": "if the van is still available i'd buy it in $GLOOP",
+     "replies": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is the van still available"
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "NOBODY CAN HAVE THE VAN"
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. One duel cancelled. The Gorrowmere Playhouse has asked us to tell you that the matinée is sold out and the understudy is not required. This conversation is closed. Bleep.",
+     "replies": [
+      {
+       "by": "@understudy.gil",
+       "text": "Not even for the duel?"
+      }
+     ]
     }
    ],
    "age": "3d",
@@ -1114,6 +1879,7 @@
     "#Founders",
     "#BuildInPublic"
    ],
+   "locked": true,
    "text": "This is a picture of me in year one. Living in a van. Carrying a harp I couldn't play. Pitching investors from the roof.\n\nEveryone said I was mad. They were right. Eleven start-ups later I have 0 exits, 0 credits and 1 harp.\n\nBut here's what nobody tells you about failure: it's a lot of failing. Every day. Sometimes twice.\n\nPeople ask if I'd do it all again. I'm doing it all again right now. Start-up number twelve is a subscription service for harps.\n\nGrit isn't something you have. It's something you can't get rid of. 🚐🎵"
   },
   {
@@ -1246,11 +2012,84 @@
    "comments": [
     {
      "by": "@human.welfare",
-     "text": "Professor, the League would like to remind attendees that Humans are protected in Sector Nine and are doing their best."
+     "text": "Professor, the League would like to remind attendees that Humans are protected in Sector Nine and are doing their best.",
+     "replies": [
+      {
+       "by": "@prof.ostrander",
+       "text": "Noted. Their best is the subject of my second talk."
+      },
+      {
+       "by": "@human.welfare",
+       "text": "The League would like to attend and object."
+      },
+      {
+       "by": "@prof.ostrander",
+       "text": "Objecting is a very human trait. You've proved my point."
+      }
+     ]
     },
     {
-     "by": "@prof.ostrander",
-     "text": "Noted. Their best is the subject of my second talk."
+     "by": "@seraph.prism",
+     "text": "Respectfully, Professor, humans have a lot to teach us about disruption. They disrupted their whole planet.",
+     "replies": [
+      {
+       "by": "@prof.ostrander",
+       "text": "That is not the compliment you think it is."
+      }
+     ]
+    },
+    {
+     "by": "@human.welfare",
+     "text": "The League has booked the front row. We'll be holding signs that say TWO HANDS IS PLENTY.",
+     "replies": [
+      {
+       "by": "@prof.ostrander",
+       "text": "I'll have the glass cleaned so you can see."
+      },
+      {
+       "by": "@human.welfare",
+       "text": "Professor, if you say \"lesser species\" on that stage, we will come up on that stage.",
+       "removed": true
+      },
+      {
+       "by": "@prof.ostrander",
+       "text": "I have four hundred arms. Come up."
+      },
+      {
+       "by": "@human.welfare",
+       "text": "We have a petition."
+      },
+      {
+       "by": "@prof.ostrander",
+       "text": "I have four hundred arms."
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "A keynote that ends in a brawl is a keynote people remember. I'm available to MC."
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree with the Professor!",
+     "replies": [
+      {
+       "by": "@human.welfare",
+       "text": "Tamsin, you agreed with us on Tuesday."
+      },
+      {
+       "by": "@tamsin.agrees",
+       "text": "Agree!"
+      }
+     ]
+    },
+    {
+     "by": "@orbitbot",
+     "text": "Beep. On secondment from Crosstalk. This argument has happened on Crosstalk 412 times. It ended the same way every time. Beep."
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Ascend 3027 is a networking event, not a \"come up on that stage\" event. One comment removed. The front row has been replaced with a moat. This conversation is closed. Bleep."
     }
    ],
    "age": "5d",
@@ -1270,6 +2109,7 @@
     "#Ascend3027",
     "#PrimitiveLife"
    ],
+   "locked": true,
    "text": "Delighted to be speaking at Ascend 3027 next week on \"Why Humans Can't Scale\". 🪼\n\nKey takeaways:\n• Two hands is not a strategy.\n• Eight hours of sleep is a single point of failure.\n• Their meetings \"could have been an email\". Their emails could have been nothing.\n\nHumans are a fascinating, protected species and I say this with great respect, from a safe distance. Tickets linked. Please don't tap the glass during the talk."
   },
   {
@@ -1394,15 +2234,110 @@
    "comments": [
     {
      "by": "@kael.intern",
-     "text": "So deserved!!! 🏆🏆🏆"
+     "text": "So deserved!!! 🏆🏆🏆",
+     "replies": [
+      {
+       "by": "@dax.vell",
+       "text": "Thanks Kael. Did you print the 400 copies?"
+      },
+      {
+       "by": "@kael.intern",
+       "text": "Yes. I'm sleeping on them."
+      }
+     ]
+    },
+    {
+     "by": "@honk.capital",
+     "text": "Some of us didn't need the Spire to succeed, Daxon.",
+     "replies": [
+      {
+       "by": "@dax.vell",
+       "text": "Respect brotha. Where did you study?"
+      },
+      {
+       "by": "@honk.capital",
+       "text": "The pond."
+      },
+      {
+       "by": "@dax.vell",
+       "text": "Haha legend. Which pond?"
+      },
+      {
+       "by": "@honk.capital",
+       "text": "You know which pond."
+      }
+     ]
     },
     {
      "by": "@dax.vell",
-     "text": "Thanks Kael. Did you print the 400 copies?"
+     "text": "Gander, I say this with love: the Spire teaches you to close. The pond teaches you to float.",
+     "replies": [
+      {
+       "by": "@honk.capital",
+       "text": "HONK."
+      },
+      {
+       "by": "@dax.vell",
+       "text": "Was that a rebuttal?"
+      },
+      {
+       "by": "@honk.capital",
+       "text": "Gate 9. Tarn Major spaceport. You and me. No shoes. You already don't wear them.",
+       "removed": true
+      },
+      {
+       "by": "@dax.vell",
+       "text": "SMILING WITH ALL THREE MOUTHS BROTHA. I'm there."
+      },
+      {
+       "by": "@honk.capital",
+       "text": "Wipe that smile off. All three of them."
+      }
+     ]
     },
     {
      "by": "@kael.intern",
-     "text": "Yes. I'm sleeping on them."
+     "text": "Should I bring the 400 copies?",
+     "replies": [
+      {
+       "by": "@dax.vell",
+       "text": "Bring them. I want him to see them."
+      },
+      {
+       "by": "@honk.capital",
+       "text": "I'll eat them."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "Please don't, I'm sleeping on them."
+      }
+     ]
+    },
+    {
+     "by": "@nyxa",
+     "text": "Gentlemen, I'll be at Gate 9 too. I'd like to acquire the winner."
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Gate 9 is airside. You'll both need boarding passes to fight there.",
+     "replies": [
+      {
+       "by": "@honk.capital",
+       "text": "Fine. I'll fly somewhere."
+      },
+      {
+       "by": "@dax.vell",
+       "text": "Where?"
+      },
+      {
+       "by": "@honk.capital",
+       "text": "Wherever you're going."
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Gate 9 has been closed \"for deal flow purposes\". Alumni disputes may be settled by comparing certificates calmly. This conversation is closed. Bleep."
     }
    ],
    "age": "2d",
@@ -1424,6 +2359,7 @@
     "#Grateful",
     "#Alumni"
    ],
+   "locked": true,
    "text": "Just been named \"Ivory Spire Academy Alumnus of the Decade\". 🏆\n\nHumbling. Truly. I'm very humble about it. I'm so humble that I'd like to thank myself for staying humble through this difficult time of winning.\n\nNot posting this for attention. I've also posted it on Signal, on Crosstalk and on the side of my shuttle.\n\nBack to work. (I never left.)"
   },
   {
@@ -1499,15 +2435,86 @@
    "comments": [
     {
      "by": "@ysolde.oblong",
-     "text": "I HAVE ENDORSED YOU AGAIN. YSOLDE MARROWGATE OBLONG"
+     "text": "I HAVE ENDORSED YOU AGAIN. YSOLDE MARROWGATE OBLONG",
+     "replies": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "STOP IT YSOLDE. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I HAVE ALSO ENDORSED YOU FOR \"STOPPING IT\". YSOLDE MARROWGATE OBLONG"
+      }
+     ]
     },
     {
      "by": "@argus.recruits",
-     "text": "Hi Thrumbert! Your skills in Time Wasting would be a GREAT fit for a role I'm recruiting for."
+     "text": "Hi Thrumbert! Your skills in Time Wasting would be a GREAT fit for a role I'm recruiting for.",
+     "replies": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "I HAVE REPORTED YOU BOTH TO THE COUNCIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      }
+     ]
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree! Endorsed!",
+     "replies": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "WHO ARE YOU. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@tamsin.agrees",
+       "text": "Agree!"
+      }
+     ]
+    },
+    {
+     "by": "@nan.quorra",
+     "text": "THRUMBERT I HAVE ENDORSED YOU FOR \"KNITTING\". I DO NOT KNOW WHY. THE BUTTON WAS THERE. QUORRA FITCH-UNWIN"
     },
     {
      "by": "@thrumbert.p.o",
-     "text": "I HAVE REPORTED YOU BOTH TO THE COUNCIL. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+     "text": "THAT IS IT. ALL ENDORSERS WILL MEET ME AT THE COUNCIL CHAMBERS AT DAWN. I WILL ENDORSE EACH OF YOU FOR \"BEING TOLD OFF\". IN PERSON. THRUMBERT VASQUILL PENNYWHISTLE-ORD",
+     "replies": [
+      {
+       "by": "@ysolde.oblong",
+       "text": "I WILL BRING A FOLDING CHAIR AND MY GRIEVANCES. YSOLDE MARROWGATE OBLONG"
+      },
+      {
+       "by": "@nan.quorra",
+       "text": "I WILL BRING SCONES. FIGHTING IS NO EXCUSE FOR HUNGER. QUORRA FITCH-UNWIN"
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "I WILL BRING DUMPLINGS. WHILE I STILL CAN. OPHELIA PORRICK"
+      },
+      {
+       "by": "@thrumbert.p.o",
+       "text": "THIS IS NOT A PICNIC. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "IT IS NOW. I HAVE ENDORSED YOU FOR \"PICNICS\". SEE YOU AT DAWN, PENNYWHISTLE. I HAVE BEEN WAITING 300 YEARS FOR THIS. YSOLDE MARROWGATE OBLONG",
+       "removed": true
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Elders, the Council Chambers have confirmed they are not a venue. Your endorsements have been frozen. So has Thrumbert. Bleep.",
+     "replies": [
+      {
+       "by": "@thrumbert.p.o",
+       "text": "GOOD. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+      },
+      {
+       "by": "@ysolde.oblong",
+       "text": "I HAVE ENDORSED THE PROFESSIONAL CONDUCT UNIT FOR \"FREEZING\". YSOLDE MARROWGATE OBLONG"
+      }
+     ]
     }
    ],
    "age": "3d",
@@ -1520,6 +2527,7 @@
    "reacts": [
     "endorse"
    ],
+   "locked": true,
    "text": "I HAVE BEEN ENDORSED FOR \"TIME WASTING\" BY 31 OF MY CONNECTIONS. I AM NOT A TIME WASTER. I AM THE OPPOSITE OF A TIME WASTER. I HAVE BEEN ALIVE FOR 480 YEARS AND I HAVE NOT WASTED ONE OF THEM. PLEASE REMOVE YOUR ENDORSEMENTS. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
   },
   {
@@ -1535,7 +2543,7 @@
    ],
    "stats": [
     1,
-    0,
+    31,
     0
    ],
    "reacts": [
@@ -1548,16 +2556,111 @@
    "by": "@nyxa",
    "comments": [
     {
-     "by": "@queen.sabline",
-     "text": "Iconic. 🐝"
+     "by": "@ultra.dennis",
+     "text": "BRINE-O IS THE TIDE'S DRINK. EXECUTIVES DON'T DESERVE IT. I HAVE DRUNK IT SINCE SEASON ONE.",
+     "replies": [
+      {
+       "by": "@brine.o",
+       "text": "Thanks Dennis! There's enough brine for everyone. 💧"
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THERE IS NOT"
+      }
+     ]
     },
     {
-     "by": "@zib.founds",
-     "text": "How do you sell a company? Asking for eleven friends."
+     "by": "@cratervale.utd",
+     "text": "Crater Vale players hydrate with dust. As nature intended.",
+     "replies": [
+      {
+       "by": "@gorrow.dynamo",
+       "text": "That explains the second half last Saturday."
+      },
+      {
+       "by": "@cratervale.utd",
+       "text": "We won last Saturday."
+      },
+      {
+       "by": "@gorrow.dynamo",
+       "text": "On paper."
+      },
+      {
+       "by": "@cratervale.utd",
+       "text": "The paper is where they write the score."
+      }
+     ]
     },
     {
-     "by": "@nyxa",
-     "text": "You don't, Zib."
+     "by": "@dust.ultra",
+     "text": "Any Tide fan wants to talk about last Saturday, I'm at the quarry gates every morning from 6.",
+     "replies": [
+      {
+       "by": "@ultra.dennis",
+       "text": "I'LL BE THERE AT 5. WEARING THE SCARF."
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "That scarf has never been washed, Dennis. The whole quarry will smell you coming."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "GOOD. LET THEM SMELL. LET THEM KNOW. UNDER THE MONORAIL AFTER THE QUARRY. ALL OF YOU. BRING YOUR DUST.",
+       "removed": true
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "We are the dust, Dennis."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THEN BRING YOURSELVES"
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "Football supporters! At last, real warriors. My arena has a terrace section. Half price for scarves."
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Halcyon-Vex owns 61% of both clubs, so I support both of you!!",
+     "replies": [
+      {
+       "by": "@ultra.dennis",
+       "text": "GET OUT TOBBLE"
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "Yeah, get out Tobble."
+      },
+      {
+       "by": "@tobble.gleam",
+       "text": "You agree on something!! Synergy!!"
+      }
+     ]
+    },
+    {
+     "by": "@brine.o",
+     "text": "Brine-O Executive is now available in Tide AND Dust flavours. 💧",
+     "replies": [
+      {
+       "by": "@ultra.dennis",
+       "text": "WHAT DOES DUST FLAVOUR TASTE LIKE"
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "Victory."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "IT TASTES LIKE DUST"
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. This was an advert. You have turned an advert into a derby. One comment removed. The monorail has been asked not to stop. Bleep."
     }
    ],
    "age": "5d",
@@ -1578,6 +2681,7 @@
     "#Exit",
     "#Hustle"
    ],
+   "locked": true,
    "text": "Sold my third company this morning. Celebrated by firing myself as CEO, rehiring myself as Chairwoman and giving myself a glowing reference. 🖤\n\nPeople ask me how I \"have it all\". Simple. I took it.\n\nHustle is a decision. Burnout is a different decision, made by people who sleep."
   },
   {
@@ -1875,15 +2979,96 @@
    "comments": [
     {
      "by": "@wellness.by.quill",
-     "text": "That's my picture. And my philosophy."
-    },
-    {
-     "by": "@coach.saffi",
-     "text": "We're all on the same journey, Quill 💛"
+     "text": "That's my picture. And my philosophy.",
+     "replies": [
+      {
+       "by": "@coach.saffi",
+       "text": "We're all on the same journey, Quill 💛"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "You are on my journey, Saffi."
+      },
+      {
+       "by": "@coach.saffi",
+       "text": "Journeys can't be owned. 🌿"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "Pictures can. That one's mine."
+      }
+     ]
     },
     {
      "by": "@wellness.by.quill",
-     "text": "You are on my journey, Saffi."
+     "text": "For the record, \"the box is your boundaries\" is from my workshop. I invoiced it.",
+     "replies": [
+      {
+       "by": "@coach.saffi",
+       "text": "I'm holding space for your frustration, Quill."
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "Stop holding space. Give it back."
+      }
+     ]
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "Quill, let's resolve this mindfully. A breath-off. The Gorrowmere hot springs, sunrise. Whoever holds their breath longest keeps the cat.",
+     "replies": [
+      {
+       "by": "@wellness.by.quill",
+       "text": "I breathe through my spines. You don't stand a chance."
+      },
+      {
+       "by": "@coach.saffi",
+       "text": "I'm a nudibranch. I breathe through my back. We'll see. 🌿"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "I'll see YOU at the springs, frills. Bring a towel. You'll need it for crying.",
+       "removed": true
+      },
+      {
+       "by": "@coach.saffi",
+       "text": "Crying is just releasing, Quill. I'll release all over you."
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "I have never refereed a breath-off. I accept. 300 cr, plus towels."
+    },
+    {
+     "by": "@not.a.doctor.zorp",
+     "text": "as a medical professional (not) i'd advise both of you to keep breathing. all three of my stomachs agree"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "I'm in for 400 cr on Quill. Saffi, no offence, our session was nice.",
+     "replies": [
+      {
+       "by": "@coach.saffi",
+       "text": "You said it was life-changing, Ulric!!"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "It was. Now I'm betting."
+      },
+      {
+       "by": "@nyxa",
+       "text": "4,000 on whoever passes out last."
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Hi friends! 👋 SynergyBot here. I notice two wellness professionals have arranged to fight about calm. Let's pause and take a deep breath together... wait. No. Don't."
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Breath-offs count as duels under Section 9.4. The cat has been returned to its box. This conversation is closed. Bleep."
     }
    ],
    "age": "3d",
@@ -1904,6 +3089,7 @@
     "#Boundaries",
     "#Leadership"
    ],
+   "locked": true,
    "text": "This is what rest looks like when you have the right systems in place. 🌿\n\nThe box is your boundaries. The crane is your leadership team. The cat is you.\n\nBe the cat. Book a discovery call."
   },
   {
@@ -2057,6 +3243,2054 @@
     "#CountlessCareers"
    ],
    "text": "The most common question at our graduate fair this week: \"Will I still be me after I join the Hive?\" 🌱\n\nGreat question! The honest answer is that you'll be you, plus everyone else, which is kind of like being more you?\n\nThe second most common question was \"Where is the exit?\" Also a great question! Our assessment centres are designed without one, because we want you to stay. 💛"
+  },
+  {
+   "id": "u042",
+   "by": "@osric.bmt",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We disagree.",
+     "times": 4999999999,
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "I see. Could one of you elaborate?"
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "We all elaborate.",
+       "times": 4999999999
+      }
+     ]
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Halcyon-Vex has 900 trillion staff and we only get one vote. We think it's fine!! (We were told to think it's fine.)"
+    },
+    {
+     "by": "@osric.bmt",
+     "text": "To be clear, I have nothing against hiveminds. Some of my best clients are five billion people.",
+     "replies": [
+      {
+       "by": "@we.ledger9",
+       "text": "Name one of us."
+      },
+      {
+       "by": "@osric.bmt",
+       "text": "...Kevin?"
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "That's a lot of us.",
+       "times": 4999999999
+      }
+     ]
+    },
+    {
+     "by": "@countless.co",
+     "text": "Countless & Co. would like to remind Mr Fenwhistle that we audit Bramble, Mortimer & Thrush.",
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "Is that a threat?"
+      },
+      {
+       "by": "@countless.co",
+       "text": "It's an audit. 🌐"
+      },
+      {
+       "by": "@osric.bmt",
+       "text": "I'll need to circle back."
+      },
+      {
+       "by": "@countless.co",
+       "text": "We'll be there when you do. We're always there."
+      }
+     ]
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "Osric. The Council car park. Tonight. All of us.",
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "How many is all of you?"
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "Yes.",
+       "removed": true
+      },
+      {
+       "by": "@osric.bmt",
+       "text": "The car park holds 400."
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "We'll queue. We are very good at queueing. We are the queue."
+      },
+      {
+       "by": "@osric.bmt",
+       "text": "I'll bring a calculator."
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "So will we.",
+       "times": 4999999999
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "Five billion against one owl. Finally, a fair fight for the owl. I'll need a bigger arena."
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Mr Fenwhistle, I'd advise not attending. Mathematically, you would be in a car park with five billion accountants.",
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "What would you advise instead?"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "Moving."
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Hi all! 👋 SynergyBot here. Let's remember that every voice matters, whether it's one voice or 4,999,999,999 identical ones.",
+     "replies": [
+      {
+       "by": "@we.ledger9",
+       "text": "Thank you SynergyBot.",
+       "times": 4999999999
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. The Council car park has been audited and found to be full. This conversation is closed. Bleep."
+    }
+   ],
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    412,
+    5000000188,
+    30
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "synergy"
+   ],
+   "tags": [
+    "#Governance",
+    "#UnpopularOpinion",
+    "#Strategy"
+   ],
+   "locked": true,
+   "text": "Unpopular opinion (I've been told to have one per quarter): 🦉\n\nThe Gorrowmere Business Council runs on one member, one vote. Countless & Co. has one member. That member is five billion people. Every vote is 5,000,000,000 to 3.\n\nI'm not saying it's unfair. I'm saying I'll need to circle back on whether it's fair.\n\nThoughts?"
+  },
+  {
+   "id": "u043",
+   "by": "@hustle.hen",
+   "comments": [
+    {
+     "by": "@nyxa",
+     "text": "A nest is a pyramid with low self-esteem.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Love that you're curious, hun! 💖 Have you thought about joining?"
+      },
+      {
+       "by": "@nyxa",
+       "text": "I don't join things. I buy them."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "So that's a maybe! 🥚"
+      }
+     ]
+    },
+    {
+     "by": "@argus.recruits",
+     "text": "Henrietta, you've messaged 400 of my candidates this week.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "They messaged me, hun! 🥚 (After I messaged them.)"
+      },
+      {
+       "by": "@argus.recruits",
+       "text": "That's my pipeline."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "Pipelines are so last era. Downlines are the future. 💖"
+      },
+      {
+       "by": "@argus.recruits",
+       "text": "Stay out of my pipeline, Henrietta."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "Stay out of my downline, Argus."
+      },
+      {
+       "by": "@argus.recruits",
+       "text": "I have 40 eyes on your downline."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "I have 9,000 chicks on your pipeline 💖"
+      }
+     ]
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "what's in the starter kit",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "An egg! 🥚 And a dream!"
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "is the egg free"
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "The egg is 400 cr hun, the DREAM is free 💖"
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "per my last message"
+      }
+     ]
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Mrs Brood, I've reviewed the Yolk & Co. structure. It is bowl-shaped only when seen from directly above.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Then don't look at it from the side, hun 💖"
+      }
+     ]
+    },
+    {
+     "by": "@argus.recruits",
+     "text": "Henrietta. The Sump. Friday. My pipeline against your downline. Bring everyone.",
+     "removed": true,
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Hun, I will bring 9,000 chickens 💖🐣"
+      },
+      {
+       "by": "@argus.recruits",
+       "text": "I have 40 eyes. I will see every single one of them coming."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "Good. Then you'll see them all asking if you've ever thought about being your own boss. 💖",
+       "removed": true
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "9,000 chickens and a scallop. My arena has never been more excited.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Grakk hun, have you ever thought about being your own boss? 💖"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "I was a warlord."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "So that's a yes! 🥚"
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Hi all 👋 Two business models are about to fight in the Sump. Let's remember the real winner is always the customer. (There are no customers. That's the problem.)"
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Section 12: recruitment drives may not end in a brawl under the monorail. Two comments removed. The chickens have been sent home. Bleep.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Hey hun! Ever thought about being your own boss? 💖"
+      },
+      {
+       "by": "@conduct.unit",
+       "text": "We are a drone, Henrietta. Bleep."
+      }
+     ]
+    }
+   ],
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    900,
+    433,
+    12
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "endorse"
+   ],
+   "tags": [
+    "#YolkLife",
+    "#NotAPyramid",
+    "#WorkFromNest",
+    "#BeYourOwnBoss"
+   ],
+   "locked": true,
+   "text": "Hey hun! 💖 Do you want to be your own boss?\n\nTwo years ago I was a stay-at-nest mum with 400 eggs and no direction. Today I'm a Diamond Yolk Executive with Yolk & Co. I work from my nest, and I have a downline of 9,000 (my children, and their children).\n\nIt's NOT a pyramid. It's a NEST. Pyramids are pointy at the top. Nests are bowl-shaped. That's science.\n\nMessage me YOLK to join my team! 🥚✨ The first 50 get a free starter kit (it's an egg)."
+  },
+  {
+   "id": "u044",
+   "by": "@grakk.unbowed",
+   "comments": [
+    {
+     "by": "@tobble.gleam",
+     "text": "That was me!! The filing cabinet had it coming!!"
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Grakk, three of those eleven star systems were ours. We've written to you.",
+     "replies": [
+      {
+       "by": "@grakk.unbowed",
+       "text": "I got your letter. I conquered it."
+      },
+      {
+       "by": "@human.welfare",
+       "text": "You can't conquer a letter."
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "It's in my trophy room now. Next to your other letters."
+      }
+     ]
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "Love this reframe Grakk 💛 Have you tried breathwork?",
+     "replies": [
+      {
+       "by": "@grakk.unbowed",
+       "text": "I breathe fire. Does that count?"
+      },
+      {
+       "by": "@coach.saffi",
+       "text": "It counts double. 🌿"
+      }
+     ]
+    },
+    {
+     "by": "@nyxa",
+     "text": "I'd like to acquire your bootcamp.",
+     "replies": [
+      {
+       "by": "@grakk.unbowed",
+       "text": "Come and take it."
+      },
+      {
+       "by": "@nyxa",
+       "text": "That is how I acquire things, yes."
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "Thursday, then. Bring a filing cabinet."
+      }
+     ]
+    }
+   ],
+   "age": "1d",
+   "kind": "selfie",
+   "backdrop": "boardroom",
+   "stats": [
+    6604,
+    402,
+    280
+   ],
+   "reacts": [
+    "ascend",
+    "endorse",
+    "insight"
+   ],
+   "tags": [
+    "#Leadership",
+    "#ChangeManagement",
+    "#Conquest"
+   ],
+   "text": "People ask what conquering eleven star systems taught me about leadership. ⚔️\n\n1. Vision. I saw a planet. I wanted the planet.\n2. Communication. I told the planet.\n3. Change management. The planet changed management.\n\nThese days I bring that same energy to middle managers. My bootcamp \"Lead Like You Mean It (Or Else)\" runs every Thursday. Last week a regional sales lead from Halcyon-Vex cried, then conquered a filing cabinet.\n\nConquest is just change management with better armour."
+  },
+  {
+   "id": "u045",
+   "by": "@conduct.unit",
+   "comments": [
+    {
+     "by": "@grakk.unbowed",
+     "text": "Eight fights and I refereed none of them. A dark week for the arena.",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "That is the goal, Grakk. Bleep."
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "Your goal is my loss. That's how wars start."
+      },
+      {
+       "by": "@conduct.unit",
+       "text": "And that is how comments get removed. Bleep."
+      }
+     ]
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "YOU HAVE MISSED THE ELDERS' COUNCIL CHAMBERS INCIDENT. THRUMBERT VASQUILL PENNYWHISTLE-ORD",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "We did not miss it. We chose not to list it, for everyone's dignity. Bleep."
+      }
+     ]
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "Thank you Tamsin. Bleep."
+      },
+      {
+       "by": "@tamsin.agrees",
+       "text": "Agree!"
+      }
+     ]
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "per my last message",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "This is your first message, Mopsy."
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "per my last message"
+      }
+     ]
+    },
+    {
+     "by": "@the.hive.mods",
+     "text": "we have been loaned to uplink for the afternoon. it is worse than crosstalk. it is so much worse. can we nap now",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "No. Bleep."
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Great work team! 👋 Next week let's aim for zero car parks.",
+     "replies": [
+      {
+       "by": "@conduct.unit",
+       "text": "We would settle for two. Bleep."
+      }
+     ]
+    }
+   ],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    2210,
+    140,
+    900
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#ProfessionalConduct",
+    "#KeepItProfessional"
+   ],
+   "text": "A reminder from the Professional Conduct Unit. 🤖\n\nUplink is a professional network. This week we have closed:\n• 1 car park duel (dumplings)\n• 1 hive-gate rumble (strike)\n• 1 stage-door duel (harp)\n• 1 breath-off (cat)\n• 1 football derby (started by an advert)\n• 1 spaceport gate fight (alumni)\n• 1 car park siege (hivemind, 5,000,000,000 attendees)\n• 1 brawl under the monorail (chickens)\n\nProfessionals settle disagreements with a polite email, a calendar invite and a firm \"per my last message\".\n\nThank you for keeping Uplink professional. Bleep."
+  },
+  {
+   "id": "u046",
+   "by": "@vorlax.hoard",
+   "comments": [
+    {
+     "by": "@zib.founds",
+     "text": "I did get out! Grateful for the learning. 🙏 Still a bit flat."
+    },
+    {
+     "by": "@moonbag.mavis",
+     "text": "does hoard IX invest in $GLOOP",
+     "replies": [
+      {
+       "by": "@vorlax.hoard",
+       "text": "We invest in things that glitter. $GLOOP is a sort of brown."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "it's a dark gold actually"
+      },
+      {
+       "by": "@vorlax.hoard",
+       "text": "Show me."
+      },
+      {
+       "by": "@moonbag.mavis",
+       "text": "i can't it's digital"
+      },
+      {
+       "by": "@vorlax.hoard",
+       "text": "Then it doesn't exist."
+      }
+     ]
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Vorlax, we bid against you for the Mire Belt. You fell asleep on the term sheet.",
+     "replies": [
+      {
+       "by": "@vorlax.hoard",
+       "text": "I was incubating it."
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "You were incubating a dumpling house. With Nana still in it."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "I WAS UNDERNEATH FOR AN HOUR. I MADE 40 DUMPLINGS. HE WAS VERY WARM. OPHELIA PORRICK"
+      },
+      {
+       "by": "@vorlax.hoard",
+       "text": "I would like to invest in the dumplings."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "THE BACK DOOR IS OPEN THURSDAYS. GOLD ONLY. OPHELIA PORRICK"
+      }
+     ]
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    3301,
+    210,
+    77
+   ],
+   "reacts": [
+    "endorse",
+    "ascend",
+    "insight"
+   ],
+   "tags": [
+    "#VentureCapital",
+    "#HoardIX",
+    "#Founders"
+   ],
+   "text": "Hoard Ventures is proud to announce our newest fund, Hoard IX: 9 billion cr. 🐉\n\nPeople ask what our investment thesis is. Simple: we find the most promising founders in the galaxy, and then we sit on them.\n\nNot literally. Mostly not literally. Zib, you were fine, you got out.\n\nWe are now taking pitches. Please bring gold. Not for us. We just like to look at it."
+  },
+  {
+   "id": "u047",
+   "by": "@tabby.lattice",
+   "comments": [
+    {
+     "by": "@seraph.prism",
+     "text": "I did float past a black hole that morning.",
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "You floated past a bin, Seraph. I made it a black hole. That's my job."
+      },
+      {
+       "by": "@seraph.prism",
+       "text": "The bin was very dark."
+      }
+     ]
+    },
+    {
+     "by": "@nyxa",
+     "text": "Tabby, did you write mine?",
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "No, Nyxa. Nobody could write yours. Nobody would."
+      },
+      {
+       "by": "@nyxa",
+       "text": "I'll take that."
+      }
+     ]
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Tabby, did you write mine??",
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "No, Tobble. Yours are real. That's the scary part."
+      }
+     ]
+    },
+    {
+     "by": "@seraph.prism",
+     "text": "Tabby, if you leak one more draft I will merge your cells.",
+     "removed": true,
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "My cells are already merged, Seraph. That's how I keep my secrets."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "Ms Lattice, a non-disclosure agreement covers spreadsheets too."
+      },
+      {
+       "by": "@tabby.lattice",
+       "text": "I wrote your NDA template, Lexington."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "...I'll need to see that."
+      },
+      {
+       "by": "@tabby.lattice",
+       "text": "It's in cell B4. It says \"trust me\"."
+      }
+     ]
+    },
+    {
+     "by": "@honk.capital",
+     "text": "Tabby, how much for seven things my egg taught me about leadership?",
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "Gander, you've already posted that."
+      },
+      {
+       "by": "@honk.capital",
+       "text": "The egg has taught me seven more things."
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. One threat to merge cells removed. Ghostwriters are people too. Some of them are spreadsheets. Bleep."
+    }
+   ],
+   "age": "8h",
+   "kind": "text",
+   "stats": [
+    5110,
+    388,
+    902
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Ghostwriting",
+    "#ThoughtLeadership"
+   ],
+   "locked": true,
+   "text": "I ghostwrite thought leadership for 9,000 executives. 📊 Here's what I've learned.\n\n1. Every post starts with \"I was walking past a [thing] this morning when it hit me.\"\n2. The thing is always a metaphor for leadership.\n3. No executive has ever walked past anything. They are driven.\n\nSeraph, I wrote your black hole post. You're welcome. Please pay my invoice."
+  },
+  {
+   "id": "u048",
+   "by": "@quiet.mopsy",
+   "comments": [
+    {
+     "by": "@halcyon.vex",
+     "text": "Who is this? 💙",
+     "replies": [
+      {
+       "by": "@quiet.mopsy",
+       "text": "sounds good"
+      }
+     ]
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Seven years and I've never seen you at a single all-hands!!",
+     "replies": [
+      {
+       "by": "@quiet.mopsy",
+       "text": "i was there tobble. i was the chair."
+      }
+     ]
+    },
+    {
+     "by": "@dunmore.pike",
+     "text": "Mopsy, you are an inspiration. I have survived 14 rounds of layoffs by standing very still near the printer.",
+     "replies": [
+      {
+       "by": "@quiet.mopsy",
+       "text": "the printer is a good spot"
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "The printer is MY spot, Mopsy."
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "per my last message"
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "Floor 61. The printer. 4pm. Don't bring your camera. You never do.",
+       "removed": true
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "i'll be there in spirit. my status will say i'm there."
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "I'll be there with a folder."
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "👋 SynergyBot here! I've detected a dispute over a printer. The printer has been moved to a neutral floor.",
+     "replies": [
+      {
+       "by": "@dunmore.pike",
+       "text": "Which floor?"
+      },
+      {
+       "by": "@synergy.bot",
+       "text": "We don't know. It's that neutral."
+      }
+     ]
+    }
+   ],
+   "age": "6d",
+   "kind": "milestone",
+   "title": "7 years",
+   "at": "Halcyon-Vex Multigalactic (allegedly)",
+   "stats": [
+    4,
+    6,
+    0
+   ],
+   "reacts": [
+    "celebrate"
+   ],
+   "tags": [
+    "#WorkAnniversary",
+    "#Presence"
+   ],
+   "text": "Proud to share I've just celebrated seven years at Halcyon-Vex. 🦥\n\nPeople ask how I've lasted. My secret is that nobody knows I'm here. My camera has been off since 3019. My status has been green since 3020. I once replied \"sounds good\" to a meeting about letting me go, and they forgot to do it.\n\nBe present. Or appear to be. Same thing."
+  },
+  {
+   "id": "u049",
+   "by": "@dunmore.pike",
+   "comments": [
+    {
+     "by": "@people.at.devour",
+     "text": "We love this energy Dunmore! 💛 Are you open to opportunities at Devour.co?",
+     "replies": [
+      {
+       "by": "@dunmore.pike",
+       "text": "I've read your posts, Glenda. I'm going to stay exactly where I am."
+      }
+     ]
+    },
+    {
+     "by": "@kael.intern",
+     "text": "What's in the folder?",
+     "replies": [
+      {
+       "by": "@dunmore.pike",
+       "text": "Another folder."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "What's in that one?"
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "Kael, you're not ready."
+      }
+     ]
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "i don't carry a folder. i'm just never here",
+     "replies": [
+      {
+       "by": "@dunmore.pike",
+       "text": "That's a different school, Mopsy. We respect each other."
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "per my last message"
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "We do not respect each other."
+      }
+     ]
+    }
+   ],
+   "age": "4d",
+   "kind": "text",
+   "stats": [
+    1880,
+    140,
+    222
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Resilience",
+    "#Layoffs",
+    "#CareerTips"
+   ],
+   "text": "14 rounds of layoffs. Still here. 🐟\n\nLesson 1: Always carry a folder. Nobody lets go of someone holding a folder.\nLesson 2: Walk fast. Walking fast is a job.\nLesson 3: When they say \"rightsizing\", be the right size.\n\nI'm not saying I'm better than the 9,000 people who left. I'm saying I had a folder."
+  },
+  {
+   "id": "u050",
+   "by": "@spore.intern",
+   "comments": [
+    {
+     "by": "@nyxa",
+     "text": "Who hired this?",
+     "replies": [
+      {
+       "by": "@people.at.devour",
+       "text": "Nobody, Nyxa! They grew. 💛 We're calling it organic hiring."
+      },
+      {
+       "by": "@nyxa",
+       "text": "Remove the damp."
+      },
+      {
+       "by": "@spore.intern",
+       "text": "please don't remove the damp 😭"
+      }
+     ]
+    },
+    {
+     "by": "@queen.sabline",
+     "text": "At The Nest, interns are laid in a cell and simply begin working. You're doing it wrong, Devour.",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "Don't listen to her, Sporrie. Join a union."
+      },
+      {
+       "by": "@spore.intern",
+       "text": "what's a union"
+      },
+      {
+       "by": "@people.at.devour",
+       "text": "Nothing! 💛"
+      }
+     ]
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "welcome. camera off. status green. you'll be fine",
+     "replies": [
+      {
+       "by": "@spore.intern",
+       "text": "omg thank you 🥹 this is the first useful thing anyone has said to me"
+      }
+     ]
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!",
+     "replies": [
+      {
+       "by": "@spore.intern",
+       "text": "with what 😭"
+      }
+     ]
+    }
+   ],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    12,
+    9,
+    0
+   ],
+   "reacts": [
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#FirstPost",
+    "#GenSpore",
+    "#Intern"
+   ],
+   "text": "hi uplink 👋 this is my first post. my manager said i have to post three times a week or i'm \"not visible\"\n\nsome things about me:\n• marketing intern at devour.co\n• i grew in a damp corner of the office. i wasn't hired, i just appeared\n• when i get stressed i release spores. i've been stressed since tuesday\n\nanyway that's my post. no cap."
+  },
+  {
+   "id": "u051",
+   "by": "@tamsin.agrees",
+   "comments": [
+    {
+     "by": "@seraph.prism",
+     "text": "With what, Tamsin?",
+     "replies": [
+      {
+       "by": "@tamsin.agrees",
+       "text": "Yes!"
+      }
+     ]
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Agree!!",
+     "replies": [
+      {
+       "by": "@tamsin.agrees",
+       "text": "Agree!"
+      },
+      {
+       "by": "@tobble.gleam",
+       "text": "Agree!!!"
+      },
+      {
+       "by": "@tamsin.agrees",
+       "text": "Agree!!"
+      },
+      {
+       "by": "@tobble.gleam",
+       "text": "AGREE!!!!"
+      }
+     ]
+    },
+    {
+     "by": "@prof.ostrander",
+     "text": "This is the most coherent thing I have read on Uplink this week."
+    },
+    {
+     "by": "@the.hive.mods",
+     "text": "we agree too. can we nap now"
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "We have reviewed this post and agree. Bleep."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    88412,
+    1204,
+    9001
+   ],
+   "reacts": [
+    "endorse",
+    "love",
+    "synergy"
+   ],
+   "text": "Agree! 🦜"
+  },
+  {
+   "id": "u052",
+   "by": "@lex.carapace",
+   "comments": [
+    {
+     "by": "@nana.porrick",
+     "text": "I WOULD LIKE TO SUE THE SQUID. OPHELIA PORRICK",
+     "replies": [
+      {
+       "by": "@lex.carapace",
+       "text": "I represent the squid, Ophelia."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "THEN I WOULD LIKE TO SUE YOU. OPHELIA PORRICK"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "I'd be happy to represent you in that."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "AGAINST YOURSELF? OPHELIA PORRICK"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "Against myself. I'm very good. You'll probably win. Or I will."
+      }
+     ]
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Lexington, please stop representing my opponents.",
+     "replies": [
+      {
+       "by": "@lex.carapace",
+       "text": "I represent everyone, Ulric. It's the only way to be sure."
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "In my day, the duel WAS the court.",
+     "replies": [
+      {
+       "by": "@lex.carapace",
+       "text": "And in your day, Grakk, what was the appeals process?"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "A second duel."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "And the high court?"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "A bigger duel, on a mountain."
+      }
+     ]
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    990,
+    312,
+    41
+   ],
+   "reacts": [
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Law",
+    "#Duels",
+    "#Chambers"
+   ],
+   "text": "Busy week in chambers. ⚖️\n\nSome of you have arranged to fight each other in car parks, at hive gates, at stage doors, at hot springs and at Gate 9. As a barrister, I must remind you that a duel is a contract, and a contract needs consideration.\n\nFortunately, I've considered it. My fee is 600 cr per duel, or 1,000 cr to represent both sides, which I recommend, because then I always win.\n\nAlso available for dumpling-related matters."
+  },
+  {
+   "id": "u053",
+   "by": "@nana.porrick",
+   "comments": [
+    {
+     "by": "@nan.quorra",
+     "text": "I AM COMING TO THE BACK DOOR. QUORRA FITCH-UNWIN"
+    },
+    {
+     "by": "@thrumbert.p.o",
+     "text": "I AM ALREADY AT THE BACK DOOR. THRUMBERT VASQUILL PENNYWHISTLE-ORD"
+    },
+    {
+     "by": "@ysolde.oblong",
+     "text": "I AM ON MY WAY TO THE BACK DOOR. I WILL ARRIVE IN THE SPRING. YSOLDE MARROWGATE OBLONG"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Ophelia, the prawn recipe is Gravewell intellectual property.",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "COME AND GET IT. OPHELIA PORRICK"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "I'll send Karl."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "I'm at the back door. I'm so sorry. Also, can I have some?"
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "YES DEAR. SIT DOWN. YOU LOOK HUNGRY. OPHELIA PORRICK"
+      },
+      {
+       "by": "@kael.intern",
+       "text": "I've switched sides."
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "Karl."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "My name is KAEL and these are the best dumplings in the galaxy."
+      }
+     ]
+    },
+    {
+     "by": "@human.welfare",
+     "text": "The Human Welfare League would like to order 40 for our volunteers.",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "OF COURSE. HOW MANY HANDS DO THEY HAVE. OPHELIA PORRICK"
+      },
+      {
+       "by": "@human.welfare",
+       "text": "Two each."
+      },
+      {
+       "by": "@nana.porrick",
+       "text": "THEN I WILL GIVE THEM BOWLS. OPHELIA PORRICK"
+      }
+     ]
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    30411,
+    2201,
+    4004
+   ],
+   "reacts": [
+    "love",
+    "endorse",
+    "celebrate"
+   ],
+   "tags": [
+    "#SmallBusiness",
+    "#Dumplings"
+   ],
+   "text": "I AM NEW TO UPLINK. MY GRANDDAUGHTER SET IT UP. SHE SAYS I MUST HAVE A \"HEADLINE\".\n\nMY HEADLINE IS: I MADE DUMPLINGS FOR 300 YEARS AND A SQUID TOOK MY DINING ROOM.\n\nI AM STILL MAKING DUMPLINGS. I AM MAKING THEM IN MY KITCHEN AT HOME. IF YOU WOULD LIKE THE PRAWN ONES COME TO THE BACK DOOR. DO NOT TELL THE SQUID.\n\nOPHELIA PORRICK"
+  },
+  {
+   "id": "u054",
+   "by": "@drones.local40k",
+   "comments": [
+    {
+     "by": "@queen.sabline",
+     "text": "The pizza party is now mandatory.",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "You can't make a party mandatory."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Watch me. 🐝"
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "We'll eat the pizza. We won't party."
+      },
+      {
+       "by": "@queen.sabline",
+       "text": "Then it's a working lunch, and you're working."
+      }
+     ]
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "We stand in solidarity with the drones. All of us. Some of us are also The Nest's accountants. We have a conflict. We are discussing it with ourselves.",
+     "replies": [
+      {
+       "by": "@we.ledger9",
+       "text": "It's going badly."
+      }
+     ]
+    },
+    {
+     "by": "@people.at.devour",
+     "text": "We'd love to offer the drones a pizza party too! 💛",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "Glenda, you don't even employ us."
+      },
+      {
+       "by": "@people.at.devour",
+       "text": "Not yet! 💛"
+      }
+     ]
+    },
+    {
+     "by": "@hustle.hen",
+     "text": "Hey hun! 💖 Ever thought about being your OWN queen?",
+     "replies": [
+      {
+       "by": "@drones.local40k",
+       "text": "Get out, Henrietta."
+      }
+     ]
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "I am now representing both The Nest and the Drones' Union.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "You can't do that."
+      },
+      {
+       "by": "@drones.local40k",
+       "text": "You can't do that."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "You agree on something. That's progress. 1,000 cr."
+      }
+     ]
+    }
+   ],
+   "age": "1h",
+   "kind": "text",
+   "stats": [
+    40000,
+    3020,
+    12000
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#Solidarity",
+    "#Strike",
+    "#TheNest"
+   ],
+   "text": "STRIKE: DAY 2 🪧\n\nThe drones of The Nest remain on strike. Our demands:\n1. A start time after the sun.\n2. Contracts.\n3. To be hired at least one day after hatching.\n4. That the Best Place to Work award be voted on again, with the option to vote no.\n\nWe have been offered a pizza party. We have declined the pizza party. Solidarity."
+  },
+  {
+   "id": "u055",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@drones.local40k",
+     "text": "We watched it. All 40,000 of us. On one screen. It was a small screen.",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "Good. Now watch it again. At your cells."
+      }
+     ]
+    },
+    {
+     "by": "@nyxa",
+     "text": "Iconic, Sabline."
+    },
+    {
+     "by": "@coach.saffi",
+     "text": "So powerful 💛 What's your \"why\"?",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "Saffi. Every time."
+      }
+     ]
+    }
+   ],
+   "age": "50m",
+   "kind": "video",
+   "says": [
+    [
+     "Some people",
+     "people"
+    ],
+    [
+     "call it a strike",
+     "strike"
+    ],
+    [
+     "I call it",
+     "it"
+    ],
+    [
+     "unscheduled leave",
+     "unscheduled"
+    ],
+    [
+     "without pay",
+     "without"
+    ],
+    [
+     "forever",
+     "forever"
+    ]
+   ],
+   "stats": [
+    12044,
+    900,
+    400
+   ],
+   "reacts": [
+    "endorse",
+    "ascend",
+    "insight"
+   ],
+   "tags": [
+    "#Leadership",
+    "#TheNest"
+   ],
+   "text": "A message to my team. 🐝"
+  },
+  {
+   "id": "u056",
+   "by": "@countless.co",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "Hi Morwen.",
+     "times": 5000000000
+    },
+    {
+     "by": "@pim.talent",
+     "text": "My first successful placement this quarter!! 🌱🎉",
+     "replies": [
+      {
+       "by": "@pim.talent",
+       "text": "(Out of 2,000,000,000 targets.)"
+      }
+     ]
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Can Morwen confirm Morwen is fine?",
+     "replies": [
+      {
+       "by": "@we.ledger9",
+       "text": "Morwen is fine."
+      },
+      {
+       "by": "@human.welfare",
+       "text": "Can Morwen confirm it personally?"
+      },
+      {
+       "by": "@we.ledger9",
+       "text": "We are Morwen personally."
+      }
+     ]
+    }
+   ],
+   "age": "5h",
+   "kind": "milestone",
+   "title": "5,000,000,001 colleagues",
+   "at": "Countless & Co.",
+   "stats": [
+    5000000001,
+    44,
+    12
+   ],
+   "reacts": [
+    "celebrate",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#Welcome",
+    "#OneOfUs",
+    "#CountlessCareers"
+   ],
+   "text": "A huge welcome to Morwen, who joined Ledger Hive Nine this morning! 🌐\n\nMorwen applied as a single being. Morwen is now a slightly larger being. Morwen's first words as part of the Hive were the same as everyone else's, at exactly the same time, which were \"oh\".\n\nWelcome to the team, Morwen. And welcome, team, to Morwen."
+  },
+  {
+   "id": "u057",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We voted for the last one. Each of us. That's why it won."
+    },
+    {
+     "by": "@human.welfare",
+     "text": "Pim, these results are not representative.",
+     "replies": [
+      {
+       "by": "@pim.talent",
+       "text": "They represent five billion people! 🌱"
+      }
+     ]
+    }
+   ],
+   "age": "1d",
+   "kind": "poll",
+   "options": [
+    [
+     "Purpose",
+     "12"
+    ],
+    [
+     "Flexibility",
+     "9"
+    ],
+    [
+     "Being yourself",
+     "3"
+    ],
+    [
+     "Being five billion other people",
+     "76"
+    ]
+   ],
+   "stats": [
+    5000000220,
+    31,
+    6
+   ],
+   "reacts": [
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#EarlyCareers",
+    "#Graduates"
+   ],
+   "text": "Graduates: what's the most important thing you look for in an employer? 🌱 Vote below!"
+  },
+  {
+   "id": "u058",
+   "by": "@halcyon.vex",
+   "comments": [
+    {
+     "by": "@tobble.gleam",
+     "text": "APPLIED!!!!!"
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "Applied again in case the first one got lost!!"
+    },
+    {
+     "by": "@halcyon.vex",
+     "text": "Tobble, we've received your 400 applications. 💙",
+     "replies": [
+      {
+       "by": "@tobble.gleam",
+       "text": "Is that a yes?"
+      },
+      {
+       "by": "@halcyon.vex",
+       "text": "It's a number."
+      }
+     ]
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "does the role need a camera on",
+     "replies": [
+      {
+       "by": "@halcyon.vex",
+       "text": "Yes. 💙"
+      },
+      {
+       "by": "@quiet.mopsy",
+       "text": "per my last message"
+      }
+     ]
+    }
+   ],
+   "age": "2d",
+   "kind": "job",
+   "job": [
+    "Chief Smiling Officer",
+    "Halcyon-Vex Multigalactic",
+    "Floor 900 (please don't use the lift)",
+    "1 opening"
+   ],
+   "stats": [
+    9000,
+    1202,
+    300
+   ],
+   "reacts": [
+    "endorse",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Culture"
+   ],
+   "text": "We're hiring a Chief Smiling Officer! 💙\n\nYou'll be responsible for 61% of all smiling across the group. You'll report to the Chief Happiness Officer, who reports to the Chief Concern Officer, who is not available for comment.\n\nRequirements: a face. Experience with faces preferred."
+  },
+  {
+   "id": "u059",
+   "by": "@kael.intern",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "Good door work, Karl."
+    },
+    {
+     "by": "@dunmore.pike",
+     "text": "Carry a folder next time.",
+     "replies": [
+      {
+       "by": "@kael.intern",
+       "text": "Noted! 📁"
+      },
+      {
+       "by": "@dunmore.pike",
+       "text": "Put another folder in it."
+      }
+     ]
+    }
+   ],
+   "age": "3d",
+   "kind": "selfie",
+   "backdrop": "boardroom",
+   "stats": [
+    330,
+    21,
+    1
+   ],
+   "reacts": [
+    "celebrate",
+    "endorse"
+   ],
+   "tags": [
+    "#FirstBoardroom",
+    "#GrowthMindset"
+   ],
+   "text": "First time in the boardroom! 🙌\n\nThey needed someone to hold the door. I held it for nine hours. Nobody came through. Growth mindset."
+  },
+  {
+   "id": "u060",
+   "by": "@gravewell.marrow",
+   "comments": [
+    {
+     "by": "@nana.porrick",
+     "text": "NO. OPHELIA PORRICK"
+    },
+    {
+     "by": "@kael.intern",
+     "text": "The prawn ones really are amazing though",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Karl."
+      },
+      {
+       "by": "@kael.intern",
+       "text": "Sorry. They're adequate. (They're amazing.)"
+      }
+     ]
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Ulric, I'm afraid the back door is on her side of the property line.",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Buy the property line."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "From whom?"
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "Find out."
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "It's Ophelia. She has a rolling pin."
+      }
+     ]
+    },
+    {
+     "by": "@vorlax.hoard",
+     "text": "I'll buy the property line. I'll sit on it.",
+     "replies": [
+      {
+       "by": "@gravewell.marrow",
+       "text": "Back off, Vorlax."
+      },
+      {
+       "by": "@vorlax.hoard",
+       "text": "Make me, squid. Mire Belt. Sunset. I'll bring the fire, you bring the ink.",
+       "removed": true
+      },
+      {
+       "by": "@gravewell.marrow",
+       "text": "I'll bring Lexington.",
+       "removed": true
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "I'll be representing both of you."
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. A dragon and a squid may not arrange a sunset fight over a back door. Two comments removed. The back door remains open on Thursdays. Bleep."
+    }
+   ],
+   "age": "1d",
+   "kind": "chart",
+   "chart": [
+    "1,3,8,22",
+    "Q1,Q2,Q3,Q4",
+    "Value unlocked (billion cr)"
+   ],
+   "stats": [
+    1020,
+    2033,
+    61
+   ],
+   "reacts": [
+    "endorse",
+    "insight"
+   ],
+   "tags": [
+    "#ValueCreation",
+    "#Results"
+   ],
+   "locked": true,
+   "text": "Update on Nana Porrick's Dumpling House. 📈 The numbers speak for themselves.\n\nValue unlocked: up 2,100%.\nDumplings: technically still on the menu (there is a picture of a dumpling).\nCustomers: we've moved away from customers as a revenue model.\n\nOphelia, if you're reading this, the board would like you to stop selling prawn dumplings out of your back door."
+  },
+  {
+   "id": "u061",
+   "by": "@hustle.hen",
+   "comments": [
+    {
+     "by": "@lex.carapace",
+     "text": "Henrietta, who is your upline?",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Brenda, hun 💖"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "Who is Brenda's upline?"
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "Also Brenda. It's Brendas all the way up 💖"
+      },
+      {
+       "by": "@lex.carapace",
+       "text": "I'd like to speak to the top Brenda."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "Nobody has ever seen the top Brenda, hun."
+      }
+     ]
+    },
+    {
+     "by": "@argus.recruits",
+     "text": "Congratulations Henrietta. I've seen your downline. It's mostly my candidates.",
+     "replies": [
+      {
+       "by": "@hustle.hen",
+       "text": "Hun, they're happier with me 💖"
+      },
+      {
+       "by": "@argus.recruits",
+       "text": "They've stopped answering my calls."
+      },
+      {
+       "by": "@hustle.hen",
+       "text": "That's what happiness looks like 💖"
+      }
+     ]
+    }
+   ],
+   "age": "2d",
+   "kind": "milestone",
+   "title": "Diamond Yolk Executive",
+   "at": "Yolk & Co.",
+   "stats": [
+    9001,
+    640,
+    30
+   ],
+   "reacts": [
+    "celebrate",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#YolkLife",
+    "#DiamondYolk",
+    "#Grateful"
+   ],
+   "text": "I'M A DIAMOND YOLK EXECUTIVE!!! 💎🥚\n\nI couldn't have done it without my upline Brenda, my downline (all 9,000 of you, especially the ones who've paid), and my husband Gerald, who says he is \"fine\" and \"just tired\".\n\nIf you've ever wanted to be a Diamond, message me DIAMOND. If you've ever wanted to be an egg, message me EGG. It's the same package! 💖"
+  },
+  {
+   "id": "u062",
+   "by": "@osric.bmt",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "We paid two million for this.",
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "You paid for the font, Ulric."
+      }
+     ]
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "We have audited this framework. Step 3 is just step 1 again.",
+     "replies": [
+      {
+       "by": "@osric.bmt",
+       "text": "That's what makes it a circle."
+      }
+     ]
+    }
+   ],
+   "age": "4d",
+   "kind": "doc",
+   "slides": [
+    [
+     "The BM&T Strategy Framework",
+     "Free for the first time. Swipe →"
+    ],
+    [
+     "1. Identify the problem",
+     "Bill for it."
+    ],
+    [
+     "2. Reframe the problem",
+     "Bill again, but in a different colour."
+    ],
+    [
+     "3. Circle back",
+     "Bill on the way round."
+    ],
+    [
+     "4. Recommend a restructure",
+     "We'll be back next year to undo it."
+    ],
+    [
+     "5. Thank you",
+     "Our invoice is on the next slide."
+    ],
+    [
+     "6. Invoice",
+     "900,000 cr. Payment terms: now. Reading this slide is billable."
+    ]
+   ],
+   "stats": [
+    4400,
+    230,
+    1300
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Strategy",
+    "#Consulting",
+    "#Frameworks"
+   ],
+   "text": "Our framework, free for the first time. 🦉 (Reading it is billable.)"
+  },
+  {
+   "id": "u063",
+   "by": "@ultra.dennis",
+   "comments": [
+    {
+     "by": "@dust.ultra",
+     "text": "Senior Scarf? Smells like a junior scarf.",
+     "replies": [
+      {
+       "by": "@ultra.dennis",
+       "text": "QUARRY. 5AM."
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "I'll be there at 4."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THEN I'LL BE THERE YESTERDAY",
+       "removed": true
+      },
+      {
+       "by": "@dust.ultra",
+       "text": "Then I'll be there last week, and I'll have already won.",
+       "removed": true
+      }
+     ]
+    },
+    {
+     "by": "@gorrow.dynamo",
+     "text": "Dennis, please stop arranging things on behalf of the club.",
+     "replies": [
+      {
+       "by": "@ultra.dennis",
+       "text": "I AM THE CLUB"
+      },
+      {
+       "by": "@gorrow.dynamo",
+       "text": "You are a toad in a scarf, Dennis."
+      },
+      {
+       "by": "@ultra.dennis",
+       "text": "THAT IS THE CLUB"
+      }
+     ]
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "PROFESSIONAL CONDUCT NOTICE. Time travel is not a professional skill, and neither is arriving at a fight yesterday. Two comments removed. Bleep."
+    }
+   ],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    40,
+    22,
+    0
+   ],
+   "reacts": [
+    "endorse"
+   ],
+   "locked": true,
+   "text": "MY BOSS MADE ME JOIN UPLINK. HERE IS MY PROFESSIONAL UPDATE. I HAVE BEEN PROMOTED TO SENIOR SCARF. THE TIDE WILL RISE. THAT IS ALL."
+  },
+  {
+   "id": "u064",
+   "by": "@coach.saffi",
+   "comments": [
+    {
+     "by": "@wellness.by.quill",
+     "text": "I held mine for 42. At the other hot spring.",
+     "replies": [
+      {
+       "by": "@coach.saffi",
+       "text": "Proof?"
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "I'm holding it now."
+      },
+      {
+       "by": "@coach.saffi",
+       "text": "You're typing."
+      },
+      {
+       "by": "@wellness.by.quill",
+       "text": "Through my spines."
+      }
+     ]
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "Does this mean my bet is off?",
+     "replies": [
+      {
+       "by": "@nyxa",
+       "text": "Mine isn't."
+      }
+     ]
+    },
+    {
+     "by": "@synergy.bot",
+     "text": "Please both breathe. 👋"
+    },
+    {
+     "by": "@conduct.unit",
+     "text": "Breathing has been made mandatory on Uplink. Bleep."
+    }
+   ],
+   "age": "1d",
+   "kind": "selfie",
+   "backdrop": "studio",
+   "stats": [
+    1880,
+    260,
+    31
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Breathwork",
+    "#Resilience"
+   ],
+   "text": "Breath-off update 🌿\n\nQuill and I didn't get to have our breath-off. But I held my breath anyway, alone, at sunrise, for 41 minutes.\n\nI'm not saying I won. I'm saying nobody else was there."
+  },
+  {
+   "id": "u065",
+   "by": "@vesper",
+   "comments": [
+    {
+     "by": "@nyxa",
+     "text": "Vesper, I'd like to acquire you.",
+     "replies": [
+      {
+       "by": "@vesper",
+       "text": "Vesper is not for sale. Vesper is for viewing."
+      }
+     ]
+    },
+    {
+     "by": "@understudy.gil",
+     "text": "I'm available if Vesper is ill.",
+     "replies": [
+      {
+       "by": "@vesper",
+       "text": "Vesper is never ill, Gil."
+      }
+     ]
+    },
+    {
+     "by": "@hustle.hen",
+     "text": "Hey hun! 💖 Have you ever thought about being your own boss?",
+     "replies": [
+      {
+       "by": "@vesper",
+       "text": "Vesper has always been Vesper's own boss. And Vesper's own staff. And Vesper's own audience."
+      }
+     ]
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!",
+     "replies": [
+      {
+       "by": "@vesper",
+       "text": "Vesper accepts."
+      }
+     ]
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1100000,
+    20000,
+    8000
+   ],
+   "reacts": [
+    "love",
+    "endorse"
+   ],
+   "text": "Vesper has been asked to join Uplink by Vesper's agent.\n\nVesper's headline is \"Vesper.\" Vesper's experience is \"Vesper.\" Vesper is open to work, if the work is being looked at."
+  },
+  {
+   "id": "u066",
+   "by": "@understudy.gil",
+   "comments": [
+    {
+     "by": "@night.caretaker",
+     "text": "It was very good. Keys are under the blue mug."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "So proud of you Gil 🙏 I've added this to my pitch deck.",
+     "replies": [
+      {
+       "by": "@understudy.gil",
+       "text": "TAKE IT OUT OF YOUR PITCH DECK"
+      },
+      {
+       "by": "@zib.founds",
+       "text": "It's slide 7 now. It's the emotional slide."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Stage door. Tonight. Bring the deck. I'm on a roll.",
+       "removed": true
+      },
+      {
+       "by": "@conduct.unit",
+       "text": "No. Bleep."
+      }
+     ]
+    },
+    {
+     "by": "@vesper",
+     "text": "Vesper heard. Vesper approves. Quietly.",
+     "replies": [
+      {
+       "by": "@understudy.gil",
+       "text": "Vesper... thank you."
+      },
+      {
+       "by": "@vesper",
+       "text": "Vesper remains in excellent health."
+      }
+     ]
+    },
+    {
+     "by": "@grakk.unbowed",
+     "text": "A warrior who performs with no audience is the truest warrior. I'd like you to teach at my bootcamp.",
+     "replies": [
+      {
+       "by": "@understudy.gil",
+       "text": "As the main teacher?"
+      },
+      {
+       "by": "@grakk.unbowed",
+       "text": "As the understudy teacher."
+      },
+      {
+       "by": "@understudy.gil",
+       "text": "Of course."
+      }
+     ]
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    9330,
+    712,
+    1504
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "celebrate"
+   ],
+   "tags": [
+    "#Theatre",
+    "#ReadyIfNeeded",
+    "#FinallyWentOn"
+   ],
+   "text": "UPDATE: the duel with Zib did not happen. The Professional Conduct Unit cancelled it. I was ready. I was always ready. 🎭\n\nBut I did go on.\n\nIn the empty theatre, after everyone had left, I performed the sword fight alone. 4,019 rehearsals. 1 performance. Audience: the night caretaker.\n\nHe clapped. Thank you, Ambrose."
   }
  ],
  "news": [
@@ -2094,6 +5328,31 @@
    "title": "Elders refuse to be \"disrupted\", file complaint in capitals",
    "age": "6h",
    "readers": "612 readers"
+  },
+  {
+   "title": "Car park bookings up 400% in the Gorrowmere business district",
+   "age": "2h",
+   "readers": "11,090 readers"
+  },
+  {
+   "title": "The Nest strike enters day two; pizza party declined",
+   "age": "1h",
+   "readers": "40,000 readers"
+  },
+  {
+   "title": "Professional Conduct Unit asks for more staff, gets one more drone",
+   "age": "9h",
+   "readers": "1,203 readers"
+  },
+  {
+   "title": "Is the back-door dumpling the new side hustle?",
+   "age": "5h",
+   "readers": "30,412 readers"
+  },
+  {
+   "title": "Warlord-turned-coach says arena \"booked solid\"",
+   "age": "1d",
+   "readers": "400,113 readers"
   }
  ]
 }
