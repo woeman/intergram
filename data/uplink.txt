@@ -11,6 +11,8 @@
 #   services: Service name | price ; Another service | price   (adds a "View my services" link)
 #   ring: HIRING            (optional: words printed round the edge of their picture)
 #   look: head=dome skin=#6d2f4a eyes=2 ...   (how their painted headshot is drawn; see js/headshot.js)
+#   photo: uplink/heads/name.webp   (a real headshot picture in the media folder; used instead of the painted one.
+#                                    A bigger copy lives in uplink/heads/large/ for videos)
 #   Accounts that already exist in data/accounts.json only need a headline and degree;
 #   their name and picture come from Signal.
 #
@@ -56,6 +58,7 @@ degree: 3rd+
 followers: 88,410
 services: Exit planning for your grandparents' moon | 0 cr upfront, 94% after ; Turnaround (we turn it around, then sell it) | 40,000 cr ; Value creation workshop | 9,000 cr per tentacle
 look: head=dome skin=#7b3552 eyes=2 eyesize=1.2 tentacles=1 suit=#1b1d26 shirt=#d9d2c3 tie=#7d1f2a mouth=flat brow=1
+photo: uplink/heads/gravewell-marrow.webp
 
 === profile @dax.vell
 name: Daxon Vell
@@ -64,6 +67,7 @@ headline: Principal at Gravewell Capital | Deal flow | Ex-consultant | Ivory Spi
 degree: 2nd
 followers: 12,903
 look: head=tall skin=#c99a5c eyes=2 cap=#efe6d2 mouth=grin suit=#a98a5a shirt=#232a3a frill=1
+photo: uplink/heads/dax-vell.webp
 
 === profile @kael.intern
 name: Kael
@@ -72,6 +76,7 @@ headline: Investment Intern at Gravewell Capital (unpaid, third year) | Hungry t
 degree: 2nd
 followers: 214
 look: head=tall skin=#e6cf96 eyes=2 eyesize=.8 mouth=smile suit=#3a3f52 shirt=#f0ece0 tie=#4a6fa5 segments=1 glasses=1
+photo: uplink/heads/kael-intern.webp
 
 === profile @nyxa
 name: Nyxa Vantorr
@@ -81,6 +86,7 @@ degree: Following
 followers: 2,904,551
 services: Mindset intensive, 3 days, no sleep | 9,999 cr ; One-to-one mentorship (you will not survive it) | price on asking ; Keynote: Empathy Is a Cost Centre | 60,000 cr
 look: head=tri skin=#8fbf6a eyes=2 eyesize=1.5 hair=long haircol=#1c1816 suit=#141414 shirt=#141414 pearls=1 mouth=smirk antennae=2
+photo: uplink/heads/nyxa.webp
 
 === profile @queen.sabline
 name: Sabline Hex
@@ -98,6 +104,7 @@ degree: 3rd+
 followers: 31,044
 ring: HIRING
 look: head=round skin=#5fb36f eyes=2 eyesize=1.3 mouth=smile suit=#f2c6a0 shirt=#ffffff lanyard=1
+photo: uplink/heads/pim-talent.webp
 
 === profile @we.ledger9
 name: We of Ledger Hive Nine
@@ -106,6 +113,7 @@ headline: Senior Associate (all of us) at Countless & Co. | Chartered Accountant
 degree: 1st (all of them)
 followers: 5,000,000,412
 look: head=hex skin=#cfa94c eyes=5 eyesize=.7 mouth=flat suit=#30364a shirt=#e9e4d6 tie=#2e5e4e hive=1
+photo: uplink/heads/we-ledger9.webp
 
 === profile @countless.co
 name: Countless & Co.
@@ -130,6 +138,7 @@ headline: Senior Vice Associate Director of Synergy at Halcyon-Vex Multigalactic
 degree: 2nd
 followers: 3,118
 look: head=dome skin=#b9c9e6 eyes=2 glasses=1 mouth=smile suit=#3a3f8f shirt=#ffffff tie=#e2b437 tentacles=1 glow=1
+photo: uplink/heads/tobble-gleam.webp
 
 === profile @quentin.spool
 name: Quentin Spool
@@ -139,6 +148,7 @@ degree: 3rd+
 followers: 7,601
 services: Portfolio review | 300 cr ; Patience coaching (12 years minimum) | 40 cr a year ; Benchmark beating, guaranteed or your benchmark back | 900 cr
 look: head=round skin=#bdb29e eyes=1 eyesize=1.4 glasses=1 mouth=flat suit=#2a3a4a shirt=#dfe6ee tie=#9a2f2f crust=1
+photo: uplink/heads/quentin-spool.webp
 
 === profile @seraph.prism
 name: Seraph Lumenwright
@@ -147,6 +157,7 @@ headline: Chief Visionary Officer | I don't have a CV, I have a trajectory | Spe
 degree: 3rd+
 followers: 205,000
 look: head=hex skin=#9fd8e8 eyes=3 mouth=smirk suit=#ffffff shirt=#ffffff glow=1 turtleneck=1
+photo: uplink/heads/seraph-prism.webp
 
 === profile @coach.saffi
 name: Saffi Lumen
@@ -156,6 +167,7 @@ degree: 2nd
 followers: 18,230
 services: Discovery call | 400 cr ; Finding your why (3 sessions) | 4,000 cr ; Boardroom breathwork, per lung | 250 cr
 look: head=round skin=#c86fb4 eyes=2 mouth=smile hair=frills haircol=#f29a3c suit=#f5efe3 shirt=#f5efe3 earring=1
+photo: uplink/heads/coach-saffi.webp
 
 === profile @people.at.devour
 name: Glenda Prawle
@@ -164,6 +176,7 @@ headline: Chief People Officer at Devour.co | Building a culture of belonging (t
 degree: 3rd+
 followers: 9,887
 look: head=tall skin=#c9909a eyes=2 eyesize=.9 mouth=smile suit=#5b2a3a shirt=#f2e6e6 hair=bun haircol=#6b4a3a glasses=1
+photo: uplink/heads/people-at-devour.webp
 
 === profile @zib.founds
 name: Zib
@@ -172,6 +185,7 @@ headline: Founder (11 times, 0 exits) | Ex-ex-founder | Building in public, fail
 degree: 2nd
 followers: 4,402
 look: head=blob skin=#b6c43e eyes=3 mouth=grin suit=#4a4a4a shirt=#4a4a4a hoodie=1
+photo: uplink/heads/zib-founds.webp
 
 === profile @argus.recruits
 name: Argus Fennick
@@ -181,6 +195,7 @@ degree: 3rd+
 followers: 52,000
 ring: HIRING
 look: head=round skin=#e0a77a eyes=9 eyesize=.5 mouth=smile suit=#24324a shirt=#ffffff tie=#d9824a shell=1
+photo: uplink/heads/argus-recruits.webp
 
 === profile @brine.o
 name: Brine-O
@@ -275,6 +290,7 @@ degree: Company
 followers: 1
 mod: yes
 look: head=hex skin=#9aa5ad eyes=1 eyesize=1.7 mouth=flat suit=#2c3440 shirt=#2c3440 antennae=2 glow=1 turtleneck=1
+photo: uplink/heads/conduct-unit.webp
 
 === profile @synergy.bot
 name: SynergyBot
@@ -284,6 +300,7 @@ degree: Company
 followers: 40
 mod: yes
 look: head=round skin=#e9c46a eyes=2 eyesize=1.2 mouth=grin suit=#3a7a8a shirt=#3a7a8a turtleneck=1 antennae=2 glow=1
+photo: uplink/heads/synergy-bot.webp
 
 === profile @orbitbot
 headline: On secondment from Crosstalk. Beep.
@@ -305,6 +322,7 @@ degree: 3rd+
 followers: 400,113
 services: Lead Like You Mean It (Or Else), bootcamp | 2,000 cr ; Arena hire, per hour | 300 cr ; Professional refereeing of your duel | 150 cr ; Group rate for elders | double
 look: head=round skin=#7c8b5a eyes=2 eyesize=.9 brow=1 mouth=grin suit=#3a2a20 shirt=#3a2a20 frill=1 tie=#a83a2a
+photo: uplink/heads/grakk-unbowed.webp
 
 === profile @hustle.hen
 name: Henrietta Brood
@@ -314,6 +332,7 @@ degree: 2nd
 followers: 9,000
 services: Yolk & Co. starter kit (an egg, and a dream) | 400 cr ; One-to-one "Hey hun" coaching | 120 cr ; Join my team | free (then 400 cr)
 look: head=round skin=#f0e2c4 eyes=2 beak=#e3a23a mouth=flat suit=#d46a8c shirt=#ffffff pearls=1 hair=frills haircol=#c4302b
+photo: uplink/heads/hustle-hen.webp
 
 === profile @lex.carapace
 name: Lexington Carapace KC
@@ -323,6 +342,7 @@ degree: 3rd+
 followers: 6,600
 services: Representing one side of your duel | 600 cr ; Representing both sides (recommended) | 1,000 cr ; Reading your rolling pin | 80 cr
 look: head=tall skin=#a89478 eyes=2 eyesize=.8 glasses=1 mouth=flat suit=#1e1e24 shirt=#ffffff tie=#ffffff segments=1
+photo: uplink/heads/lex-carapace.webp
 
 === profile @drones.local40k
 name: The Drones' Union, Local 40,000
@@ -339,6 +359,7 @@ headline: Agree! | Thought follower | Commenting "Agree" since 3019
 degree: 2nd
 followers: 88,000
 look: head=round skin=#7bd36b eyes=2 beak=#e8d27a mouth=flat suit=#3a7ad6 shirt=#ffffff
+photo: uplink/heads/tamsin-agrees.webp
 
 === profile @osric.bmt
 name: Osric Fenwhistle
@@ -348,6 +369,7 @@ degree: 3rd+
 followers: 21,400
 services: Strategy review | 90,000 cr ; Circling back | 4,000 cr per circle ; Restructure (and un-restructure next year) | 1,200,000 cr
 look: head=round skin=#8a6a4a eyes=2 eyesize=1.5 beak=#d9b25a brow=1 suit=#2a2a3a shirt=#ffffff tie=#6a2a3a
+photo: uplink/heads/osric-bmt.webp
 
 === profile @nana.porrick
 name: Ophelia "Nana" Porrick
@@ -356,6 +378,7 @@ headline: DUMPLINGS SINCE 2711. CHIEF HERITAGE OFFICER (SIX WEEKS). BACK DOOR OP
 degree: 2nd
 followers: 30,000
 look: head=round skin=#b89a7a eyes=2 eyesize=.8 glasses=1 mouth=smile hair=bun haircol=#e8e2d6 suit=#6a3a4a shirt=#f2e6d6 wrinkles=1 pearls=1
+photo: uplink/heads/nana-porrick.webp
 
 === profile @quiet.mopsy
 name: Mopsy Languor
@@ -364,6 +387,7 @@ headline: Senior Associate (quietly) at Halcyon-Vex | Status green since 3020 | 
 degree: 3rd+
 followers: 3
 look: head=round skin=#a08a6a eyes=2 eyesize=.7 mouth=flat suit=#5a5a5a shirt=#5a5a5a hoodie=1
+photo: uplink/heads/quiet-mopsy.webp
 
 === profile @spore.intern
 name: Sporrie
@@ -372,6 +396,7 @@ headline: gen spore | marketing intern at devour.co | no cap this is my first jo
 degree: 3rd+
 followers: 12
 look: head=dome skin=#e8d8b8 eyes=2 mouth=smile suit=#8ac4a0 shirt=#8ac4a0 hoodie=1
+photo: uplink/heads/spore-intern.webp
 
 === profile @dunmore.pike
 name: Dunmore Pike
@@ -380,6 +405,7 @@ headline: Survived 14 rounds of layoffs | Expert in looking busy | Open to stayi
 degree: 2nd
 followers: 1,400
 look: head=tall skin=#7a9a6a eyes=2 mouth=flat suit=#3a4a5a shirt=#e0e6ea tie=#3a6a4a
+photo: uplink/heads/dunmore-pike.webp
 
 === profile @tabby.lattice
 name: Tabby Lattice
@@ -388,6 +414,7 @@ headline: Ghostwriter for 9,000 executives | None of them have read their own po
 degree: 3rd+
 followers: 2,200
 look: head=hex skin=#cfe6cf hive=1 eyes=2 mouth=smile suit=#2e6b3e shirt=#ffffff
+photo: uplink/heads/tabby-lattice.webp
 
 === profile @vorlax.hoard
 name: Vorlax Thrane
@@ -396,6 +423,7 @@ headline: General Partner at Hoard Ventures | We don't invest, we sit on it | Pr
 degree: 3rd+
 followers: 310,000
 look: head=tall skin=#b03a2e eyes=2 brow=1 mouth=smirk frill=1 suit=#1e1e1e shirt=#e9cf8a tie=#e9cf8a
+photo: uplink/heads/vorlax-hoard.webp
 
 === profile @dust.ultra
 name: Grit McCandless
@@ -404,6 +432,7 @@ headline: Crater Vale United till I'm dust | Senior Quarry Supervisor | Quarry g
 degree: 3rd+
 followers: 700
 look: head=round skin=#8a7a6a eyes=2 brow=1 mouth=grin suit=#c9a64a shirt=#3a2a1a
+photo: uplink/heads/dust-ultra.webp
 
 === profile @ultra.dennis
 headline: TIDE FAN SINCE SEASON ONE. SENIOR SCARF. MY BOSS MADE ME JOIN THIS.

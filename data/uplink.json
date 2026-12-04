@@ -32,7 +32,8 @@
     "tie": "#7d1f2a",
     "mouth": "flat",
     "brow": "1"
-   }
+   },
+   "photo": "uplink/heads/gravewell-marrow.webp"
   },
   "@dax.vell": {
    "name": "Daxon Vell",
@@ -49,7 +50,8 @@
     "suit": "#a98a5a",
     "shirt": "#232a3a",
     "frill": "1"
-   }
+   },
+   "photo": "uplink/heads/dax-vell.webp"
   },
   "@kael.intern": {
    "name": "Kael",
@@ -68,7 +70,8 @@
     "tie": "#4a6fa5",
     "segments": "1",
     "glasses": "1"
-   }
+   },
+   "photo": "uplink/heads/kael-intern.webp"
   },
   "@nyxa": {
    "name": "Nyxa Vantorr",
@@ -102,7 +105,8 @@
     "pearls": "1",
     "mouth": "smirk",
     "antennae": "2"
-   }
+   },
+   "photo": "uplink/heads/nyxa.webp"
   },
   "@queen.sabline": {
    "name": "Sabline Hex",
@@ -140,7 +144,8 @@
     "suit": "#f2c6a0",
     "shirt": "#ffffff",
     "lanyard": "1"
-   }
+   },
+   "photo": "uplink/heads/pim-talent.webp"
   },
   "@we.ledger9": {
    "name": "We of Ledger Hive Nine",
@@ -158,7 +163,8 @@
     "shirt": "#e9e4d6",
     "tie": "#2e5e4e",
     "hive": "1"
-   }
+   },
+   "photo": "uplink/heads/we-ledger9.webp"
   },
   "@countless.co": {
    "name": "Countless & Co.",
@@ -199,7 +205,8 @@
     "tie": "#e2b437",
     "tentacles": "1",
     "glow": "1"
-   }
+   },
+   "photo": "uplink/heads/tobble-gleam.webp"
   },
   "@quentin.spool": {
    "name": "Quentin Spool",
@@ -232,7 +239,8 @@
     "shirt": "#dfe6ee",
     "tie": "#9a2f2f",
     "crust": "1"
-   }
+   },
+   "photo": "uplink/heads/quentin-spool.webp"
   },
   "@seraph.prism": {
    "name": "Seraph Lumenwright",
@@ -249,7 +257,8 @@
     "shirt": "#ffffff",
     "glow": "1",
     "turtleneck": "1"
-   }
+   },
+   "photo": "uplink/heads/seraph-prism.webp"
   },
   "@coach.saffi": {
    "name": "Saffi Lumen",
@@ -281,7 +290,8 @@
     "suit": "#f5efe3",
     "shirt": "#f5efe3",
     "earring": "1"
-   }
+   },
+   "photo": "uplink/heads/coach-saffi.webp"
   },
   "@people.at.devour": {
    "name": "Glenda Prawle",
@@ -300,7 +310,8 @@
     "hair": "bun",
     "haircol": "#6b4a3a",
     "glasses": "1"
-   }
+   },
+   "photo": "uplink/heads/people-at-devour.webp"
   },
   "@zib.founds": {
    "name": "Zib",
@@ -316,7 +327,8 @@
     "suit": "#4a4a4a",
     "shirt": "#4a4a4a",
     "hoodie": "1"
-   }
+   },
+   "photo": "uplink/heads/zib-founds.webp"
   },
   "@argus.recruits": {
    "name": "Argus Fennick",
@@ -335,7 +347,8 @@
     "shirt": "#ffffff",
     "tie": "#d9824a",
     "shell": "1"
-   }
+   },
+   "photo": "uplink/heads/argus-recruits.webp"
   },
   "@brine.o": {
    "name": "Brine-O",
@@ -463,7 +476,8 @@
     "antennae": "2",
     "glow": "1",
     "turtleneck": "1"
-   }
+   },
+   "photo": "uplink/heads/conduct-unit.webp"
   },
   "@synergy.bot": {
    "name": "SynergyBot",
@@ -483,7 +497,8 @@
     "turtleneck": "1",
     "antennae": "2",
     "glow": "1"
-   }
+   },
+   "photo": "uplink/heads/synergy-bot.webp"
   },
   "@orbitbot": {
    "headline": "On secondment from Crosstalk. Beep.",
@@ -532,7 +547,8 @@
     "shirt": "#3a2a20",
     "frill": "1",
     "tie": "#a83a2a"
-   }
+   },
+   "photo": "uplink/heads/grakk-unbowed.webp"
   },
   "@hustle.hen": {
    "name": "Henrietta Brood",
@@ -565,7 +581,8 @@
     "pearls": "1",
     "hair": "frills",
     "haircol": "#c4302b"
-   }
+   },
+   "photo": "uplink/heads/hustle-hen.webp"
   },
   "@lex.carapace": {
    "name": "Lexington Carapace KC",
@@ -598,7 +615,8 @@
     "shirt": "#ffffff",
     "tie": "#ffffff",
     "segments": "1"
-   }
+   },
+   "photo": "uplink/heads/lex-carapace.webp"
   },
   "@drones.local40k": {
    "name": "The Drones' Union, Local 40,000",
@@ -625,7 +643,8 @@
     "mouth": "flat",
     "suit": "#3a7ad6",
     "shirt": "#ffffff"
-   }
+   },
+   "photo": "uplink/heads/tamsin-agrees.webp"
   },
   "@osric.bmt": {
    "name": "Osric Fenwhistle",
@@ -657,7 +676,8 @@
     "suit": "#2a2a3a",
     "shirt": "#ffffff",
     "tie": "#6a2a3a"
-   }
+   },
+   "photo": "uplink/heads/osric-bmt.webp"
   },
   "@nana.porrick": {
    "name": "Ophelia \"Nana\" Porrick",
@@ -678,7 +698,8 @@
     "shirt": "#f2e6d6",
     "wrinkles": "1",
     "pearls": "1"
-   }
+   },
+   "photo": "uplink/heads/nana-porrick.webp"
   },
   "@quiet.mopsy": {
    "name": "Mopsy Languor",
@@ -695,7 +716,8 @@
     "suit": "#5a5a5a",
     "shirt": "#5a5a5a",
     "hoodie": "1"
-   }
+   },
+   "photo": "uplink/heads/quiet-mopsy.webp"
   },
   "@spore.intern": {
    "name": "Sporrie",
@@ -711,7 +733,8 @@
     "suit": "#8ac4a0",
     "shirt": "#8ac4a0",
     "hoodie": "1"
-   }
+   },
+   "photo": "uplink/heads/spore-intern.webp"
   },
   "@dunmore.pike": {
    "name": "Dunmore Pike",
@@ -727,7 +750,8 @@
     "suit": "#3a4a5a",
     "shirt": "#e0e6ea",
     "tie": "#3a6a4a"
-   }
+   },
+   "photo": "uplink/heads/dunmore-pike.webp"
   },
   "@tabby.lattice": {
    "name": "Tabby Lattice",
@@ -743,7 +767,8 @@
     "mouth": "smile",
     "suit": "#2e6b3e",
     "shirt": "#ffffff"
-   }
+   },
+   "photo": "uplink/heads/tabby-lattice.webp"
   },
   "@vorlax.hoard": {
    "name": "Vorlax Thrane",
@@ -761,7 +786,8 @@
     "suit": "#1e1e1e",
     "shirt": "#e9cf8a",
     "tie": "#e9cf8a"
-   }
+   },
+   "photo": "uplink/heads/vorlax-hoard.webp"
   },
   "@dust.ultra": {
    "name": "Grit McCandless",
@@ -777,7 +803,8 @@
     "mouth": "grin",
     "suit": "#c9a64a",
     "shirt": "#3a2a1a"
-   }
+   },
+   "photo": "uplink/heads/dust-ultra.webp"
   },
   "@ultra.dennis": {
    "headline": "TIDE FAN SINCE SEASON ONE. SENIOR SCARF. MY BOSS MADE ME JOIN THIS.",
