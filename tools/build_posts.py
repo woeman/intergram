@@ -91,7 +91,11 @@ def main():
         else:
             print(f"warning: avatar for {h} points at a missing picture")
             del a["avatar"]
-    unknown = sorted({h for p in posts for h in [p["account"]] + [c["account"] for c in p["comments"]]} - set(accounts))
+    def who(cs):
+        for c in cs:
+            yield c["account"]
+            yield from who(c.get("replies", []))
+    unknown = sorted({h for p in posts for h in [p["account"]] + list(who(p["comments"]))} - set(accounts))
     if unknown:
         print("warning: accounts not in accounts.json:", ", ".join(unknown))
     out = {"_note": "Made by tools/build_posts.py from the sets and captions. Edit captions in data/captions.json, "
