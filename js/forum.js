@@ -30,6 +30,8 @@ export function initForum(forum) {
     if (type === 'me' || type === 'reset' || (type === 'arrive' && currentRest[0] === 'me')) show(currentRest);
   });
   initDialogs();
+  startVisit();
+  scheduleArrival();
 }
 
 const baseThread = id => data.threads.find(t => t.id === id);
@@ -67,6 +69,21 @@ function onClick(e) {
   if (e.target.closest('[data-forget]')) { askForget(e.target.closest('[data-forget]')); return; }
   const s = e.target.closest('[data-sort]');
   if (s) { sort = s.dataset.sort; save('forumSort', sort); show(currentRest); return; }
+  if (e.target.closest('[data-refresh]')) {
+    // a fresh shuffle, and anything that had landed comes in too
+    startVisit();
+    show(currentRest);
+    window.scrollTo({ top: 0 });
+    scheduleArrival();
+    return;
+  }
+  if (e.target.closest('[data-show-new]')) {
+    arrived = [...waiting.reverse(), ...arrived];
+    waiting = [];
+    show(currentRest);
+    view.querySelector('.thread-list')?.scrollIntoView({ block: 'start' });
+    return;
+  }
   const j = e.target.closest('[data-join]');
   if (j) {
     const id = j.dataset.join;
@@ -78,14 +95,81 @@ function onClick(e) {
 }
 
 // ---------- the list of threads ----------
+// Crosstalk is different every visit (the owner asked that it "never starts with the same post twice"):
+// - Hot is shaken up with a bit of luck that changes each visit (and with Refresh).
+// - The last dozen threads it opened on are remembered, and it won't open on one of them again.
+// - Some threads are held back at the start of a visit and "arrive" while you're reading:
+//   a button says how many new ones are waiting, and tapping it puts them at the top.
+let visit = Math.floor(Math.random() * 1e9);
+let held = null;            // thread ids waiting to arrive this visit
+let arrived = [];           // ids that have arrived, newest first
+let waiting = [];           // ids that have landed but you haven't tapped to see yet
+const orders = {};          // each list's order, worked out once per visit
+let arrivals = null;
+
+const luck = id => {        // the same thread gets the same luck for the whole visit
+  const h = hash(visit + ":" + id) / 2147483648;
+  return Math.exp((h - .5) * 2.6);
+};
 function sorted(list) {
   const a = list.slice();
   if (sort === 'new') a.sort((x, y) => ageMinutes(x.age) - ageMinutes(y.age));
   else if (sort === 'top') a.sort((x, y) => y.votes - x.votes);
-  else a.sort((x, y) => hot(y) - hot(x));
+  else a.sort((x, y) => hot(y) * luck(y.id) - hot(x) * luck(x.id));
   return a;
 }
 const hot = t => (t.votes + 40 * commentCount(t)) / Math.pow(ageMinutes(t.age) / 60 + 2, 1.2);
+
+function startVisit() {
+  visit = Math.floor(Math.random() * 1e9);
+  for (const k of Object.keys(orders)) delete orders[k];
+  // hold back about one in seven written threads to arrive later
+  const pool = data.threads.filter(t => hash(visit + '/' + t.id) % 7 === 0).map(t => t.id);
+  held = pool.sort(() => Math.random() - .5).slice(0, 14);
+  arrived = []; waiting = [];
+}
+
+// the order of one list (all channels, or one community), fixed for this visit
+function orderFor(key, list) {
+  const okey = key + '|' + sort;
+  if (!orders[okey]) {
+    let a = sorted(list);
+    // never open on a thread it opened on recently
+    const lkey = 'forumOpeners';
+    const recent = load(lkey, {});
+    const seen = recent[key] || [];
+    const i = a.findIndex(t => !seen.includes(t.id) && !t.mine);
+    if (i > 0) a = [a[i], ...a.slice(0, i), ...a.slice(i + 1)];
+    if (a[0]) { recent[key] = [a[0].id, ...seen.filter(x => x !== a[0].id)].slice(0, 12); save(lkey, recent); }
+    orders[okey] = a.map(t => t.id);
+  }
+  const byId = new Map(list.map(t => [t.id, t]));
+  const ids = orders[okey].filter(id => byId.has(id));
+  // anything new to this list since (your own threads) goes on top
+  const extra = list.filter(t => !orders[okey].includes(t.id)).map(t => t.id);
+  return [...extra, ...ids].map(id => byId.get(id));
+}
+
+// every so often, while you're on a list, a few more threads land
+function scheduleArrival() {
+  clearTimeout(arrivals);
+  arrivals = setTimeout(() => {
+    if (document.body.dataset.tab === 'forum' && currentRest[0] !== 't' && currentRest[0] !== 'me' && !document.hidden) {
+      const n = Math.min(held.length, 1 + Math.floor(Math.random() * 3));
+      waiting.push(...held.splice(0, n));
+      showWaiting();
+    }
+    if (held.length) scheduleArrival();
+  }, (25 + Math.random() * 50) * 1000);
+}
+
+function showWaiting() {
+  const b = view.querySelector('.new-posts');
+  if (!b) return;
+  const n = waiting.length;
+  b.hidden = !n;
+  b.textContent = tn(n, '↑ {n} new transmission', '↑ {n} new transmissions');
+}
 
 export function threadCardHTML(t, { teaser = false } = {}) {
   const c = comm(t.c);
@@ -103,8 +187,13 @@ export function threadCardHTML(t, { teaser = false } = {}) {
 
 function listHTML(cid) {
   const c = cid && comm(cid);
-  const all = [...data.threads, ...you.myThreads().map(t => localThread(t.id))];
-  const threads = sorted(c ? all.filter(t => t.c === cid) : all);
+  const hide = new Set([...held, ...waiting]);
+  const fresh = new Set(arrived);
+  const all = [...data.threads.filter(t => !hide.has(t.id)), ...you.myThreads().map(t => localThread(t.id))];
+  const listed = orderFor(cid || 'all', (c ? all.filter(t => t.c === cid) : all).filter(t => !fresh.has(t.id)));
+  // threads that arrived while you were reading go at the top, marked "now"
+  const landed = arrived.map(id => baseThread(id)).filter(t => t && (!c || t.c === cid)).map(t => ({ ...t, age: 'now' }));
+  const threads = [...landed, ...listed];
   const chips = `<nav class="chips" aria-label="${tr('Communities')}">
     <a href="#/forum" class="chip"${!c ? ' aria-current="page"' : ''}>${tr('All channels')}</a>
     ${data.communities.map(x => `<a href="#/forum/${x.id}" class="chip"${c && c.id === x.id ? ' aria-current="page"' : ''}>${esc(x.id)}</a>`).join('')}
@@ -118,7 +207,9 @@ function listHTML(cid) {
     : '';
   const sorts = `<div class="sorts" role="group" aria-label="${tr('Sort threads')}">
     ${[['hot', tr('Hot')], ['new', tr('New')], ['top', tr('Top')]].map(([k, l]) => `<button data-sort="${k}" aria-pressed="${sort === k}">${l}</button>`).join('')}
-  </div>`;
+    <button class="refresh" data-refresh aria-label="${tr('Refresh')}">↻ ${tr('Refresh')}</button>
+  </div>
+  <button class="new-posts text-btn" data-show-new hidden></button>`;
   const joinIn = `<div class="join-bar">
       <button class="text-btn ink" data-new-thread="${esc(c ? c.id : '')}">${tr('Start a thread')}</button>
       <a class="text-btn ink" href="#/forum/me">${tr('Your posts')}</a>
@@ -237,6 +328,7 @@ export function show(rest = []) {
   }
   view.innerHTML = `<div class="forum-wrap">${html}</div>`;
   fillAvatars(view);
+  showWaiting();
   // #/forum/t/<thread>/<comment>: open straight at that comment
   if (rest[0] === 't' && rest[2]) focusComment(view, rest[2]);
 }
