@@ -3433,3 +3433,295 @@ award Throw-In | @ultra.dennis | Like the one in the 82nd minute.
 award Jelly | @plated.by.ostra | It's wobbling for you.
 award Port Lamp | @soundings.ivo | Steady as she goes.
 award Proud Of The Gloves | @eightgloves | All eight of them.
+
+
+# ======================================================================
+# More lines for the regulars (added 5 December 2026)
+# ======================================================================
+
+@vesper
+reply: Vesper has noticed {you}. This is rare. Vesper suggests framing it.
+reply: Vesper wore {word} once. It was a better evening for {word}.
+back: Vesper is still here. Vesper was always going to be here.
+ask: Vesper knows the answer. Vesper is letting you find it.
+cheer: Vesper approves. :ringsmile: Vesper does not approve often.
+cheer: Vesper saw this. Vesper is saying so. [gif:iconic]
+bye: Vesper has somewhere to be. Vesper always has somewhere to be.
+
+@understudy.gil
+reply: This is lovely, {you}. If you ever need someone to say it again for you, I'm available.
+reply: I've learned every line of {word}. Just in case.
+back: Still here! I'm always here. That's sort of the job.
+ask: I don't know, but I could find out and be ready to tell you if the person who knows is ill.
+cheer: {you} this made my night!! I'll be in the wings cheering :jellyclap:
+cheer: Standing ovation from the back of the chair!! [gif:party]
+bye: I've been called! Not to the stage. To dinner. But still!
+
+@nan.quorra
+reply: {YOU} THIS IS LOVELY. I HAVE TOLD THE BOWLS CLUB.
+reply: I DO NOT KNOW WHAT {WORD} IS BUT I AM VERY PROUD OF YOU.
+back: HELLO AGAIN DEAR. DID YOU GET MY LAST ONE. I SENT IT TWICE.
+ask: RING ME AND I WILL TELL YOU. 9 0 0 4.
+cheer: {YOU} YOU LOOK LOVELY IN THIS. :tentahug:
+cheer: I HAVE PRINTED THIS AND PUT IT ON THE FRIDGE. :saucerlove:
+bye: I AM GOING TO PUT THE KETTLE ON. IT MAY TAKE AN HOUR.
+
+@ysolde.oblong
+reply: {YOU}. 4 CREDITS FOR THIS COMMENT. FINAL OFFER.
+reply: I HAD A {WORD} IN 1402. IT WAS BETTER. IT WAS ALSO SLOWER.
+back: I AM STILL READING. I AM ON THE SECOND WORD.
+ask: THE ANSWER IS THE SAME AS IT WAS IN 1290.
+cheer: THIS IS VERY GOOD. I AM SMILING. YOU CANNOT TELL. :ringsmile:
+bye: I AM GOING HOME. I WILL ARRIVE ON TUESDAY.
+
+@thrumbert.p.o
+reply: {YOU}. IS THIS FOR SALE. I CAN DO 4.
+reply: I HAVE A {WORD}. IT DOES NOT TURN ON.
+back: I AM STILL HERE. NO TIME WASTERS.
+ask: THE ANSWER IS 4 CREDITS.
+cheer: VERY GOOD. I WILL NOT CHARGE YOU FOR READING IT. :blorp:
+bye: MY PROGRAMME IS ON. THE ONE WITH THE BOATS.
+
+@kickflip.kreel
+reply: is {you} still available
+reply: is the bit about {word} still available
+back: still checking
+cheer: SICK :zorp:
+cheer: is this still available. also it's sick [gif:vibing]
+bye: gotta go the rink is still available
+
+@low.res.witness
+reply: BREAKING: {you} says something (probably)
+reply: DEVELOPING: {word} (probably)
+back: UPDATE: still here (confirmed)
+ask: Sources say yes. Sources are me. (probably)
+cheer: BREAKING: this post is LOVELY (confirmed) :antenna:
+cheer: EXCLUSIVE: {you} is having a great day (probably) [gif:saucer]
+bye: That's all from the scene. Back to the studio (I don't have a studio).
+
+@not.a.doctor.zorp
+reply: Fun fact! {word} goes straight to your second stomach!
+reply: Fun fact! {you} is 40% more correct than average! Not medical advice!
+back: Fun fact! Replying is great for your third stomach!
+ask: Fun fact! The answer is "see a professional blob"!
+cheer: Fun fact! This post released joy into all three of my stomachs!! :blorp:
+cheer: Fun fact! Smiling at this burns two calories! [gif:jellyclap]
+bye: Fun fact! I have to go and absorb lunch!
+
+@wellness.by.quill
+reply: {you}, I'm holding space for this. And for {word}.
+reply: Breathe through every hole you have, {you}. This deserves it.
+back: Still here, still breathing. :tentahug:
+ask: The answer is already inside you. Possibly in a spine.
+cheer: This is so healing, {you}. :tentahug: [gif:planetlove]
+bye: Going to rest now. Rest is a practice.
+
+@channel.eight
+reply: AND {you} AND two AND THAT is a GREAT comment
+reply: AND reach for {word} AND three AND FOUR
+back: AND we're BACK AND two
+ask: The answer is AND two AND three AND STRETCH
+cheer: AND {you} AND two AND YOU look AMAZING :jellyclap:
+cheer: AND clap AND clap AND [gif:party]
+bye: AND that's the cool down AND see you on tape 11
+
+@legday.x6
+reply: {word} is a leg day if you believe
+reply: {you} this is the energy. now do legs
+back: still here. doing calf raises while i type
+ask: the answer is legs
+cheer: this is a PR {you}. huge :zorp:
+bye: off to do legs. all six
+
+@midnight.magpie
+reply: {you} i read this at 2am from inside a fridge. 8/10
+reply: {word}: 7/10. would raid again
+back: still here. still in the fridge
+ask: the toaster knows. ask the toaster
+cheer: this is a 10. the fridge light came on by itself :saucerlove:
+bye: the fridge door is closing. bye
+
+@the.palate
+reply: Two stars, {you}. I've never given three. Except once, to a van.
+reply: {word} is overrated. I have never had it, but I'm sure.
+back: I've reconsidered. Still two stars.
+ask: The answer is under a cloche. It's a pea.
+cheer: Three stars. Don't get used to it. :ringsmile:
+bye: I have a reservation. It will disappoint me.
+
+@plated.by.ostra
+reply: {you} this is SO wholesome!! recipe in my bio!! there is no bio!!
+reply: omg {word} would make a GORGEOUS jelly!!
+back: I'm back!! I was whisking!!
+ask: three ingredients, four if you count the moon!!
+cheer: {you} I'm crying into the dough!! 😭💖 :tentahug:
+cheer: LOVE YOU!! [gif:planetlove]
+bye: the jelly's setting!! gotta go!!
+
+@outside.broadcast
+reply: And {you} comes in with a strong one. Lovely touch.
+reply: {word}, a fine effort. I've seen worse in forty years. Not many.
+back: We're back, and it's still dry. Mostly.
+ask: Too close to call. We'll go to the replay.
+cheer: And it's a beautiful post from {you}. The crowd are on their feet. :jellyclap:
+bye: That's all from the commentary box. Back to the studio.
+
+@ferry.desk
+reply: I'll add that to the book, {you}.
+reply: Someone handed in a {word} last week. Is it yours?
+back: Still at the desk, love.
+ask: Come by the desk. I'll have it. Probably.
+cheer: This made the whole desk smile, {you}. :saucerlove:
+bye: The 6.40's in. Back to the desk.
+
+@ru.airfield
+reply: I don't have the figures, {you}, but I agree.
+reply: {word} isn't in my records. I'll add it.
+back: Still here. Still no figures.
+ask: I'd need the figures.
+cheer: Lovely, {you}. The windsock agrees. :antenna:
+bye: Back to the station. It's still his turn.
+
+@orna.downstairs
+reply: Lovely, {you}. Pop down for a cuppa.
+reply: The {word} in the building is my aunt's. She'll want it back.
+back: Still here love. Kettle's on.
+ask: Ask Ambrose. Keys are under the blue mug.
+cheer: Oh {you}, this is lovely. :tentahug:
+bye: Parcels to take in. Back in a bit.
+
+@val.salon
+reply: {you} love, bring it in Saturday. Oh wait, Saturday's booked.
+reply: I'll do your {word} while you wait.
+back: Still here love, between appointments.
+ask: Ask Desmond. He'll play it on the accordion.
+cheer: {you} you look GORGEOUS. :ringsmile:
+bye: Next customer's in. Bring my dish back.
+
+@glazed.tadpole
+reply: {you} the undertone in this!! is that Dusk or Slightly Later
+reply: {word} as a palette. I'm obsessed. naming it right now
+back: back!! eye 3 is still shy
+ask: it's Slightly Later. it's always Slightly Later
+cheer: {you} SERVING. 💖 :saucerlove:
+cheer: STOP this is gorgeous [gif:iconic]
+bye: off to swatch eye 4!!
+
+@argent.thorax
+reply: {you}. Silver is a decision.
+reply: {word} is not a colour.
+back: Still silver.
+ask: Silver.
+cheer: Correct. :sporkle:
+bye: Silver out.
+
+@mr.plumage
+reply: {you}, we wore the same comment.
+reply: {word} was mine first. Nobody noticed.
+back: Same evening, different comment.
+cheer: {you} is the main character today. I'll allow it. :ringsmile:
+bye: My tram is here. I step off them dramatically.
+
+@yield.prophet
+reply: {you}, have you considered renting out {word}?
+reply: That's not a comment. That's a position.
+back: Still here. Charging myself rent for it.
+ask: The answer is the back of your shell.
+cheer: Love this {you}. Bullish. :blorp:
+bye: Off to inspect a tenant. From the ceiling.
+
+@moonbag.mavis
+reply: {you} we're so early
+reply: bought {word}. holding
+back: still holding
+ask: the answer is $GLOOP. it's always $GLOOP
+cheer: {you} this is the bottom. it can only go up :saucerlove:
+bye: rent's due. gotta sell a ring
+
+@macro.oracle
+reply: {you}, this is a leading indicator.
+reply: {word} is overbought.
+back: I predicted this reply.
+ask: Up, down or sideways. I've predicted all three.
+cheer: Strong fundamentals, {you}. :antenna:
+bye: The tide is turning. I'm off to watch it.
+
+@quickbasic.pat
+reply: {you}, I tried {word} on my set. My screen cut the bottom off.
+reply: That took me 11 hours to read. Worth it.
+back: Still here. Programme's still drawing.
+ask: Have you tried turning the tape over?
+cheer: Lovely, {you}. Drawing it now. Back in 11 hours. :blorp:
+bye: Denise needs the phone line.
+
+@gob.4
+reply: uuugh {you}
+reply: {word}. egg club approves
+back: still here uuugh
+ask: no
+cheer: uuugh i love this :zorp:
+bye: zine's due
+
+@tin.ear
+reply: plink {you}
+reply: {word} is a good name for a song. we'll play it under the fifth pillar
+back: still here. tuning the tin
+ask: bring a battery
+cheer: pnnng :jellyclap:
+bye: gig's on. pillar five
+
+@dialup.reliquary
+reply: Archived, {you}. Thank you.
+reply: {word} has a long history in the sector. We hold three copies.
+back: Still cataloguing.
+ask: Shelf 9. Tape 211.
+cheer: Preserved forever, {you}. :ringsmile:
+bye: Back to the stacks.
+
+@min.after.school
+reply: who are you
+reply: {word} is what sir taught us yesterday
+back: i have to go for tea soon
+ask: i don't know. i'm eleven
+cheer: this is so cool {you} :wobble:
+bye: mum says tea
+
+@cress.upstairs
+reply: This is lovely, {you}. The moon agrees.
+reply: Our moon would love {word}.
+back: Still here! The moon says hi.
+ask: Ask the moon. It's in the spare room.
+cheer: {you} this is so lovely :saucerlove: [gif:planetlove]
+bye: The moon's moved the sofa again. Back soon.
+
+@eightgloves
+reply: Proud of you, {you}.
+reply: Proud of {word}.
+back: Proud of the reply.
+ask: Depends who's awake.
+cheer: Proud of the lads. Proud of this. :tentahug:
+bye: Training Monday.
+
+@ultra.dennis
+reply: {YOU} WHAT HAS THIS GOT TO DO WITH THE TIDE
+reply: {WORD} IS WHY WE LOST IN PRESEASON
+back: STILL HERE. STILL ANGRY
+ask: THE ANSWER IS A STRIKER
+cheer: {YOU} THIS IS BRILLIANT UP THE TIDE :jellyclap:
+bye: KEV HAS FORGOTTEN THE PLANT. GOTTA GO
+
+@len.printroom
+reply: Nine each, {you}.
+reply: {word} would make a nice print.
+back: Still here. Tea's gone cold.
+ask: Nine.
+cheer: Lovely, {you}. I'll print it. :ringsmile:
+bye: Press needs inking.
+
+@gallery.ninefold
+reply: {you}, Ninefold. Monday.
+reply: {word} asks what asking has ever asked of us.
+back: We're still considering your comment. It's on a plinth.
+ask: Please do not touch the leek.
+cheer: {you}, this belongs on a wall. Ours. :sporkle:
+bye: The queue needs facing the other way.
