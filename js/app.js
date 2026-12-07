@@ -103,7 +103,9 @@ let postsById = {};
 function initPostTalk(data) {
   for (const p of data.posts) postsById[p.id] = p;
   const cast = Object.keys(data.accounts || {});
-  const baseOf = p => (p.comments || []).map((c, i) => ({ by: c.account, text: c.text, votes: 2 + hash(p.id + i) % 240, replies: [] }));
+  // written comments can have replies of their own (any depth)
+  const toBase = (list, key) => (list || []).map((c, i) => ({ by: c.account, text: c.text, votes: 2 + hash(key + i) % 240, replies: toBase(c.replies, key + i + '.') }));
+  const baseOf = p => toBase(p.comments, p.id);
   registerSpace(id => id.startsWith('p:'), id => {
     const p = postsById[id.slice(2)];
     if (!p) return null;

@@ -93,7 +93,7 @@ function signalPic(ref) {
 
 function chartSVG([vals, labels, title]) {
   const v = vals.split(',').map(Number), l = labels.split(',');
-  const max = Math.max(...v) * 1.1, W = 300, H = 150, pad = 26, bw = (W - pad * 2) / v.length;
+  const max = (Math.max(...v) || 1) * 1.1, W = 300, H = 150, pad = 26, bw = (W - pad * 2) / v.length;
   const y = n => H - 22 - (n / max) * (H - 40);
   const grid = [0.25, 0.5, 0.75, 1].map(f => `<path d="M${pad} ${y(max * f / 1.1)}H${W - pad}" stroke="currentColor" stroke-opacity=".12"/>`).join('');
   let marks;
@@ -264,8 +264,9 @@ function peopleHTML() {
       <button type="button" class="up-name" data-profile="${esc(h)}">${esc(p.name)}</button><small>${esc(p.headline || '')}</small>${connectBtn(p)}</div>`; }).join('')}</div></section>`;
 }
 
+// ten headlines, picked fresh each time the news is drawn
 function newsHTML() {
-  return `<section class="up-news" aria-label="${tr('Uplink News')}"><h3>${tr('Uplink News')}</h3><small>${tr('Top stories in every dimension')}</small><ol>${data.news.map(n =>
+  return `<section class="up-news" aria-label="${tr('Uplink News')}"><h3>${tr('Uplink News')}</h3><small>${tr('Top stories in every dimension')}</small><ol>${shuffle(data.news).slice(0, 10).map(n =>
     `<li><strong>${esc(n.title)}</strong><small>${tr('{age} ago', { age: esc(ageShort(n.age)) })} · ${esc(n.readers)}</small></li>`).join('')}</ol></section>`;
 }
 
