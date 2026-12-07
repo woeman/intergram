@@ -6,6 +6,7 @@ import { load, save } from './store.js';
 import { esc, fmtCount, ageMinutes, ageWords, ageShort, hash } from './util.js';
 import { t as tr, tn } from './i18n.js';
 import * as you from './chatter.js';
+import { tracker, watchIn } from './seen.js';
 import { registerSpace, talkHTML, voteBox, ownScore, fillAvatars, focusComment, linkFor, titleFor, whereFor, ageOf, ageText } from './talk.js';
 
 let data = { communities: [], threads: [] };
@@ -100,6 +101,8 @@ function onClick(e) {
 // - The last dozen threads it opened on are remembered, and it won't open on one of them again.
 // - Some threads are held back at the start of a visit and "arrive" while you're reading:
 //   a button says how many new ones are waiting, and tapping it puts them at the top.
+// - In Hot, threads you've already scrolled past (js/seen.js) sink below the ones you haven't.
+//   New and Top keep their strict order, because that's what the visitor asked for.
 let visit = Math.floor(Math.random() * 1e9);
 let held = null;            // thread ids waiting to arrive this visit
 let arrived = [];           // ids that have arrived, newest first
@@ -123,8 +126,10 @@ const hot = t => (t.votes + 40 * commentCount(t)) / Math.pow(ageMinutes(t.age) /
 function startVisit() {
   visit = Math.floor(Math.random() * 1e9);
   for (const k of Object.keys(orders)) delete orders[k];
-  // hold back about one in seven written threads to arrive later
-  const pool = data.threads.filter(t => hash(visit + '/' + t.id) % 7 === 0).map(t => t.id);
+  // hold back about one in seven written threads to arrive later, picked from ones you haven't seen
+  const seen = tracker('forum');
+  const fresh = data.threads.filter(t => !seen.has(t.id));
+  const pool = (fresh.length >= 20 ? fresh : data.threads).filter(t => hash(visit + '/' + t.id) % 7 === 0).map(t => t.id);
   held = pool.sort(() => Math.random() - .5).slice(0, 14);
   arrived = []; waiting = [];
 }
@@ -134,6 +139,12 @@ function orderFor(key, list) {
   const okey = key + '|' + sort;
   if (!orders[okey]) {
     let a = sorted(list);
+    if (sort === 'hot') {
+      // unseen threads first, in Hot order; then the seen ones, longest ago first
+      const seen = tracker('forum');
+      const back = new Map(seen.order(a.filter(t => seen.has(t.id))).map((t, i) => [t.id, i]));
+      a = [...a.filter(t => !back.has(t.id)), ...a.filter(t => back.has(t.id)).sort((x, y) => back.get(x.id) - back.get(y.id))];
+    }
     // never open on a thread it opened on recently
     const lkey = 'forumOpeners';
     const recent = load(lkey, {});
@@ -174,7 +185,7 @@ function showWaiting() {
 export function threadCardHTML(t, { teaser = false } = {}) {
   const c = comm(t.c);
   const n = commentCount(t);
-  return `<article class="thread-card paper${teaser ? ' teaser' : ''}${t.mine ? ' yours' : ''}">
+  return `<article class="thread-card paper${teaser ? ' teaser' : ''}${t.mine ? ' yours' : ''}"${teaser || t.mine ? '' : ` data-seen="forum|${esc(t.id)}"`}>
     ${teaser ? '' : t.mine ? ownScore(t.id, t.votes) : voteBox(t.id, t.votes)}
     <${teaser ? 'div' : 'a'} class="thread-link"${teaser ? '' : ` href="#/forum/t/${t.id}"`}>
       <small class="kicker"><b>${esc(t.c)}</b> · ${esc(t.by)}${t.mine ? ` <span class="you-tag">${tr('You')}</span>` : ''} · ${esc(t.age === 'now' ? tr('now') : ageShort(t.age))}</small>
@@ -329,6 +340,7 @@ export function show(rest = []) {
   }
   view.innerHTML = `<div class="forum-wrap">${html}</div>`;
   fillAvatars(view);
+  if (rest[0] === 't' && threadById(rest[1])) tracker('forum').mark(rest[1]); else watchIn(view);
   showWaiting();
   // #/forum/t/<thread>/<comment>: open straight at that comment
   if (rest[0] === 't' && rest[2]) focusComment(view, rest[2]);

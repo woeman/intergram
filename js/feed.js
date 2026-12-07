@@ -1,4 +1,5 @@
 // Signal, the main feed: a masonry grid of posts that shuffles each visit and never runs out.
+// Posts you've already scrolled past (js/seen.js) go to the back: unseen ones come first, every visit.
 // Forum threads, marketplace listings, ads and the odd lost signal are woven in between posts.
 // The feed is built in batches. Each batch is its own block of columns, so a full-width
 // banner ad can sit between batches, and blocks far off screen are skipped by the browser.
@@ -9,6 +10,7 @@ import { lotPicHTML, priceText } from './market.js';
 import { adEl } from './ads.js';
 import { esc, reducedMotion } from './util.js';
 import { t as tr } from './i18n.js';
+import { tracker, watch } from './seen.js';
 
 const BATCH = 24;
 const PHONE_MAX = 700;      // below this width the visitor chooses 1, 2 or 3 columns
@@ -18,21 +20,32 @@ let state = { posts: [], accounts: {}, queue: [], chunks: [], extras: {}, decks:
 let opts = { phoneCols: 2, showCaptions: true, onOpen: () => {} };
 let grid, sentinel, ncols = 2;
 
-function shuffle(list) {
-  const a = list.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
+// Which seen-list each kind of thing goes on. Teasers share theirs with Crosstalk and Swap Orbit,
+// so a thread you met here goes to the back over there too.
+const SEEN = { post: 'signal', forum: 'forum', market: 'market', cards: 'ads', banners: 'ads', ad: 'ads' };
+const posts = () => tracker('signal');
+
+// Fill up the post queue: posts you haven't seen first, and nothing that's already waiting in it.
+function refill() {
+  const waiting = new Set(state.queue.map(p => p.id));
+  state.queue.push(...posts().order(state.posts.filter(p => !waiting.has(p.id))));
+}
+function nextPost(k = 0) {
+  if (state.queue.length <= k) refill();
+  const p = state.queue.splice(k, 1)[0];
+  posts().deal(p.id);
+  return p;
 }
 
-// Take the next item from a shuffled deck, reshuffling when it runs out.
+// Take the next item from a deck (unseen first), dealing a fresh one when it runs out.
 function draw(name) {
   const src = state.extras[name] || [];
   if (!src.length) return null;
-  if (!state.decks[name]?.length) state.decks[name] = shuffle(src);
-  return state.decks[name].shift();
+  const seen = tracker(SEEN[name]);
+  if (!state.decks[name]?.length) state.decks[name] = seen.order(src);
+  const v = state.decks[name].shift();
+  seen.deal(v.id);
+  return v;
 }
 
 function columnCount() {
@@ -94,8 +107,8 @@ function postTile(post) {
     if (post.caption) { const c = document.createElement('div'); c.className = 'c'; c.textContent = post.caption; meta.append(c); }
     tile.append(meta);
   }
-  tile.addEventListener('click', () => opts.onOpen(post));
-  return tile;
+  tile.addEventListener('click', () => { posts().mark(post.id); opts.onOpen(post); });
+  return watch(tile, 'signal', post.id);
 }
 
 // A burst of static each time a grid video loops back to the start.
@@ -114,7 +127,7 @@ function forumTile(t) {
   a.className = 'woven woven-forum';
   a.href = `#/forum/t/${t.id}`;
   a.innerHTML = `<span class="woven-label">${tr('Crosstalk')}</span>${threadCardHTML(t, { teaser: true })}`;
-  return a;
+  return watch(a, 'forum', t.id);
 }
 
 function marketTile(l) {
@@ -124,7 +137,7 @@ function marketTile(l) {
   a.innerHTML = `<span class="woven-label">${tr('Swap Orbit')}</span>
     <div class="lot-pic">${lotPicHTML(l)}</div>
     <div class="wm-text paper"><span class="price-tag">${esc(priceText(l))}</span><b>${esc(l.title)}</b><small>${esc(l.seller)} · ${esc(l.where)}</small></div>`;
-  return a;
+  return watch(a, 'market', l.id);
 }
 
 const CHANNELS = ['412', '9', '88', '1611', '0', '640', '3'];
@@ -137,8 +150,8 @@ function glitchTile() {
   b.innerHTML = `<span class="g-snow" aria-hidden="true"></span><span class="g-bars" aria-hidden="true"></span>
     <span class="g-text"><b>${tr('Signal lost')}</b><span>${tr('Channel {ch} · retuning…', { ch })}</span><small>${tr('Tap to retune')}</small></span>`;
   b.addEventListener('click', () => {
-    // swap the lost signal for a real post
-    const p = state.posts[Math.floor(Math.random() * state.posts.length)];
+    // swap the lost signal for a real post, one you haven't seen if there are any left
+    const p = nextPost();
     const t = postTile(p);
     t.classList.add('retuned');
     b.replaceWith(t);
@@ -149,7 +162,7 @@ function glitchTile() {
 function tileFor(item) {
   if (item.kind === 'forum') return forumTile(item.v);
   if (item.kind === 'market') return marketTile(item.v);
-  if (item.kind === 'ad') return adEl(item.v, 'card');
+  if (item.kind === 'ad') return watch(adEl(item.v, 'card'), 'ads', item.v.id);
   if (item.kind === 'glitch') return glitchTile();
   return postTile(item.v);
 }
@@ -168,8 +181,7 @@ function estimate(item) {
 function makeBatch() {
   const items = [];
   for (let i = 0; i < BATCH; i++) {
-    if (!state.queue.length) state.queue = shuffle(state.posts);   // the end: reshuffle and carry on
-    items.push({ kind: 'post', v: state.queue.shift() });
+    items.push({ kind: 'post', v: nextPost() });   // at the end it deals again, longest-seen first, and carries on
   }
   // weave in the other feeds at random spots (never in the first few tiles of the first batch)
   const add = (kind, v) => { if (v || kind === 'glitch') items.splice(4 + Math.floor(Math.random() * (items.length - 4)), 0, { kind, v }); };
@@ -188,7 +200,7 @@ function renderBatch(b) {
   if (b.banner) {
     const wrap = document.createElement('div');
     wrap.className = 'banner-row';
-    wrap.append(adEl(b.banner, 'banner'));
+    wrap.append(watch(adEl(b.banner, 'banner'), 'ads', b.banner.id));
     frag.append(wrap);
   }
   const block = document.createElement('div');
@@ -223,13 +235,13 @@ function balance(b, cols) {
     const min = Math.min(...hs), i = hs.indexOf(min);
     const gap = (Math.max(...hs) - min) / colW;
     if (gap < 0.5) return;
-    if (state.queue.length < 8) state.queue.push(...shuffle(state.posts));
+    if (state.queue.length < 8) refill();
     let best = 0, bd = Infinity;
     for (let k = 0; k < 8; k++) {
       const d = Math.abs(estimate({ kind: 'post', v: state.queue[k] }) - gap);
       if (d < bd) { bd = d; best = k; }
     }
-    const it = { kind: 'post', v: state.queue.splice(best, 1)[0] };
+    const it = { kind: 'post', v: nextPost(best) };
     b.items.push(it);
     cols[i].append(tileFor(it));
   }
@@ -261,7 +273,8 @@ export function initFeed(data, options) {
     cards: (ex.ads || []).filter(a => a.kind === 'card'),
     banners: (ex.ads || []).filter(a => a.kind === 'banner'),
   };
-  state.queue = shuffle(data.posts);
+  state.queue = [];
+  refill();
   rebuild();
   more();
   // text changes height slightly once the fonts arrive, so level the first batch again
