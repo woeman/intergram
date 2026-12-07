@@ -3,7 +3,7 @@
 // - App files (pages, code, words): fetched fresh when online, saved copy when offline.
 // - Pictures and fonts: saved the first time they're seen, then loaded from the device.
 // Change VERSION whenever this file changes so phones pick up the new one.
-const VERSION = 'v15';
+const VERSION = 'v16';
 const SHELL = 'intergram-shell-' + VERSION;
 const MEDIA = 'intergram-media-' + VERSION;
 const MEDIA_MAX = 300; // pictures kept on the device before the oldest are dropped
@@ -17,7 +17,7 @@ const SHELL_FILES = [
   'assets/logos/tidal.svg', 'assets/logos/folded.svg',
   'assets/fonts/fraunces-latin-700-normal.woff2', 'assets/fonts/fraunces-latin-900-italic.woff2',
   'assets/fonts/courier-prime-latin-400-normal.woff2', 'assets/fonts/courier-prime-latin-700-normal.woff2',
-  'assets/icons/icon-192.png',
+  'assets/icons/icon-192.png', 'assets/icons/favicon-32.png', 'assets/icons/favicon-64.png',
 ];
 
 self.addEventListener('install', event => {

@@ -33,7 +33,6 @@ export function applyTheme(id) {
   root.style.setProperty('--marble', marble(theme.colors));
   root.dataset.theme = theme.id;
   for (const img of document.querySelectorAll('.brand-logo')) img.src = theme.logo;
-  document.querySelector('link[rel="icon"]').href = theme.logo;
   document.querySelector('meta[name="theme-color"]').content = theme.colors.bg;
   save('theme', theme.id);
   return theme;
