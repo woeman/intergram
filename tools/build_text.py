@@ -91,9 +91,12 @@ def build_forum():
                 rest = body[i:]
                 break
             text.append(l)
-        roots, stack = [], []   # stack of (indent, comment)
+        roots, stack, locked = [], [], False   # stack of (indent, comment)
         for l in rest:
             if not l.strip():
+                continue
+            if l.strip() == "--- locked":   # the moderators closed it
+                locked = True
                 continue
             m = COMMENT.match(l)
             if not m:
@@ -110,7 +113,7 @@ def build_forum():
             (stack[-1][1]["replies"] if stack else roots).append(c)
             stack.append((ind, c))
         threads.append({"id": f"t{n:03}", "c": comm, "by": by, "votes": to_int(votes, where), "age": age,
-                        "title": title, "body": paragraphs(text), "comments": roots})
+                        "title": title, "body": paragraphs(text), "comments": roots, **({"locked": True} if locked else {})})
     return {"_note": "Made by tools/build_text.py from data/forum.txt. Edit the .txt file, then re-run the script.",
             "communities": communities, "threads": threads}
 

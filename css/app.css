@@ -396,6 +396,8 @@ legend { font: 700 12px var(--type); text-transform: uppercase; letter-spacing: 
 .tf-who { display: flex; align-items: center; gap: 8px; margin: 8px 0 2px; font: 14px var(--type); }
 .tf-who small { display: block; font-size: 12px; opacity: .7; }
 .thread-full h1 { font: 700 26px/1.15 var(--display); margin: 8px 0; }
+.tf-lock { display: flex; align-items: center; gap: 8px; margin: 10px 0 0; padding: 9px 12px; border: 1px dashed rgba(233,220,192,.45); border-radius: 2px; font: 13px/1.4 var(--type); color: #eadfc6; background: rgba(12,10,8,.62); }
+.tf-lock svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; }
 .tf-body p { font: 15px/1.55 var(--type); margin: 0 0 10px; }
 .cmt-count { font: italic 900 20px var(--display); margin: 22px 0 2px; color: var(--paper); text-shadow: 1.5px 1.5px 0 var(--psy1), 3px 3px 0 var(--psy3); }
 

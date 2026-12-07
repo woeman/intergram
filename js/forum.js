@@ -234,6 +234,7 @@ function threadHTML(t) {
         ${t.body ? `<div class="tf-body">${t.body.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
       </div>
     </article>
+    ${t.locked ? `<p class="tf-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>${tr('Locked by the moderators. You can still have your say, but nobody official is listening.')}</p>` : ''}
     ${talkHTML(t.id, { by: t.by, base: t.comments, foldAll: true,
       note: tr('Tap a name, or the line beside a comment, to fold it and its replies away. Tap again to open it.'),
       empty: t.mine ? tr('Your thread is out there. The locals usually turn up within a minute or so.') : '' })}`;
