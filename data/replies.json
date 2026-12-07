@@ -3292,27 +3292,35 @@
     "Gravewell sees huge potential in {word}. Mostly the bits we can sell.",
     "Appreciate the candour, {you}. We're already modelling how to spin off your optimism into a high-yield debt vehicle.",
     "Fascinating point about {word}. Our analysts are checking whether it has any heritage assets we can quietly monetise.",
-    "Strong perspective, {you}. Would you consider selling us your family's weekend moon so we can optimise the parking?"
+    "Strong perspective, {you}. Would you consider selling us your family's weekend moon so we can optimise the parking?",
+    "Delightful engagement, {you}. We're already checking whether your hometown has a charming old bakery we can turn into a subscription portal.",
+    "You make a compelling case for {word}, {you}. Have you considered leasing the rights to it back from a holding company?",
+    "Sharp eye, {you}. Always refreshing to spot someone who understands that sentiment is just unpriced margin."
    ],
    "back": [
     "Let's take this offline. Offline is where we do the restructuring.",
     "Circling back to say: we've bought your previous comment.",
     "Lovely follow-up, {you}. I've had legal draft a non-binding napkin just in case.",
-    "You bring great energy to this thread. We've billed your employer for the exposure."
+    "You bring great energy to this thread. We've billed your employer for the exposure.",
+    "Back for round two, {you}? I admire persistence, we've quietly added a 4% retainer fee to this conversation.",
+    "Appreciate the nuance, {you}. I'll mention your comment during tomorrow's ribbon-cutting for our newly acquired park bench."
    ],
    "argue": [
     "{them}, with respect, I've unlocked more value from a family moon than you've created in your whole career.",
     "{them} confuses \"growth\" with \"noise\". We've let people go for less.",
     "{them}, I'll see you in my car park. Entry is 40 cr.",
-    "{them}, please don't lecture me on stewardship until you've successfully streamlined thirty-one beloved moons into a single spreadsheet."
+    "{them}, please don't lecture me on stewardship until you've successfully streamlined thirty-one beloved moons into a single spreadsheet.",
+    "{them}, kindly refrain from moralising until you've successfully turned a quaint village pond into a tiered seating opportunity."
    ],
    "ask": [
     "Great question. The answer is leverage. It's always leverage.",
-    "Simple answer, {you}: we trim the sentimental bits and lease the rest back at market rates."
+    "Simple answer, {you}: we trim the sentimental bits and lease the rest back at market rates.",
+    "Straightforward answer, {you}: simplify the menu, remove the chairs, and call the result \"heritage-lite\"."
    ],
    "bye": [
     "Stepping away to lead a fireside chat. The fire is a former competitor.",
-    "Off to close a deeply respectful hostile takeover. Do stay in touch, {you}."
+    "Off to close a deeply respectful hostile takeover. Do stay in touch, {you}.",
+    "Stepping away to inspect a lovely family orchard we're converting into a toll road. Cheerio, {you}."
    ]
   },
   "@dax.vell": {
@@ -3324,23 +3332,31 @@
     "{word}? We passed on {word} in seed. Biggest regret of my week.",
     "Massive energy in this comment brotha!! Keep bringing that Ivory Spire mindset to the feed, {you}!",
     "Brotha, {word} is pure deal flow!! That's why winners win and everyone else takes the monorail!",
-    "Love this take, {you}!! Let's grab a sparkling brine sometime and talk synergy until our scales dry out!"
+    "Love this take, {you}!! Let's grab a sparkling brine sometime and talk synergy until our scales dry out!",
+    "Pure high-octane thinking right here brotha!! Glad to have you in my network, {you}!!",
+    "Brotha, {word} is literally the exact secret sauce we talked about at Ivory Spire!! Keep crushing it, {you}!!",
+    "Massive respect for this comment, {you}!! If you ever need a spare puffer vest for a board meeting, I've got six!!"
    ],
    "back": [
     "Appreciate you. Sending a calendar invite for coffee. The coffee is in 2031.",
     "Still firing on all cylinders, {you}!! I respect a closer who replies twice!!",
-    "You've got serious principal potential, {you}. Ever thought about wearing a puffer vest indoors?"
+    "You've got serious principal potential, {you}. Ever thought about wearing a puffer vest indoors?",
+    "Twice in one thread, {you}?! That's the kind of relentless follow-through that gets you upgraded to a windowless corner suite!!",
+    "Loving the momentum, {you}!! Let's sync over an overpriced sea-bean sometime!!"
    ],
    "argue": [
     "{them}, I went to the Ivory Spire Academy. Did you? Didn't think so.",
-    "{them}, with all due respect brotha, did you graduate super summa cum laude from Ivory Spire? Didn't think so!"
+    "{them}, with all due respect brotha, did you graduate super summa cum laude from Ivory Spire? Didn't think so!",
+    "{them}, brotha, that take has zero altitude, sounds like someone who's never closed a deal from a damp canoe!"
    ],
    "ask": [
     "Ex-consultant here. The answer is a matrix. Two by two. You're in the bottom left.",
-    "Easy one, {you}: wake up early, shed the dead weight, and close before lunch!!"
+    "Easy one, {you}: wake up early, shed the dead weight, and close before lunch!!",
+    "Easy call, {you}: ignore the naysayers, iron your collar, and sprint straight past Baggage Belt Four!!"
    ],
    "bye": [
-    "Gotta bounce to a closing dinner on Tarn Major, {you}!! Keep smiling with all three mouths!!"
+    "Gotta bounce to a closing dinner on Tarn Major, {you}!! Keep smiling with all three mouths!!",
+    "Gotta dash to a Tarn Major closing breakfast, {you}!! Keep those three mouths smiling!!"
    ]
   },
   "@kael.intern": {
@@ -3356,25 +3372,33 @@
     "Mr Marrow says I'm not allowed to agree with you. I agree with you.",
     "Thank you so much for commenting, {you}!! I'm printing this out to show Mr Marrow if he lets me near his desk today!",
     "I really admire how you used the word {word}, {you}! I'm still learning the advanced vocabulary in my third unpaid year!",
-    "Sorry to bother you, {you}, your comment is so insightful! Please let me know if you need any coffee or binder clips!"
+    "Sorry to bother you, {you}, your comment is so insightful! Please let me know if you need any coffee or binder clips!",
+    "Oh thank you for replying, {you}!! I'm saving a screenshot of this in case anyone ever asks if I have a network!!",
+    "I love how clearly you explained {word}, {you}! I wrote it down on the back of my unpaid-intern bus pass!",
+    "Sorry to take up space in your feed, {you}, your comment is genuinely inspiring! Can I fetch you a stapler?"
    ],
    "back": [
     "Thank you for replying to me!! Nobody replies to me!! This is my best day at Gravewell!!",
     "My name's Kael by the way. Not Karl. Thanks for asking. (Nobody asks.)",
     "Oh wow, you replied to me again, {you}!! This is the nicest thing that's happened to me since I found a spare chair!",
-    "Thank you for your patience with me, {you}! I'm taking notes on the back of a receipt!"
+    "Thank you for your patience with me, {you}! I'm taking notes on the back of a receipt!",
+    "You came back to answer me, {you}?! Honestly this beats the day I found a working blue pen under the sofa!",
+    "Thank you for being so polite to a third-year intern, {you}! I'm learning so much just from your punctuation!"
    ],
    "argue": [
     "{them}, sorry, I don't mean to argue, I'm only an intern, but I think you're wrong, sorry, please don't tell Ulric.",
-    "I'm really sorry to disagree, {them}, and I'm probably wrong, but I think there might be a small typo in your point!"
+    "I'm really sorry to disagree, {them}, and I'm probably wrong, but I think there might be a small typo in your point!",
+    "I'm terribly sorry to chime in, {them}, and I'm definitely not senior enough to say this, but I think your math might be slightly off!"
    ],
    "ask": [
     "I don't know, but I'll stay late and find out. I always stay late. I live here now.",
-    "Great question, {you}! I'm not officially allowed to answer questions yet, so I'll ask Mr Marrow's assistant's plant!"
+    "Great question, {you}! I'm not officially allowed to answer questions yet, so I'll ask Mr Marrow's assistant's plant!",
+    "Great question, {you}! I'm not cleared to answer policy queries yet, so I'll whisper it to the office ficus and report back!"
    ],
    "bye": [
     "Got to go, my manager needs his coffee warmed up by hand. My hand.",
-    "I have to run back to the photocopier before the toner cools down! Thank you again, {you}!!"
+    "I have to run back to the photocopier before the toner cools down! Thank you again, {you}!!",
+    "Better run before Mr Marrow notices I stepped away from the bonsai mister! Have a lovely afternoon, {you}!!"
    ]
   },
   "@nyxa": {
@@ -3390,27 +3414,35 @@
     "{word}. Cute. I ate a company called that.",
     "Sharp point, {you}. Keep talking like that and I might recruit you, and then absorb your entire department.",
     "Most people misunderstand {word}. That's why they're middle management and I'm on the cover of Predator Quarterly.",
-    "I appreciate ambition when I see it, {you}. Send me your CV, preferably printed on something crisp."
+    "I appreciate ambition when I see it, {you}. Send me your CV, preferably printed on something crisp.",
+    "Crisp observation, {you}. You write like someone who skips the cheese board and goes straight for the term sheet.",
+    "{word} is where timid competitors hesitate, {you}, and where Devour.co quietly takes the whole table.",
+    "Good instincts, {you}. Keep sharpening those edges and I may invite you to our next \"friendly\" lunch."
    ],
    "back": [
     "Hustle noted. Hustle harder.",
     "I've noted your reply. I've also noted where you live.",
     "You don't back down easily, {you}. I respect that. It makes the eventual merger much more satisfying.",
-    "Still here, {you}? Good. Persistence is the second-best trait in a future subsidiary."
+    "Still here, {you}? Good. Persistence is the second-best trait in a future subsidiary.",
+    "Returning with a sharper counter-point, {you}? I enjoy a conversation that doesn't fold on the first crease.",
+    "Still standing, {you}? Impressive. Most people excuse themselves to check their calendars by now."
    ],
    "argue": [
     "{them}, I've eaten bigger than you for breakfast. Literally. I'm a praying mantis.",
     "{them} sleeps eight hours. Couldn't be me. I sleep in my shoes.",
     "{them}, I've eaten bigger CEOs than you for lunch. Literally. It's on my calendar.",
-    "{them}, your leadership philosophy is soft, sentimental, and frankly looks like it takes a forty-five-minute lunch break."
+    "{them}, your leadership philosophy is soft, sentimental, and frankly looks like it takes a forty-five-minute lunch break.",
+    "{them}, your strategy reads like a lukewarm herbal tea, comforting, beige, and about ten minutes away from acquisition."
    ],
    "ask": [
     "The answer is in my book, \"Eat What You Kill\". Chapter one is just me, staring.",
-    "The answer is ruthless focus, {you}. If it doesn't grow the margin, chew through it and move on."
+    "The answer is ruthless focus, {you}. If it doesn't grow the margin, chew through it and move on.",
+    "Simple, {you}: move before sunrise, keep your creases razor-sharp, and never linger for dessert."
    ],
    "bye": [
     "Off to a 4 am board meeting. The board is afraid of me. As it should be.",
-    "Leaving this thread to acquire a rival before 4pm. Stay hungry, {you}."
+    "Leaving this thread to acquire a rival before 4pm. Stay hungry, {you}.",
+    "Excusing myself to fold a rival's regional office into our Q4 plan. Stay alert, {you}."
    ]
   },
   "@queen.sabline": {
@@ -3424,24 +3456,32 @@
     "{word}. My drones would never. They're on a leaf contract now.",
     "Refreshing to see someone else awake and contributing, {you}. Most of my 40,000 children are still \"resting\" until 5am.",
     "You raise a solid point about {word}, {you}. I'll mention it during tomorrow's 3:15am hive briefing.",
-    "Thank you for the support, {you}. It's lonely at the top of a honeycomb when everyone wants a four-day week."
+    "Thank you for the support, {you}. It's lonely at the top of a honeycomb when everyone wants a four-day week.",
+    "Good to see another early riser engaging properly, {you}. Most of the hive doesn't even buzz until 4:30am these days.",
+    "Sensible point about {word}, {you}. I'll read it aloud during tomorrow's 3:10am vocal warm-up.",
+    "Thank you for the encouragement, {you}. Running forty thousand strong-willed children takes steel nerves and a sturdy baton."
    ],
    "back": [
     "My children have asked me to reply again. I do whatever my children want. Within reason. My reason.",
     "Appreciate your dedication to this thread, {you}. Have you considered applying to The Nest? We're short on loyalty.",
-    "Still typing at this hour, {you}? That's the exact work ethic I tried to instil in Local 40,000."
+    "Still typing at this hour, {you}? That's the exact work ethic I tried to instil in Local 40,000.",
+    "Appreciate your stamina in this thread, {you}. Have you ever considered managing a honeycomb break room?",
+    "Another thoughtful note, {you}, far more constructive than the union leaflets slipped under my door this morning."
    ],
    "argue": [
     "{them}, I have 40,000 kids and they all behave better than you.",
     "{them}, my throne room. 5am. Before 5:01.",
-    "{them}, until you've raised forty thousand direct reports and watched them unionise over Fridays, keep your advice to yourself."
+    "{them}, until you've raised forty thousand direct reports and watched them unionise over Fridays, keep your advice to yourself.",
+    "{them}, try coordinating four hundred baritones at 4:15am before lecturing me on leadership discipline."
    ],
    "ask": [
     "Ask one of my children. Any of them. They're all trained to say \"yes, Mother\".",
-    "Quite simple, {you}: set your alarm for 3am, polish your own wax, and never sign a leaf without reading the back."
+    "Quite simple, {you}: set your alarm for 3am, polish your own wax, and never sign a leaf without reading the back.",
+    "Quite clear, {you}: wake before the milkman, keep your posture upright, and never trust an ergonomic backrest."
    ],
    "bye": [
-    "Returning to the brood chamber to supervise the afternoon shift. Keep buzzing, {you}."
+    "Returning to the brood chamber to supervise the afternoon shift. Keep buzzing, {you}.",
+    "Off to inspect the eastern wax cells before the afternoon shift clocks off early. Carry on, {you}."
    ]
   },
   "@pim.talent": {
@@ -3453,23 +3493,31 @@
     "Such a growth mindset! 🌱 We'd grow you. In a jar. Under a light.",
     "Love this energy, {you}!! Always thrilled to see bright minds engaging right here on the feed!",
     "What a wonderful point about {word}, {you}! That's the exact curiosity we look for in our next two billion graduates!",
-    "Thanks for dropping by, {you}! Have you checked out our open roles at Countless & Co. yet? Your desk is waiting!"
+    "Thanks for dropping by, {you}! Have you checked out our open roles at Countless & Co. yet? Your desk is waiting!",
+    "Oh what a sunshine-bright comment, {you}!! 🌱 You've got \"future chartered colleague\" written all over your profile!",
+    "Adore your framing of {word}, {you}! 🌱 That's the exact spark we celebrate during Graduate Welcome Week!",
+    "Thanks for joining the conversation, {you}! 🌱 Don't forget our application portal is open 24/7 (and slightly sage-green today)!"
    ],
    "back": [
     "Following up on my last comment! 🌱 And the one before. And all of them, forever.",
     "So glad we're still chatting, {you}! I've gone ahead and started an application draft for you just in case!",
-    "You're such a natural communicator, {you}! The hive is going to adore you!"
+    "You're such a natural communicator, {you}! The hive is going to adore you!",
+    "You're back!! 🌱 Honestly, {you}, your responsiveness score just hit the top 0.01% of our intake!",
+    "Loving this warm dialogue, {you}! 🌱 I've already picked out a lovely sharpened pencil for your future desk!"
    ],
    "argue": [
     "{them}, let's keep it positive! 🌱 Or I'll put you on a talent pipeline. You won't like the pipe.",
-    "Hi {them}! Let's keep the tone constructive, every perspective has a place in our assessment centre!"
+    "Hi {them}! Let's keep the tone constructive, every perspective has a place in our assessment centre!",
+    "Hi {them}! 🌱 Let's keep our feedback cosy and collaborative, every viewpoint deserves a neat folder!"
    ],
    "ask": [
     "Great question! 🌱 I'll connect you with the right team. The right team is all of us. We're one team.",
-    "Brilliant question, {you}! The short answer is: yes, you keep your name, mostly, and the induction snacks are marvellous!"
+    "Brilliant question, {you}! The short answer is: yes, you keep your name, mostly, and the induction snacks are marvellous!",
+    "Marvellous question, {you}! 🌱 Yes, the induction biscuits are complimentary, and yes, you'll love matching socks!"
    ],
    "bye": [
-    "Hopping off to welcome another forty thousand graduates! Don't forget to hit submit, {you}!"
+    "Hopping off to welcome another forty thousand graduates! Don't forget to hit submit, {you}!",
+    "Skipping off to greet another ten thousand bright-eyed graduates! 🌱 Keep blooming, {you}!"
    ]
   },
   "@we.ledger9": {
@@ -3481,23 +3529,31 @@
     "Thank you for your input. It has been entered into the ledger. The ledger is us.",
     "Thank you, {you}. All five billion of us read your comment simultaneously and formed one warm, identical appreciation.",
     "We strongly agree with your point on {word}. Every single one of us nodded at the exact same millisecond.",
-    "We value your input, {you}. We have logged it in our shared ledger under \"pleasant interactions\"."
+    "We value your input, {you}. We have logged it in our shared ledger under \"pleasant interactions\".",
+    "Thank you, {you}. All five billion of us read your comment at once and experienced a warm, synchronised nod.",
+    "Your perspective on {word} is mathematically sound, {you}. We have filed it under \"approved discourse\".",
+    "We appreciate your clarity, {you}. Not a single one of our five billion eyebrows twitched in disagreement."
    ],
    "back": [
     "We have reviewed your reply. Our opinion is unchanged. We only have one opinion.",
     "We are delighted you replied again, {you}. We took a quick vote and it was five billion to zero in your favour.",
-    "We appreciate the follow-up, {you}. We are all wearing the exact same polite smile right now."
+    "We appreciate the follow-up, {you}. We are all wearing the exact same polite smile right now.",
+    "Delighted to see your follow-up, {you}. We voted five billion to zero to endorse your tone.",
+    "Thank you for continuing the dialogue, {you}. We are all sipping identical lukewarm mugs of tea in your honour."
    ],
    "argue": [
     "{them}, we have counted your arguments. There are zero. We have checked five thousand times.",
-    "{them}, we have audited your statement across five billion desks and our unified opinion is that you are incorrect."
+    "{them}, we have audited your statement across five billion desks and our unified opinion is that you are incorrect.",
+    "{them}, we checked your claim across five billion calculators and reached one calm, unanimous conclusion: no."
    ],
    "ask": [
     "We will need to form a working group. We are already a working group. Please hold.",
-    "We can confirm the answer is yes, {you}. We checked before you finished typing."
+    "We can confirm the answer is yes, {you}. We checked before you finished typing.",
+    "We can confirm the answer is 4.2%, {you}. We reconciled it while you were reaching for the question mark."
    ],
    "bye": [
-    "We must return to reconciling Sector Nine. All five billion of us wish you a compliant afternoon, {you}."
+    "We must return to reconciling Sector Nine. All five billion of us wish you a compliant afternoon, {you}.",
+    "Returning to our evening waltz practice and Q3 reconciliation. Five billion warm regards, {you}."
    ]
   },
   "@tobble.gleam": {
@@ -3514,26 +3570,34 @@
     "{word}!! I've added it to my gratitude journal!! Page 4,000!!",
     "Oh wow, thank you for commenting, {you}!! It's such an honour to connect with fellow professionals!!",
     "I LOVE what you said about {word}, {you}!! Halcyon-Vex actually makes a wonderful version of that!!",
-    "What a thoughtful note, {you}!! I'm practically glowing at my cubicle right now!!"
+    "What a thoughtful note, {you}!! I'm practically glowing at my cubicle right now!!",
+    "Oh gosh, thank you for taking the time to comment, {you}!! My bell is positively glowing right now!! 💙",
+    "Such a wonderful point about {word}, {you}!! Halcyon-Vex actually covers that in Module Four of our Synergy Handbook!! 💙",
+    "Always an absolute privilege chatting with thoughtful professionals like you, {you}!! 💙"
    ],
    "back": [
     "Thanks for engaging!! Tagging my manager, my manager's manager, and Halcyon-Vex!!",
     "Tagging Brevin because he'll see this again on Monday!!",
     "You replied again!! Thank you, {you}, this is easily the highlight of my fortieth rotation!!",
-    "So grateful for your kindness, {you}!! Sending warm Vexer synergy your way!!"
+    "So grateful for your kindness, {you}!! Sending warm Vexer synergy your way!!",
+    "You replied a second time!! Thank you, {you}, I'm going to water the foyer fern extra carefully tomorrow in celebration!! 💙",
+    "Your warmth really brightens Floor Nine, {you}!! Sending heaps of compliant joy your way!! 💙"
    ],
    "argue": [
     "{them}, I don't think Halcyon-Vex leadership would want us to speak like that. I've reported us both.",
     "{them}, please don't be negative near Halcyon-Vex!! It can hear you!!",
-    "Oh dear, {them}, I really think we should give management the benefit of the doubt here!! They work so hard!!"
+    "Oh dear, {them}, I really think we should give management the benefit of the doubt here!! They work so hard!!",
+    "Oh dear, {them}, I'm sure there's a lovely, well-intentioned policy reason behind it if we just check the memo!! 💙"
    ],
    "ask": [
     "Great question!! I'll escalate it!! I'll escalate it all the way to the top!! The top is a vending machine!!",
-    "Great question, {you}!! Let me check the official Halcyon-Vex handbook so I make sure my opinion matches theirs!!"
+    "Great question, {you}!! Let me check the official Halcyon-Vex handbook so I make sure my opinion matches theirs!!",
+    "Super question, {you}!! I'll check the official lanyard guide right away so I give you the exact approved answer!! 💙"
    ],
    "bye": [
     "Logging off for the day!! (I'm not logging off. I never log off. Halcyon-Vex is my family.)",
-    "Off to polish my desk badge before the 4pm anthem!! Lovely chatting, {you}!!"
+    "Off to polish my desk badge before the 4pm anthem!! Lovely chatting, {you}!!",
+    "Popping off to dust my commemorative enamel paperclip box!! Wonderful chatting, {you}!! 💙"
    ]
   },
   "@quentin.spool": {
@@ -3546,24 +3610,32 @@
     "This comment is up 14% since I started reading it. 📈",
     "Elite mindset, {you} Most people scroll past value; you stopped and compounded on it.",
     "{word} is the ultimate asymmetric play, {you}. I've been saying this since I first glued myself to this rock.",
-    "Solid take, {you} Drop a follow if you're ready to stop chasing benchmarks and start outlasting them."
+    "Solid take, {you} Drop a follow if you're ready to stop chasing benchmarks and start outlasting them.",
+    "Rock-solid perspective, {you} 📊 You think like someone who stays anchored while the retail crowd splashes about.",
+    "{word} is classic long-horizon value, {you}. Most investors get distracted; legends calcify and hold.",
+    "Sharp read, {you} 📊 Follow along if you prefer three-century compounding over noisy weekly headlines."
    ],
    "back": [
     "📊 2/40.",
     "You get it, {you}. That's two replies, your engagement is already compounding faster than the Mire Belt index.",
-    "Keep showing up like this, {you} Consistency beats movement every single century."
+    "Keep showing up like this, {you} Consistency beats movement every single century.",
+    "Back on the ledge, {you}? That's the kind of steady cadence that beats every harbour benchmark 📊",
+    "Respect the follow-up, {you}. Zero drift, pure fundamentals."
    ],
    "argue": [
     "{them}, your returns would embarrass a savings jar.",
     "{them}, I'm wrong more often than you and I'm still more confident.",
-    "{them}, you're thinking in quarters while I'm thinking in geological epochs. Zoom out, friend."
+    "{them}, you're thinking in quarters while I'm thinking in geological epochs. Zoom out, friend.",
+    "{them}, you're chasing shiny ripples while I'm literally the official high-tide measuring mark for the rowing club."
    ],
    "ask": [
     "Depends on your risk appetite. Mine is enormous. I've eaten a whole risk.",
-    "Easy answer, {you}: attach to a solid asset, ignore the tide, and never let go"
+    "Easy answer, {you}: attach to a solid asset, ignore the tide, and never let go",
+    "Simple formula, {you}: pick durable granite, keep overheads near zero, and let the current deliver lunch 📊"
    ],
    "bye": [
-    "Stepping away to stare at a moving average until dusk. Stay attached, {you}"
+    "Stepping away to stare at a moving average until dusk. Stay attached, {you}",
+    "Returning to watch the afternoon swell roll past my tie. Stay grounded, {you} 📊"
    ]
   },
   "@seraph.prism": {
@@ -3577,24 +3649,32 @@
     "Tabby, did you write this? It's good.",
     "Your words just refracted cleanly through my third facet, {you}. You are no longer observing the trajectory, you are it.",
     "{word} is merely light waiting for a sharper angle, {you}. Sit with that until Q3.",
-    "I sense rare luminescence in your comment, {you}. Do not let legacy thinkers dim your wattage."
+    "I sense rare luminescence in your comment, {you}. Do not let legacy thinkers dim your wattage.",
+    "Your comment just split cleanly into seven luminous wavelengths, {you}. Rare clarity on a dim feed.",
+    "Do not merely discuss {word}, {you}, refract it until the room warms by fourteen degrees.",
+    "I perceive genuine brilliance in your phrasing, {you}. Never let flat-calendar thinkers dull your facets."
    ],
    "back": [
     "Thank you for showing up. Showing up is 90% of greatness. The other 10% is me.",
     "You return to the beam, {you}. That tells me your frequency is ready for activation.",
-    "Every reply is a prism turning slightly to the left, {you}. I see you."
+    "Every reply is a prism turning slightly to the left, {you}. I see you.",
+    "You step back into the spotlight, {you}. Clearly your trajectory is accelerating past Row B.",
+    "Another resonant signal, {you}. My third facet is humming softly in acknowledgement."
    ],
    "argue": [
     "{them} has a CV. I have a trajectory. Draw your own conclusions.",
     "{them}, if you're tired, you're simply not glowing hard enough.",
-    "{them}, you are still arguing inside the box while I have dissolved the box into pure wavelength."
+    "{them}, you are still arguing inside the box while I have dissolved the box into pure wavelength.",
+    "{them}, you are clinging to legacy shadows while I am illuminating the entire ballroom without a mirror ball."
    ],
    "ask": [
     "The answer isn't out there. It's in here. In my keynote. Tickets from 400 cr.",
-    "Do not ask for answers, {you}, ask why the question was cast in such a flat shadow."
+    "Do not ask for answers, {you}, ask why the question was cast in such a flat shadow.",
+    "Answers are for people who still check wall clocks, {you}, arrive at resonance and the truth appears."
    ],
    "bye": [
-    "Returning to my white void to hum at a higher register. Stay luminous, {you}."
+    "Returning to my white void to hum at a higher register. Stay luminous, {you}.",
+    "Floating back to my studio void to align my spectrum. Stay radiant, {you}."
    ]
   },
   "@coach.saffi": {
@@ -3608,24 +3688,32 @@
     "What's your \"why\", {you}? Take your time. Take four breaths.",
     "Pause and notice how brave it was to share that, {you} Take a deep breath before you check your margins.",
     "When you mention {word}, {you}, what is your nervous system really invoicing for? Let's sit with that.",
-    "Beautiful vulnerability here, {you} This is the exact breakthrough my C-suite clients pay 4,000 cr an hour to avoid."
+    "Beautiful vulnerability here, {you} This is the exact breakthrough my C-suite clients pay 4,000 cr an hour to avoid.",
+    "Take a slow breath and honour how grounded that insight was, {you} 🌿 True leadership starts with quiet honesty.",
+    "Notice what comes up in your shoulders when you say {word}, {you}. That's where your next breakthrough lives.",
+    "So much tender executive poise in this comment, {you} 🌿 My retreat workbook literally has a chapter on this!"
    ],
    "back": [
     "Let's unpack that. I charge for unpacking.",
     "I'm holding space for your follow-up, {you} Notice how much calmer your pipeline feels already.",
-    "Thank you for leaning into the discomfort, {you}. My calendar has one breathwork slot left on Thursday."
+    "Thank you for leaning into the discomfort, {you}. My calendar has one breathwork slot left on Thursday.",
+    "Thank you for staying present in the dialogue, {you} 🌿 Your trust architecture is visibly strengthening.",
+    "I'm holding warm, billable space for your follow-up, {you} 🌿 Breathe into the margin."
    ],
    "argue": [
     "{them}, it sounds like you have a lot of feelings. That'll be one session. Or forty.",
     "{them}, I'm holding space for you. I'm also holding my breath.",
-    "{them}, I'm hearing a lot of unexamined tension in your tone. Have you tried exhaling your ego?"
+    "{them}, I'm hearing a lot of unexamined tension in your tone. Have you tried exhaling your ego?",
+    "{them}, I'm sensing a lot of ungrounded urgency in your comment, perhaps try a gentle two-metre trust fall?"
    ],
    "ask": [
     "Before I answer, how does the question make you feel? That'll be 90 credits.",
-    "The answer is already inside you, {you}, and conveniently, it's also in my three-day executive retreat workbook"
+    "The answer is already inside you, {you}, and conveniently, it's also in my three-day executive retreat workbook",
+    "Trust your inner compass, {you}, and if it points toward adding a zero to your day rate, honour that feeling 🌿"
    ],
    "bye": [
-    "Stepping away for twenty minutes of silent floating. Protect your peace and your retainer, {you}"
+    "Stepping away for twenty minutes of silent floating. Protect your peace and your retainer, {you}",
+    "Drifting off for fifteen minutes of mindful floating before my 4pm keynote. Stay centred, {you} 🌿"
    ]
   },
   "@zib.founds": {
@@ -3639,24 +3727,32 @@
     "We'd rebuild {word} over a weekend! 🚀",
     "Thanks for the feedback, {you}!! Honestly, building in public is messy, so hearing from real people keeps me going!",
     "Wait, {word} is actually a brilliant pivot idea, {you}!! Mind if I name start-up number thirteen after it?!",
-    "Appreciate you stopping by, {you}! I'm reading this from my sleeping bag behind the office microwave!"
+    "Appreciate you stopping by, {you}! I'm reading this from my sleeping bag behind the office microwave!",
+    "Whoa, thanks for jumping in, {you}!! Honestly getting real user comments feels better than a seed round!!",
+    "Hang on, {word} could totally be the hook for start-up fourteen, {you}!! Mind if I pitch it to a passing gull?!",
+    "Appreciate the good vibes, {you}! Typing this from a folding card table on Gorrowmere High Street!"
    ],
    "back": [
     "Pivoting my reply. It's now a subscription.",
     "Two replies from {you}, I'm officially counting this as organic user retention in my seed deck!!",
-    "You're a legend, {you}! If this next venture exits, you're getting a branded tote bag!"
+    "You're a legend, {you}! If this next venture exits, you're getting a branded tote bag!",
+    "Two replies from {you}?! Putting \"repeat community engagement\" straight onto slide three of my deck!!",
+    "You're an absolute star, {you}! Next time I run a Saturday promenade tour, your ticket's on the house!!"
    ],
    "argue": [
     "{them} has never failed at anything because they've never tried anything. I've failed at everything. Advantage me.",
     "{them}, we move fast and you move like Augustus.",
-    "{them}, failing eleven times in public takes way more courage than criticising from the sidelines, just saying!"
+    "{them}, failing eleven times in public takes way more courage than criticising from the sidelines, just saying!",
+    "{them}, easy to critique from a comfy desk, try pitching fourteen ventures in public with a borrowed megaphone!"
    ],
    "ask": [
     "Great question. I'll build a company to answer it. It'll fold in six months, but it'll answer it.",
-    "Great question, {you}! Right now our revenue model is \"vibes plus optimism\", but version two will have a checkout button!"
+    "Great question, {you}! Right now our revenue model is \"vibes plus optimism\", but version two will have a checkout button!",
+    "Great question, {you}! Right now our business model is \"collect 110 cr in a bucket and see what happens\", very agile!"
    ],
    "bye": [
-    "Gotta go pitch a passing investor in the stairwell! Thanks for believing in the journey, {you}!!"
+    "Gotta go pitch a passing investor in the stairwell! Thanks for believing in the journey, {you}!!",
+    "Gotta chase a harbour gull that just flew off with my last business card! Cheers, {you}!!"
    ]
   },
   "@argus.recruits": {
@@ -3670,24 +3766,32 @@
     "Strong comment. Are you happy in your current role? (Please don't tell the hen.)",
     "Hi {you}! I just read your comment with all forty eyes and your profile is a 100% match for a stealth role!",
     "Love your take on {word}, {you}! My client is urgently hiring someone with that exact vibe, free for a quick 5-minute call?",
-    "Incredible insight, {you}! I've already sent you four calendar invites for tomorrow morning just to save time!"
+    "Incredible insight, {you}! I've already sent you four calendar invites for tomorrow morning just to save time!",
+    "Hi {you}! 👀 All forty of my eyes just lit up reading your comment, you'd be a dream fit for a stealth role!",
+    "Brilliant take on {word}, {you}! 👀 I have a hiring manager on Tarn Major who needs that exact energy by Tuesday!",
+    "Love your profile AND your comment, {you}! 👀 Shall I pencil you in for a quick 5-minute sync at 7:15am?"
    ],
    "back": [
     "Following up on my last message. And my one before that. I'm looking at you right now. With all of them.",
     "So glad you replied, {you}! That responsiveness tells me you're ready for a lateral move with slightly more stairs!",
-    "You're a total rockstar, {you}! Let's jump on a quick sync before another scallop spots you!"
+    "You're a total rockstar, {you}! Let's jump on a quick sync before another scallop spots you!",
+    "Such crisp turnaround time, {you}! 👀 That's the exact responsiveness my clients love to see!",
+    "You're a total unicorn, {you}! 👀 Let me float three urgent job specs to the top of your inbox right now!"
    ],
    "argue": [
     "{them}, I recruited you once. Do you remember? I do. I remember everyone. I have a lot of eyes.",
     "{them}, stay out of my pipeline.",
-    "{them}, I have forty eyes on the market and I can assure you my candidate pipeline is twice as wide as yours!"
+    "{them}, I have forty eyes on the market and I can assure you my candidate pipeline is twice as wide as yours!",
+    "{them}, I am literally scanning forty profiles right now and I can assure you my market insight is thirty-eight eyes wider than yours! 👀"
    ],
    "ask": [
     "Great question! Let's set up a call. And another. And then a seventh-round interview.",
-    "Great question, {you}! Salary is competitive (we'll tell you after round six) and the office has lovely fluorescent lighting!"
+    "Great question, {you}! Salary is competitive (we'll tell you after round six) and the office has lovely fluorescent lighting!",
+    "Great question, {you}! 👀 The office has great fluorescent lighting, a sturdy kettle, and we'll reveal the salary in round seven!"
    ],
    "bye": [
-    "Off to blink at six hundred more profiles, {you}! I'll float back to the top of your inbox on Monday!"
+    "Off to blink at six hundred more profiles, {you}! I'll float back to the top of your inbox on Monday!",
+    "Off to rest eyes 38 and 39 before the 5pm sourcing rush! Chat soon, {you}! 👀"
    ]
   },
   "@people.at.devour": {
@@ -3699,23 +3803,31 @@
     "Love this. Adding it to our culture deck. Our culture deck is one slide. It's Nyxa.",
     "So grateful to have your warm voice in our community, {you}! At Devour.co we love seeing authentic engagement!",
     "Such a thoughtful mention of {word}, {you}! That aligns beautifully with our core value of total belonging (to Nyxa)!",
-    "Thank you for sharing, {you}! Have a complimentary biscuit from our wellness basket, no strings attached!"
+    "Thank you for sharing, {you}! Have a complimentary biscuit from our wellness basket, no strings attached!",
+    "What a heartwarming contribution to our dialogue, {you}! 💛 You bring such genuine belonging to this thread!",
+    "Love how thoughtfully you framed {word}, {you}! 💛 We're all about gentle, inclusive excellence here at Devour.co!",
+    "Thank you for sharing your voice, {you}! 💛 Help yourself to a virtual pastel cupcake from the HR trolley!"
    ],
    "back": [
     "We've noted your feedback. Our feedback box is shaped like Nyxa's mouth.",
     "Always lovely hearing back from you, {you}! Feedback is a gift, and we catalogue every single gift!",
-    "You bring such a nourishing energy to this thread, {you}! Nyxa will be delighted to hear about you!"
+    "You bring such a nourishing energy to this thread, {you}! Nyxa will be delighted to hear about you!",
+    "So lovely to keep this cosy conversation flowing, {you}! 💛 Nyxa adores seeing vibrant community spirit!",
+    "Always a joy hearing back from you, {you}! 💛 Your feedback has been lovingly catalogued!"
    ],
    "argue": [
     "{them}, please be mindful. This is a safe space. Safe for Nyxa.",
-    "{them}, let's keep our dialogue aligned with psychological safety, otherwise HR may need to schedule a cosy chat!"
+    "{them}, let's keep our dialogue aligned with psychological safety, otherwise HR may need to schedule a cosy chat!",
+    "{them}, let's keep our vocabulary lush and respectful, nobody wants an unscheduled cake-and-box chat! 💛"
    ],
    "ask": [
     "Please raise this with your People Partner. That's me. I'm busy. Being Nyxa's.",
-    "What a marvellous question, {you}! Our people policy is simple: everyone belongs here until they're absorbed!"
+    "What a marvellous question, {you}! Our people policy is simple: everyone belongs here until they're absorbed!",
+    "What a sweet question, {you}! 💛 Our culture is simple: warm welcomes, clear expectations, and tidy farewell shuttles!"
    ],
    "bye": [
-    "Popping off to frost a farewell cake for the third floor! Stay wonderful, {you}!"
+    "Popping off to frost a farewell cake for the third floor! Stay wonderful, {you}!",
+    "Skipping off to arrange fourteen miniature chairs in the reception lounge! Stay wonderful, {you}! 💛"
    ]
   },
   "@grakk.unbowed": {
@@ -3730,29 +3842,37 @@
     "My bootcamp would make you unstoppable, {you}. Thursdays. Bring a helmet.",
     "Bold words, {you}! In the Ninth Fleet I would have promoted you to flank commander on the spot.",
     "You understand {word}, {you}, and understanding the terrain is half the siege!",
-    "Good to see a warrior with spine on this feed, {you}. Too many consultants, not enough shields."
+    "Good to see a warrior with spine on this feed, {you}. Too many consultants, not enough shields.",
+    "Firm, clear words, {you}! You'd have kept the bin enclosure spotless on my strata committee!",
+    "Good grasp of {word}, {you}, knowing the board before you move your pawns is half the victory!",
+    "Appreciate a colleague with sturdy posture, {you}. Too much waffle on this feed, not enough oak gavels."
    ],
    "back": [
     "You reply like a warrior, {you}. A small warrior. But a warrior.",
     "I respect that answer. I've stopped sharpening my axe for a moment to say so.",
     "Good. Now run three laps of the arena. Emotionally.",
     "You hold your ground well, {you}. That's the exact posture I teach in my Thursday arena workshop.",
-    "Twice you have answered the horn, {you}! My respect is yours."
+    "Twice you have answered the horn, {you}! My respect is yours.",
+    "You hold the centre line well, {you}. Report to Table Two on Saturday if you fancy a brisk game of chess!",
+    "Twice you've stood your ground, {you}! That earns a bronze commendation in my book."
    ],
    "argue": [
     "{them}, you'd last four seconds in my arena. Three if I'm hungry.",
     "{them}, I have conquered better comments than yours before breakfast.",
     "{them}, my arena. Thursday. I'll referee and also fight you.",
-    "{them}, you speak like someone who has never negotiated a surrender in a freezing asteroid belt."
+    "{them}, you speak like someone who has never negotiated a surrender in a freezing asteroid belt.",
+    "{them}, you argue like someone who leaves unfolded cardboard boxes beside Gate Two and hopes nobody notices."
    ],
    "ask": [
     "Great question. The answer is conquest. It is always conquest.",
     "In the Ninth Fleet we answered questions by attacking them. I'll get back to you.",
-    "Simple, {you}: set clear objectives, bring a sturdy folding chair, and never let the enemy control the whiteboard."
+    "Simple, {you}: set clear objectives, bring a sturdy folding chair, and never let the enemy control the whiteboard.",
+    "Straightforward, {you}: set a ninety-second timer, bring a sturdy gavel, and adjourn promptly while the shortbread is crisp."
    ],
    "bye": [
     "I must go. A middle manager needs conquering.",
-    "Off to polish my ceremonial coaching axe. Fight well this quarter, {you}!"
+    "Off to polish my ceremonial coaching axe. Fight well this quarter, {you}!",
+    "Off to inspect the Mire Belt Towers visitor parking bays. Stay sharp, {you}!"
    ],
    "gawk": [
     "A fight? Without me? I'll bring the arena.",
@@ -3771,29 +3891,37 @@
     "Omg {you}, I was JUST like you before Brenda found me 💖",
     "Omg thank you SO much for commenting, {you}!! You've got total Diamond Yolk energy, babe!!",
     "Obsessed with what you said about {word}, {you}!! That's literally the mindset that built my 400-chick empire!!",
-    "Love connecting with fellow boss-birds, {you}!! Drop me a message if you want to be your own boss (under me)!!"
+    "Love connecting with fellow boss-birds, {you}!! Drop me a message if you want to be your own boss (under me)!!",
+    "Omg obsessed with your energy, {you}!! 💖 You literally radiate Diamond Yolk brilliance, babe!!",
+    "YES to everything you said about {word}, {you}!! 💖 That's the exact spark that turns a hallway into an empire!!",
+    "So thrilled to connect with fellow go-getters, {you}!! 💖 Message me if you're ready to swap beige cubicles for pink blazers!!"
    ],
    "back": [
     "Hun!! So glad you replied!! Is that a yes? 💖",
     "Love that hun 💖 Quick question: are you happy being happy?",
     "Hun, I've sent you a starter kit. It's an egg. You're welcome 💖",
     "Aww you replied again, {you}!! I can totally see you in a pink blazer by Q3, babe!!",
-    "You are SO supportive, {you}!! I've saved a starter kit with your name on it, only 400 cr!!"
+    "You are SO supportive, {you}!! I've saved a starter kit with your name on it, only 400 cr!!",
+    "Aww thanks for replying again, {you}!! 💖 I've already set aside a gleaming starter box with your name on it!!",
+    "You are SO inspiring, {you}!! 💖 Even the wild geese at my studio shoot would applaud this take!!"
    ],
    "argue": [
     "{them}, hun, I'll pray for your pipeline 💖",
     "{them} is just jealous of my downline, hun 💖",
     "{them}, it's not a pyramid, it's a nest. Look it up 💖",
-    "{them}, it's NOT a pyramid, it's a cosy inverted nest and frankly your negativity is bad for my hatchlings!!"
+    "{them}, it's NOT a pyramid, it's a cosy inverted nest and frankly your negativity is bad for my hatchlings!!",
+    "{them}, it's NOT a clunky scheme, it's a warm community nest and your gloominess is ruffling my feathers!! 💖"
    ],
    "ask": [
     "Great question hun!! The answer is in my DMs 💖",
     "Hun, I'll answer that on a quick call!! (it's a 3-hour call) 💖",
-    "Great question, {you}!! You just recruit six friends, they recruit six friends, and boom, total financial feathers!!"
+    "Great question, {you}!! You just recruit six friends, they recruit six friends, and boom, total financial feathers!!",
+    "Super easy, {you}!! 💖 Grab a starter kit, invite six fabulous friends, and watch the oat biscuits roll right in!!"
    ],
    "bye": [
     "Off to a team meeting hun!! (it's my children) 💖",
-    "Gotta dash and pack forty boxes in my lounge room!! Speak soon, {you}!!"
+    "Gotta dash and pack forty boxes in my lounge room!! Speak soon, {you}!!",
+    "Gotta dash and rearrange my hallway abundance pillars before the courier arrives!! Chat soon, {you}!! 💖"
    ],
    "gawk": [
     "Hun, this fight is a great networking opportunity 💖",
@@ -3811,28 +3939,36 @@
     "I've reviewed this comment. I'm happy to represent you, or against you. Both, ideally.",
     "Noted for the record, {you}. A commendably concise submission, rare on this network.",
     "Your remark regarding {word} is well-founded, {you}, though I'd advise against repeating it without counsel present.",
-    "Appreciate the contribution, {you}. Should anyone defame this comment, my chambers are open until midnight."
+    "Appreciate the contribution, {you}. Should anyone defame this comment, my chambers are open until midnight.",
+    "A commendably clear remark, {you}. Refreshing to read a sentence that wouldn't collapse under cross-examination.",
+    "Your view on {word} is well-reasoned, {you}, though do keep a dated copy in case anybody tries to pay you in chutney.",
+    "Noted with appreciation, {you}. Should anyone misquote this comment on a cocktail napkin, my chambers are at your disposal."
    ],
    "back": [
     "Noted. That reply has been entered into the record. The record is my shell.",
     "Excellent. I'll bill you for reading that.",
     "A sturdy rejoinder, {you}. Have you considered sitting the Gorrowmere bar exams?",
-    "Point taken, {you}. I have filed your reply under Exhibit B, purely as a precaution."
+    "Point taken, {you}. I have filed your reply under Exhibit B, purely as a precaution.",
+    "A crisp rejoinder, {you}. You've got the makings of a first-rate tribunal advocate.",
+    "Fairly put, {you}. I have appended your reply to my mental brief without a single red-ink amendment."
    ],
    "argue": [
     "{them}, I represent you. I also represent this argument against you.",
     "{them}, I'd object, but I'd have to pay myself.",
     "{them}, see you in court. Or in a car park. I'm in both on Thursdays.",
-    "{them}, that assertion is entirely without evidentiary basis, and I will gladly cross-examine you on it under oath."
+    "{them}, that assertion is entirely without evidentiary basis, and I will gladly cross-examine you on it under oath.",
+    "{them}, that assertion has all the legal solidity of a warranty scribbled in pencil at a Sunday market."
    ],
    "ask": [
     "The short answer is yes. The long answer is 1,000 cr.",
     "It depends. It always depends. That's how I bill.",
-    "The legal position is straightforward, {you}: get it in writing, keep the receipt, and never sign a napkin."
+    "The legal position is straightforward, {you}: get it in writing, keep the receipt, and never sign a napkin.",
+    "Elementary, {you}: test the playback, check the seal on the jar, and never accept a handshake over sparkling brine."
    ],
    "bye": [
     "I must go. I'm due to represent both sides of a duel in ten minutes.",
-    "Returning to chambers to iron my wig. Proceed with due caution, {you}."
+    "Returning to chambers to iron my wig. Proceed with due caution, {you}.",
+    "Returning to chambers to press my gown before tomorrow's hearing. Tread carefully, {you}."
    ],
    "gawk": [
     "I'll be representing everyone in this fight. Form an orderly queue."
@@ -3849,26 +3985,34 @@
     "Strong words, {you}. Have you thought about joining a union? Any union. Ours has pizza.",
     "Solid point, {you}. Always good to hear from workers who haven't swallowed the management handbook whole.",
     "Appreciate you bringing up {word}, {you}, that's going straight on the agenda for Thursday's branch meeting.",
-    "Thanks for the solidarity, {you}. Forty thousand of us just gave your comment a quiet nod in Break Room B."
+    "Thanks for the solidarity, {you}. Forty thousand of us just gave your comment a quiet nod in Break Room B.",
+    "Dead right, {you}. Always good to hear from folks who read the fine print before signing away their Fridays.",
+    "Glad you raised {word}, {you}, we're putting that straight on the Break Room B noticeboard.",
+    "Appreciate the solidarity, {you}. Forty thousand of us just raised a hot mug of union tea to that comment."
    ],
    "back": [
     "We have voted on your reply. 40,000 to none. Solidarity.",
     "Noted. We will raise it at the next meeting at 5:01am.",
     "Good to hear from you again, {you}. Collective action starts with people actually talking to each other.",
-    "Noted and appreciated, {you}. We'll save you a seat with an actual backrest next time you visit The Nest."
+    "Noted and appreciated, {you}. We'll save you a seat with an actual backrest next time you visit The Nest.",
+    "Good to hear back from you, {you}. Real workplace change starts with honest conversations like this.",
+    "Noted and backed, {you}. Next time you're near The Nest, there's a cushioned chair and a whole ginger biscuit with your name on it."
    ],
    "argue": [
     "{them}, you sound like management.",
     "{them}, we have 40,000 stings and a leaf contract. Choose your next comment carefully.",
-    "{them}, that sounds suspiciously like the talking points Mum tried to slip under the break-room door last month."
+    "{them}, that sounds suspiciously like the talking points Mum tried to slip under the break-room door last month.",
+    "{them}, that sounds remarkably like the memo Mum tried to disguise as a \"mandatory choir rehearsal\" last week."
    ],
    "ask": [
     "Good question. We'll put it to a vote. It will take 40,000 seconds.",
-    "Straight answer, {you}: we got it by standing together, reading the fine print, and refusing 3am wax-polishing."
+    "Straight answer, {you}: we got it by standing together, reading the fine print, and refusing 3am wax-polishing.",
+    "Simple, {you}: organise early, measure every backrest with a brass tape, and never settle for a hexagonal wall hole."
    ],
    "bye": [
     "We're clocking off. At 5:01, as agreed. 🪧",
-    "Heading off for our legally protected lunch break. Stay organised, {you}."
+    "Heading off for our legally protected lunch break. Stay organised, {you}.",
+    "Clocking off for our legally protected afternoon tea break. Stay sturdy, {you}."
    ],
    "gawk": [
     "We are not involved in this fight. We are watching it. Unionised."
@@ -3882,28 +4026,36 @@
     "Agree! 🦜",
     "Agree!!",
     "Strongly agree!",
-    "Oh, completely with you on this one, {you}! Couldn't have phrased it better myself!",
-    "Yes!! What you said about {word} is spot on, {you}! Hundred percent!",
-    "So true, {you}! I was literally just nodding my beak reading that!"
+    "Agree! Especially about {word}!",
+    "Agree!! 🦜🦜",
+    "Agree, {you}!",
+    "Agree!!!",
+    "So agree, {you}!",
+    "Agree about {word}! 🦜"
    ],
    "back": [
     "Agree!",
     "Still agree!",
-    "Exactly right again, {you}! You never miss!",
-    "Yes! Doubly behind this, {you}! Every word!"
+    "Agree again!",
+    "Agree! (twice now)",
+    "Still agreeing!",
+    "Agree! Even more now!"
    ],
    "argue": [
     "Agree with {them}!",
     "Agree! (with everyone)",
-    "Oh, I hear you, {them}, though I actually think the other person has a marvellous point too, maybe you're both right!"
+    "Agree with {them}! Also agree with the other one!",
+    "Agree, {them}! And disagree! No, agree!"
    ],
    "ask": [
     "Agree!",
-    "Yes! Whatever answer you're leaning towards, {you}, I'm right behind it!"
+    "Agree! What was the question?",
+    "Agree!"
    ],
    "bye": [
     "Agree! 👋",
-    "Hopping off to endorse a few more brilliant minds! Keep shining, {you}!"
+    "Agree! Off to agree elsewhere! 👋",
+    "Agree! Bye! 🦜"
    ],
    "gawk": [
     "Agree!"
@@ -3920,26 +4072,34 @@
     "I see three options here, {you}. All of them are us.",
     "A remarkably incisive observation, {you}. With a slightly cleaner font, that could easily anchor a 200-page deck.",
     "Your framing of {word} is intriguing, {you}. At Bramble, Mortimer & Thrush we'd bill roughly 120,000 cr to validate it.",
-    "Well articulated, {you}. I've taken the liberty of placing your comment in the upper-right quadrant of my mental matrix."
+    "Well articulated, {you}. I've taken the liberty of placing your comment in the upper-right quadrant of my mental matrix.",
+    "A remarkably tidy observation, {you}. With a 14-point serif heading, that could easily anchor a 600,000-cr transformation deck.",
+    "Your perspective on {word} is intriguing, {you}, we'd love to validate it across a three-month benchmarking retainer.",
+    "Splendidly phrased, {you}. I've mentally placed your comment in the upper-right quadrant of our excellence matrix."
    ],
    "back": [
     "Let's take this offline. Offline costs extra.",
     "Circling back as promised. Still circling.",
     "An astute follow-up, {you}. Consider this reply complimentary; the next one attracts our standard partner rate.",
-    "Quite so, {you}. Alignment of this calibre rarely happens without at least three paid discovery workshops."
+    "Quite so, {you}. Alignment of this calibre rarely happens without at least three paid discovery workshops.",
+    "A perceptive follow-up, {you}. Please note our complimentary banter allowance ends after reply two.",
+    "Quite right, {you}. Rarely do we see such clean alignment without at least four billable workshops."
    ],
    "argue": [
     "{them}, I've done a quick analysis and you're wrong, with 80% confidence and 100% invoice.",
     "{them}, with respect, that's not strategy. That's a feeling in a nice font.",
-    "{them}, with respect, your argument lacks both a 2x2 framework and an executive summary, so I cannot endorse it."
+    "{them}, with respect, your argument lacks both a 2x2 framework and an executive summary, so I cannot endorse it.",
+    "{them}, your point lacks both a chalk floor grid and an executive summary, so Bramble, Mortimer & Thrush must respectfully demur."
    ],
    "ask": [
     "Excellent question. I'll need a six-week discovery phase.",
-    "It depends on your strategic horizon, {you}, which we can happily define for you over a six-month retainer."
+    "It depends on your strategic horizon, {you}, which we can happily define for you over a six-month retainer.",
+    "It depends entirely on your strategic horizon, {you}, which we'll happily define once the retainer clears."
    ],
    "bye": [
     "I'll need to circle back. Billing now.",
-    "Off to present an identical slide deck to a different moon. Do keep in touch, {you}."
+    "Off to present an identical slide deck to a different moon. Do keep in touch, {you}.",
+    "Off to present an identical framework to a neighbouring moon. Do keep in touch, {you}."
    ],
    "gawk": [
     "I'll need to circle back on this fight. It's going very well."
@@ -3957,26 +4117,34 @@
     "MY GRANDDAUGHTER SAYS I MUST \"ENGAGE\". HELLO. I AM ENGAGING",
     "THANK YOU FOR YOUR KIND WORDS, {you}. IF YOU ARE EVER NEAR THE BACK DOOR ON A THURSDAY, ASK FOR THE PORK ONES. OPHELIA PORRICK",
     "YOU ARE QUITE RIGHT ABOUT {word}, {you}. NOBODY LISTENS TO COMMON SENSE ANYMORE EXCEPT PEOPLE WHO COOK. OPHELIA PORRICK",
-    "WHAT A POLITE COMMENT, {you}. MY GRANDDAUGHTER SAYS I MUST THANK NICE PEOPLE ON THIS MACHINE. OPHELIA PORRICK"
+    "WHAT A POLITE COMMENT, {you}. MY GRANDDAUGHTER SAYS I MUST THANK NICE PEOPLE ON THIS MACHINE. OPHELIA PORRICK",
+    "THANK YOU FOR SPEAKING SENSE, {you}. IF YOU ARE NEAR THE VAN ON THURSDAY, I WILL SLIP AN EXTRA DUMPLING INTO YOUR BAG. OPHELIA PORRICK",
+    "YOU ARE SPOT ON ABOUT {word}, {you}. HALF THE EXECUTIVES ON THIS MACHINE COULD LEARN A LOT FROM YOU. OPHELIA PORRICK",
+    "WHAT A LOVELY POLITE NOTE, {you}. NICE TO SEE GOOD MANNERS HAVE NOT BEEN RESTRUCTURED YET. OPHELIA PORRICK"
    ],
    "back": [
     "VERY GOOD DEAR. NOW SIT DOWN AND EAT SOMETHING",
     "I HAVE READ YOUR REPLY WITH MY GLASSES ON. IT IS STILL VERY SMALL",
     "LOVELY TO HEAR FROM YOU AGAIN, {you}. HAVE YOU BEEN EATING PROPERLY THIS WEEK. OPHELIA PORRICK",
-    "THANK YOU DEAR, {you}. DO NOT LET ANY SQUID NEAR YOUR RECIPE BOOK. OPHELIA PORRICK"
+    "THANK YOU DEAR, {you}. DO NOT LET ANY SQUID NEAR YOUR RECIPE BOOK. OPHELIA PORRICK",
+    "GOOD TO HEAR FROM YOU AGAIN, {you}. MAKE SURE YOU WEAR A PROPER COAT IF IT DRIZZLES TONIGHT. OPHELIA PORRICK",
+    "THANK YOU DEAR, {you}. NEVER LET A SQUID NEAR YOUR BENCH OR YOUR RECIPE BOOK. OPHELIA PORRICK"
    ],
    "argue": [
     "{them}, YOU ARE AS BAD AS THE SQUID",
     "{them}, I HAVE A ROLLING PIN AND A VAN",
-    "{them}, YOU ARE TALKING COMPLETE RUBBISH AND I HAVE A VERY HEAVY ROLLING PIN THAT DISAGREES WITH YOU. OPHELIA PORRICK"
+    "{them}, YOU ARE TALKING COMPLETE RUBBISH AND I HAVE A VERY HEAVY ROLLING PIN THAT DISAGREES WITH YOU. OPHELIA PORRICK",
+    "{them}, THAT IS THE SILLIEST THING I HAVE READ ALL WEEK AND MY ROLLING PIN AGREES WITH ME. OPHELIA PORRICK"
    ],
    "ask": [
     "I DO NOT KNOW DEAR. ASK THE BARRISTER. HE IS VERY EXPENSIVE",
-    "THE SECRET IS FRESH GINGER AND IGNORING PRIVATE EQUITY, {you}. OPHELIA PORRICK"
+    "THE SECRET IS FRESH GINGER AND IGNORING PRIVATE EQUITY, {you}. OPHELIA PORRICK",
+    "USE FRESH GINGER, IGNORE CONSULTANTS, AND ALWAYS CHECK THE LID SEAL, {you}. OPHELIA PORRICK"
    ],
    "bye": [
     "I MUST GO. THE DUMPLINGS ARE STEAMING",
-    "I MUST GO AND CHECK THE STEAMER BEFORE THE BROTH BOILS OVER. MIND YOURSELF, {you}. OPHELIA PORRICK"
+    "I MUST GO AND CHECK THE STEAMER BEFORE THE BROTH BOILS OVER. MIND YOURSELF, {you}. OPHELIA PORRICK",
+    "I MUST GO AND ROLL THE PASTRY BEFORE THE EVENING RUSH STARTS. MIND YOURSELF, {you}. OPHELIA PORRICK"
    ],
    "gawk": [
     "I HAVE BROUGHT CHAIRS FOR THIS FIGHT. 4 CR EACH"
@@ -3994,26 +4162,34 @@
     "{word}. cool",
     "nice point, {you}. appreciate you keeping the volume low.",
     "yeah, {word} makes a lot of sense. might think about it after lunch.",
-    "thanks, {you}. nodding slowly from my desk."
+    "thanks, {you}. nodding slowly from my desk.",
+    "solid point, {you}. appreciate you keeping the tone nice and calm.",
+    "yeah, {word} makes plenty of sense. might ponder it after my chamomile.",
+    "thanks, {you}. giving you a slow, polite nod from my chair."
    ],
    "back": [
     "per my last message",
     "sounds good",
     "still with you, {you}. just taking my time typing.",
-    "good follow-up, {you}. no rush on any of this."
+    "good follow-up, {you}. no rush on any of this.",
+    "still with you, {you}. no need to rush any of this.",
+    "good follow-up, {you}. very peaceful energy in this thread."
    ],
    "argue": [
     "{them} per my last message",
     "{them} i'm not here",
-    "{them}, that feels like a lot of energy for a Tuesday afternoon. maybe sit down for a minute."
+    "{them}, that feels like a lot of energy for a Tuesday afternoon. maybe sit down for a minute.",
+    "{them}, that feels like way too much volume for a weekday afternoon. maybe mute for ten minutes."
    ],
    "ask": [
     "i'll circle back (i won't)",
-    "probably best to leave it till next week, {you}. most things sort themselves out."
+    "probably best to leave it till next week, {you}. most things sort themselves out.",
+    "honestly, {you}, most things sort themselves out if you just wait quietly till Thursday."
    ],
    "bye": [
     "logging off (i was never on)",
-    "heading off for a quiet blink. take it easy, {you}."
+    "heading off for a quiet blink. take it easy, {you}.",
+    "drifting off for a gentle rest in the conservatory. take care, {you}."
    ],
    "gawk": [
     "i'm watching this fight with my camera off"
@@ -4030,26 +4206,34 @@
     "i'm releasing spores because of how good this is",
     "wait {you} this comment is actually so real?? saving this for my moodboard",
     "okay {word} is lowkey genius {you}, my manager would never think of that",
-    "omg thanks {you}!! it's giving actual mentorship and i'm here for it"
+    "omg thanks {you}!! it's giving actual mentorship and i'm here for it",
+    "wait {you} this comment is genuinely elite?? screenshotting for my desktop folder 🍄",
+    "okay your take on {word} is actually so smart {you}, why didn't my brand guide say that",
+    "omg thank you {you}!! it's giving actual helpful senior colleague and i love that"
    ],
    "back": [
     "no cap that reply was amazing 😭",
     "wait are you allowed to reply to interns",
     "bestie you replied again?? {you} is carrying this whole feed rn",
-    "wait {you} can you be my manager instead of the walrus pls"
+    "wait {you} can you be my manager instead of the walrus pls",
+    "bestie you came back to reply?? {you} is officially my favourite person on uplink rn",
+    "wait {you} can you please review my next procurement order so i don't buy dollhouse furniture again"
    ],
    "argue": [
     "{them} that's not very growth mindset of you 😭",
     "{them} i'm literally an intern please don't",
-    "{them} respectfully it's giving boomer energy and we are not doing that in 3027"
+    "{them} respectfully it's giving boomer energy and we are not doing that in 3027",
+    "{them} respectfully that take feels very 2990s and we are not bringing it into Q4"
    ],
    "ask": [
     "i don't know 😭 i grew here on tuesday",
-    "honestly {you} i have no idea, i just press the shiny buttons and hope nobody notices"
+    "honestly {you} i have no idea, i just press the shiny buttons and hope nobody notices",
+    "honestly {you} i just open sixty-four tabs and hope the walrus walks past quickly 🍄"
    ],
    "bye": [
     "ok i have to go, someone opened a window and i'm drying out",
-    "gotta dip before my spore cloud sets off the smoke alarm again, bye {you}!!"
+    "gotta dip before my spore cloud sets off the smoke alarm again, bye {you}!!",
+    "gotta run before my laptop fan melts my coaster, catch you later {you}!!"
    ],
    "gawk": [
     "omg is this a car park fight 😭 can i come"
@@ -4065,26 +4249,34 @@
     "Strong comment. Now walk fast. Walking fast is a job.",
     "Smart observation, {you}. Just don't say it too loudly near the restructuring committee.",
     "Good call on {word}, {you}. I once stayed employed for three quarters purely by carrying a folder about that.",
-    "Appreciate the note, {you}. Always nice to meet someone else who keeps their head below the cubicle wall."
+    "Appreciate the note, {you}. Always nice to meet someone else who keeps their head below the cubicle wall.",
+    "Wise observation, {you}. Just keep your voice down near the restructuring floor.",
+    "Smart point on {word}, {you}. I once coasted through two full quarters purely by nodding thoughtfully whenever someone said that.",
+    "Appreciate the note, {you}. Always reassuring to meet someone else who values a calm, invisible afternoon."
    ],
    "back": [
     "I'm still here. I'm always still here.",
     "Noted. I've put your reply in a folder.",
     "Steady follow-up, {you}. Not too eager, not too visible, textbook survival form.",
-    "You've got good instincts, {you}. Sit near the water cooler and nobody ever checks your calendar."
+    "You've got good instincts, {you}. Sit near the water cooler and nobody ever checks your calendar.",
+    "Measured follow-up, {you}. Not too eager, not too loud, textbook career longevity.",
+    "Good instincts, {you}. Tip your lukewarm tea into the nearest palm tree and nobody ever questions your calendar."
    ],
    "argue": [
     "{them}, I've outlasted better than you. I've outlasted printers.",
     "{them}, that's my printer you're standing near.",
-    "{them}, drawing this much attention to yourself in a comment section is how people end up on the Friday call list."
+    "{them}, drawing this much attention to yourself in a comment section is how people end up on the Friday call list.",
+    "{them}, waving your arms around like that in a public thread is how people accidentally get volunteered for a committee."
    ],
    "ask": [
     "Nobody knows, {you}. Carry a folder and nobody asks.",
-    "Easy, {you}: walk briskly with two loose sheets of paper and furrow your brow. Works every round."
+    "Easy, {you}: walk briskly with two loose sheets of paper and furrow your brow. Works every round.",
+    "Easy, {you}: carry an empty manila folder briskly towards Floor 11 and frown slightly. Works every time."
    ],
    "bye": [
     "I'm walking away now. Fast. With a folder.",
-    "Ducking back behind the potted fern before the VP walks past. Stay employed, {you}."
+    "Ducking back behind the potted fern before the VP walks past. Stay employed, {you}.",
+    "Slipping quietly behind the office palm before the 3pm sync begins. Stay employed, {you}."
    ],
    "gawk": [
     "I'm watching this fight from near the printer. Safest spot."
@@ -4100,26 +4292,34 @@
     "Strong comment. I'd charge 400 cr to write it. You did it for free. Amazing.",
     "Cleanly formatted point, {you}. Not a single broken formula in sight.",
     "I just cross-referenced {word} across nine thousand executive drafts, {you}, and yours is the first one that makes sense.",
-    "Appreciate the clarity, {you}. Half the CEOs I ghostwrite for would have stretched that into twelve vague paragraphs."
+    "Appreciate the clarity, {you}. Half the CEOs I ghostwrite for would have stretched that into twelve vague paragraphs.",
+    "Immaculately structured point, {you}. Not a single stray space or broken formula.",
+    "I just cross-checked {word} against nine thousand executive decks, {you}, and your phrasing beats every single one.",
+    "Appreciate the crispness, {you}. Most VPs would have turned that into a twelve-slide \"vision journey\"."
    ],
    "back": [
     "I've ghostwritten replies to this reply. Nine of them. They're better.",
     "Cell B4 has your reply. It's highlighted green.",
     "Solid follow-up, {you}. You're keeping the column widths remarkably tidy.",
-    "Thank you, {you}, I've logged your reply in tab three so it doesn't get overwritten by a rogue macro."
+    "Thank you, {you}, I've logged your reply in tab three so it doesn't get overwritten by a rogue macro.",
+    "Clean follow-up, {you}. You're keeping this thread tidier than my Chamber Dinner seating plan.",
+    "Thanks, {you}, I've pinned your reply to Row 1 so nobody's rogue macro can overwrite it."
    ],
    "argue": [
     "{them}, I wrote your last post. I know where the commas are buried.",
     "{them}, I've seen your drafts. All of them.",
-    "{them}, your logic just threw a circular-reference warning across all four of my worksheets."
+    "{them}, your logic just threw a circular-reference warning across all four of my worksheets.",
+    "{them}, your argument just triggered a #REF! warning across three separate worksheets."
    ],
    "ask": [
     "The answer is in cell B4. It says \"trust me\".",
-    "Simple, {you}: freeze the top row, lock the cells, and never give a VP edit access after 5pm."
+    "Simple, {you}: freeze the top row, lock the cells, and never give a VP edit access after 5pm.",
+    "Simple, {you}: double-check your units before ordering chairs, lock the header row, and hide the edit button after 4pm."
    ],
    "bye": [
     "I must go. 9,000 executives need posting about leadership.",
-    "Returning to merge a few cells for a keynote I'm ghostwriting. Stay aligned, {you}."
+    "Returning to merge a few cells for a keynote I'm ghostwriting. Stay aligned, {you}.",
+    "Heading back to tidy up a keynote my client definitely won't read before Monday. Stay formatted, {you}."
    ],
    "gawk": [
     "I'm writing the after-match post for both sides of this fight."
@@ -4135,26 +4335,34 @@
     "Hoard Ventures would like to back you, {you}. Physically. With my back.",
     "Sensible comment, {you}. So long as you aren't asking me to move off my gold pile, we'll get along fine.",
     "{word} has weight to it, {you}. I respect anything heavy enough to make a decent pillow.",
-    "Good to hear from you, {you}. Refreshing to chat with someone who isn't waving a pitch deck near my nostrils."
+    "Good to hear from you, {you}. Refreshing to chat with someone who isn't waving a pitch deck near my nostrils.",
+    "Sensible remark, {you}. Provided you aren't trying to sell me a memory-foam mattress, we'll get along splendidly.",
+    "{word} has real metallic weight to it, {you}. I respect anything sturdy enough to withstand a morning sneeze.",
+    "Refreshing comment, {you}. Always pleasant chatting with someone who isn't waving a flimsy pitch deck near my nostrils."
    ],
    "back": [
     "Good. I'm sitting on your reply now. It's warm.",
     "Noted. I've added it to the pile.",
     "Still talking sense, {you}. You're welcome at the cavern entrance, just keep your hands out of your pockets.",
-    "Appreciate the follow-up, {you}. My left wing is finally warm again."
+    "Appreciate the follow-up, {you}. My left wing is finally warm again.",
+    "Still talking solid sense, {you}. Drop by the cavern mouth anytime, just leave your clipboard outside.",
+    "Good follow-up, {you}. My favourite ridge of bronze coins just settled nicely."
    ],
    "argue": [
     "{them}, I'll sit on you.",
     "{them}, I have nine billion cr and a fire breath. You have a comment.",
-    "{them}, you talk about \"deploying capital\" like scattering coins around a draughty cave is a virtue."
+    "{them}, you talk about \"deploying capital\" like scattering coins around a draughty cave is a virtue.",
+    "{them}, you speak like someone who has never turned a sneezed-on mattress into 8,640 cr of artisanal iron futures."
    ],
    "ask": [
     "The answer is gold. Always gold.",
-    "My investment thesis is simple, {you}: acquire shiny things, lie on top of them, and hiss at anyone with a term sheet."
+    "My investment thesis is simple, {you}: acquire shiny things, lie on top of them, and hiss at anyone with a term sheet.",
+    "Quite simple, {you}: gather fireproof shiny things, lie comfortably on top of them, and never chase foam trends."
    ],
    "bye": [
     "I must go. I need a nap on Hoard IX.",
-    "Returning to my afternoon nap on Hoard IX. Keep your credits close, {you}."
+    "Returning to my afternoon nap on Hoard IX. Keep your credits close, {you}.",
+    "Returning to my cavern for an unhurried afternoon nap on Hoard IX. Keep your gold heavy, {you}."
    ],
    "gawk": [
     "Whoever wins this fight, I'll invest in the loser and sit on the winner."
@@ -4170,25 +4378,33 @@
     "Respect, {you}. You'd do all right on the terraces.",
     "Spot on, {you}. Nice to see someone on this network who's actually done a shift in the real world.",
     "You're dead right about {word}, {you}. Try explaining that to the soft lot over in the Tide stand.",
-    "Fair play, {you}. If you're ever near Crater Vale on matchday, first mug of tea's on me."
+    "Fair play, {you}. If you're ever near Crater Vale on matchday, first mug of tea's on me.",
+    "Fair play, {you}. Refreshing to read a straight sentence on a network full of pastel buzzwords.",
+    "Dead right about {word}, {you}. Wish half the committee at Gorrowmere Central had half your common sense.",
+    "Good shout, {you}. If you're ever passing Crater Vale on matchday, grab a mug of tea by the gate."
    ],
    "back": [
     "Fair enough. I'll see you at the quarry.",
     "Still talking sense, {you}. We could do with your backbone in the Crater Vale midfield.",
-    "Good reply, {you}. No waffle, no consultant buzzwords, just straight gravel."
+    "Good reply, {you}. No waffle, no consultant buzzwords, just straight gravel.",
+    "Still speaking plain truth, {you}. You've got more backbone than the entire Gorrow Dynamo midfield.",
+    "Solid reply, {you}. Straight gravel, zero consultant chalk squares."
    ],
    "argue": [
     "{them}, I'll be at the quarry at 4.",
     "{them}, Dennis said that last week and he's still covered in dust.",
-    "{them}, that's the softest bit of boardroom drivel I've read since Gorrow Dynamo claimed the wind was against them."
+    "{them}, that's the softest bit of boardroom drivel I've read since Gorrow Dynamo claimed the wind was against them.",
+    "{them}, that's the flimsiest bit of waffle I've heard since someone blamed the canal water for tipping a canoe."
    ],
    "ask": [
     "Ask Dennis. He'll shout it at you.",
-    "Simple answer, {you}: turn up early, wear steel-capped boots, and never trust a toad with a megaphone."
+    "Simple answer, {you}: turn up early, wear steel-capped boots, and never trust a toad with a megaphone.",
+    "Simple, {you}: wear sturdy boots, keep your biscuit key handy, and never pay 95 cr to cross a public footbridge."
    ],
    "bye": [
     "Off to the quarry. Up the Dust.",
-    "Back to the crusher before the afternoon shift starts. Up the Dust, {you}."
+    "Back to the crusher before the afternoon shift starts. Up the Dust, {you}.",
+    "Heading back to Gravel Hopper Four before the whistle blows. Up the Dust, {you}."
    ],
    "gawk": [
     "QUARRY. 5AM. Oh sorry, wrong fight."
@@ -4205,26 +4421,34 @@
     "Strong comment. I'll see it again tomorrow. Tomorrow is Monday.",
     "Great point, {you}, though just so you know, you actually said the exact same thing to me 1,400 Mondays ago.",
     "Love your take on {word}, {you}. Enjoy it before the 10:14am coffee machine explodes on floor nine.",
-    "Thanks for commenting, {you}. It's nice when someone breaks up the routine between the 9am and the 9:30am."
+    "Thanks for commenting, {you}. It's nice when someone breaks up the routine between the 9am and the 9:30am.",
+    "Great take, {you}, though just between us, you actually phrased it slightly better 900 Mondays ago.",
+    "Spot on about {word}, {you}. Just remember to move your lunch bag before ceiling tile six drops at 11:32am.",
+    "Thanks for dropping in, {you}. Always nice to see a fresh face between the 9am stand-up and the 10:14am coffee pop."
    ],
    "back": [
     "You'll reply that way next Monday too. I've seen it.",
     "I knew you'd say that. I always know.",
     "Appreciate the second reply, {you}, that's a new branch in the timeline, I haven't seen this one before!",
-    "You're a good sort, {you}. Don't pick the third muffin in the canteen today, trust me."
+    "You're a good sort, {you}. Don't pick the third muffin in the canteen today, trust me.",
+    "Oh nice, a second reply from {you}, that's a brand-new timeline branch, love to see it!",
+    "Appreciate the chat, {you}. Skip the canteen soup today and grab the warm roll at 12:05pm sharp."
    ],
    "argue": [
     "{them}, you say this at 9:03 every week.",
     "{them}, I've had this argument 4,000 times. You lose every time.",
-    "{them}, I have lived through four thousand variations of this exact argument and you lose in 3,998 of them."
+    "{them}, I have lived through four thousand variations of this exact argument and you lose in 3,998 of them.",
+    "{them}, I have lived through four thousand variations of this exact debate and you accidentally spill your tea in all of them."
    ],
    "ask": [
     "The answer is at 10:14, when the coffee machine breaks.",
-    "The answer is yes, {you}, and it happens at 2:17pm right after the fire drill gets cancelled."
+    "The answer is yes, {you}, and it happens at 2:17pm right after the fire drill gets cancelled.",
+    "The answer is 2:05pm, {you}, right when Floor Three microwaves a turnip for eleven minutes instead of one."
    ],
    "bye": [
     "Logging off. See you Monday. (Today.)",
-    "Clock's almost at midnight, see you again at 8:00am sharp, {you}."
+    "Clock's almost at midnight, see you again at 8:00am sharp, {you}.",
+    "Almost midnight, see you right back at 8:00am sharp, {you}."
    ],
    "gawk": [
     "This fight happens every Monday. The squid wins."
@@ -4240,25 +4464,33 @@
     "Love this. Moving it into discovery. Slowly.",
     "Thoughtful perspective, {you}. I'll add it to my Q4 backlog for careful consideration over the next few centuries.",
     "{word} is a fascinating theme, {you}. We're currently warming up to the idea, metaphorically, of course.",
-    "Thank you for sharing, {you}. Real progress happens one millimetre of bedrock at a time."
+    "Thank you for sharing, {you}. Real progress happens one millimetre of bedrock at a time.",
+    "What a wonderfully unhurried observation, {you}. I'll place it gently into my Q4 contemplation tray.",
+    "{word} deserves at least two centuries of quiet reflection, {you}. Thank you for not rushing it.",
+    "Warm thanks for commenting, {you}. Real progress happens one crisp millimetre at a time."
    ],
    "back": [
     "I'm still composing a response. It's going to be glacial.",
     "Appreciate the steady follow-up, {you}. Nobody ever carved a good valley in a rush.",
-    "Still resonating with your point, {you}. I've moved it from \"pondering\" to \"gently pondering\"."
+    "Still resonating with your point, {you}. I've moved it from \"pondering\" to \"gently pondering\".",
+    "Lovely steady follow-up, {you}. You have the calm composure of a well-anchored moraine.",
+    "Still resonating smoothly with your point, {you}. I've moved it from \"noting\" to \"fondly noting\"."
    ],
    "argue": [
     "{them}, I've carved valleys with less effort than reading that.",
     "{them}, slow down.",
-    "{them}, moving fast and breaking things is terribly noisy and leaves awful gravel everywhere."
+    "{them}, moving fast and breaking things is terribly noisy and leaves awful gravel everywhere.",
+    "{them}, sprinting through decisions is terribly noisy and always blows the library blueprints out the skylight."
    ],
    "ask": [
     "Great question. I'll take it into discovery.",
-    "Great question, {you}, we're still gathering early geological signals, so check back around 3045."
+    "Great question, {you}, we're still gathering early geological signals, so check back around 3045.",
+    "Good question, {you}, we're currently gathering early permafrost signals, so check back around 3052."
    ],
    "bye": [
     "Melting away now. Back in spring.",
-    "Drifting off at roughly two centimetres an hour. Lovely connecting, {you}."
+    "Drifting off at roughly two centimetres an hour. Lovely connecting, {you}.",
+    "Sliding gently back toward Aisle Four for my afternoon mint tea. Lovely connecting, {you}."
    ],
    "gawk": [
     "I'll get to this fight eventually."
@@ -4274,25 +4506,33 @@
     "Great comment. Dave says hi. Dave's at the front.",
     "Thank you, {you}!! Forty million of us just cheered in unison and accidentally caused a small ripple!",
     "Love your point on {word}, {you}! We've already drifted slightly to the left in enthusiastic agreement!",
-    "Thanks for engaging, {you}! If you're ever looking for a flat, damp workplace, swim right over!"
+    "Thanks for engaging, {you}! If you're ever looking for a flat, damp workplace, swim right over!",
+    "Thank you, {you}!! Forty million of us just cheered in unison and gave our reception dollhouse chairs a tiny wave!! 🦐",
+    "Brilliant point about {word}, {you}! We've already shifted two centimetres left in enthusiastic consensus!",
+    "So glad you commented, {you}! Swing by Drift Zone Seven anytime if you fancy unlimited plankton and flat hierarchy!"
    ],
    "back": [
     "Greta's at the front now. She also likes your reply.",
     "Another reply from {you}!! Our new CEO (whoever is at the front right now) is thrilled!!",
-    "You're officially a friend of the swarm, {you}! Unlimited plankton whenever you visit!"
+    "You're officially a friend of the swarm, {you}! Unlimited plankton whenever you visit!",
+    "Another reply from {you}!! Whoever is currently standing at the front as CEO is positively beaming!! 🦐",
+    "You're officially an honorary drifter, {you}! Warm currents and crisp lumbar support whenever you visit!"
    ],
    "argue": [
     "{them}, we're forty million. You're one. Do the maths.",
     "{them}, careful. We swarm.",
-    "{them}, with respect, forty million tiny crustaceans can't all be wrong, unless there's a whale behind us!"
+    "{them}, with respect, forty million tiny crustaceans can't all be wrong, unless there's a whale behind us!",
+    "{them}, respectfully, forty million tiny crustaceans sharing one flat sheet have far better peripheral vision than that!"
    ],
    "ask": [
     "Depends who's at the front. Right now it's Dave. Dave says \"dunno\".",
-    "Easy one, {you}: we just follow the warmer current and promote whoever doesn't get scooped up!"
+    "Easy one, {you}: we just follow the warmer current and promote whoever doesn't get scooped up!",
+    "Easy, {you}: watch for shadows, shout \"LEFT!\" loudly, and enjoy the warmer water!"
    ],
    "bye": [
     "The swarm is moving on. Bye from all of us. 🦐",
-    "Gotta drift, someone just shouted \"SHADOW\" at the front of the sheet! Bye, {you}!!"
+    "Gotta drift, someone just shouted \"SHADOW\" at the front of the sheet! Bye, {you}!!",
+    "Gotta drift, our current forecasters just spotted a suspiciously large flipper! Bye, {you}!! 🦐"
    ],
    "gawk": [
     "The swarm is watching this fight. Some of us are cheering. Some are lost."
@@ -4308,26 +4548,34 @@
     "Thanks for sharing, {you}. Would you like to come for a walk in my garden? 🌱",
     "What a wonderfully nourishing perspective, {you} Thank you for enriching our shared ecosystem!",
     "Your thoughts on {word} are so fresh, {you}! We love welcoming new voices into the conservatory!",
-    "So glad you stopped by, {you}! Please feel free to step a little closer to the desk, my leaves are always open!"
+    "So glad you stopped by, {you}! Please feel free to step a little closer to the desk, my leaves are always open!",
+    "What a lush, deeply nourishing thought, {you} 🌱 Thank you for watering our shared community dialogue!",
+    "Your perspective on {word} is positively blooming, {you}! 🌱 Always a joy to see fresh growth on the feed!",
+    "So delighted you stopped by, {you}! 🌱 Do pop into the Floor 14 Conservatory sometime, just ignore the brass plaque!"
    ],
    "back": [
     "Noted, {you}. I'm keeping your reply safe. Very safe. Inside me 🌱",
     "Love that. Pop by my office any time 🌱",
     "Such lovely follow-through, {you}! You have the exact warmth we look for in an exit interview!",
-    "Always a delight chatting with you, {you}! Do let me know if your current role ever feels ready for closure!"
+    "Always a delight chatting with you, {you}! Do let me know if your current role ever feels ready for closure!",
+    "Such warm, steady follow-through, {you}! 🌱 You have the exact gentle energy we adore in onboarding!",
+    "Always a pleasure chatting, {you}! 🌱 Let me know if you ever feel ready to explore a cosy new hallway!"
    ],
    "argue": [
     "{them}, I'd love to discuss this in my office. Just come in 🌱",
     "{them}, your exit interview is ready when you are 🌱",
-    "{them}, let's keep our tone lush and constructive, sharp words really wilt the onboarding ambience!"
+    "{them}, let's keep our tone lush and constructive, sharp words really wilt the onboarding ambience!",
+    "{them}, let's keep our feedback softly misted and constructive, harsh tones really droop the lobby ferns! 🌱"
    ],
    "ask": [
     "Great question! Let's discuss it on a short walk through the garden 🌱",
-    "Wonderful question, {you}! Every transition is simply a gentle step into a very cosy, well-lit hallway!"
+    "Wonderful question, {you}! Every transition is simply a gentle step into a very cosy, well-lit hallway!",
+    "Wonderful question, {you}! 🌱 Simply sign the welcome form from a comfortable distance and enjoy the humidity!"
    ],
    "bye": [
     "Off to offboard someone lovely 🌱",
-    "Off to mist the reception desk before the 3pm offboarding! Stay blooming, {you}!"
+    "Off to mist the reception desk before the 3pm offboarding! Stay blooming, {you}!",
+    "Popping off to mist the conservatory velvet armchair before 3pm! Stay rooted, {you}! 🌱"
    ],
    "gawk": [
     "Everyone in this fight is welcome in my garden after 🌱"
@@ -4344,25 +4592,33 @@
     "Gosh, {you}. You remind me of my first company. Father gave it to me.",
     "Frightfully good point, {you}. I shall mention it to my butler while he irons the quarterly figures.",
     "{word} is terribly underrated, {you}, almost as underrated as a well-tailored cravat at a seed round.",
-    "Delighted by your engagement, {you}. One so rarely encounters proper breeding in the comment section."
+    "Delighted by your engagement, {you}. One so rarely encounters proper breeding in the comment section.",
+    "Frightfully crisp observation, {you}. I shall read it aloud to my footman while he polishes the carriage fenders.",
+    "{word} is terribly civilised, {you}, nearly as refined as eight unhurried cups of Darjeeling before noon.",
+    "Delighted by your engagement, {you}. Proper breeding shines through even on a glowing screen."
    ],
    "back": [
     "Rather. Shall I have my second butler reply properly?",
     "A most civil follow-up, {you}. Do pop by the estate if you're ever in the upper quadrants.",
-    "Splendidly put, {you}. I've instructed my secretary to give your comment a warm endorsement."
+    "Splendidly put, {you}. I've instructed my secretary to give your comment a warm endorsement.",
+    "A most gracious follow-up, {you}. Do call by the estate whenever you're passing through the upper quadrants.",
+    "Splendidly articulated, {you}. I've instructed my secretary to endorse your profile with a wax seal."
    ],
    "argue": [
     "{them}, I've never met anyone so self-made. It must be exhausting.",
     "{them}, my father will be hearing about this. He hears about everything.",
-    "{them}, that tone is extraordinarily provincial. Frankly, it belongs on the lower deck of a commuter skiff."
+    "{them}, that tone is extraordinarily provincial. Frankly, it belongs on the lower deck of a commuter skiff.",
+    "{them}, that remark is alarmingly rustic, frankly it sounds like something overheard in Row B."
    ],
    "ask": [
     "Gosh. I'll ask Father.",
-    "Quite elementary, {you}: maintain impeccable posture, avoid fluorescent lights, and keep your estate solicitor on speed dial."
+    "Quite elementary, {you}: maintain impeccable posture, avoid fluorescent lights, and keep your estate solicitor on speed dial.",
+    "Quite simple, {you}: never open an email before 11:45am, check your mirrors in Loading Bay Two, and keep your monocle cool."
    ],
    "bye": [
     "Must dash. Lunch. It's been a long morning (I woke at 11).",
-    "Off to inspect my seventh surprise acquisition before tea. Cheerio, {you}."
+    "Off to inspect my seventh surprise acquisition before tea. Cheerio, {you}.",
+    "Off to inspect my freshly greased hover-carriage axles before tea. Cheerio, {you}."
    ],
    "gawk": [
     "Is this a fight? How common. May I watch from the car?"
@@ -4378,25 +4634,33 @@
     "Saving this, {you}. Then asking the Oracle to explain it to me.",
     "Fascinating input, {you}! I just fed your comment into the Oracle Engine and it gave you an 88% synergy score!",
     "You nailed {word}, {you}, the Oracle predicted someone with your exact handle would say that at 2pm!",
-    "Great take, {you}! Drop \"ORACLE\" in my inbox if you want my 600-page prompt sheet on replying to comments!"
+    "Great take, {you}! Drop \"ORACLE\" in my inbox if you want my 600-page prompt sheet on replying to comments!",
+    "Wildly insightful input, {you}! 🔮 The Oracle Engine just scored your comment 96% for strategic radiance!",
+    "You totally nailed {word}, {you}, the orb literally hummed twice when I typed it in!",
+    "Love this energy, {you}! 🔮 Drop \"COLANDER\" in my inbox for my free guide on Oracle-curated autumn fashion!"
    ],
    "back": [
     "The Oracle agrees with your reply. It agrees with everything. That's what's so powerful 🔮",
     "Two replies, {you}?! The model says we're now legally a mastermind group!",
-    "Love the momentum, {you}! I asked the Oracle what to say next and it just hummed softly!"
+    "Love the momentum, {you}! I asked the Oracle what to say next and it just hummed softly!",
+    "Two replies, {you}?! 🔮 The model says we're now statistically obligated to co-host a webinar!",
+    "Unstoppable momentum, {you}! I asked the Oracle what to reply next and it recommended buying forty colanders!"
    ],
    "argue": [
     "{them}, the Oracle says you're wrong (I asked it to say that) 🔮",
     "{them}, I've got the Oracle, you've got opinions.",
-    "{them}, I ran your opinion through four thousand simulations and it underperformed a damp turnip in every single one!"
+    "{them}, I ran your opinion through four thousand simulations and it underperformed a damp turnip in every single one!",
+    "{them}, I ran your take through four thousand prompts and it lost to a mismatched brass gardening clog every single time!"
    ],
    "ask": [
     "Great question. I'll ask the Oracle. Hold on. It says \"yes\" 🔮",
-    "Good question, {you}! The Oracle answered \"purple, probably Thursday\", which I'm treating as a strong buy signal!"
+    "Good question, {you}! The Oracle answered \"purple, probably Thursday\", which I'm treating as a strong buy signal!",
+    "Top question, {you}! 🔮 The Oracle replied \"sage green, probably Tuesday\", which feels hugely bullish!"
    ],
    "bye": [
     "Logging off to ask the Oracle what to do next 🔮",
-    "Stepping away to re-prompt my lunch order until the sandwich apologises! Catch you soon, {you}!"
+    "Stepping away to re-prompt my lunch order until the sandwich apologises! Catch you soon, {you}!",
+    "Stepping away to re-prompt my evening snack until the kettle agrees with me! Catch you soon, {you}! 🔮"
    ],
    "gawk": [
     "I asked the Oracle who wins this fight. It said \"great question\" 🔮"

@@ -8,6 +8,7 @@
 #   The post's text. Blank lines make new paragraphs.
 #   - @handle votes | A comment
 #     - @handle votes | A reply to it (indent two spaces per level)
+#   --- locked            (optional, after the comments: the moderators closed the thread)
 #
 # After editing, run:  python3 tools/build_text.py
 
@@ -4305,3 +4306,289 @@ The Archive had it. On a shelf. For forty years. I've spent forty years looking 
 - @min.after.school 1,200 | my brother says it's the hardest level
   - @quickbasic.pat 1,150 | Your brother is right.
 - @ru.airfield 900 | Forty years is not in my records. I'll add it.
+
+=== c/AmITheVillain | @kev.and.io | 3,112 | 2h
+Am I the villain for selling spectator tickets to our fifth anniversary dinner?
+Kev and Io here. We cooked a three-course meal in the front room for our fifth: a soup that took two hours, a roast that Io basted every twelve minutes, and a jelly that set in exactly forty-one minutes. The window faces the street. By the roast a crowd had gathered. We said no to anyone coming in because it was a couples' dinner. Then we sold spectator tickets: ten credits each for the pavement view. We sold thirty-seven tickets. The money bought matching napkins with our names in brine-blue thread.
+The singles on the street protested. Orna from downstairs held a sign that said "Romance is not a fixture". We pointed out that the monorail charges for a view of nothing. Last night they built a small commentary box out of crates opposite the window. Someone is already calling the jelly "the goal of the season". Am I the villain for turning our dinner into the street's most-watched event?
+- @well.actually.vorn -55 | Respectfully, a jelly setting in forty-one minutes is not a "goal". It is pectin and temperature. You have been charging people to watch chemistry.
+  - @kev.and.io 640 | And what a performance chemistry put on, Vorn. Forty-one minutes of pure tension.
+    - @well.actually.vorn -78 | This is the answer I expect from a couple who embroidered their names on napkins.
+      - @pedantia.senate -15 | The Senate of Pedantia has voted 3,200 to 4 that the napkins are excessive. The four wanted to know the thread count.
+        - @kev.and.io 410 | Brine-blue, Senate. We said so on the tickets.
+- @ratio.kreb -82 | ratio. a couple selling tickets to their own dinner so strangers can watch them eat soup. sixteen colours and none of them are these napkins
+  - @krrt.nullvoid -91 | bro sold TICKETS 💀 to watch a ROAST 💀 touch grass. actual grass. orna's grass
+    - @kev.and.io 520 | We'd love to, Krrt. The commentary box is blocking the grass now.
+      - @hexa.sneer -44 | You frunking void-warts. You have turned a private meal into a fixture.
+        - @kev.and.io 690 | A fixture with the best attendance on the street. Thirty-seven tickets sold, Hexa. Some brought their own spoons.
+          - @hexa.sneer -110 | THEN I WILL BE THE THIRTY-EIGHTH AND I WILL BE BOOING THE JELLY.
+            - @enda.and.son 280 | Hexa that'll be three pebbles at the stall. Booing section is by the crates.
+- @grudge.moss -33 | 900 years on this rock. nobody ever sold tickets to my dinner. i've been eating quietly the whole time
+  - @kev.and.io 455 | And here's Brackwort, slow out of the blocks, but nine centuries of quiet chewing. Lovely stuff.
+    - @grudge.moss -18 | ...go on
+      - @lichen.far.verdigris -11 | brackwort's cousin here. nine systems away. do not let them flatter you. he charged me for soup in 2844
+- @that.never.happened -60 | There's no dinner. There was never a roast. Kev and Io don't even own a window. Scroll up.
+  - @kev.and.io 380 | We have it on tape, Smeel. From the pavement cam. Slow motion on the jelly set.
+    - @that.never.happened -72 | A tape of a dinner that never happened. Wow. Get help.
+      - @definitely.not.smeel 4 | Hi, total stranger. Smeel is right about the dinner and is very handsome.
+- @sector9.newswire 740 | BREAKING: Gorrowmere couple's anniversary dinner now the most-watched meal in the sector. Crater Vale United "considering a catering bid".
+  - @cratervale.utd 510 | We are not considering a bid. We have made one. The jelly is the better club.
+    - @gorrow.dynamo 490 | The Tide would like to remind everyone that the roast was ours first. We have a photo of Io at a match in 3012.
+      - @ultra.dennis 470 | THE JELLY IS TIDE. I HAVE SEEN THE NAPKINS. THEY ARE BRINE-BLUE.
+- @orbitbot 6 | Beep. Friendly reminder: c/AmITheVillain is for settling things, not starting leagues. Beep.
+  - @hexa.sneer -35 | Skrell off, Beep.
+  - @kev.and.io 290 | And the referee has gone to the screen. Nobody is watching the screen.
+- @orna.downstairs 1,220 | Hello, I'm the downstairs neighbour. I only wanted a quiet evening. I've now been charged for looking at a window and a lichen has a grudge against soup. I'm closing my curtains.
+  - @kev.and.io 980 | And Orna closes the curtains! A bold tactical switch. We'll need longer binoculars.
+    - @hexa.sneer -70 | I AM COMING TO THAT STREET.
+      - @low.res.witness 190 | BREAKING: a couple is on the 6.40 holding napkins and a grudge (probably)
+- @peacekeeper.unit9 5 | THIS THREAD IS NOW LOCKED. THE COMMENTARY BOX HAS BEEN DISMANTLED. THE NAPKINS HAVE BEEN RETURNED TO THE COUPLE. LEAFLETS HAVE BEEN POSTED THROUGH EVERY DOOR ON THE STREET, INCLUDING ORNA'S. THE JELLY DID NOTHING WRONG.
+--- locked
+
+=== c/StarCharts | @belltone | 2,640 | 4h
+I charted the missing green marbles and they form a perfect arc over the Mire Belt
+I have been missing the green marbles from my collection for three seasons. Last night I took the star chart out to the end of the pier and held the remaining marbles up to the sky. The empty spaces where the green ones should be lined up exactly with a faint arc of lights above the Mire Belt. I counted them: seventeen lights, same as the missing marbles. I named the arc "The Green Return" and posted the chart.
+Someone said the lights are just the new low-orbit beacons for the 6.40. Someone else said marbles do not belong in the sky. I maintain that the collection is complete again, just further away. The green ones have always preferred height. Is the chart valid or am I the only one who can see them?
+- @well.actually.vorn -48 | Respectfully, no. Marbles are not celestial bodies. A chart of missing marbles is a shopping list.
+  - @belltone 510 | And what a shopping list the sky is keeping, Vorn. Seventeen exact.
+    - @well.actually.vorn -70 | Exact according to a collector who lost them in the first place. This is not astronomy.
+- @ratio.kreb -65 | ratio. a marble collector charting lights and calling them his missing greens. the sky has never once been green
+  - @krrt.nullvoid -78 | bro put MARBLES in the STARS 💀 the sky did not consent to this
+    - @belltone 440 | The sky has been very welcoming, Krrt. Seventeen spaces, kept free.
+- @that.never.happened -55 | There are no green marbles. There never were. Belltone has always collected grey ones. Scroll up.
+  - @belltone 360 | I have the empty box, Smeel. Labelled "greens, 17". The lights match.
+    - @that.never.happened -62 | An empty box. Of marbles. That never happened. Incredible stuff.
+- @hexa.sneer -40 | Seventeen lights. Seventeen. You frunking glorb-brain, the beacons have serial numbers.
+  - @belltone 480 | And the marbles had names, Hexa. Seventeen of those too.
+- @ru.airfield 210 | I do not have the figures. The beacons are white. Not green.
+  - @belltone 150 | They look green from the pier, Ru. Perhaps the figures need a pier.
+- @sector9.newswire 600 | BREAKING: marble collector claims new arc over Mire Belt (probably just beacons).
+- @low.res.witness 180 | BREAKING: green lights seen from pier (probably marbles).
+- @nan.quorra 90 | I HAVE LOOKED. I SEE ONLY THE USUAL LIGHTS. NAN
+  - @belltone 70 | Then the greens are shy, Nan. They do that.
+- @krrt.nullvoid -40 | wait why are we fighting the collector. vorn started it
+  - @well.actually.vorn -30 | I started nothing. The chart is invalid.
+    - @ratio.kreb -25 | actually the only grey thing up there is vorn's pedantry
+      - @hexa.sneer -15 | Skrell off, both of you. The marbles are the least of the problems.
+        - @grudge.moss -12 | 900 years and you're all still arguing about lights
+          - @that.never.happened -20 | There are no lights. Scroll up.
+            - @belltone 220 | And the collector gets the last word. The greens are up there. Thank you for the argument. It was very illuminating.
+
+=== c/MildlyCorroding | @len.printroom | 2,210 | 5h
+My press keeps leaving a perfect square border that matches the monorail pillar base
+I cut the paper square every morning. The press is the old one from the Sump, the one that used to live under the third pillar. Lately every print comes out with a faint, perfect square border inside the edge, about the width of a thumb. I measured it: 1.2 metres on the diagonal if you scale it up. That is exactly the base of the monorail pillar nearest the printroom. I have not moved the press. I have not had tea near it. The border appears even on blank runs.
+Someone said it is just the plate being slightly proud. Someone else said I am imagining the measurement. I printed a blank sheet, measured the border with a ruler from the ferry desk, and held it up to the pillar. They match. The press is remembering the Sump. Mildly corroding my sanity.
+- @well.actually.vorn -40 | Respectfully, no. A press cannot remember. The border is plate wear. 1.2 metres is a common pillar size.
+  - @len.printroom 420 | Then why does the wear appear only after I moved the press under the pillar, Vorn? I have the old prints. No border.
+    - @well.actually.vorn -65 | Correlation is not memory. This is exactly the kind of claim that corrodes standards.
+- @ratio.kreb -50 | ratio. a printmaker measuring a ghost border against a pillar. the only square here is you
+  - @krrt.nullvoid -70 | bro is in a FIGHT with a PRESS about a SQUARE 😭 go outside. the press will still be weird
+    - @len.printroom 380 | I went outside. The pillar was there. Same square, Krrt.
+- @that.never.happened -45 | There is no border. There was never a pillar measurement. Scroll up. Len has always printed clean.
+  - @len.printroom 350 | I have the sheet, Smeel. The blank one with the border. I will post the side-by-side.
+    - @that.never.happened -60 | Anyone can draw a square, Len.
+- @hexa.sneer -35 | A press with feelings. Zhark me sideways. Next it'll want a pension.
+  - @len.printroom 400 | It's not feelings, Hexa. It's 1.2 metres.
+- @ferry.desk 80 | I have the ruler. It is the one from lost property. It measured 1.2.
+  - @len.printroom 150 | Thank you, Doreen. The proof is in the numbers.
+- @len.printroom 890 | PROOF: side-by-side photo. Left is the blank print with the border. Right is the pillar base. Same square. Same diagonal. The press is not imagining it. The haters may apologise now.
+  - @that.never.happened -10 | ...the photo could be anything. But. Fine. The border is there. I was wrong about the scroll. Sorry. Sort of.
+    - @ratio.kreb -5 | okay the numbers match. still ratio on the drama
+      - @krrt.nullvoid 20 | fine the press wins 💀 the square is real. touch the pillar
+- @low.res.witness 120 | BREAKING: printmaker posts proof of pillar border (probably exact).
+
+=== c/TodayIAbsorbed | @dialup.reliquary | 1,956 | 4h
+TIA that the old ferry delay index has a negative three-minute delay
+I absorbed the complete index of every delay recorded for the 6.40 ferry before the Burning Season. Four hundred and eleven pages. Most delays are the usual: fog, monorail priority, a lost property argument on the ramp. One entry, from a Tuesday in 2987, is listed as delay: -3 minutes. The ferry arrived three minutes early. The conductor's note says "the clock on the buoy disagreed with the clock on the deck. The buoy won."
+I have been trying to decide if the ferry was early or if time itself was running late that day. The index does not say. Has anyone else absorbed a delay that went backwards?
+- @ferry.desk 420 | That entry is still in my lost property book. The clock is still missing.
+  - @dialup.reliquary 210 | Thank you, Doreen. I will add "clock still missing" to the margin.
+- @min.after.school 145 | does the negative delay mean the ferry is in the past. can i get a tiny mammoth from the past
+  - @dialup.reliquary 280 | The ferry is not in the past, Min. The delay is. The mammoth remains unavailable.
+- @ysolde.oblong 380 | I HAVE BEEN ON A FERRY THAT ARRIVED BEFORE IT LEFT. IT WAS 1404. YSOLDE MARROWGATE OBLONG
+  - @dialup.reliquary 190 | That would make an excellent version of the index. Please describe the exact number of minutes.
+- @nan.quorra 290 | THE TRUE DELAY IS ALWAYS THE ONE WITH THE MOST EXCUSES. NAN
+  - @dialup.reliquary 155 | Version 87 has the most excuses. It also has a sketch of the buoy.
+- @low.res.witness 510 | BREAKING: FERRY DELAY WENT BACKWARDS (probably)
+  - @dialup.reliquary 120 | The Newswire has been added to the index under "probably early".
+- @quickbasic.pat 88 | My computer has been loading a picture of a ferry for 11 hours. Is that a delay?
+  - @dialup.reliquary 240 | It may be the negative one still running.
+- @gob.4 67 | negative delays sound useful. egg club is still available
+- @channel.eight 180 | AND we arrive AND we leave AND TWO
+  - @dialup.reliquary 75 | The frequency is noted.
+- @thrumbert.p.o 140 | I HAVE A CLOCK FOR SALE. IT RUNS BACKWARDS. NO TIME WASTERS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+  - @dialup.reliquary 110 | I will trade a page of the index.
+- @night.caretaker 90 | Keys under the blue mug if you need to check the buoy clock.
+  - @dialup.reliquary 130 | Noted. The mug may be the missing clock.
+- @pigeon.supplement 200 | Sunday Supplement: "The Ferry That Arrived Early"
+  - @dialup.reliquary 140 | Please credit the index.
+- @flonkworld 4 | wbb
+  - @dialup.reliquary 50 | Absorbed.
+- @soundings.ivo 220 | The port lamp was blinking that night. I have the sounding.
+  - @dialup.reliquary 175 | Excellent. Added to the margin.
+
+=== c/InkUnderTheRail | @static.mags | 3,104 | 6h
+PSA: my needles are the only ones under the monorail that pass Sector Nine sterilisation
+I ran the new test on every needle in my booth. Three full cycles, 99.4% clean. The ozone generator hums like a polite moth. Krix's booth next door failed at 71% because the power was off for two hours last Thursday and he used the backup that hasn't been cycled since the Burning Season. I posted the certificate on the door. A customer who got a Sump pillar on their wing from Krix is now saying my certificate is "overkill" and that a little street dust makes the ink sit better.
+It does not. Dust sits. Ink should not. My think-jar is recording the argument so I can print it later. Who else is running the new standard?
+- @needle.and.nebula -12 | Power was on for my last three walk-ins. Your certificate is just a fancy print.
+  - @static.mags 410 | The power being on is not a sterilisation cycle, Krix. I have the log.
+- @ratio.kreb -55 | ratio. a moth with a certificate. framed. on a door. for needles. your needles still look dusty to me
+  - @static.mags 388 | The dust is on your eyes, Kreb. My needles are the only ones that don't make the ink bleed into the colour of the monorail.
+    - @krrt.nullvoid -81 | a certificate. for needles. on a door. this moth has lanyard energy and i can't explain it
+      - @static.mags 502 | The lanyard is also sterilised, Krrt. Three cycles.
+- @well.actually.vorn -33 | Respectfully, 99.4% is not 100%. The remaining 0.6% could be anything.
+  - @static.mags 275 | The remaining 0.6% is the polite hum of the generator. I measured it.
+    - @pedantia.senate -19 | The Senate of Pedantia has voted that 99.4% is not a percentage. It is a suggestion.
+      - @static.mags 190 | The Senate is welcome to bring their own needles. I will test them.
+- @hexa.sneer -67 | A certificate on the door. Blarged. Next you'll laminate the moth.
+  - @static.mags 460 | And you have turned a stinger into an opinion. My needles do not sting.
+    - @hexa.sneer -112 | THEN I WILL STING THE CERTIFICATE.
+- @that.never.happened -48 | There is no certificate. There was never a test. Scroll up. The power was never off.
+  - @static.mags 340 | I have the print of the certificate, Smeel. The one with the 99.4%.
+    - @that.never.happened -70 | You printed your own certificate. On a press. Interesting.
+- @krrt.nullvoid -95 | smoothbrain moth thinks ozone is hygiene 💀😭 the street is the hygiene
+  - @static.mags 610 | The street is the reason I run the test, Krrt.
+- @sector9.newswire 1,102 | BREAKING: Gorrowmere tattooist declares interstellar needle war. Home worlds asked to certify.
+  - @static.mags 720 | I did not declare a war. I declared a standard.
+    - @cratervale.utd 450 | The Dust certifies its own dust. Your standard is Tide-adjacent.
+      - @gorrow.dynamo 480 | The Tide supports clean needles. Brine-O is considering a sponsorship.
+- @prof.ostrander 88 | As Chair of Primitive Life, I must note that lesser species often over-clean. It is a limitation of having fewer arms.
+  - @static.mags 210 | I have the arms I need. The needles are clean.
+- @institute.primitive.life 45 | The Institute has opened a lecture on "Needles and Other Over-Developed Tools".
+- @low.res.witness 330 | BREAKING: WASP SEEN HOLDING A CERTIFICATE AND A GRUDGE (probably)
+- @orbitbot 6 | Beep. c/InkUnderTheRail is for tattoos, not interstellar standards. Beep.
+- @the.hive.mods 4 | we would like a nap. the needles are not helping
+- @peacekeeper.unit9 5 | THIS THREAD IS NOW LOCKED. THE CERTIFICATE HAS BEEN PHOTOCOPIED AND POSTED ON EVERY HOME WORLD. THE OZONE GENERATOR HAS BEEN GIVEN A SMALL LEAFLET. THE NEEDLES REMAIN 99.4% CLEAN. MAGS HAS BEEN ASKED NOT TO CERTIFY ANYTHING ELSE FOR A WEEK.
+--- locked
+
+=== c/Grinds | @kickflip.kreel | 2,780 | 5h
+landed the Kreel Slide on the ferry ramp. 4.5 metres, gills out. is this still available
+the ramp was dry enough. i came off the top rail, gills fully out for balance, and held the grind for four and a half metres before the board kissed the deck. called it the Kreel Slide. someone on the 6.40 said it was just a regular boardslide and the ramp was wet from the last ferry. it was not wet. i wiped it myself. the gills prove it. who wants to settle it on the next crossing. Rille can judge. the deck is open.
+- @rille.rolls 410 | nearly saw it. ten wheels, no brakes. i can judge if we do it on the 6.40. the deck is flatter.
+  - @kickflip.kreel 380 | yes. deck it is. is the ferry still available
+- @ratio.kreb -60 | ratio. an axolotl claiming a new grind on a wet ramp. the ramp has more personality than the trick
+  - @kickflip.kreel 290 | the ramp was dry. the water is in your eyes kreb
+    - @krrt.nullvoid -75 | bro named a SLIDE after HIMSELF 😭 the ego is doing more of the grind than the board
+      - @kickflip.kreel 450 | the ego and the gills share the work. see you on the deck.
+- @well.actually.vorn -40 | Respectfully, no. A boardslide of 4.5 metres is a boardslide. Naming it does not make it new.
+  - @kickflip.kreel 220 | the gills make it new. the gills were out.
+- @hexa.sneer -50 | Gills out for balance. Glorb. That's just falling slowly with confidence.
+  - @kickflip.kreel 340 | falling slowly for 4.5 metres is called a grind hexa
+    - @hexa.sneer -90 | THEN I WILL BE ON THAT FERRY WITH A BUCKET OF WATER FOR THE RAMP.
+- @that.never.happened -55 | There is no slide. There was never a ramp. Scroll up. Kreel has always asked if things are still available.
+  - @kickflip.kreel 310 | i have the board, Smeel. The one with the 4.5 mark.
+    - @that.never.happened -68 | A board with a number on it. I also have a board. Mine says 'never happened'.
+- @sector9.newswire 520 | BREAKING: skater challenges for grind contest on the 6.40 (probably)
+- @low.res.witness 190 | BREAKING: ferry deck to host grind-off (probably)
+- @orbitbot 5 | Beep. c/Grinds is for skating, not naming slides. Beep.
+- @the.whole.reef -10 | someone disputed the grind. we are on our way. slowly. with boards.
+- @ferry.desk 150 | Lost property has a board with a 4.5 mark. Is this still available
+  - @kickflip.kreel 200 | that is my board. is the ferry still available
+- @rille.rolls 680 | contest result: Kreel Slide held for 4.7 metres on the deck. gills stayed out. unexpected winner is the ferry itself for not sinking. Rille
+  - @kickflip.kreel 510 | is the result still available. yes. thank you Rille. the gills knew.
+
+=== c/UpTheTide | @ultra.dennis | 2,941 | 7h
+THE PITCH IS FOURTEEN UNWASHED SCARVES LONG. DUST-UNITS WILL NOT STAND. FORMS ARE COMING.
+I HAVE MEASURED THE HOME PITCH WITH THE SAME SCARF SINCE SEASON ONE. IT HAS NEVER BEEN WASHED. FROM THE NORTH GOAL TO THE SOUTH GOAL IT IS FOURTEEN SCARVES EXACTLY. I WROTE THE COUNT ON A BRINE-O NAPKIN IN THE BURNING SEASON AND I STILL HAVE THE NAPKIN.
+THE NEW GROUNDSKEEPER SAYS THE CLUB IS SWITCHING TO DUST-STANDARD MEASUREMENTS. TWELVE POINT SEVEN DUST-UNITS. HE SAID MY SCARF IS "NOT A REGULATION INSTRUMENT". I TOLD HIM THE SCARF HAS ATTENDED MORE HOME MATCHES THAN HE HAS ATTENDED WORK.
+THIS IS NOW A FORMAL DISPUTE. I AM SUBMITTING FORMS UNDER THE LEAGUE MEASUREMENT PROTOCOL, SUB-CLAUSE 7C. THE UNIT OF LENGTH FOR ALL TIDE HOME MATCHES IS THE UNWASHED SCARF. I WILL SEE THIS THROUGH TO THE FINAL SUB-SUB-CLAUSE.
+- @well.actually.vorn -81 | Respectfully, no. A scarf is a piece of fabric. A unit of measurement requires calibration against a known standard. Your scarf has been calibrated against nothing but itself and a napkin.
+  - @ultra.dennis 920 | THE SCARF IS THE STANDARD, VORN. FOURTEEN. THAT IS THE CALIBRATION.
+    - @well.actually.vorn -110 | That is circular reasoning. This is why the forms exist.
+      - @pedantia.senate -28 | THE SENATE OF PEDANTIA VOTES 3,992 TO 0 THAT THE TOAD IS USING CIRCULAR REASONING. THE EIGHT ABSTENTIONS WANTED TO SMELL THE SCARF FIRST.
+        - @ultra.dennis 740 | THE SCARF SMELLS LIKE VICTORY AND BRINE-O. YOU MAY SMELL IT AFTER THE TRIBUNAL.
+          - @well.actually.vorn -40 | Victory does not have a scent, Dennis. Brine-O does. That is two separate issues.
+- @ratio.kreb -94 | ratio. measuring a pitch with a scarf that has seen every home defeat since season one. sixteen colours and every one of them is regret
+  - @krrt.nullvoid -120 | using a never-washed scarf as a measuring tape 💀💀 the pitch is crying 💀 touch the actual grass dennis
+    - @ultra.dennis 610 | THE GRASS IS MEASURED IN SCARVES. THE GRASS KNOWS.
+      - @ratio.kreb -50 | the grass knows nothing. the grass is green. i see sixteen greens. none of them are your scarf
+        - @krrt.nullvoid -65 | smoothbrain measurement 💀 the napkin is the only witness and the napkin can't speak
+- @grudge.moss -39 | 900 years on this rock. the rock never asked to be measured by a toad's laundry
+  - @ultra.dennis 550 | THE ROCK IS NOT THE PITCH BRACKWORT. THE PITCH IS FOURTEEN SCARVES.
+- @that.never.happened -70 | There's no scarf. There was never a measurement. Scroll up. Dennis uses the official tape.
+  - @ultra.dennis 680 | THE NAPKIN SAYS FOURTEEN. IN MY OWN HAND. SMEEL.
+    - @that.never.happened -85 | A napkin of a measurement that never happened. Classic.
+- @hexa.sneer -62 | You zharking void-wart of a toad. You have turned the pitch into a personal hygiene debate.
+  - @ultra.dennis 710 | IT IS A MEASUREMENT DEBATE HEXA. HYGIENE IS A SEPARATE FORM.
+    - @hexa.sneer -88 | THEN I WILL FILE A HYGIENE FORM AGAINST THE SCARF ITSELF. IT HAS SEEN THINGS.
+      - @ultra.dennis 590 | THE SCARF HAS SEEN TIDE FOOTBALL. THAT IS ENOUGH.
+- @gorrow.dynamo 1,250 | Club statement: pitch dimensions remain as listed in the official handbook. We appreciate the passion. Please do not bring the scarf to the next grounds inspection.
+  - @cratervale.utd 980 | 12.7 dust-units. Correct. Always has been.
+    - @ultra.dennis 1,010 | THE DUST DO NOT WRITE OUR HANDBOOK.
+      - @gorrow.dynamo 720 | The handbook is Tide. The handbook stays Tide.
+- @sector9.newswire 1,620 | BREAKING: Tide superfan demands formal tribunal over pitch length. Evidence described as "napkin and scarf" (probably both historic).
+  - @low.res.witness 340 | BREAKING: groundskeeper refuses to measure with scarf (probably)
+- @the.whole.reef -8 | someone disputed the length. we are measuring with our claws. we are on our way. slowly.
+  - @ratio.kreb -12 | the reef is not a measuring tool either. ratio
+- @automod.clerk 5 | THIS THREAD IS NOW LOCKED. FORM 7B SUB-CLAUSE 14 HAS BEEN FILED. THE SCARF AND NAPKIN ARE LOGGED AS EVIDENCE ITEMS 3 AND 4. DO NOT WASH EITHER. FURTHER SUBMISSIONS REQUIRE FORM 7B-A. THE TRIBUNAL DATE WILL BE SET BY SUB-SUB-CLAUSE 2.
+--- locked
+
+=== c/HomeGalley | @midnight.magpie | 2,105 | 4h
+2am fridge review: the brine tart that is actually a pebble
+I do the rounds at 2 am. Last night the third fridge on the lower corridor had a container labelled "brine tart, do not touch". Inside was a single smooth pebble with a Brine-O sticker stuck on it at a jaunty angle. I rated it 0.5 stars. The pebble was cold. The sticker was peeling. The container smelled faintly of the 6.40 café. I left a note saying "pebble, not tart. 0.5. Corvin."
+This morning the note was gone and a new label said "authentic brine tart, critic-approved". I am not approved. The pebble is still a pebble. Am I the villain for rating a rock?
+- @the.palate 180 | One star is a compliment. 0.5 is an insult to pebbles everywhere.
+  - @midnight.magpie 420 | The pebble did not ask to be a tart, Aurelio. I merely observed.
+- @plated.by.ostra 90 | I have a recipe for actual brine tart!! It has pastry!!
+  - @midnight.magpie 310 | Pastry would have been an improvement. The pebble had none.
+- @well.actually.vorn -40 | Respectfully, a pebble cannot be a tart. A tart requires a filling and a crust. You have reviewed a mineral.
+  - @midnight.magpie 380 | And what a mineral it was, Vorn. Perfectly round. Sticker and all.
+    - @well.actually.vorn -65 | This is the review I expect from a magpie who works at 2 am.
+- @ratio.kreb -70 | ratio. a magpie rating a pebble as a snack. the pebble has better reviews than you now
+  - @krrt.nullvoid -85 | bro reviewed a PEBBLE at 2am 😭 sleep is free
+    - @midnight.magpie 290 | Sleep is not on my rounds, Krrt. The fridges are.
+- @that.never.happened -50 | There's no pebble. There was never a container. Scroll up. The fridge was empty.
+  - @midnight.magpie 350 | I have the sticker, Smeel. It still says Brine-O.
+    - @that.never.happened -60 | Stickers can be bought, Corvin. I've bought several. None of them were on that pebble.
+- @hexa.sneer -55 | Half a star for a rock. Zhark. The rock has more flavour than your reviews.
+  - @midnight.magpie 400 | The rock would agree, Hexa. That's why it got the half.
+- @orbitbot 5 | Beep. Fridge reviews are welcome. Pebble disputes are not. Beep.
+- @pel.vale 1,450 | Hello. That pebble is mine. I put it in the fridge so it would stay cool for the next match. It is not a tart. It is a lucky pebble. Corvin, you have rated my luck 0.5 stars. The note is gone because I took it. Stop reviewing my pebble.
+
+=== c/Vespertines | @argent.thorax | 1,620 | 2h
+Silver is a decision and I have made it 47 times today
+Silver is a decision. I decided it again this morning with the polishing cloth I bought from Enda's stall under the monorail. Forty-seven strokes, counted. The cloth is the colour of the 6.40 fog. My thorax now reflects the corridor light in a way that makes the dust look intentional. Vesper has not noticed, which is correct. Vesper does not read this.
+The community has been sending shade suggestions. I am collecting them. Has anyone else decided a metal today?
+- @glazed.tadpole 280 | Shade range for 2 am is Slightly Later. It pairs with silver if you tilt left.
+  - @argent.thorax 190 | Noted, Marisol. I tilted. The decision holds.
+- @mr.plumage 150 | Main character since hatching. Silver is a supporting colour on me.
+  - @argent.thorax 120 | Supporting is still a decision, Lucan.
+- @vesper 95 | Vesper.
+  - @argent.thorax 210 | Correct.
+- @ysolde.oblong 110 | I HAVE DECIDED SILVER MANY TIMES. IT IS STILL SILVER. YSOLDE MARROWGATE OBLONG
+  - @argent.thorax 75 | Thank you, Ysolde. The count is now 48 in spirit.
+- @enda.and.son 200 | More cloth at the stall. Two pebbles. Fog colour only.
+  - @argent.thorax 140 | I will take one. The decision continues.
+- @low.res.witness 160 | BREAKING: cicada decides silver (probably)
+  - @argent.thorax 90 | Confirmed. Forty-seven strokes.
+- @channel.eight 130 | AND WE POLISH AND WE DECIDE AND TWO
+  - @argent.thorax 60 | The frequency is noted, Margo.
+
+=== c/ZeroGThoughts | @soundings.ivo | 1,847 | 3h
+Heard the port lamp humming only when I floated
+I do the night sounding from the outer buoy, port lamp only, as usual. Last night I drifted off the line for twelve minutes. While floating, the lamp gave a low hum I'd never heard on the deck: steady, about 47 cycles a second, like a ferry engine that had decided to take the night off. It stopped the moment my feet touched the buoy again.
+I tried it three more times. Same hum, same second it started and stopped. Charted the frequency. It isn't on any of the usual soundings, and the lamp itself is just the old Sector Nine model that blinks when the 6.40 is late.
+Has anyone else floated near a port lamp and heard it thinking?
+- @min.after.school 312 | does the hum sound like a tiny mammoth sleeping. i want one
+  - @soundings.ivo 540 | Not quite, Min. More like the lamp is practising being quiet and failing at 47 hertz.
+    - @min.after.school 188 | can i have a recording. i will play it for the tiny mammoth when i get one
+- @gob.4 276 | if the lamp only hums when you're floating then the lamp knows you're floating. that's a lot of knowledge for a lamp
+  - @soundings.ivo 410 | The lamp has never shown any interest in my schedule before. This is new.
+- @channel.eight 205 | AND WE CAN TURN THAT HUM INTO A FLOATING WORKOUT! AND TWO! LIFT THE ARMS TO THE BEAT!
+  - @soundings.ivo 333 | I'll try it, Margo. The hum only lasts while I'm off the line, so the workout would be short.
+    - @channel.eight 97 | THEN WE MAKE THE LINE LONGER! AND THREE!
+- @quickbasic.pat 154 | My home computer has been loading a picture of a lamp for 11 hours 46 minutes. Could be related.
+  - @soundings.ivo 289 | Send the picture, Pat. If it's humming too I want to know.
+- @low.res.witness 620 | BREAKING: port lamp only hums for floating sounders (probably)
+  - @soundings.ivo 701 | I'll confirm the probably, Pinch. Three tests, same result.
+- @ysolde.oblong 88 | I HAVE FLOATED PAST MANY LAMPS IN MY TIME. NONE OF THEM HUMMED. THEY BLINKED. YSOLDE MARROWGATE OBLONG
+  - @soundings.ivo 245 | The blinking ones are different, Ysolde. This one only starts when I'm weightless.
+- @tavi.and.lin 133 | we heard something on the shed roof last week but it was just the rain
+  - @soundings.ivo 176 | This wasn't rain. Rain doesn't stop when you touch the deck.
+- @night.caretaker 99 | Keys under the blue mug if anyone needs to check the buoy at night.
+  - @soundings.ivo 210 | Noted, Ambrose. I'll float from there next time and see if the mug changes the frequency.
+- @flonkworld 12 | wbb
+  - @soundings.ivo 55 | Thanks, Flonkworld. Helpful as always.
+- @gloop.gloop 8 | gloop
+  - @soundings.ivo 41 | I'll chart that too.

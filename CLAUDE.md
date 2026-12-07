@@ -72,6 +72,7 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 
 ## Crosstalk, Swap Orbit, ads and Drift (stages 4 and 5, built overnight 4 December 2026)
 - Forum, market and ad writing lives in plain text: `data/forum.txt`, `data/market.txt`, `data/ads.txt`. `tools/build_text.py` turns them into JSON and warns about unknown handles. The owner may edit the .txt files by hand.
+- A Crosstalk thread can end with a `--- locked` line after its comments; it shows a "Locked by the moderators" notice, but visitors can still comment (as on Uplink).
 - Routes: `#/forum`, `#/forum/c/<name>`, `#/forum/t/<id>`, `#/market`, `#/market/m/<id>`. Votes, joined communities and saved listings are kept with localStorage.
 - Market prices are galaxy credits ("cr"), or a word: free, swap, wanted, taken, not for sale. A listing's picture (`pic: s035:2`) must be one of the seller's own posted pictures.
 - "Message the seller" never sends anything; it explains that messages can't cross dimensions.
