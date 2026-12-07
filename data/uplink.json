@@ -973,7 +973,8 @@
     "suit": "#3a2a5a",
     "shirt": "#e6dcf2",
     "glow": "1"
-   }
+   },
+   "photo": "uplink/heads/ambassador-oom.webp"
   },
   "@burnout.bea": {
    "name": "Beatrix Wick",
@@ -992,7 +993,8 @@
     "hair": "bun",
     "haircol": "#f2a23a",
     "glow": "1"
-   }
+   },
+   "photo": "uplink/heads/burnout-bea.webp"
   },
   "@augustus.slyme": {
    "name": "Sir Augustus Slyme",
@@ -1011,7 +1013,8 @@
     "tie": "#5a7a3a",
     "shell": "1",
     "wrinkles": "1"
-   }
+   },
+   "photo": "uplink/heads/augustus-slyme.webp"
   },
   "@recruitbot.7": {
    "name": "RecruitBot 7",
@@ -1047,7 +1050,8 @@
     "shirt": "#f6e6f2",
     "tentacles": "1",
     "glow": "1"
-   }
+   },
+   "photo": "uplink/heads/doris-drifte.webp"
   },
   "@mira.ledge": {
    "name": "Mira Ledge",
@@ -1065,7 +1069,8 @@
     "shirt": "#efe6d6",
     "antennae": "2",
     "earring": "1"
-   }
+   },
+   "photo": "uplink/heads/mira-ledge.webp"
   },
   "@kvort.clear": {
    "name": "Kvort",
@@ -1083,7 +1088,8 @@
     "shirt": "#e8f6f4",
     "glow": "1",
     "turtleneck": "1"
-   }
+   },
+   "photo": "uplink/heads/kvort-clear.webp"
   },
   "@duchess.ratchet": {
    "name": "Duchess Ratchet",
@@ -1102,7 +1108,8 @@
     "antennae": "1",
     "pearls": "1",
     "wrinkles": "1"
-   }
+   },
+   "photo": "uplink/heads/duchess-ratchet.webp"
   },
   "@flex.mcgrind": {
    "name": "Flex McGrind",
@@ -1120,7 +1127,8 @@
     "shirt": "#2a2a2a",
     "crust": "1",
     "hoodie": "1"
-   }
+   },
+   "photo": "uplink/heads/flex-mcgrind.webp"
   },
   "@low.res.witness": {
    "headline": "Citizen journalist | Breaking news (probably) | Live from behind a bin",
@@ -2305,6 +2313,8 @@
      "text": "Rightsizing."
     }
    ],
+   "img": "uplink/posts/u017.webp",
+   "alt": "Glenda Prawle, a pale pink hagfish in a burgundy blazer and pearls, smiles in an office lobby holding a big pastel cake, while a line of lizards and frogs carrying cardboard boxes files out through the glass doors behind her.",
    "age": "1d",
    "kind": "text",
    "stats": [
@@ -3090,6 +3100,8 @@
      "text": "SHE KNOWS I EXIST"
     }
    ],
+   "img": "uplink/posts/u030.webp",
+   "alt": "Tobble Gleam, a glowing moon jellyfish in round glasses, is squeezed into the corner of a brass lift beside a tall faceless alien executive in a long grey coat who ignores him.",
    "age": "6h",
    "kind": "text",
    "stats": [
@@ -3469,6 +3481,8 @@
      "text": "It was your sandwich, Kael."
     }
    ],
+   "img": "uplink/posts/u037.webp",
+   "alt": "A crowd of identical fuzzy yellow hivemind accountants in grey suits huddle together in a meeting room, all staring at the one in the middle, who is holding a sandwich.",
    "age": "6d",
    "kind": "text",
    "stats": [
@@ -3990,6 +4004,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u044.webp",
+   "alt": "Grakk the Unbowed, a tusked green warlord in a leather jacket, stands with one boot on a wood-panelled boardroom table, fist raised mid-speech, a ceremonial axe by the whiteboard, while a beetle, a toad, a heron and a small furry alien in suits look on nervously.",
    "age": "1d",
    "kind": "selfie",
    "backdrop": "boardroom",
@@ -4523,6 +4539,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u050.webp",
+   "alt": "Sporrie, a small white puffball mushroom in a mint hoodie, peeks out from beside a rusty filing cabinet, puffing spores, while a walrus manager in a brown suit points at a wall calendar.",
    "age": "2h",
    "kind": "text",
    "stats": [
@@ -6795,6 +6813,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u079.webp",
+   "alt": "Kvort, a see-through glass CEO with a bowl of glowing soup visible inside, sits at a glass desk while a frog, a moth and a beetle in suits press up against the glass wall to watch.",
    "age": "3d",
    "kind": "text",
    "stats": [
@@ -7183,6 +7203,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u084.webp",
+   "alt": "Tobble Gleam, a beaming jellyfish executive with a lanyard, takes a selfie at his cubicle, pointing at the empty, dusty leather executive chair beside him and its cold cup of coffee.",
    "age": "20m",
    "kind": "selfie",
    "backdrop": "office",
@@ -7346,6 +7368,7 @@
      ]
     }
    ],
+   "img": "uplink/posts/u086.webp",
    "age": "8h",
    "kind": "video",
    "says": [
@@ -7599,6 +7622,8 @@
      "text": "I WAS LAST TURNED OFF IN 2711. I DO NOT RECOMMEND IT."
     }
    ],
+   "img": "uplink/posts/u089.webp",
+   "alt": "Seraph Lumenwright, a glowing crystal-headed being in a cream suit, sits cross-legged in a bright white studio in a rest state, while a moth assistant in sunglasses and a cardigan shields its eyes and holds a clipboard.",
    "age": "1d",
    "kind": "text",
    "stats": [
@@ -8547,6 +8572,8 @@
      "text": "PROFESSIONAL CONDUCT NOTICE. Two threats against a robot removed. RecruitBot 7 has been told about Thursday. It has added it to its calendar 900 million times. Bleep."
     }
    ],
+   "img": "uplink/posts/u103.webp",
+   "alt": "Argus Fennick, a scallop recruiter with a ring of tiny blue eyes on his shell, stands with arms folded in a control room full of monitors while alien operators in headsets work the consoles.",
    "age": "6h",
    "kind": "text",
    "stats": [
@@ -9234,6 +9261,7 @@
      "text": "Agree! (I'm blind now.)"
     }
    ],
+   "img": "uplink/posts/u114.webp",
    "age": "4h",
    "kind": "video",
    "says": [
@@ -11042,6 +11070,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u141.webp",
+   "alt": "Grit McCandless, a craggy rock beetle in a mustard work jacket and striped scarf, stands at rusty quarry gates at dawn holding a dented flask while dust blows past.",
    "age": "7h",
    "kind": "selfie",
    "backdrop": "gate",
@@ -11828,6 +11858,8 @@
      "text": "Never get a corner office. They can see you from both sides."
     }
    ],
+   "img": "uplink/posts/u153.webp",
+   "alt": "Daxon Vell, a sand lizard in a cap and vest, gives a thumbs-up selfie in his new office, which is clearly a supply cupboard full of mops, a bucket and toilet rolls.",
    "age": "2h",
    "kind": "selfie",
    "backdrop": "office",
@@ -12321,6 +12353,8 @@
      ]
     }
    ],
+   "img": "uplink/posts/u161.webp",
+   "alt": "Baron Vellum, a cream paper moth in a velvet jacket, raises a hand to vote at the head of a boardroom table, alongside his stern old father, a beetle lawyer, and a gilt-framed portrait of his father.",
    "age": "5h",
    "kind": "selfie",
    "backdrop": "boardroom",
@@ -12384,6 +12418,7 @@
      "text": "MONITORING. NO ACTION NEEDED. YET."
     }
    ],
+   "img": "uplink/posts/u162.webp",
    "age": "3h",
    "kind": "video",
    "says": [

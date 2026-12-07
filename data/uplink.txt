@@ -543,6 +543,7 @@ headline: Plenipotentiary of the Oom Consensus to Gorrowmere | Long sentences | 
 degree: 3rd+
 followers: 7,000,000
 look: head=blob skin=#b99ad8 eyes=3 eyesize=.7 mouth=smile suit=#3a2a5a shirt=#e6dcf2 glow=1
+photo: uplink/heads/ambassador-oom.webp
 
 === profile @burnout.bea
 name: Beatrix Wick
@@ -551,6 +552,7 @@ headline: Founder, Hustle Hard Candle Co. | Burning at both ends since 3022 | Re
 degree: 2nd
 followers: 30,100
 look: head=tall skin=#efe2c8 eyes=2 eyesize=.9 mouth=smile suit=#c25a3a shirt=#f6ead0 hair=bun haircol=#f2a23a glow=1
+photo: uplink/heads/burnout-bea.webp
 
 === profile @augustus.slyme
 name: Sir Augustus Slyme
@@ -559,6 +561,7 @@ headline: Chairman, Slyme & Sons (est. eventually) | Move fast and break things 
 degree: 3rd+
 followers: 14,900
 look: head=round skin=#b8a46a eyes=2 eyesize=.8 mouth=flat suit=#3a3a2a shirt=#ece4cc tie=#5a7a3a shell=1 wrinkles=1
+photo: uplink/heads/augustus-slyme.webp
 
 === profile @recruitbot.7
 name: RecruitBot 7
@@ -575,6 +578,7 @@ headline: Chief Vibes Officer at Devour.co | Vibes: immaculate | Strategy: also 
 degree: 2nd
 followers: 22,800
 look: head=dome skin=#e8b4d8 eyes=2 eyesize=.9 mouth=smile suit=#7a4a8a shirt=#f6e6f2 tentacles=1 glow=1
+photo: uplink/heads/doris-drifte.webp
 
 === profile @mira.ledge
 name: Mira Ledge
@@ -583,6 +587,7 @@ headline: Executive Mountaineer | I climbed the corporate ladder, then an actual
 degree: 2nd
 followers: 51,200
 look: head=tall skin=#d8ccb4 eyes=2 eyesize=.9 mouth=grin suit=#a34a2a shirt=#efe6d6 antennae=2 earring=1
+photo: uplink/heads/mira-ledge.webp
 
 === profile @kvort.clear
 name: Kvort
@@ -591,6 +596,7 @@ headline: Radically transparent CEO (you can see my organs) | Founder, Clearcut 
 degree: 3rd+
 followers: 120,000
 look: head=hex skin=#bfe6e0 eyes=2 eyesize=1 mouth=flat suit=#4a8a86 shirt=#e8f6f4 glow=1 turtleneck=1
+photo: uplink/heads/kvort-clear.webp
 
 === profile @duchess.ratchet
 name: Duchess Ratchet
@@ -599,6 +605,7 @@ headline: Legacy System at Halcyon-Vex | Running since 2700 | Do NOT turn me off
 degree: 3rd+
 followers: 4,400
 look: head=hex skin=#a89a7a eyes=2 eyesize=1.1 mouth=flat suit=#5a4a3a shirt=#c8b89a antennae=1 pearls=1 wrinkles=1
+photo: uplink/heads/duchess-ratchet.webp
 
 === profile @flex.mcgrind
 name: Flex McGrind
@@ -607,6 +614,7 @@ headline: Founder, Shell Shock Fitness | Up at 2am | Cold plunge (the ocean) | L
 degree: 2nd
 followers: 77,000
 look: head=round skin=#d4583a eyes=2 eyesize=.8 mouth=grin suit=#2a2a2a shirt=#2a2a2a crust=1 hoodie=1
+photo: uplink/heads/flex-mcgrind.webp
 
 === profile @low.res.witness
 headline: Citizen journalist | Breaking news (probably) | Live from behind a bin
@@ -1068,6 +1076,8 @@ Quick poll for my network. Which leadership quality matters most in 3027? Be hon
 @we.ledger9: We all voted Vision. We are a bit embarrassed.
 
 === post @people.at.devour
+img: uplink/posts/u017.webp
+alt: Glenda Prawle, a pale pink hagfish in a burgundy blazer and pearls, smiles in an office lobby holding a big pastel cake, while a line of lizards and frogs carrying cardboard boxes files out through the glass doors behind her.
 age: 1d
 kind: text
 stats: 640 1904 22
@@ -1385,6 +1395,8 @@ Thank you, team. You make the Nest what it is: a hexagonal structure built from 
 @people.at.devour: Congratulations Sabline! We were shortlisted, but we let the shortlist go.
 
 === post @tobble.gleam
+img: uplink/posts/u030.webp
+alt: Tobble Gleam, a glowing moon jellyfish in round glasses, is squeezed into the corner of a brass lift beside a tall faceless alien executive in a long grey coat who ignores him.
 age: 6h
 kind: text
 stats: 288 40 2
@@ -1526,6 +1538,8 @@ Be the cat. Book a discovery call.
 --- locked
 
 === post @we.ledger9
+img: uplink/posts/u037.webp
+alt: A crowd of identical fuzzy yellow hivemind accountants in grey suits huddle together in a meeting room, all staring at the one in the middle, who is holding a sandwich.
 age: 6d
 kind: text
 stats: 5000000000 6 1
@@ -1718,6 +1732,8 @@ Message me YOLK to join my team! 🥚✨ The first 50 get a free starter kit (it
 --- locked
 
 === post @grakk.unbowed
+img: uplink/posts/u044.webp
+alt: Grakk the Unbowed, a tusked green warlord in a leather jacket, stands with one boot on a wood-panelled boardroom table, fist raised mid-speech, a ceremonial axe by the whiteboard, while a beetle, a toad, a heron and a small furry alien in suits look on nervously.
 age: 1d
 kind: selfie
 backdrop: boardroom
@@ -1911,6 +1927,8 @@ I'm not saying I'm better than the 9,000 people who left. I'm saying I had a fol
   @dunmore.pike: We do not respect each other.
 
 === post @spore.intern
+img: uplink/posts/u050.webp
+alt: Sporrie, a small white puffball mushroom in a mint hoodie, peeks out from beside a rusty filing cabinet, puffing spores, while a walrus manager in a brown suit points at a wall calendar.
 age: 2h
 kind: text
 stats: 12 9 0
@@ -2668,6 +2686,8 @@ Booking keynotes for 3027 now.
 --- locked
 
 === post @kvort.clear
+img: uplink/posts/u079.webp
+alt: Kvort, a see-through glass CEO with a bowl of glowing soup visible inside, sits at a glass desk while a frog, a moth and a beetle in suits press up against the glass wall to watch.
 age: 3d
 kind: text
 stats: 12000 802 330
@@ -2805,6 +2825,8 @@ People call it "aggressive". I call it "lunch, but strategic".
 --- locked
 
 === post @tobble.gleam
+img: uplink/posts/u084.webp
+alt: Tobble Gleam, a beaming jellyfish executive with a lanyard, takes a selfie at his cubicle, pointing at the empty, dusty leather executive chair beside him and its cold cup of coffee.
 age: 20m
 kind: selfie
 backdrop: office
@@ -2854,6 +2876,7 @@ Thursday nights will continue as normal. Except more expensive.
 --- locked
 
 === post @hustle.hen
+img: uplink/posts/u086.webp
 age: 8h
 kind: video
 say: Hey | hey
@@ -2933,6 +2956,8 @@ I'm so proud of our candidate experience.
   @we.ledger9: We are very content.
 
 === post @seraph.prism
+img: uplink/posts/u089.webp
+alt: Seraph Lumenwright, a glowing crystal-headed being in a cream suit, sits cross-legged in a bright white studio in a rest state, while a moth assistant in sunglasses and a cardigan shields its eyes and holds a clipboard.
 age: 1d
 kind: text
 stats: 30100 2040 1203
@@ -3253,6 +3278,8 @@ I've now made the whole board meeting bubble wrap mandatory. Morale has never be
   @tamsin.agrees: Pop!
 
 === post @argus.recruits
+img: uplink/posts/u103.webp
+alt: Argus Fennick, a scallop recruiter with a ring of tiny blue eyes on his shell, stands with arms folded in a control room full of monitors while alien operators in headsets work the consoles.
 age: 6h
 kind: text
 stats: 4100 900 101
@@ -3502,6 +3529,7 @@ Thank you leadership for listening to our feedback. (The feedback was "please ca
 @dunmore.pike: I've been wearing a lanyard for 14 rounds of layoffs. Never let them see you without it. They think you're a visitor.
 
 === post @seraph.prism
+img: uplink/posts/u114.webp
 age: 4h
 kind: video
 say: Everyone wants | wants
@@ -4118,6 +4146,8 @@ That's it! That's the post. Thank you for coming on this journey with me.
 @coach.saffi: So brave 💛
 
 === post @dust.ultra
+img: uplink/posts/u141.webp
+alt: Grit McCandless, a craggy rock beetle in a mustard work jacket and striped scarf, stands at rusty quarry gates at dawn holding a dented flask while dust blows past.
 age: 7h
 kind: selfie
 backdrop: gate
@@ -4378,6 +4408,8 @@ The last three people in this role have "moved on". We're so proud of their jour
   @people.at.devour: It's snack-adjacent! 💛
 
 === post @dax.vell
+img: uplink/posts/u153.webp
+alt: Daxon Vell, a sand lizard in a cap and vest, gives a thumbs-up selfie in his new office, which is clearly a supply cupboard full of mops, a bucket and toilet rolls.
 age: 2h
 kind: selfie
 backdrop: office
@@ -4539,6 +4571,8 @@ Join my team! 🌱 We're looking for an Exit Experience Specialist to help Halcy
 @human.welfare: This is a welfare concern.
 
 === post @baron.vellum
+img: uplink/posts/u161.webp
+alt: Baron Vellum, a cream paper moth in a velvet jacket, raises a hand to vote at the head of a boardroom table, alongside his stern old father, a beetle lawyer, and a gilt-framed portrait of his father.
 age: 5h
 kind: selfie
 backdrop: boardroom
@@ -4559,6 +4593,7 @@ The company makes moth-proof wardrobes. I'm a moth. That's called founder-market
   @baron.vellum: Father already does.
 
 === post @queen.sabline
+img: uplink/posts/u162.webp
 age: 3h
 kind: video
 say: My children | children
