@@ -6,6 +6,7 @@ import { load, save } from './store.js';
 import { esc, ageWords, ageShort, hash } from './util.js';
 import { t, N, tn, fmtNum } from './i18n.js';
 import { registerSpace, talkHTML, fillAvatars, focusComment } from './talk.js';
+import { tracker, watchIn } from './seen.js';
 
 let data = { listings: [] }, posts = {}, view;
 let filter = load('marketFilter', 'all');
@@ -77,7 +78,7 @@ function stamp(l) {
 }
 
 export function lotCardHTML(l) {
-  return `<a class="lot" href="#/market/m/${l.id}">
+  return `<a class="lot" href="#/market/m/${l.id}" data-seen="market|${esc(l.id)}">
     <div class="lot-pic">${lotPicHTML(l)}${stamp(l)}</div>
     <div class="lot-text">
       <span class="price-tag">${esc(priceText(l))}</span>
@@ -95,8 +96,12 @@ function pass(l) {
   return true;
 }
 
+// The order of the listings, dealt once per visit: ones you haven't scrolled past before come first
+// (shuffled), and the ones you have go to the back. It stays put for the visit so Back finds your place.
+let lotOrder = null;
 function listHTML() {
-  const shown = data.listings.filter(pass);
+  lotOrder ||= tracker('market').order(data.listings);
+  const shown = lotOrder.filter(pass);
   return `<div class="feed-head"><h1>${t('Swap Orbit')}</h1><p class="lede">${t('Second-hand bits from across the sector. Prices are in galaxy credits. Haggling is expected and, in some cases, endless.')}</p></div>
     <nav class="chips" aria-label="${t('Show')}">
       ${FILTERS.map(([k, label]) => `<button class="chip" data-filter="${k}" aria-pressed="${filter === k}">${t(label)}</button>`).join('')}
@@ -169,5 +174,6 @@ export function show(rest = []) {
   view.innerHTML = `<div class="market-wrap">${l ? listingHTML(l) : listHTML()}</div>`;
   document.title = l ? `${l.title} · ${t('Swap Orbit')} · Intergram` : `${t('Swap Orbit')} · Intergram`;
   fillAvatars(view);
+  if (l) tracker('market').mark(l.id); else watchIn(view);
   if (l && rest[2]) focusComment(view, rest[2]);
 }
