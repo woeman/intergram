@@ -12,6 +12,7 @@ const deg = d => (d ? tr(d) : tr('3rd+'));
 import { headshotSVG } from './headshot.js';   // company letter badges only: no drawn faces on Uplink
 import { bench } from './chatter.js';
 import { registerSpace, talkHTML, fillAvatars, focusComment, setFaceMaker } from './talk.js';
+import { tracker, watchIn } from './seen.js';
 
 const BATCH = 8;
 let data = { profiles: {}, posts: [], news: [] };
@@ -227,7 +228,7 @@ function postHTML(post) {
   const long = post.text.length > 260 || post.text.split('\n').length > 5;
   const comments = post.comments || [];
   const loud = parseFloat(String(p.followers || '').replace(/,/g, '')) >= 500000 || /[MB]$/.test(p.followers || '');
-  return `<article class="up-post${promoted ? ' promoted' : ''}" data-id="${post.id}">
+  return `<article class="up-post${promoted ? ' promoted' : ''}" data-id="${post.id}" data-seen="uplink|${post.id}">
     <header class="up-head">
       <button type="button" class="up-avbtn" data-profile="${esc(post.by)}" aria-label="${esc(p.name)}">${avatarHTML(post.by, 52)}</button>
       <div class="up-who">
@@ -264,10 +265,19 @@ function peopleHTML() {
       <button type="button" class="up-name" data-profile="${esc(h)}">${esc(p.name)}</button><small>${esc(p.headline || '')}</small>${connectBtn(p)}</div>`; }).join('')}</div></section>`;
 }
 
-// ten headlines, picked fresh each time the news is drawn
+// ten headlines each time the news is drawn: ones you haven't read first, and no repeats within a visit
+let newsDeck = [];
+const newsId = n => 'n:' + hash(n.title);
+function freshNews(k) {
+  const seen = tracker('news');
+  if (newsDeck.length < k) newsDeck.push(...seen.order(data.news.filter(n => !newsDeck.includes(n)), newsId));
+  const out = newsDeck.splice(0, k);
+  out.forEach(n => seen.deal(newsId(n)));
+  return out;
+}
 function newsHTML() {
-  return `<section class="up-news" aria-label="${tr('Uplink News')}"><h3>${tr('Uplink News')}</h3><small>${tr('Top stories in every dimension')}</small><ol>${shuffle(data.news).slice(0, 10).map(n =>
-    `<li><strong>${esc(n.title)}</strong><small>${tr('{age} ago', { age: esc(ageShort(n.age)) })} · ${esc(n.readers)}</small></li>`).join('')}</ol></section>`;
+  return `<section class="up-news" aria-label="${tr('Uplink News')}"><h3>${tr('Uplink News')}</h3><small>${tr('Top stories in every dimension')}</small><ol>${freshNews(10).map(n =>
+    `<li data-seen="news|${newsId(n)}"><strong>${esc(n.title)}</strong><small>${tr('{age} ago', { age: esc(ageShort(n.age)) })} · ${esc(n.readers)}</small></li>`).join('')}</ol></section>`;
 }
 
 function guestHTML() {
@@ -279,43 +289,30 @@ function guestHTML() {
 
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-// Posts seen on earlier visits, most recent first. A new visit starts with posts that aren't on
-// this list, then the ones seen longest ago, so the feed never opens on the same post twice.
-let seen = null;
-function markSeen(id) {
-  seen ||= [];
-  const i = seen.indexOf(id);
-  if (i >= 0) seen.splice(i, 1);
-  seen.unshift(id);
-  seen.length = Math.min(seen.length, Math.max(8, data.posts.length - 12));
-}
-function freshFirst(list) {
-  seen = (load('upSeen', []) || []).filter(id => typeof id === 'string');
-  const age = new Map(seen.map((id, i) => [id, i]));
-  return list.map((p, i) => ({ p, k: age.has(p.id) ? 1e6 - age.get(p.id) : i - 1e6 })).sort((a, b) => a.k - b.k).map(x => x.p);
-}
+// Posts you've already scrolled past (js/seen.js, kept as upSeen) go to the back: every visit,
+// and every time the feed runs out and deals again, the ones you haven't seen come first.
+const upSeen = () => tracker('uplink', 'upSeen');
 
 function nextBatch() {
   const out = [];
   for (let i = 0; i < BATCH; i++) {
     if (!queue.length) {
-      queue = shuffle(data.posts);
-      if (!shown) queue = freshFirst(queue);                     // a new visit opens on posts you haven't seen lately
-      else if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
+      queue = upSeen().order(data.posts);
+      if (queue[0]?.id === lastId) queue.push(queue.shift());   // no repeat across the reshuffle
     }
     // keep the same author from posting twice in a row
     const lastBy = data.posts.find(x => x.id === lastId)?.by;
     const k = queue.findIndex(x => x.by !== lastBy);
     const post = queue.splice(k > 0 ? k : 0, 1)[0];
     lastId = post.id;
-    markSeen(post.id);
+    upSeen().deal(post.id);
     out.push(postHTML(post));
     shown++;
     if (shown % 10 === 4) out.push(peopleHTML());
     if (shown % 12 === 8) out.push(`<div class="up-inline-news">${newsHTML()}</div>`);
   }
   feedEl.insertAdjacentHTML('beforeend', out.join(''));
-  save('upSeen', seen);
+  watchIn(feedEl);
   for (const v of feedEl.querySelectorAll('.up-video:not([data-watched])')) watchVideo(v);
 }
 
@@ -570,6 +567,7 @@ export function showUplink(rest = []) {
     feedEl = view.querySelector('.up-feed');
     sentinel = view.querySelector('.up-sentinel');
     nextBatch();
+    watchIn(view.querySelector('.up-right'));
     new IntersectionObserver(es => { if (es[0].isIntersecting && !view.hidden) nextBatch(); }, { rootMargin: '1200px 0px' }).observe(sentinel);
     updateGuest();
   } else {

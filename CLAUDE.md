@@ -127,6 +127,12 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 - New text fields in `data/replies.txt` must be added to TEXT_KEYS in `js/i18n.js` and `tools/i18n_check.py` so they can be translated.
 - Interface wording in `js/talk.js` and `js/inbox.js` goes through `t()` from `js/i18n.js`, like the rest of the app.
 
+## Seen posts go to the back (added 7 December 2026)
+- The owner asked that visitors be "very unlikely to see posts they've already seen", shuffled up majorly. `js/seen.js` keeps a seen list per feed in localStorage (`seen:signal`, `seen:forum`, `seen:market`, `seen:ads`, `seen:news`; Uplink keeps its old `upSeen`), up to 2,000 ids each, most recent first.
+- Something counts as seen only once at least half of it has been on screen (or it fills a good part of a tall screen), or when it's opened. Being built off screen doesn't count.
+- Every feed deals unseen things first in a random order, then seen ones, longest ago first with a little jitter; anything already dealt this visit goes last, so nothing repeats until the whole lot has been dealt. Signal teasers share the Crosstalk and Swap Orbit lists.
+- Crosstalk applies it to Hot only (New and Top keep their strict order), and held-back "arriving" threads are picked from unseen ones. Swap Orbit's order is dealt once per visit so Back keeps your place. Drift is unchanged: each place keeps its fixed caption.
+
 ## Languages (added 4 December 2026)
 - English, Simplified Chinese, Japanese and Vietnamese. The switcher is on the About screen; the choice is saved as `intergram:lang` and the page reloads.
 - `js/i18n.js`: `t('English text', {vars})` for interface wording, `tn()` for counts, and `translateData(name, data)` swaps text fields in data files (the `TEXT_KEYS` list, kept the same in `tools/i18n_check.py`).
