@@ -1,5 +1,5 @@
 {
- "_note": "The cast. avatar picks a crop of one of the account's own pictures: post id, item number (from 0), centre x/y in percent, and zoom.",
+ "_note": "The cast. avatar picks a crop of one of the account's own pictures: post id, item number (from 0), centre x/y in percent, and zoom. photo is a painted portrait of its own (a file in media/avatars/), used instead of a crop.",
  "accounts": {
   "@yield.prophet": {
    "name": "Pell Ochrane",
@@ -16,12 +16,14 @@
   "@moonbag.mavis": {
    "name": "Mavis Dree",
    "species": "space possum",
-   "bio": "Early on $GLOOP. Early on everything. Late on rent."
+   "bio": "Early on $GLOOP. Early on everything. Late on rent.",
+   "photo": "avatars/moonbag-mavis.webp"
   },
   "@macro.oracle": {
    "name": "Dr Fennimore Sloat",
    "species": "slug economist",
-   "bio": "Predicted 14 of the last 2 tide reversals."
+   "bio": "Predicted 14 of the last 2 tide reversals.",
+   "photo": "avatars/macro-oracle.webp"
   },
   "@honk.capital": {
    "name": "Gander Wexley",
@@ -38,12 +40,14 @@
   "@wellness.by.quill": {
    "name": "Quill Ambrosine",
    "species": "porcupine wellness coach",
-   "bio": "Hydrate through your spines. Healing is a frequency."
+   "bio": "Hydrate through your spines. Healing is a frequency.",
+   "photo": "avatars/wellness-by-quill.webp"
   },
   "@not.a.doctor.zorp": {
    "name": "Zorp",
    "species": "three-stomached blob",
-   "bio": "Gut health for all three of you."
+   "bio": "Gut health for all three of you.",
+   "photo": "avatars/not-a-doctor-zorp.webp"
   },
   "@legday.x6": {
    "name": "Bran Thewly",
@@ -89,17 +93,20 @@
   "@kickflip.kreel": {
    "name": "Kreel",
    "species": "axolotl street skater",
-   "bio": "Gills out. Board up."
+   "bio": "Gills out. Board up.",
+   "photo": "avatars/kickflip-kreel.webp"
   },
   "@gorrow.dynamo": {
    "name": "Gorrow Dynamo FC",
    "species": "football club, the Tide",
-   "bio": "Official account. Proudly partnered with Brine-O."
+   "bio": "Official account. Proudly partnered with Brine-O.",
+   "photo": "avatars/gorrow-dynamo.webp"
   },
   "@cratervale.utd": {
    "name": "Crater Vale United",
    "species": "football club, the Dust",
-   "bio": "The other club. The better one."
+   "bio": "The other club. The better one.",
+   "photo": "avatars/cratervale-utd.webp"
   },
   "@eightgloves": {
    "name": "Ottoline Vask",
@@ -116,7 +123,8 @@
   "@ultra.dennis": {
    "name": "Dennis Pobble",
    "species": "toad, Tide fan since season one",
-   "bio": "Same scarf since the Burning Season. Never washed it. Never will."
+   "bio": "Same scarf since the Burning Season. Never washed it. Never will.",
+   "photo": "avatars/ultra-dennis.webp"
   },
   "@plated.by.ostra": {
    "name": "Ostra Plume",
@@ -249,7 +257,8 @@
   "@static.mags": {
    "name": "Mags Ohm",
    "species": "cyborg moth tattooist",
-   "bio": "Cleaner needles than the street. Not hard."
+   "bio": "Cleaner needles than the street. Not hard.",
+   "photo": "avatars/static-mags.webp"
   },
   "@tin.ear": {
    "name": "Tin Ear",
@@ -266,12 +275,14 @@
   "@gob.4": {
    "name": "Gob",
    "species": "four-eyed zine kid",
-   "bio": "egg club since forever"
+   "bio": "egg club since forever",
+   "photo": "avatars/gob-4.webp"
   },
   "@ysolde.oblong": {
    "name": "Ysolde Marrowgate Oblong",
    "species": "tortoise, aged 612",
-   "bio": ""
+   "bio": "",
+   "photo": "avatars/ysolde-oblong.webp"
   },
   "@thrumbert.p.o": {
    "name": "Thrumbert Vasquill Pennywhistle-Ord",
@@ -339,7 +350,8 @@
   "@min.after.school": {
    "name": "Min",
    "species": "aged about eleven",
-   "bio": "my brother is not allowed on this"
+   "bio": "my brother is not allowed on this",
+   "photo": "avatars/min-after-school.webp"
   },
   "@val.salon": {
    "name": "Val",
@@ -409,7 +421,8 @@
   "@orbitbot": {
    "name": "Orbitbot",
    "species": "community robot",
-   "bio": "I keep Crosstalk tidy. Beep."
+   "bio": "I keep Crosstalk tidy. Beep.",
+   "photo": "avatars/orbitbot.webp"
   },
   "@that.never.happened": {
    "name": "Smeel",
@@ -434,17 +447,20 @@
   "@prof.ostrander": {
    "name": "Professor Ostrander Wyle",
    "species": "jellyfish, studies lesser species",
-   "bio": "Chair of Primitive Life, Gorrowmere Institute. Author of 'Two Hands and Other Limitations'."
+   "bio": "Chair of Primitive Life, Gorrowmere Institute. Author of 'Two Hands and Other Limitations'.",
+   "photo": "avatars/prof-ostrander.webp"
   },
   "@human.welfare": {
    "name": "The Human Welfare League",
    "species": "charity",
-   "bio": "Humans are a protected species in Sector Nine. Please don't tap the glass."
+   "bio": "Humans are a protected species in Sector Nine. Please don't tap the glass.",
+   "photo": "avatars/human-welfare.webp"
   },
   "@the.hive.mods": {
    "name": "The Moderators",
    "species": "a hive of very tired bees",
-   "bio": "We keep Crosstalk tidy. We would like a nap."
+   "bio": "We keep Crosstalk tidy. We would like a nap.",
+   "photo": "avatars/the-hive-mods.webp"
   },
   "@the.whole.reef": {
    "name": "The Reef",
@@ -484,7 +500,8 @@
   "@peacekeeper.unit9": {
    "name": "Peacekeeper Unit 9",
    "species": "moderation drone the size of a small moon",
-   "bio": "KEEPING THE PEACE. BY FORCE IF NEEDED. MOSTLY WITH LEAFLETS."
+   "bio": "KEEPING THE PEACE. BY FORCE IF NEEDED. MOSTLY WITH LEAFLETS.",
+   "photo": "avatars/peacekeeper-unit9.webp"
   },
   "@automod.clerk": {
    "name": "Form 7B",
