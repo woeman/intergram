@@ -2,6 +2,7 @@
 // You can join in too: comment, reply and start threads (js/chatter.js plans the replies).
 // Routes:  #/forum   #/forum/c/<community>   #/forum/t/<thread id>[/<comment id>]   #/forum/me
 import { accountName } from './ui.js';
+import { url } from './media.js';
 import { load, save } from './store.js';
 import { esc, fmtCount, ageMinutes, ageWords, ageShort, hash } from './util.js';
 import { t as tr, tn } from './i18n.js';
@@ -210,7 +211,7 @@ function listHTML(cid) {
     ${data.communities.map(x => `<a href="#/forum/${x.id}" class="chip"${c && c.id === x.id ? ' aria-current="page"' : ''}>${esc(x.id)}</a>`).join('')}
   </nav>`;
   const head = c
-    ? `<header class="comm-head paper">
+    ? `${c.banner ? `<figure class="comm-banner"><img src="${esc(url(c.banner))}" alt="" decoding="async" width="1400" height="787"></figure>` : ''}<header class="comm-head paper${c.banner ? ' under-banner' : ''}">
         <div><h2>${esc(c.id)}</h2><p>${esc(c.blurb)}</p>
         <small>${tr('{n} listeners', { n: fmtCount(800 + hash(c.id) % 90000) })} · ${tn(threads.length, '{n} thread', '{n} threads')}</small></div>
         <button class="text-btn" data-join="${esc(c.id)}" aria-pressed="${!!joined[c.id]}">${joined[c.id] ? tr('Tuned in') : tr('Tune in')}</button>

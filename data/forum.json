@@ -39,42 +39,50 @@
   {
    "id": "c/ThreeStomachs",
    "name": "Three Stomachs",
-   "blurb": "Health and wellness for every digestive system"
+   "blurb": "Health and wellness for every digestive system",
+   "banner": "crosstalk/three-stomachs.webp"
   },
   {
    "id": "c/HomeGalley",
    "name": "Home Galley",
-   "blurb": "Cooking, baking and jelly incidents"
+   "blurb": "Cooking, baking and jelly incidents",
+   "banner": "crosstalk/home-galley.webp"
   },
   {
    "id": "c/Ninefold",
    "name": "Ninefold Discourse",
-   "blurb": "Art, criticism and the cone"
+   "blurb": "Art, criticism and the cone",
+   "banner": "crosstalk/ninefold.webp"
   },
   {
    "id": "c/Grinds",
    "name": "Grinds",
-   "blurb": "Skating at the rink, on the rails and off the ferry ramp"
+   "blurb": "Skating at the rink, on the rails and off the ferry ramp",
+   "banner": "crosstalk/grinds.webp"
   },
   {
    "id": "c/LowerOrbitTenants",
    "name": "Lower Orbit Tenants",
-   "blurb": "Landlords, neighbours, the building"
+   "blurb": "Landlords, neighbours, the building",
+   "banner": "crosstalk/lower-orbit-tenants.webp"
   },
   {
    "id": "c/AskAnElder",
    "name": "Ask An Elder",
-   "blurb": "Questions for beings over 300. Answers in capitals."
+   "blurb": "Questions for beings over 300. Answers in capitals.",
+   "banner": "crosstalk/ask-an-elder.webp"
   },
   {
    "id": "c/TechHelp",
    "name": "Tech Help",
-   "blurb": "Home computers, handsets, and why the screen cuts the bottom off"
+   "blurb": "Home computers, handsets, and why the screen cuts the bottom off",
+   "banner": "crosstalk/tech-help.webp"
   },
   {
    "id": "c/Vespertines",
    "name": "Vespertines",
-   "blurb": "For admirers of Vesper. Vesper does not read this."
+   "blurb": "For admirers of Vesper. Vesper does not read this.",
+   "banner": "crosstalk/vespertines.webp"
   },
   {
    "id": "c/ZeroGThoughts",

@@ -14,6 +14,15 @@ export function avatarEl(handle) {
   const a = document.createElement('span');
   a.className = 'avatar';
   a.setAttribute('aria-hidden', 'true');
+  const photo = ACCOUNTS[handle]?.photo;
+  if (photo) {
+    // A painted portrait of its own (data/accounts.json "photo", a file in media/).
+    a.classList.add('pic');
+    a.style.backgroundImage = `url("${url(photo)}")`;
+    a.style.backgroundSize = 'cover';
+    a.style.backgroundPosition = '50% 30%';
+    return a;
+  }
   const av = ACCOUNTS[handle]?.avatar;
   if (av) {
     // A crop of one of the account's own pictures.

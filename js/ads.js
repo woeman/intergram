@@ -2,6 +2,7 @@
 import { esc, hash } from './util.js';
 import { avatarEl } from './ui.js';
 import { t, N } from './i18n.js';
+import { url } from './media.js';
 
 let ads = [], dlg;
 const WHY = [
@@ -20,7 +21,9 @@ export function initAds(list) {
 export const allAds = () => ads;
 
 function artHTML(ad, big = false) {
-  return `<div class="ad-art style-${ad.style % 6}${big ? ' big' : ''}">
+  // ad art (img: in ads.txt) sits behind the words; the button or sheet already names the ad
+  const pic = ad.img ? `<img class="ad-img" src="${esc(url(ad.img))}" alt="" loading="lazy" decoding="async">` : '';
+  return `<div class="ad-art style-${ad.style % 6}${big ? ' big' : ''}${pic ? ' has-img' : ''}">${pic}
     <span class="ad-brand">${esc(ad.brand)}</span>
     <span class="ad-tag">${esc(ad.tagline)}</span>
     ${ad.offer ? `<span class="ad-offer"><span>${esc(ad.offer)}</span></span>` : ''}

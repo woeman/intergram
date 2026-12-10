@@ -62,11 +62,23 @@ function noPhotoHTML(l) {
   </div>`;
 }
 
+// A listing's own photos (img: lines in market.txt) are square, with a small version beside each.
+const ownPic = (im, large) => `<img src="${esc(url(large ? im.src : im.src.replace(/\.webp$/, '-480.webp')))}" alt="${esc(im.alt || '')}" loading="lazy" decoding="async" width="${large ? 1200 : 480}" height="${large ? 1200 : 480}">`;
+
 export function lotPicHTML(l, { large = false } = {}) {
+  if (l.imgs?.length) return ownPic(l.imgs[0], large);
   const pic = picOf(l);
   if (!pic) return noPhotoHTML(l);
   const src = large ? pic.src : (pic.thumb || pic.src);
   return `<img src="${esc(url(src))}" alt="${esc(pic.alt || '')}" loading="lazy" decoding="async" width="${pic.w}" height="${pic.h}">`;
+}
+
+// Any further photos, shown under the main one on the listing page (the borrowed Signal picture comes last).
+function morePicsHTML(l) {
+  const more = (l.imgs || []).slice(1).map(im => ownPic(im, true));
+  const pic = l.imgs?.length && picOf(l);
+  if (pic) more.push(`<img src="${esc(url(pic.src))}" alt="${esc(pic.alt || '')}" loading="lazy" decoding="async" width="${pic.w}" height="${pic.h}">`);
+  return more.length ? `<div class="lf-more">${more.join('')}</div>` : '';
 }
 
 function stamp(l) {
@@ -128,7 +140,7 @@ function listingHTML(l) {
   const seller = accountName(l.seller);
   return `<a class="back" href="#/market">‹ ${t('Swap Orbit')}</a>
     <article class="listing-full">
-      <div class="lf-pic">${lotPicHTML(l, { large: true })}${stamp(l)}</div>
+      <div class="lf-pics"><div class="lf-pic">${lotPicHTML(l, { large: true })}${stamp(l)}</div>${morePicsHTML(l)}</div>
       <div class="lf-card paper">
         <div class="lf-top">
           <span class="price-tag big">${esc(priceText(l))}</span>
