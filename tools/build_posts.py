@@ -75,6 +75,16 @@ def main():
                           "sponsored": False, "comments": c.get("comments", []), "placeholder": "account" not in c,
                           "items": [item(m, (c.get("alts") or [None])[0])]})
 
+    # Posts with pictures made for them (Gemini, December 2026) aren't in the sets: their captions entry
+    # lists its own items (files already in media/), keyed g-<name>.
+    for key, c in captions.items():
+        if c.get("items") and key not in {p["id"] for p in posts}:
+            alts = c.get("alts") or []
+            posts.append({"id": key, "set": "made for Intergram", "account": c["account"], "title": c.get("title", ""),
+                          "caption": c.get("caption", ""), "sponsored": c.get("sponsored", False),
+                          "comments": c.get("comments", []), "placeholder": False,
+                          "items": [{**it, "alt": alts[i] if i < len(alts) else ""} for i, it in enumerate(c["items"])]})
+
     accounts = load("accounts.json", {"accounts": {}})["accounts"]
     # An avatar is a crop of one of the account's own pictures: turn post + item into that picture's file.
     by_id = {p["id"]: p for p in posts}

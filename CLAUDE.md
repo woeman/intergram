@@ -142,3 +142,11 @@ Signal (photo feed), Crosstalk (forum), Swap Orbit (marketplace), Drift (space s
 - Handles, names, hashtags and "cr" stay in Latin letters. Feed names: Signal 信号 / シグナル / Tín Hiệu, Crosstalk 串台 / クロストーク / Nhiễu Sóng, Swap Orbit 换物轨道 / スワップ軌道 / Chợ Quỹ Đạo, Uplink 高升 / アップリンク / Thăng Tiến, Drift 漂流 / ドリフト / Trôi Dạt.
 - Topic words in `replies` tables can list alternatives with `|` (keep the English first); Chinese and Japanese alternatives match anywhere in the visitor's text.
 - Vietnamese uses the Vietnamese subsets of Fraunces and Space Mono; Chinese and Japanese use the system fonts.
+
+## Gemini pictures (added 10 December 2026)
+- Pictures made for Intergram (Gemini, from the prompt lists in the project's art-prompts folder) are processed to WebP in `media/`: `avatars/` (288px squares), `signal/` (1,600px plus `-480`), `swap/` (1,200px plus `-480`), `crosstalk/` (1,400px banners) and `ads/` (1,000px). Leave out any picture with a human figure or readable text.
+- A cast member can have `photo` in `data/accounts.json` (copy it into `data/posts.json` too): a painted portrait used instead of the crop or the letter badge.
+- New Signal posts made for these pictures are keyed `g-<name>` in `data/captions.json` and carry their own `items`; `build_posts.py` adds them after the sets.
+- Swap Orbit listings can have any number of `img: swap/<file>.webp | description` lines. The first is the card photo; the rest (and any borrowed `pic:`) show under it on the listing page.
+- Ads can have `img: ads/<file>.webp`; the words sit on a dark band over the picture.
+- A Crosstalk community can have a banner: a fourth `| crosstalk/<file>.webp` on its `@community` line.

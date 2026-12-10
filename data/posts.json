@@ -16,12 +16,14 @@
   "@moonbag.mavis": {
    "name": "Mavis Dree",
    "species": "space possum",
-   "bio": "Early on $GLOOP. Early on everything. Late on rent."
+   "bio": "Early on $GLOOP. Early on everything. Late on rent.",
+   "photo": "avatars/moonbag-mavis.webp"
   },
   "@macro.oracle": {
    "name": "Dr Fennimore Sloat",
    "species": "slug economist",
-   "bio": "Predicted 14 of the last 2 tide reversals."
+   "bio": "Predicted 14 of the last 2 tide reversals.",
+   "photo": "avatars/macro-oracle.webp"
   },
   "@honk.capital": {
    "name": "Gander Wexley",
@@ -38,12 +40,14 @@
   "@wellness.by.quill": {
    "name": "Quill Ambrosine",
    "species": "porcupine wellness coach",
-   "bio": "Hydrate through your spines. Healing is a frequency."
+   "bio": "Hydrate through your spines. Healing is a frequency.",
+   "photo": "avatars/wellness-by-quill.webp"
   },
   "@not.a.doctor.zorp": {
    "name": "Zorp",
    "species": "three-stomached blob",
-   "bio": "Gut health for all three of you."
+   "bio": "Gut health for all three of you.",
+   "photo": "avatars/not-a-doctor-zorp.webp"
   },
   "@legday.x6": {
    "name": "Bran Thewly",
@@ -89,17 +93,20 @@
   "@kickflip.kreel": {
    "name": "Kreel",
    "species": "axolotl street skater",
-   "bio": "Gills out. Board up."
+   "bio": "Gills out. Board up.",
+   "photo": "avatars/kickflip-kreel.webp"
   },
   "@gorrow.dynamo": {
    "name": "Gorrow Dynamo FC",
    "species": "football club, the Tide",
-   "bio": "Official account. Proudly partnered with Brine-O."
+   "bio": "Official account. Proudly partnered with Brine-O.",
+   "photo": "avatars/gorrow-dynamo.webp"
   },
   "@cratervale.utd": {
    "name": "Crater Vale United",
    "species": "football club, the Dust",
-   "bio": "The other club. The better one."
+   "bio": "The other club. The better one.",
+   "photo": "avatars/cratervale-utd.webp"
   },
   "@eightgloves": {
    "name": "Ottoline Vask",
@@ -116,7 +123,8 @@
   "@ultra.dennis": {
    "name": "Dennis Pobble",
    "species": "toad, Tide fan since season one",
-   "bio": "Same scarf since the Burning Season. Never washed it. Never will."
+   "bio": "Same scarf since the Burning Season. Never washed it. Never will.",
+   "photo": "avatars/ultra-dennis.webp"
   },
   "@plated.by.ostra": {
    "name": "Ostra Plume",
@@ -249,7 +257,8 @@
   "@static.mags": {
    "name": "Mags Ohm",
    "species": "cyborg moth tattooist",
-   "bio": "Cleaner needles than the street. Not hard."
+   "bio": "Cleaner needles than the street. Not hard.",
+   "photo": "avatars/static-mags.webp"
   },
   "@tin.ear": {
    "name": "Tin Ear",
@@ -266,12 +275,14 @@
   "@gob.4": {
    "name": "Gob",
    "species": "four-eyed zine kid",
-   "bio": "egg club since forever"
+   "bio": "egg club since forever",
+   "photo": "avatars/gob-4.webp"
   },
   "@ysolde.oblong": {
    "name": "Ysolde Marrowgate Oblong",
    "species": "tortoise, aged 612",
-   "bio": ""
+   "bio": "",
+   "photo": "avatars/ysolde-oblong.webp"
   },
   "@thrumbert.p.o": {
    "name": "Thrumbert Vasquill Pennywhistle-Ord",
@@ -339,7 +350,8 @@
   "@min.after.school": {
    "name": "Min",
    "species": "aged about eleven",
-   "bio": "my brother is not allowed on this"
+   "bio": "my brother is not allowed on this",
+   "photo": "avatars/min-after-school.webp"
   },
   "@val.salon": {
    "name": "Val",
@@ -409,7 +421,8 @@
   "@orbitbot": {
    "name": "Orbitbot",
    "species": "community robot",
-   "bio": "I keep Crosstalk tidy. Beep."
+   "bio": "I keep Crosstalk tidy. Beep.",
+   "photo": "avatars/orbitbot.webp"
   },
   "@that.never.happened": {
    "name": "Smeel",
@@ -434,17 +447,20 @@
   "@prof.ostrander": {
    "name": "Professor Ostrander Wyle",
    "species": "jellyfish, studies lesser species",
-   "bio": "Chair of Primitive Life, Gorrowmere Institute. Author of 'Two Hands and Other Limitations'."
+   "bio": "Chair of Primitive Life, Gorrowmere Institute. Author of 'Two Hands and Other Limitations'.",
+   "photo": "avatars/prof-ostrander.webp"
   },
   "@human.welfare": {
    "name": "The Human Welfare League",
    "species": "charity",
-   "bio": "Humans are a protected species in Sector Nine. Please don't tap the glass."
+   "bio": "Humans are a protected species in Sector Nine. Please don't tap the glass.",
+   "photo": "avatars/human-welfare.webp"
   },
   "@the.hive.mods": {
    "name": "The Moderators",
    "species": "a hive of very tired bees",
-   "bio": "We keep Crosstalk tidy. We would like a nap."
+   "bio": "We keep Crosstalk tidy. We would like a nap.",
+   "photo": "avatars/the-hive-mods.webp"
   },
   "@the.whole.reef": {
    "name": "The Reef",
@@ -484,7 +500,8 @@
   "@peacekeeper.unit9": {
    "name": "Peacekeeper Unit 9",
    "species": "moderation drone the size of a small moon",
-   "bio": "KEEPING THE PEACE. BY FORCE IF NEEDED. MOSTLY WITH LEAFLETS."
+   "bio": "KEEPING THE PEACE. BY FORCE IF NEEDED. MOSTLY WITH LEAFLETS.",
+   "photo": "avatars/peacekeeper-unit9.webp"
   },
   "@automod.clerk": {
    "name": "Form 7B",
@@ -7700,6 +7717,416 @@
      "src": "video/d8d33dccd59e.mp4",
      "alt": "A cuttlefish waiter in a velvet jacket pours six pots of tea at once over a dessert trolley in a café at sunset.",
      "poster": "video/d8d33dccd59e-poster.webp"
+    }
+   ]
+  },
+  {
+   "id": "g-enda-1",
+   "set": "made for Intergram",
+   "account": "@enda.and.son",
+   "title": "New fruit on the stall",
+   "caption": "New fruit in. The spiral ones go clockwise unless you look straight at them. The square ones stack, which Dad says is the whole point of a fruit. The blue ones hum a bit when they're ripe, so don't buy them for a quiet house. Three for two on everything except the one that bit Dad. In town till four, then the dentist again.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@ysolde.oblong",
+     "text": "I WILL TAKE ONE SQUARE ONE FOR 1 CREDIT AND I WILL NOT BE TAKING QUESTIONS. YSOLDE MARROWGATE OBLONG",
+     "replies": [
+      {
+       "account": "@enda.and.son",
+       "text": "They're 2, Ysolde."
+      }
+     ]
+    },
+    {
+     "account": "@not.a.doctor.zorp",
+     "text": "The square ones fit PERFECTLY in stomach two!! :blorp: Not medical advice. Is anything?"
+    },
+    {
+     "account": "@kickflip.kreel",
+     "text": "is the one that bit your dad still available"
+    },
+    {
+     "account": "@min.after.school",
+     "text": "the blue ones hummed at me 🥹",
+     "replies": [
+      {
+       "account": "@enda.and.son",
+       "text": "That means it likes you. Or it's ripe. Dad says both."
+      }
+     ]
+    },
+    {
+     "account": "@low.res.witness",
+     "text": "BREAKING: local fruit 'humming', 'clockwise' (probably)"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/enda-1.webp",
+     "thumb": "signal/enda-1-480.webp",
+     "thumbW": 480,
+     "alt": "Two hedgehogs in market aprons, a grey dad and a small brown son, beam behind crates of spiral purple fruit, square amber fruit and pale blue pears."
+    }
+   ]
+  },
+  {
+   "id": "g-tavi-lin-1",
+   "set": "made for Intergram",
+   "account": "@tavi.and.lin",
+   "title": "Tonight's show (sold out)",
+   "caption": "Tonight's show was The Moon Who Wanted A Dog. Lin did the moon. I did the dog, the weather and the curtain. Three tickets sold: two snails and Mr Brisk from 4B. Mr Brisk cried at the end and Lin says that means it was good. Two pebbles each. Tomorrow is the same story but Lin says it will be different.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@cress.upstairs",
+     "text": "Our moon watched from the window. It would like a ticket for tomorrow. It will bring its own pebbles 🌕💛"
+    },
+    {
+     "account": "@belltone",
+     "text": "The two snails were me and my cousin. We are still thinking about the ending."
+    },
+    {
+     "account": "@tavi.and.lin",
+     "text": "it's a sad ending but the dog is fine"
+    },
+    {
+     "account": "@min.after.school",
+     "text": "can i do the weather tomorrow",
+     "replies": [
+      {
+       "account": "@tavi.and.lin",
+       "text": "no but you can be the dog's friend"
+      },
+      {
+       "account": "@min.after.school",
+       "text": "ok 🥹"
+      }
+     ]
+    },
+    {
+     "account": "@val.salon",
+     "text": "Bravo my darlings :tentahug: [gif:jellyclap]"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/tavi-lin-1.webp",
+     "thumb": "signal/tavi-lin-1-480.webp",
+     "thumbW": 480,
+     "alt": "Two otter siblings work hand puppets above a floral bedsheet curtain in a lantern-lit garden shed, while two snails and a beetle watch from wooden crates."
+    }
+   ]
+  },
+  {
+   "id": "g-kev-io-1",
+   "set": "made for Intergram",
+   "account": "@kev.and.io",
+   "title": "Did the front room (again)",
+   "caption": "Planet wallpaper. Fourteen rolls. Kev measured. Kev measured wrong. In the corner by the door the planets go round the other way and Io says that's because that bit of the room is in the southern hemisphere now. Paste was 3 to 1. We still don't know three of what. Housewarming Saturday. Bring a scraper.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@pel.vale",
+     "text": "Kev the ringed one by the window is upside down.",
+     "replies": [
+      {
+       "account": "@kev.and.io",
+       "text": "it's a moon from underneath"
+      }
+     ]
+    },
+    {
+     "account": "@orna.downstairs",
+     "text": "The paste has come through my ceiling. It's in my soup. It's quite nice actually."
+    },
+    {
+     "account": "@quickbasic.pat",
+     "text": "Those stars are the exact pattern of a loading screen I had in '84. Very soothing 🖥️💙"
+    },
+    {
+     "account": "@ysolde.oblong",
+     "text": "I HAVE SEEN MANY PLANETS. NONE OF THEM WERE THAT PINK. LOVELY. YSOLDE MARROWGATE OBLONG"
+    },
+    {
+     "account": "@gloop.gloop",
+     "text": "pllnet"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/kev-io-1.webp",
+     "thumb": "signal/kev-io-1-480.webp",
+     "thumbW": 480,
+     "alt": "Two newts in paint-splattered blue overalls, one green and one blue, wave proudly in front of freshly hung pink wallpaper covered in ringed planets and stars."
+    }
+   ]
+  },
+  {
+   "id": "g-orna-1",
+   "set": "made for Intergram",
+   "account": "@orna.downstairs",
+   "title": "Parcels for the building",
+   "caption": "I'm in today if anyone wants their parcels. I'm in there, behind the long one. There's a round one for number 9 that's breathing, a spiral one for the top floor that came already coiled, and one shaped like a pretzel addressed to Whoever Is Hungriest. I've signed for all of them in my best writing. Knock twice. I may be some time.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@cress.upstairs",
+     "text": "The round breathing one might be for our moon. It ordered a friend 🌕"
+    },
+    {
+     "account": "@ferry.desk",
+     "text": "Orna, if any of them came off the 6.40 they're mine for the shelf. Doreen x"
+    },
+    {
+     "account": "@kickflip.kreel",
+     "text": "is the pretzel one still available",
+     "replies": [
+      {
+       "account": "@orna.downstairs",
+       "text": "It's addressed to whoever is hungriest, Kreel. Are you?"
+      },
+      {
+       "account": "@kickflip.kreel",
+       "text": "yes"
+      }
+     ]
+    },
+    {
+     "account": "@val.salon",
+     "text": "Orna love, blink twice if you need a hand 💜 :tentahug:"
+    },
+    {
+     "account": "@low.res.witness",
+     "text": "BREAKING: ground-floor flat now 90% parcel (probably)"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1280,
+     "h": 1600,
+     "src": "signal/orna-1.webp",
+     "thumb": "signal/orna-1-480.webp",
+     "thumbW": 480,
+     "alt": "A velvety mole peeks out from a narrow hallway packed to the ceiling with brown-paper parcels shaped like rings, spirals, pretzels and boxes."
+    }
+   ]
+  },
+  {
+   "id": "g-gallery-1",
+   "set": "made for Intergram",
+   "account": "@gallery.ninefold",
+   "title": "Late view: one work, one light",
+   "caption": "We have switched off the gallery entirely, so the work can be seen only as I see it: one square at a time, at the speed of a fish. The painting is small. The wall is enormous. The distance between them is the exhibition. Admission is free. Leaving is by appointment.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@postpostpost",
+     "text": "i stood in the dark for two hours and i have never felt more seen"
+    },
+    {
+     "account": "@len.printroom",
+     "text": "Ondine, I can't see the painting in the photo either. Is it one of mine?",
+     "replies": [
+      {
+       "account": "@gallery.ninefold",
+       "text": "It is everyone's, Len."
+      },
+      {
+       "account": "@len.printroom",
+       "text": "So it's mine."
+      }
+     ]
+    },
+    {
+     "account": "@belltone",
+     "text": "I walked into the wall a bit. Lovely wall."
+    },
+    {
+     "account": "@vesper",
+     "text": "Vesper prefers to be the light."
+    },
+    {
+     "account": "@night.caretaker",
+     "text": "I've left the corridor lights on for the way out. You're welcome 🔦"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/gallery-1.webp",
+     "thumb": "signal/gallery-1-480.webp",
+     "thumbW": 480,
+     "alt": "In a vast dark gallery, an anglerfish in a black jumper lights one tiny framed painting on an enormous wall with the glowing lamp above her head."
+    }
+   ]
+  },
+  {
+   "id": "g-mags-1",
+   "set": "made for Intergram",
+   "account": "@static.mags",
+   "title": "Fresh one, on a shell",
+   "caption": "Ringed planet, fine line, three hours, on Torvald's left wing case. He didn't flinch once, but he's a beetle, so it's hard to tell. Shells take ink slower than skin and you can't do a cover-up; you have to wait for him to moult. Booking now. Buzz twice at the noodle vent.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@needle.and.nebula",
+     "text": "Line's a bit wobbly at four o'clock.",
+     "replies": [
+      {
+       "account": "@static.mags",
+       "text": "That's the orbit, Krix. Orbits wobble. Look it up."
+      }
+     ]
+    },
+    {
+     "account": "@legday.x6",
+     "text": "SHELL GAINS 💪💪💪💪💪💪"
+    },
+    {
+     "account": "@gob.4",
+     "text": "can you do an egg",
+     "replies": [
+      {
+       "account": "@static.mags",
+       "text": "I can always do an egg."
+      }
+     ]
+    },
+    {
+     "account": "@wellness.by.quill",
+     "text": "The energy in this booth is so grounded :ringsmile:"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/mags-1.webp",
+     "thumb": "signal/mags-1-480.webp",
+     "thumbW": 480,
+     "alt": "A grey cyborg moth in a denim vest carefully tattoos a ringed planet onto a big black beetle's shiny shell in a cramped concrete booth lit by a bare bulb."
+    }
+   ]
+  },
+  {
+   "id": "g-belltone-1",
+   "set": "made for Intergram",
+   "account": "@belltone",
+   "title": "Sorted (nearly)",
+   "caption": "Took the whole weekend. Rows by colour, then by swirl, then by how they look at you. Two thousand two hundred and twelve marbles. There's a gap in row nine where the green should go. If you have the green, I'm here. I'm always here. I'm a snail.",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@ferry.desk",
+     "text": "Still nothing green off the 6.40, love. I'm looking every day 💚"
+    },
+    {
+     "account": "@kickflip.kreel",
+     "text": "is the green still available",
+     "replies": [
+      {
+       "account": "@belltone",
+       "text": "I don't HAVE the green, Kreel. That's the whole post."
+      }
+     ]
+    },
+    {
+     "account": "@tavi.and.lin",
+     "text": "can we borrow two for the show, we're short of pebbles"
+    },
+    {
+     "account": "@dialup.reliquary",
+     "text": "Marble sorting is among the oldest of the quiet arts. Faithfully done."
+    },
+    {
+     "account": "@gloop.gloop",
+     "text": "o o o o o o"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/belltone-1.webp",
+     "thumb": "signal/belltone-1-480.webp",
+     "thumbW": 480,
+     "alt": "Seen from above, a snail with a swirled glass-marble shell sits on a patterned carpet beside hundreds of marbles laid out in perfect coloured rows."
+    }
+   ]
+  },
+  {
+   "id": "g-gloop-1",
+   "set": "made for Intergram",
+   "account": "@gloop.gloop",
+   "title": "dinner",
+   "caption": "plate",
+   "sponsored": false,
+   "comments": [
+    {
+     "account": "@flonkworld",
+     "text": "plate",
+     "replies": [
+      {
+       "account": "@gloop.gloop",
+       "text": "plate"
+      }
+     ]
+    },
+    {
+     "account": "@the.palate",
+     "text": "I was sent to review this. I am still not sure which of us is the meal. Three stars."
+    },
+    {
+     "account": "@not.a.doctor.zorp",
+     "text": "GLOOP!! Are you eating or being eaten?? Either way so proud :blorp: :blorp:",
+     "replies": [
+      {
+       "account": "@gloop.gloop",
+       "text": "yes"
+      }
+     ]
+    },
+    {
+     "account": "@macro.oracle",
+     "text": "This is the plating phase. Every great asset is served before it rises. Hold."
+    },
+    {
+     "account": "@moonbag.mavis",
+     "text": "bought more 🚀🚀🚀"
+    }
+   ],
+   "placeholder": false,
+   "items": [
+    {
+     "type": "image",
+     "w": 1600,
+     "h": 1600,
+     "src": "signal/gloop-1.webp",
+     "thumb": "signal/gloop-1-480.webp",
+     "thumbW": 480,
+     "alt": "Extreme close-up of a wobbly lime-green blob of goo on a white dinner plate, one shiny eye staring up at the camera."
     }
    ]
   }

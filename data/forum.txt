@@ -1,7 +1,7 @@
 # Crosstalk, the forum.
 #
 # How this file works:
-#   @community c/Id | Name | One-line description
+#   @community c/Id | Name | One-line description | banner picture (optional, in media/)
 #
 #   === c/Id | @author | votes | age
 #   Title on the first line
@@ -19,14 +19,14 @@
 @community c/DustTillWeDie | Dust Till We Die | Crater Vale United. The better club.
 @community c/SumpLife | Sump Life | Life under the monorail
 @community c/InkUnderTheRail | Ink Under The Rail | Tattoos, flash sheets and booth gossip
-@community c/ThreeStomachs | Three Stomachs | Health and wellness for every digestive system
-@community c/HomeGalley | Home Galley | Cooking, baking and jelly incidents
-@community c/Ninefold | Ninefold Discourse | Art, criticism and the cone
-@community c/Grinds | Grinds | Skating at the rink, on the rails and off the ferry ramp
-@community c/LowerOrbitTenants | Lower Orbit Tenants | Landlords, neighbours, the building
-@community c/AskAnElder | Ask An Elder | Questions for beings over 300. Answers in capitals.
-@community c/TechHelp | Tech Help | Home computers, handsets, and why the screen cuts the bottom off
-@community c/Vespertines | Vespertines | For admirers of Vesper. Vesper does not read this.
+@community c/ThreeStomachs | Three Stomachs | Health and wellness for every digestive system | crosstalk/three-stomachs.webp
+@community c/HomeGalley | Home Galley | Cooking, baking and jelly incidents | crosstalk/home-galley.webp
+@community c/Ninefold | Ninefold Discourse | Art, criticism and the cone | crosstalk/ninefold.webp
+@community c/Grinds | Grinds | Skating at the rink, on the rails and off the ferry ramp | crosstalk/grinds.webp
+@community c/LowerOrbitTenants | Lower Orbit Tenants | Landlords, neighbours, the building | crosstalk/lower-orbit-tenants.webp
+@community c/AskAnElder | Ask An Elder | Questions for beings over 300. Answers in capitals. | crosstalk/ask-an-elder.webp
+@community c/TechHelp | Tech Help | Home computers, handsets, and why the screen cuts the bottom off | crosstalk/tech-help.webp
+@community c/Vespertines | Vespertines | For admirers of Vesper. Vesper does not read this. | crosstalk/vespertines.webp
 @community c/ZeroGThoughts | Zero-G Thoughts | Thoughts that occurred to you while floating
 @community c/LostOnThe640 | Lost on the 6.40 | Ferries, commutes and lost property
 @community c/wbb | wbb | wbb

@@ -9,6 +9,7 @@
 #   where: Lower orbit, Bay 9
 #   posted: 2d
 #   pic: s035:2            (optional: picture 3 of post s035; pictures count from 0)
+#   img: swap/m089.webp | A description of the photo   (optional, any number: the listing's own photos, in media/)
 #   Then the description.
 #   --- chat @buyer        (a message thread between the seller and @buyer)
 #   @buyer: is this still available
@@ -44,6 +45,7 @@ LEFT HALF OF A THRUSTER. THE RIGHT HALF WENT WITH MY BROTHER IN 1611. IT STILL T
 @ysolde.oblong: I AM COMING TO YOUR GATE. YSOLDE MARROWGATE OBLONG
 
 === Orbital doorbell
+img: swap/m002.webp | A brass doorbell ringed like a little planet, a crescent moon dangling from a chain, on a lace doily on a dark sideboard.
 price: 5
 condition: Good
 seller: @ysolde.oblong
@@ -62,6 +64,7 @@ ORBITAL DOORBELL. WORKS WITH A DOOR AND A MOON OF ABOUT THIS SIZE. IF YOUR MOON 
 @ysolde.oblong: I DID NOT GET TO 612 BY BEING FAIR. YSOLDE MARROWGATE OBLONG
 
 === Dust globe (shake once)
+img: swap/m003.webp | A wrinkled grey tortoise hand holds up a glass globe full of swirling orange dust, a tiny frog pressed against the inside.
 price: 8
 condition: Like new
 seller: @ysolde.oblong
@@ -78,6 +81,7 @@ DUST GLOBE. SHAKE ONCE. DO NOT SHAKE TWICE. THE LAST PERSON WHO SHOOK IT TWICE I
 @ysolde.oblong: THAT WILL BE 8 CREDITS. YSOLDE MARROWGATE OBLONG
 
 === Left skate, six wheels
+img: swap/m004.webp | One white roller skate with chunky multicoloured wheels on a patterned hall carpet, its laces pulled tight.
 price: 15
 was: 12
 condition: Used, one careful owner
@@ -99,6 +103,7 @@ LEFT SKATE. SIX WHEELS. BRING YOUR OWN RIGHT TURN. PRICE HAS GONE UP BECAUSE PEO
 @rille.rolls: nearly
 
 === Rusty toy racer with keys (not all keys are for the car)
+img: swap/m005.webp | A rusty gold toy racing car beside a huge ring of odd keys and one round biscuit, on a scratched wooden table.
 price: 240
 condition: Well loved
 seller: @thrumbert.p.o
@@ -116,6 +121,7 @@ GOLD RACER. RUNS WHEN PUSHED. KEYS INCLUDED. SOME ARE FOR MY BROTHER. SOME ARE F
 @nan.quorra: I AM IN ALL THE CHATS. NAN
 
 === Mushroom game (sealed, mushrooms still going)
+img: swap/m006.webp | A sealed cream board-game box with a blank lid on a checked bedspread, a little square window in its top.
 price: 640
 condition: Sealed
 seller: @thrumbert.p.o
@@ -136,6 +142,7 @@ STILL IN THE PACKET. NEVER PLAYED. THE MUSHROOMS GREW ON THEIR OWN. THERE IS NOW
 @thrumbert.p.o: THE MUSHROOMS DO NOT LIKE THAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
 
 === Plug adaptor (all worlds except this one)
+img: swap/m007.webp | A round cream plug adaptor bristling with brass prongs in every direction, a half-eaten biscuit beside it.
 price: 38
 condition: Good
 seller: @thrumbert.p.o
@@ -152,6 +159,7 @@ FITS EVERY WALL IN THE SECTOR EXCEPT MINE. I HAVE TRIED IT IN 400 WALLS. SOMEONE
 @thrumbert.p.o: WHO ARE YOU AND WHY ARE YOU IN MY MESSAGES. THRUMBERT VASQUILL PENNYWHISTLE-ORD
 
 === Echo kettle (left ear quieter)
+img: swap/m008.webp | A chrome kettle on a tiled kitchen bench, its curly black cable ending in an old telephone handset.
 price: 45
 condition: Good, one quiet side
 seller: @thrumbert.p.o
@@ -170,6 +178,7 @@ CHROME KETTLE WITH EARPIECES. YOU CAN HEAR THE WATER THINKING. LEFT EAR IS QUIET
 @thrumbert.p.o: 40. FOR BEING POLITE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
 
 === Fish doorbell
+img: swap/m009.webp | A big bronze doorbell shaped like a fish with its mouth wide open, mounted on a peeling green front door.
 price: 22
 condition: Loud
 seller: @thrumbert.p.o
@@ -478,6 +487,7 @@ upgrading. selling the old set. good for any number of limbs. the little ones ar
 @legday.x6: ottoline for you it's free
 
 === Morning Stretch tapes 1 to 9 (tape 3 missing)
+img: swap/m026-2.webp | An empty black video-tape case lying open on a brown patterned carpet.
 price: 25
 condition: Worn from use
 seller: @channel.eight
@@ -494,6 +504,7 @@ AND we're clearing out the studio. Nine tapes of Morning Stretch, except tape th
 @channel.eight: AND that's tape ten Nan, coming next spring
 
 === Handheld (does not turn on)
+img: swap/m027-2.webp | A grey handheld games console with its back open, the battery compartment full of moss.
 price: 90
 condition: Does not turn on
 seller: @thrumbert.p.o
@@ -529,6 +540,7 @@ Not really ours to sell, but if anyone has a spare room the moon would like, it'
 @macro.oracle: The stool is load-bearing for the entire sector.
 
 === Glass dish, OVAL (WANTED)
+img: swap/m029-2.webp | A round glass dish alone on a shelf in a hall cupboard, the cupboard door ajar.
 price: wanted
 condition: Wanted back
 seller: @val.salon
@@ -546,6 +558,7 @@ WANTED. My big OVAL glass dish. Last seen at the hall on Sunday with the jelly s
 @ysolde.oblong: 3. YSOLDE MARROWGATE OBLONG
 
 === Ferry pie, one bite out
+img: swap/m030-2.webp | A golden pie with one big bite out of it on a blue vinyl ferry seat, a black and white feather beside it.
 price: 1
 condition: Round
 seller: @midnight.magpie
@@ -558,6 +571,7 @@ found it. took one bite to check. it is round. a pie in the sense that it is rou
 @the.palate: I know. It hasn't improved.
 
 === Signal-booster aerial (carried by six)
+img: swap/m031-2.webp | Six beetles in flat caps and work jackets carry an enormous aerial down a wet cobbled street in single file.
 price: 300
 condition: Long
 seller: @len.printroom
@@ -571,6 +585,7 @@ The great aerial from the procession. Takes six to carry, seven to turn round. P
 @len.printroom: Then you'll be turning it for a while.
 
 === Bread tin, strung (gig used)
+img: swap/m032-2.webp | A battered black bread tin with three rubber bands stretched across it, one much thicker than the others.
 price: 35
 condition: Out of tune on purpose
 seller: @tin.ear
@@ -589,6 +604,7 @@ the original bread tin. played at every gig since the monorail first broke. thre
 @tin.ear: if you can get the bread past the bass band
 
 === Tattoo booth chair (still warm)
+img: swap/m033-2.webp | A cockroach in a leather jacket clings to a black tattoo chair spinning under a monorail pillar, looking dizzy.
 price: 45
 condition: Spinny
 seller: @needle.and.nebula
@@ -605,6 +621,7 @@ Getting a new chair. This one spins. Doesn't stop. Seen a lot of egg club patche
 @needle.and.nebula: 70.
 
 === Upgraded noodle vent extension lead
+img: swap/m034-2.webp | An orange extension lead plugged straight into a steaming noodle vent in a wet alley under the monorail.
 price: 9
 condition: Borrowed
 seller: @static.mags
@@ -1489,6 +1506,7 @@ For stepping off trams in. I step off a lot of trams. I have more capes than tra
 @mr.plumage: It was mine. You stood next to it.
 
 === Seat cushion, North Stand (row J, damp)
+img: swap/m089.webp | A damp teal padded seat cushion sitting in a puddle on a worn concrete stadium step.
 price: 3
 condition: Damp
 seller: @gorrow.dynamo
@@ -1504,6 +1522,7 @@ Official Tide seat cushion, row J. Slightly damp, as is tradition at the North S
 @ultra.dennis: THERE ARE NO SPARES. THAT CUSHION KNOWS ME
 
 === Away-end scarf (dusty, smells like a quarry)
+img: swap/m090.webp | A dusty orange and brown striped knitted scarf draped over a pile of pale quarry rocks, dust rising off it.
 price: 12
 condition: Authentic
 seller: @cratervale.utd
@@ -1517,6 +1536,7 @@ Crater Vale United away scarf. Comes pre-dusted from the quarry. Wash it and you
 @cratervale.utd: Yes Dennis.
 
 === Goalkeeping gloves, set of eight (one on the wrong arm)
+img: swap/m091.webp | Eight pale goalkeeping gloves laid out in a ring on a wet tiled changing-room floor.
 price: 40
 condition: Used in a cup final
 seller: @eightgloves
@@ -1531,6 +1551,7 @@ Eight gloves. Different glove for every arm. One of them has always been on the 
 @ultra.dennis: THAT IS HOW YOU KEEP THINGS IN THIS CLUB
 
 === Two pebbles (show money)
+img: swap/m092.webp | A small furry paw holds out an open paper envelope with two smooth grey pebbles inside, in a cosy lounge room.
 price: 2
 condition: Smooth
 seller: @tavi.and.lin
@@ -1548,6 +1569,7 @@ two pebbles. we got them back after the show. we're selling them so we can buy a
 @tavi.and.lin: go away fennimore
 
 === Moon jelly mould (planet with rings)
+img: swap/m093.webp | A pink jelly mould shaped like a ringed planet with a pale blue ring, on a pink kitchen bench.
 price: swap
 condition: Wobbly
 seller: @plated.by.ostra
@@ -1562,6 +1584,7 @@ the ringed planet mould!! swap for a mould shaped like a smaller planet because 
 @the.palate: ...Very well.
 
 === Old tapes, unlabelled (some may be weddings)
+img: swap/m094.webp | An open cardboard box packed with rows of old black video tapes with blank spines, in a dim storeroom.
 price: free
 condition: Unknown
 seller: @dialup.reliquary
@@ -1578,6 +1601,7 @@ Forty unlabelled tapes found behind the stacks. Some may be weddings. Some may b
 @flonkworld: 🍌
 
 === Accordion strap (dusk-coloured)
+img: swap/m095.webp | A worn purple leather accordion strap with brass buckles on a dark wooden table in a gloomy room.
 price: 7
 condition: Worn
 seller: @val.salon
@@ -1592,6 +1616,7 @@ Desmond's spare strap. He's had a new one since Thursday. It's dusk-coloured, wh
 @thrumbert.p.o: TO BE READY. THRUMBERT VASQUILL PENNYWHISTLE-ORD
 
 === Cone (not for sale, permit pending)
+img: swap/m096.webp | A huge orange and white striped traffic cone on a white plinth behind a red velvet rope, a snail, a moth and a beetle admiring it.
 price: not for sale
 condition: Exhibited
 seller: @gallery.ninefold
@@ -1638,3 +1663,349 @@ Room to let above the lanes. Smells of bread from the old bakery round the corne
 @yield.prophet: Have you considered letting out the wardrobe separately?
 @medlar.lanes: It's got Mick's boots in it, Pell.
 @yield.prophet: Then Mick is your tenant. Charge Mick.
+
+# ---------- New listings with their own photos (Gemini pictures, December 2026) ----------
+
+=== Ear trumpet (400 years old, hears through walls)
+price: 40
+condition: Loud
+seller: @ysolde.oblong
+where: The old shell, Gorrowmere North
+posted: 1d
+img: swap/new-01.webp | A huge dented brass ear trumpet the size of a tuba, propped against a skirting board beside a front door.
+I AM SELLING MY EAR TRUMPET AS I NO LONGER WISH TO HEAR THRUMBERT. IT HEARS THROUGH TWO WALLS AND ONE FLOOR. IT ONCE HEARD A MOTH THINKING. COLLECTION ONLY. IT DOES NOT FIT THROUGH THE DOOR SO YOU WILL ALSO NEED TO TAKE THE DOOR.
+--- chat @thrumbert.p.o
+@thrumbert.p.o: I HEARD THAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: YOU LIVE FOUR STREETS AWAY. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: I HAVE A BIGGER ONE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: THEN WHY ARE YOU MESSAGING ME. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: I WANT A SECOND ONE SO I CAN HEAR IN STEREO. 3 CREDITS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 40. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: WHAT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: 40. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: SAY IT INTO THE TRUMPET. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @low.res.witness
+@low.res.witness: Hi! Could I borrow it for one night? For journalism.
+@ysolde.oblong: WHOSE WALLS. YSOLDE MARROWGATE OBLONG
+@low.res.witness: All of them (probably)
+@ysolde.oblong: BLOCKED. YSOLDE MARROWGATE OBLONG
+
+=== Box of single gloves (no two the same)
+price: 9
+condition: One of each
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 4d
+img: swap/new-02.webp | An open cardboard box spilling single gloves in every colour across a yellow kitchen table, knitted ones and leather ones, no two matching.
+A BOX OF GLOVES. ALL LEFT BEHIND ON THE 6.40 OVER 300 YEARS. THREE FINGERS, FOUR FINGERS, FIVE, ONE WITH ELEVEN. NONE OF THEM HAVE A PARTNER. NEITHER DO I. THAT IS NOT PART OF THE LISTING. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @ferry.desk
+@ferry.desk: Thrumbert, these are from MY shelf.
+@thrumbert.p.o: THEY WERE ON THE FLOOR. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ferry.desk: The floor is part of the shelf. That's how shelves work.
+@thrumbert.p.o: 9 CREDITS AND THEY ARE YOURS AGAIN. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ferry.desk: I'm not paying for my own gloves.
+@thrumbert.p.o: THEY ARE NOT YOUR GLOVES. THEY ARE OTHER PEOPLE'S GLOVES THAT YOU HAD. THAT IS DIFFERENT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ferry.desk: Doreen has left the chat.
+@ferry.desk: Doreen has come back. Is the eleven-finger one teal?
+--- chat @hexa.sneer
+@hexa.sneer: Six arms. I need six. Not one of these is a left-middle-upper.
+@thrumbert.p.o: I WILL CUT ONE IN HALF. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@hexa.sneer: that's not how hands work, you fossil
+@thrumbert.p.o: IT IS HOW MY HANDS WORK. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Painting of my brother (leaving)
+price: not for sale
+condition: Framed
+seller: @thrumbert.p.o
+where: Lower orbit, Bay 9
+posted: 6d
+img: swap/new-03.webp | An ornate gilt frame on a sideboard holding a misty painting of a cobbled lane with only a pair of brown boots walking away into the fog.
+THIS IS MY BROTHER IN 1611, LEAVING WITH THE RIGHT HALF OF THE THRUSTER. IT IS THE BEST LIKENESS OF HIM. HE WAS ALWAYS LEAVING. NOT FOR SALE. I AM ONLY SHOWING IT SO PEOPLE KNOW WHAT TO LOOK FOR. IF YOU SEE THESE BOOTS, TELL THEM I HAVE THE LEFT HALF AND I AM STILL GOING ROUND THINGS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @gallery.ninefold
+@gallery.ninefold: Thrumbert. This is extraordinary. Absence as portraiture. Departure as presence. We would like to hang it.
+@thrumbert.p.o: IT IS NOT FOR SALE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@gallery.ninefold: We would show it beside the cone. Opposite the second queue.
+@thrumbert.p.o: WILL MY BROTHER SEE IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@gallery.ninefold: Everyone sees everything at Ninefold.
+@thrumbert.p.o: THEN YES. BUT HE IS NOT ALLOWED TO TAKE IT WITH HIM. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @kickflip.kreel
+@kickflip.kreel: are the boots still available
+@thrumbert.p.o: THAT IS THE QUESTION I HAVE BEEN ASKING SINCE 1611. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+
+=== Tea cosy for a four-spout teapot
+price: 6
+condition: Hand knitted, very
+seller: @nan.quorra
+where: Flat 9, the Quorra building
+posted: 2d
+img: swap/new-04.webp | A chunky rainbow-striped knitted tea cosy with a pompom on top and four knitted spout holes, sitting on a lace tablecloth.
+I KNITTED THIS FOR MY SISTER'S TEAPOT WHICH HAS FOUR SPOUTS SO EVERYONE CAN BE POURED FOR AT ONCE. SHE HAS NOW BOUGHT A TEAPOT WITH FIVE SPOUTS. WE ARE NOT SPEAKING. IT WILL KEEP ANY TEAPOT WARM FOR SIX HOURS AND ANY CAT FOR LONGER. NAN
+--- chat @the.palate
+@the.palate: Four spouts is vulgar. Three is a statement. Two is a marriage. One is correct.
+@nan.quorra: THEN DON'T BUY IT DEAR. NAN
+@the.palate: I didn't say I wouldn't buy it. I said it was vulgar. 4 credits.
+@nan.quorra: 6. NAN
+@the.palate: I will review your tea in exchange.
+@nan.quorra: I HAVE READ YOUR REVIEWS. 7. NAN
+--- chat @not.a.doctor.zorp
+@not.a.doctor.zorp: Hi Nan!! Would this fit over a person? Asking for my second stomach, it gets cold!! :blorp:
+@nan.quorra: STAND STILL AND I WILL MEASURE YOU. NAN
+@not.a.doctor.zorp: I can't stand still, I'm a liquid
+@nan.quorra: THEN I WILL KNIT FAST. NAN
+
+=== Hood dryers, six (stacked, do not unstack)
+price: 50
+was: 80
+condition: Warm
+seller: @val.salon
+where: The salon, Coil Street
+posted: 1d
+img: swap/new-05.webp | Six pink salon hood dryers stacked into a wobbly tower on a wet pavement outside a tiled shopfront, a blank cardboard sign leaning against them.
+Getting new ones love, so these six are going. They're stacked because that's how they came out of the van and nobody's been brave enough to touch the top one. All of them work. The fourth one sometimes plays the shipping forecast. Bring a ladder, bring a friend, bring biscuits for the friend.
+--- chat @legday.x6
+@legday.x6: could i use these as weights
+@val.salon: You could use them as a hat, darling, six at once if you're brave.
+@legday.x6: six is my number
+@legday.x6: 50 for six is 8.33 per dryer, i'll do 8 per dryer, that's 48, plus one rep each for free
+@val.salon: Lovely maths, Bran. 50.
+@legday.x6: 49 and i carry them home on my head
+@val.salon: Deal if I can film it.
+--- chat @kickflip.kreel
+@kickflip.kreel: is the top one still available
+@val.salon: Nobody knows, love. That's the problem.
+
+=== Hair rollers, giant (for big hair only)
+price: 14
+condition: Bouncy
+seller: @val.salon
+where: The salon, Coil Street
+posted: 3d
+img: swap/new-06.webp | A cardboard box overflowing with enormous pink and lilac hair rollers, each one the size of a tin can, on a salon bench.
+Forty rollers, tin-can size. Ordered for Mrs Okkle's anniversary set, but her hair got bigger than the rollers before we could use them. Will do any hairdo up to the size of a small car. Smaller rollers available but you'll need to ask nicely.
+--- chat @wellness.by.quill
+@wellness.by.quill: Could these work on spines? I'd love some gentle volume :ringsmile:
+@val.salon: Darling I'll try anything once. Come in Thursday.
+@wellness.by.quill: Will it hurt?
+@val.salon: Not me.
+--- chat @gloop.gloop
+@gloop.gloop: rool
+@val.salon: Yes love, rollers.
+@gloop.gloop: rool
+@val.salon: 14.
+@gloop.gloop: rooool
+@val.salon: Alright, 12.
+
+=== Printing press (hand cranked, slightly haunted by Len's dad)
+price: 120
+condition: Works if you push
+seller: @len.printroom
+where: The print room behind the market, Gorrowmere
+posted: 5d
+img: swap/new-07.webp | A heavy black hand-cranked printing press with a big iron wheel, half under a white dust sheet in a cramped back room stacked with paper.
+My dad's old press. I've got the new one now, so this goes to a good home. It does about forty sheets an hour, or one if it's raining. Every so often it prints a small square on its own in the corner of the page. We think it's Dad saying hello. You'll need four strong friends and a ramp.
+--- chat @gob.4
+@gob.4: could i print 41 eggs on it
+@len.printroom: You could print 4,100 eggs on it, Gob.
+@gob.4: i only need 41
+@len.printroom: Then you'll be done by lunch. I'll do 80 credits for you if you put me on the back cover.
+@gob.4: you can be an egg
+@len.printroom: That's all I've ever wanted.
+--- chat @macro.oracle
+@macro.oracle: A physical printing asset in a digital cycle. Contrarian. I'll take it for 30 and print my own credits.
+@len.printroom: That's illegal, Fennimore.
+@macro.oracle: It's illegal NOW.
+@len.printroom: 120 and I'm telling the council.
+
+=== Bowling shoes, all sizes (forty pairs)
+price: 2
+condition: Pre-loved by thousands
+seller: @medlar.lanes
+where: Medlar Lanes, the old bowling alley
+posted: 2d
+img: swap/new-08.webp | Dozens of red and white bowling shoes stacked into a tall pyramid on a swirly patterned carpet, from tiny pairs at the top to huge ones at the bottom.
+Clearing out the shoe cupboard. Sizes from snail (top) to the gentleman who came in once in 1988 and never came back (bottom). 2 credits a pair, or 1 credit a shoe if you only have the one foot. Sprayed once a decade, whether they need it or not.
+--- chat @legday.x6
+@legday.x6: need six
+@medlar.lanes: Pairs or shoes?
+@legday.x6: six shoes. three pairs. but all lefts. i only skip leg day on the right
+@medlar.lanes: That's the most worrying thing anyone has said in this building, and someone once bowled a jellyfish.
+--- chat @kickflip.kreel
+@kickflip.kreel: are the snail ones still available
+@medlar.lanes: Yes.
+@kickflip.kreel: i'm not a snail
+@medlar.lanes: We had noticed.
+--- chat @belltone
+@belltone: Hello. I would like the top pair. I am the snail.
+@medlar.lanes: They're yours, Belltone. Free.
+@belltone: I don't have feet.
+@medlar.lanes: They're still yours.
+
+=== Spoon (silver, single, important)
+price: 800
+condition: Immaculate
+seller: @the.palate
+where: Undisclosed
+posted: 6h
+img: swap/new-50.webp | A single fine silver spoon laid on a crisp white folded napkin on a dark polished table, presented like a museum piece.
+A spoon. One. Silver. It has tasted at every restaurant in the sector and has been lifted to my beak four thousand times. It has never been in a dishwasher. It has never been in a drawer with forks. It has never touched a jelly. Buyers must explain in writing what they intend to eat with it. Soup applicants need not apply.
+--- chat @gloop.gloop
+@gloop.gloop: spoo
+@the.palate: No.
+@gloop.gloop: spoooo
+@the.palate: Absolutely not. You are a soup.
+--- chat @midnight.magpie
+@midnight.magpie: 800 is a lot for a spoon
+@the.palate: It is not a lot for this spoon.
+@midnight.magpie: i'll give you two spoons for it
+@the.palate: Whose spoons?
+@midnight.magpie: you'll see
+@the.palate: Are those my good teaspoons? I've been looking for those since spring.
+@midnight.magpie: 3 spoons
+--- chat @ysolde.oblong
+@ysolde.oblong: 1 CREDIT. YSOLDE MARROWGATE OBLONG
+@the.palate: It is 800, madam.
+@ysolde.oblong: I HAVE OUTLIVED SEVEN THOUSAND SPOONS. 2. YSOLDE MARROWGATE OBLONG
+
+=== Microphone with hat (news-grade)
+price: 25
+condition: Has broken several stories
+seller: @low.res.witness
+where: Wherever the news is (probably)
+posted: 3h
+img: swap/new-51.webp | A battered chrome stage microphone on a stand with a grey trilby hat perched on top, on a cluttered workbench full of jars and wires.
+Selling my old microphone because I have a new microphone. The hat comes with it, because the hat won't come off. Has been used to report: the cheese thief, the moon in the spare room, the fish doorbell, the second queue and a Thursday. It always picks up the most important sound in a room (usually a kettle).
+--- chat @ultra.dennis
+@ultra.dennis: CAN IT DO CHANTS
+@low.res.witness: It can do anything, Dennis.
+@ultra.dennis: UP THE TIDE UP THE TIDE UP THE TIDE
+@low.res.witness: BREAKING: man shouting into microphone in chat, which is not how chat works (probably)
+@ultra.dennis: 10 CREDITS AND I'LL SAY SOMETHING NICE ABOUT YOU AT THE MATCH
+@low.res.witness: Make it 15 and say it on the record.
+@ultra.dennis: DEAL. PINCH IS ALRIGHT. THERE. FREE SAMPLE
+--- chat @vesper
+@vesper: Vesper requires a microphone for an announcement.
+@low.res.witness: Exclusive?
+@vesper: Vesper is always exclusive.
+@low.res.witness: Then it's yours for nothing if I can stand next to you.
+@vesper: Vesper will consider a distance of nine metres.
+
+=== Lawn bowls, set of four (very green bag)
+price: 18
+condition: Rolled straight once
+seller: @nan.quorra
+where: Flat 9, the Quorra building
+posted: 1d
+img: swap/new-52.webp | An open green leather bowls bag holding four dark green lawn bowls and a folded green cloth, on a floral rug.
+MY GOOD BOWLS. THEY HAVE A BIAS TO THE LEFT, LIKE ME. THE CLUB SAYS I MUST GET NEW ONES AS THESE ARE OLDER THAN THE CLUB. THE BAG IS THE GREENEST BAG YOU WILL EVER SEE. YOU WILL HAVE TO PUT THE KETTLE ON WHEN YOU COLLECT. I DON'T MAKE THE RULES. I DO MAKE THE TEA. NAN
+--- chat @thrumbert.p.o
+@thrumbert.p.o: NAN THIS IS THRUMBERT. ARE THESE THE BOWLS FROM THE 1740 FINAL. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: YES. NAN
+@thrumbert.p.o: THE ONES YOU BEAT ME WITH. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: YES. NAN
+@thrumbert.p.o: 100 CREDITS. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: THEY ARE 18 THRUMBERT. NAN
+@thrumbert.p.o: 100 SO I CAN THROW THEM IN THE SEA. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@nan.quorra: NOW THEY ARE 200. NAN
+
+=== Birthday cards, 612 (one for every year)
+price: not for sale
+condition: Sentimental
+seller: @ysolde.oblong
+where: The old shell, Gorrowmere North
+posted: 2d
+img: swap/new-53.webp | A tall stack of pastel birthday cards tied into bundles with pink, lilac and mint ribbon bows, on a dark wooden table.
+NOT FOR SALE. I AM ONLY SHOWING YOU HOW MANY BIRTHDAY CARDS I HAVE HAD. 612. ONE A YEAR. 611 OF THEM ARE FROM MY SISTER. ONE IS FROM THRUMBERT AND IT IS AN INVOICE. YSOLDE MARROWGATE OBLONG
+--- chat @thrumbert.p.o
+@thrumbert.p.o: IT WAS A VERY NICE INVOICE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: YOU NEVER PAID IT EITHER. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: I SENT IT TO YOU. YOU WERE MEANT TO PAY IT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@ysolde.oblong: FOR WHAT. YSOLDE MARROWGATE OBLONG
+@thrumbert.p.o: FOR THE CARD. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @kickflip.kreel
+@kickflip.kreel: is the one from your sister still available
+@ysolde.oblong: WHICH ONE. YSOLDE MARROWGATE OBLONG
+@kickflip.kreel: yes
+@ysolde.oblong: YOU MAY HAVE YEAR 340. SHE SPELT MY NAME WRONG. YSOLDE MARROWGATE OBLONG
+
+=== Car (no wheels, snail included)
+price: 60
+condition: Stationary
+seller: @thrumbert.p.o
+where: The garden, behind Bay 9
+posted: 2w
+img: swap/new-54.webp | A dusty cream hatchback with no wheels propped on stacks of red bricks in an overgrown garden, a cheerful snail sitting on its roof.
+CAR. NO WHEELS. VERY RELIABLE AS IT HAS NOT MOVED SINCE 1702. THE SNAIL ON THE ROOF IS CALLED DERRICK AND HE COMES WITH IT AS HE WILL NOT GET OFF. THE KEYS ARE ON THE BIG RING. ONE OF THEM IS A BISCUIT. DO NOT TRY TO START IT WITH THE BISCUIT. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @kickflip.kreel
+@kickflip.kreel: does it go
+@thrumbert.p.o: NO. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@kickflip.kreel: is it still available
+@thrumbert.p.o: IT IS THE MOST AVAILABLE THING I HAVE EVER OWNED. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @belltone
+@belltone: Is Derrick happy?
+@thrumbert.p.o: DERRICK IS VERY HAPPY. HE HAS THE BEST VIEW IN THE GARDEN. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@belltone: Then I'll leave it. Please don't sell Derrick to anyone who'll drive it.
+@thrumbert.p.o: NOBODY CAN DRIVE IT. THAT IS THE MAIN FEATURE. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- chat @moonbag.mavis
+@moonbag.mavis: could i mine $GLOOP in it
+@thrumbert.p.o: YOU CAN DO WHAT YOU LIKE IN IT AS LONG AS DERRICK AGREES. THRUMBERT VASQUILL PENNYWHISTLE-ORD
+@moonbag.mavis: derrick seems bullish
+
+=== Neon bowling pin (from the old sign, needs glow)
+price: 35
+condition: Dim
+seller: @medlar.lanes
+where: Medlar Lanes, the old bowling alley
+posted: 4d
+img: swap/new-55.webp | The bare metal frame of a neon bowling-pin sign, unplugged and lying on a wooden floor with its black power cord coiled beside a cardboard box.
+The pin from our old sign. It glowed pink for 41 years and then, one Tuesday, it decided it had said enough. It will light up again for the right owner, or the right price on the power bill. The jellyfish from lane six can sit inside it if you want a nightlight. Ask nicely, he's very calm.
+--- chat @kickflip.kreel
+@kickflip.kreel: could i skate on it
+@medlar.lanes: It's a sign, Kreel.
+@kickflip.kreel: i've skated on worse
+@medlar.lanes: We know. You skated on the old sign. That's why it's the old sign.
+--- chat @static.mags
+@static.mags: I'll rewire it for you. I'll do the glow for free if I can keep it over the booth for a month.
+@medlar.lanes: A month, Mags. Not a moult.
+@static.mags: A month and a half.
+@medlar.lanes: Fine. Bring it back pink.
+
+=== Salon chair (footrest only goes up)
+price: 45
+condition: Ascending
+seller: @val.salon
+where: The salon, Coil Street
+posted: 5d
+img: swap/new-56.webp | A peach vinyl salon chair with chrome arms on a pedestal base in an empty hair salon, mirrors and dryers behind it.
+Lovely chair. The footrest only goes up. It's been going up since February. I put Mrs Okkle in it for a trim and she was on the ceiling by the time I'd done the back. If you've got a high ceiling or a short client, it's perfect. Comes with a little ladder.
+--- chat @ru.airfield
+@ru.airfield: How high does it go? Asking for research.
+@val.salon: Last I checked, love, past the curtain rail.
+@ru.airfield: Could I use it to launch a weather balloon?
+@val.salon: You could use it to launch me. I'll do 40 if you take it before it gets any higher.
+--- chat @prof.ostrander
+@prof.ostrander: Would it be suitable for observing smaller species from above?
+@val.salon: It's a salon chair, Professor.
+@prof.ostrander: Everything is an observation chair if you are curious enough.
+@val.salon: Then it's 45 and you're curious enough.
+
+=== Ship's bell (from the old 6.40)
+price: 70
+condition: Green with age
+seller: @ferry.desk
+where: Lost property, the 6.40 ferry
+posted: 3d
+img: swap/new-57.webp | A heavy ship's bell gone green with age, with a frayed rope beside it, on a scratched wooden table in a dim storeroom.
+The old 6.40 had this bell until the new 6.40 came along, which is also late, but in a more modern way. It still rings beautifully. Ring it once for departures, twice for lost property and three times if you'd like every seagull in Gorrowmere to arrive at once. Proceeds go to the biscuit tin.
+--- chat @ultra.dennis
+@ultra.dennis: COULD I RING IT AT THE MATCH
+@ferry.desk: Dennis, you'd ring it the whole match.
+@ultra.dennis: YES
+@ferry.desk: That's why I'm asking for 70.
+@ultra.dennis: 20 AND A SCARF
+@ferry.desk: You're not getting your scarf back, Dennis. It's been on the shelf since the cup final.
+@ultra.dennis: THAT'S WHERE IT WENT
+--- chat @soundings.ivo
+@soundings.ivo: It's the bell from my grandad's crossing. I'd know that dent anywhere.
+@ferry.desk: Oh, love. Come and get it. For you it's a cup of tea and a story.
+@soundings.ivo: I'll tell you the one about the dent.
+@ferry.desk: I've heard it. Tell it anyway.

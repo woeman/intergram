@@ -7,7 +7,7 @@
 #   small: the fine print
 #   style: 0 to 5               (optional: which of the six drawn looks to use)
 #   by: @handle                 (optional: the account that paid for it)
-#   pic: s012:0                 (optional: a picture to use)
+#   img: ads/a026.webp          (optional: painted ad art in media/; the words sit over it)
 #   Then any longer text, shown when someone opens the ad.
 #
 # After editing, run:  python3 tools/build_text.py
@@ -187,6 +187,7 @@ small: We can't tell you whose shed that is.
 style: 2
 
 === Dial-Up Memory Bank | banner
+img: ads/a026.webp
 tagline: Store your memories on tape. Forget them properly.
 offer: First 64 kilobytes free
 small: Tape may hum. Memories may hum along.
@@ -194,12 +195,14 @@ style: 1
 by: @dialup.reliquary
 
 === Leek Permits Office | card
+img: ads/a027.webp
 tagline: Have you got a permit for that leek?
 offer: Fast-track permits for vegetables over one metre
 small: Cones are not leeks. We have been asked this a lot.
 style: 4
 
 === Stomach Three Antacids | card
+img: ads/a028.webp
 tagline: For when one stomach isn't the problem.
 offer: Now treating up to four
 small: For stomachs five to nine, see a specialist.
@@ -207,12 +210,14 @@ style: 0
 by: @the.palate
 
 === Lucky Six Wheels | card
+img: ads/a029.webp
 tagline: Six wheels. No brakes. Pure joy.
 offer: Bring your own right turn
 small: Skates are sold singly. That's not our fault. That's Ysolde's.
 style: 3
 
 === Sunset Accordion Lessons | card
+img: ads/a030.webp
 tagline: Learn a song that takes until dusk.
 offer: First lesson ends whenever the sun does
 small: Bring a sandwich.
@@ -220,6 +225,7 @@ style: 5
 by: @val.salon
 
 === Nana Porrick's Dumpling Van | banner
+img: ads/a031.webp
 tagline: The prawn ones are back.
 offer: Back door open Thursdays
 small: There is no side door. Do not ask about the side door.
@@ -228,6 +234,7 @@ by: @nana.porrick
 Level 2 of the Mire Belt car park, next to the space where the fights don't happen any more. Rated three stars by a heron who has never given three.
 
 === Countless & Co. | card
+img: ads/a032.webp
 tagline: Be one of us.
 offer: Two billion graduate places
 small: Individuality not guaranteed after day one.
@@ -236,6 +243,7 @@ by: @countless.co
 Interdimensional audit and assurance. Five billion colleagues. One lovely opinion. We'll be in touch. Possibly from inside your head.
 
 === Halcyon-Vex Tuesdays | banner
+img: ads/a033.webp
 tagline: 61% of your Tuesday, made better.
 offer: Now booking Wednesday
 small: The remaining 39% is yours, subject to availability.

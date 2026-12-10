@@ -66,7 +66,8 @@ def build_forum():
         if l.startswith("@community "):
             parts = [x.strip() for x in l[len("@community "):].split("|")]
             communities.append({"id": parts[0], "name": parts[1] if len(parts) > 1 else parts[0],
-                                "blurb": parts[2] if len(parts) > 2 else ""})
+                                "blurb": parts[2] if len(parts) > 2 else "",
+                                **({"banner": parts[3]} if len(parts) > 3 and parts[3] else {})})
     known = {c["id"] for c in communities}
     threads = []
     for n, (head, body) in enumerate(blocks(lines), 1):
@@ -141,6 +142,10 @@ def build_market():
                 elif chat["messages"]:
                     chat["messages"][-1]["text"] += "\n" + l.strip()
                 continue
+            m = re.match(r"^img: *([^|]+?) *(?:\| *(.*))?$", l)
+            if m and not desc:   # the listing's own photo(s), in media/: "img: swap/m089.webp | description"
+                item.setdefault("imgs", []).append({"src": m.group(1), "alt": (m.group(2) or "").strip()})
+                continue
             m = re.match(r"^(price|condition|seller|where|posted|pic|was): *(.*)$", l)
             if m and not desc:
                 k, v = m.groups()
@@ -168,7 +173,7 @@ def build_ads():
               "tagline": "", "offer": "", "small": "", "style": n % 6, "pic": None}
         desc = []
         for l in body:
-            m = re.match(r"^(tagline|offer|small|style|pic|by): *(.*)$", l)
+            m = re.match(r"^(tagline|offer|small|style|pic|by|img|alt): *(.*)$", l)
             if m:
                 k, v = m.groups()
                 ad[k] = to_int(v, f"ads.txt ad {n}") if k == "style" else v.strip()
