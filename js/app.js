@@ -51,6 +51,13 @@ function initLanguages() {
   }));
   seg.addEventListener('change', e => setLang(e.target.value));
   document.querySelector('#about .translated-note').hidden = currentLang() === 'en';
+  // In English the About screen's AI note is one short line picked at random on each visit from
+  // data/ai-lines.json (js/ai-line.js). Other languages keep the translated plain line.
+  const aiNote = document.querySelector('#about .ai-note');
+  if (aiNote && currentLang() === 'en') {
+    aiNote.dataset.aiLine = 'about';
+    window.aiLine?.apply(aiNote);
+  }
 }
 
 function initSettings(themes) {
