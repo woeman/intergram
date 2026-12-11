@@ -140,11 +140,18 @@ async function start() {
   initViewer();
   try { setMediaBase((await (await fetch('data/config.json')).json()).mediaBase); } catch { /* defaults */ }
   const get = async (f, fallback) => { try { return await translateData(f, await (await fetch('data/' + f)).json()); } catch { return fallback; } };
-  const [data, forum, market, ads, drift, replies, uplink] = await Promise.all([
+  const [data, forum, market, ads, drift, replies, uplink, farShore] = await Promise.all([
     get('posts.json', { posts: [], accounts: {} }), get('forum.json', { communities: [], threads: [] }),
     get('market.json', { listings: [] }), get('ads.json', { ads: [] }), get('drift.json', {}),
     get('replies.json', { voices: {}, topics: [], awards: [] }), get('uplink.json', { profiles: {}, posts: [], news: [] }),
+    get('far-shore.json', null),
   ]);
+  if (farShore) {
+    data.accounts = { ...farShore.accounts, ...data.accounts };
+    data.posts.push(...farShore.posts);
+    market.listings.push(...farShore.listings);
+    drift.sights = [...(drift.sights || []), ...farShore.sights];
+  }
   setAccounts(data.accounts);
   initForum(forum);
   initTalk(replies);

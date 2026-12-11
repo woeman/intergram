@@ -561,6 +561,9 @@ const ART = [...SKY_ART, ...GALAXY_ART, ...PLANET_ART, ...ROCK_ART, 'asteroid-3'
   'koi', 'sleeping-giant', 'comet', 'ship-ember-fighter', 'ship-ember-cruiser', 'ship-tide-fighter',
   'ship-tide-cruiser', 'station', 'sun-cage', 'cassette', 'diner'];
 const art = new Map();
+const scenicArt = new Map();
+const scenicCells = new Map();
+let scenicKinds = [];
 function loadArt() {
   for (const n of ART) {
     if (art.has(n)) continue;
@@ -658,9 +661,17 @@ const NAMES = ['Marrowgate', 'Pennywhistle', 'Quorra', 'Oblong', 'Fitch', 'Unwin
 
 function pieceAt(cx, cy) {
   const r = rng(seedOf(cx, cy, 11));
-  const fixed = FIXED[`${cx},${cy}`];
-  if (!fixed && r() > .7) return null;
-  const kind = fixed || KINDS[Math.floor(r() * KINDS.length)];
+  const cell = `${cx},${cy}`;
+  const fixed = FIXED[cell] || scenicCells.get(cell);
+  let kind = fixed;
+  if (!kind) {
+    if (r() > .7) {
+      if (!scenicKinds.length || r() > .5) return null;
+      kind = scenicKinds[Math.floor(r() * scenicKinds.length)];
+    } else {
+      kind = KINDS[Math.floor(r() * KINDS.length)];
+    }
+  }
   const x = cx * PIECE_CELL + (fixed ? (cx === 0 && cy === 0 ? 0 : 625) : 300 + r() * 650);
   const y = cy * PIECE_CELL + (fixed ? (cx === 0 && cy === 0 ? 0 : 625) : 300 + r() * 650);
   return { kind, x, y, r, seed: seedOf(cx, cy, 12) };
@@ -669,6 +680,8 @@ function pieceAt(cx, cy) {
 // A place name and a line underneath, shown as a caption card as you pass.
 // Each kind of sight has a few lines; the same place always gets the same one.
 function label(p) {
+  const sight = scenicArt.get(p.kind);
+  if (sight) return [sight.title, sight.caption];
   const r = rng(p.seed), n = NAMES[Math.floor(r() * NAMES.length)], k = 1 + Math.floor(r() * 900);
   const pick = list => list[Math.floor(r() * list.length)];
   return {
@@ -1100,6 +1113,20 @@ function drawDiner(sx, sy, p) {
 const DRAW = { fleet: drawFleet, asteroids: drawAsteroids, station: drawStation, comet: drawComet, whale: drawWhale, postcards: drawPostcards,
   blackhole: drawBlackhole, wormhole: drawWormhole, koi: drawKoi, giant: drawGiant, suncage: drawSunCage, cassette: drawCassette, diner: drawDiner };
 
+function drawScenicArt(sight, x, y) {
+  if (!art.has(sight.id)) {
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = url(sight.src);
+    art.set(sight.id, img);
+  }
+  if (!ready(sight.id)) return;
+  const bob = reducedMotion() ? 0 : Math.sin(T / 4200) * 5;
+  const width = sight.width * small();
+  if (sight.blend === 'screen') shade(x, y + bob, width * .5, width * .22, .24);
+  paint(sight.id, x, y + bob, width, { blend: sight.blend });
+}
+
 let nearest = null, cardTimer = 0;
 function drawPieces() {
   hits = [];
@@ -1109,7 +1136,9 @@ function drawPieces() {
     if (!p) return;
     const sx = p.x - cam.x * PIECE_P + W / 2, sy = p.y - cam.y * PIECE_P + H / 2;
     if (!onScreen(sx, sy, 1000)) return;
-    DRAW[p.kind](sx, sy, p);
+    const sight = scenicArt.get(p.kind);
+    if (sight) drawScenicArt(sight, sx, sy);
+    else DRAW[p.kind](sx, sy, p);
     const d = Math.hypot(sx - W / 2, sy - H / 2);
     if (d < bestD) { bestD = d; best = p; }
   }, 1100);
@@ -1131,6 +1160,7 @@ function showCard(p) {
     hud.name.textContent = name;
     hud.name.dataset.text = name;
     hud.sub.textContent = sub;
+    hud.description.textContent = scenicArt.get(p.kind)?.alt || '';
     void card.offsetWidth;
     card.classList.add('in');
     chime();
@@ -1341,6 +1371,16 @@ export function initDrift(cfg = {}, postList = []) {
   const $ = id => document.getElementById(id);
   hud = { coords: $('drift-coords'), speed: $('drift-speed'), arrow: $('drift-arrow'), hint: $('drift-hint'),
     card: $('drift-card'), kicker: $('drift-kicker'), name: $('drift-name'), sub: $('drift-sub') };
+  hud.description = document.createElement('span');
+  hud.description.className = 'sr-only';
+  hud.card.append(hud.description);
+  scenicArt.clear();
+  scenicCells.clear();
+  for (const sight of cfg.sights || []) {
+    scenicArt.set(sight.id, sight);
+    scenicCells.set(sight.cell.join(','), sight.id);
+  }
+  scenicKinds = [...scenicArt.keys()];
   painted = (cfg.layers || []).filter(l => l.src);
   posts = postList;
   pics = posts.flatMap(p => p.items.filter(it => it.type === 'image').map(item => ({ post: p, item })));
