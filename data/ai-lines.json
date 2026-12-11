@@ -1,0 +1,11 @@
+{
+ "about": "Short rotating AI disclosures for the About screen (English only; other languages keep the translated plain line). js/ai-line.js shows one per visit. Every line must say 'AI' outright and make clear the artwork is AI-generated (tools/check-ai-lines.mjs checks the 'AI' part). Australian English.",
+ "sets": {
+  "about": [
+   "The artwork is AI-generated. The aliens insist they really look like that.",
+   "Every picture here was made by AI. No influencers, on any planet, were harmed.",
+   "The artwork is AI-generated, cheekbones included.",
+   "All the artwork is made by AI. The filters are real, in the sense that nothing is."
+  ]
+ }
+}
