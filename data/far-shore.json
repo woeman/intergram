@@ -1,0 +1,1643 @@
+{
+  "name": "Far Shore",
+  "accounts": {
+    "@mara.tiles": {
+      "name": "Mara Vell",
+      "species": "copper-skinned tile potter",
+      "bio": "Lives above a communal washing line on the east roof."
+    },
+    "@kickoff.mire": {
+      "name": "Tavi of the Flats",
+      "species": "long-legged marsh rail",
+      "bio": "Keeps the silt pitch playable."
+    },
+    "@fennel.shift": {
+      "name": "Nim Fenn",
+      "species": "indigo four-armed baker",
+      "bio": "On ovens until the first ferry goes."
+    },
+    "@bias.with.tess": {
+      "name": "Tess Arallu",
+      "species": "tall lavender leaf insect",
+      "bio": "Cuts stage clothes behind the ferry exchange."
+    },
+    "@sluicechoir": {
+      "name": "Ollu Nacre",
+      "species": "cream river salamander",
+      "bio": "Caretaker and occasional organist at the intake works."
+    },
+    "@iva.afterhours": {
+      "name": "Iva of the Third Eye",
+      "species": "blue-grey ribbon eel",
+      "bio": "Takes expired film on the long bus home."
+    },
+    "@latchbird": {
+      "name": "Pell Latch",
+      "species": "small ochre weaverbird",
+      "bio": "Mends things people bring to the ferry steps."
+    },
+    "@whorl.records": {
+      "name": "Etten Whorl",
+      "species": "pearl-grey ox beetle",
+      "bio": "Records disappearing local jobs."
+    },
+    "@weather.by.oska": {
+      "name": "Oska Pell",
+      "species": "grey-green lantern toad",
+      "bio": "Prints weather maps on the back of old notices."
+    },
+    "@sela.at.lowwater": {
+      "name": "Sela Vonn",
+      "species": "silver seal-moth",
+      "bio": "Swims the baths when the shift whistle goes."
+    },
+    "@yard.pip": {
+      "name": "Pip Seco",
+      "species": "wine-red pillbug rigger",
+      "bio": "Works parade floats from the underside."
+    },
+    "@stoop.paint": {
+      "name": "Narra Vos",
+      "species": "small plum gecko",
+      "bio": "Prints editions of things seen from the front door."
+    },
+    "@scrap.on.tape": {
+      "name": "Rui Shale",
+      "species": "sand-coloured fennec with swept fins",
+      "bio": "Still has one blank cassette."
+    },
+    "@little.ochre": {
+      "name": "Merri Tann",
+      "species": "ochre horned newt",
+      "bio": "Makes tableware upriver."
+    },
+    "@firstlight.mina": {
+      "name": "Mina Cass",
+      "species": "short-tailed heron",
+      "bio": "Last on the night ferry, first off."
+    },
+    "@tarn.breaks": {
+      "name": "Tarn Wick",
+      "species": "stout moss-green trilobite",
+      "bio": "Tea break at Morrow Viaduct."
+    },
+    "@eel.route": {
+      "name": "Venn Orra",
+      "species": "river eel",
+      "bio": "Drives the early van to the west arcade."
+    },
+    "@nerit.window": {
+      "name": "Nerit Fen",
+      "species": "chambered nautiloid",
+      "bio": "Keeps a tide table on the kitchen sill."
+    },
+    "@rill.spare": {
+      "name": "Rill Seddon",
+      "species": "purple seed skater",
+      "bio": "Currently banned from the red footbridge."
+    },
+    "@mop.and.ladle": {
+      "name": "Odo Ness",
+      "species": "slate-blue tunnel crab",
+      "bio": "Keeps unfashionable teapots in circulation."
+    },
+    "@templebarber": {
+      "name": "Epp Ulm",
+      "species": "moss-green horseshoe shrimp",
+      "bio": "Forty-three circuits behind the same chair."
+    },
+    "@pella.downstairs": {
+      "name": "Pella Moss",
+      "species": "silver-striped velvet worm",
+      "bio": "Usually on the front landing."
+    },
+    "@oryx.reeds": {
+      "name": "Oryx Fane",
+      "species": "opal-throated reed grazer",
+      "bio": "Collects instruments that sound different in rain."
+    },
+    "@pincers.mum": {
+      "name": "Gessa Kin",
+      "species": "russet claw crab",
+      "bio": "Four hatchlings. A cupboard full of wrong sizes."
+    },
+    "@inkhouse.aunt": {
+      "name": "Aunt Rii",
+      "species": "ink-violet moon squid",
+      "bio": "Finds a second home for family things."
+    },
+    "@rin.washday": {
+      "name": "Rin Tess",
+      "species": "copper-ridged water snail",
+      "bio": "At the pump most mornings."
+    },
+    "@avven.coil": {
+      "name": "Avven Coil",
+      "species": "yellow-throated lantern newt",
+      "bio": "Apprentice night electrician at North Sill."
+    },
+    "@pin.drop": {
+      "name": "Esi Pin",
+      "species": "opal-eyed tripod shrimp",
+      "bio": "Keeps the cameras for the bath committee."
+    },
+    "@nell.of.the.reach": {
+      "name": "Nell Aro",
+      "species": "ochre weaverbird",
+      "bio": "First rope on the river ferry."
+    },
+    "@bench.silt": {
+      "name": "Oss Silt",
+      "species": "two-horned pack beetle",
+      "bio": "Does the moving. Has a van."
+    },
+    "@salvage.auntie": {
+      "name": "Aunt Porr",
+      "species": "bottle-green mantis",
+      "bio": "Brass and glass from the upper storeroom."
+    },
+    "@moss.delivery": {
+      "name": "Jem Moss",
+      "species": "silk-finned newt",
+      "bio": "Delivers parcels on the north bank."
+    },
+    "@tavi.nextdoor": {
+      "name": "Tavi Rusk",
+      "species": "small estuary heron",
+      "bio": "Knows which ferry is running."
+    },
+    "@fen.tastes": {
+      "name": "Fen Mallow",
+      "species": "peach-throated skink",
+      "bio": "Sits at the blue house."
+    },
+    "@bellows.nine": {
+      "name": "Oss Nine",
+      "species": "four-armed furnace beetle",
+      "bio": "Moves heavy things with family."
+    },
+    "@quarrychoir": {
+      "name": "The Quarry Choir",
+      "species": "chorus of reed toads",
+      "bio": "Thursday practice below the weighbridge."
+    },
+    "@ruskbag": {
+      "name": "Kell Brin",
+      "species": "left-clawed violet crab",
+      "bio": "Keeps a box of odd gloves."
+    },
+    "@jointworks": {
+      "name": "Rin Senior",
+      "species": "copper-ridged water snail",
+      "bio": "Retired fitter. Still has the wrench."
+    },
+    "@northsillkid": {
+      "name": "Piri Vale",
+      "species": "blue peat wader",
+      "bio": "Learning to find the way home."
+    },
+    "@kettle.east": {
+      "name": "Tespin Vale",
+      "species": "saffron silkwing",
+      "bio": "Packs the hatchling bag for the night boat."
+    },
+    "@lampwick.oro": {
+      "name": "Oro Vale",
+      "species": "sea-glass salamander",
+      "bio": "Repairs shutters and projection lamps."
+    }
+  },
+  "posts": [
+    {
+      "id": "fs-laundry-eclipse",
+      "set": "Far Shore",
+      "account": "@mara.tiles",
+      "title": "The yellow pillowcase",
+      "caption": "little suns all over my auntie's yellow pillowcase for about eight seconds. she wants that on record because everyone calls it the ugly one",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@pella.downstairs",
+          "text": "I gave her that."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/laundry-eclipse-1.webp",
+          "thumb": "signal/far-shore/laundry-eclipse-1-480.webp",
+          "thumbW": 480,
+          "alt": "Blue glazed rooftops tumble toward a violet sea beneath two overlapping suns. A marigold-yellow pillowcase hangs on an ordinary clothesline in the near foreground."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/laundry-eclipse-2.webp",
+          "thumb": "signal/far-shore/laundry-eclipse-2-480.webp",
+          "thumbW": 480,
+          "alt": "Two overlapping sun discs show through thin yellow cotton held taut by three copper-coloured fingers."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/laundry-eclipse-3.webp",
+          "thumb": "signal/far-shore/laundry-eclipse-3-480.webp",
+          "thumbW": 480,
+          "alt": "The yellow pillowcase is back on the line, and three clay mugs sit unattended on the blue roof."
+        }
+      ]
+    },
+    {
+      "id": "fs-salt-pitch",
+      "set": "Far Shore",
+      "account": "@kickoff.mire",
+      "title": "Training on the flats",
+      "caption": "pitch was BEAUTIFUL for maybe 4 minutes\nscore is unknown. nel has the ball. allegedly",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@bellows.nine",
+          "text": "Still got one boot out there."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/salt-pitch-1.webp",
+          "thumb": "signal/far-shore/salt-pitch-1-480.webp",
+          "thumbW": 480,
+          "alt": "Low red light falls across a makeshift salt-flat pitch and two driftwood goals."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/salt-pitch-2.webp",
+          "thumb": "signal/far-shore/salt-pitch-2-480.webp",
+          "thumbW": 480,
+          "alt": "A green-black marsh rail kicks a six-lobed seed ball through shallow brine."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/salt-pitch-3.webp",
+          "thumb": "signal/far-shore/salt-pitch-3-480.webp",
+          "thumbW": 480,
+          "alt": "A single red boot sticks up in the incoming tide while the players retreat along a bank."
+        }
+      ]
+    },
+    {
+      "id": "fs-night-ovens",
+      "set": "Far Shore",
+      "account": "@fennel.shift",
+      "title": "The ferry buns",
+      "caption": "03.40 dough out\n04.10 glaze\n04.12 ate the wonky one\n04.13 there are two more wonky ones",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@tavi.nextdoor",
+          "text": "Four if you look at them from my end."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ovens-1.webp",
+          "thumb": "signal/far-shore/night-ovens-1-480.webp",
+          "thumbW": 480,
+          "alt": "An indigo baker works dough beside a hot oven while the harbour outside is still blue."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ovens-2.webp",
+          "thumb": "signal/far-shore/night-ovens-2-480.webp",
+          "thumbW": 480,
+          "alt": "Four indigo hands glaze uneven spiral buns on a dented copper tray."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ovens-3.webp",
+          "thumb": "signal/far-shore/night-ovens-3-480.webp",
+          "thumbW": 480,
+          "alt": "A crescent-shaped bite is missing from a crooked bun on the blue windowsill."
+        }
+      ]
+    },
+    {
+      "id": "fs-twelve-metres",
+      "set": "Far Shore",
+      "account": "@bias.with.tess",
+      "title": "Twelve metres of hem",
+      "caption": "I wanted the hem to touch the water. I did not tell Oss how deep the water was. Thank you Oss. Your boots are drying here.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@bench.silt",
+          "text": "Those are my boots."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/twelve-metres-1.webp",
+          "thumb": "signal/far-shore/twelve-metres-1-480.webp",
+          "thumbW": 480,
+          "alt": "A lavender leaf insect stands high on limestone steps, silver-pink fabric tumbling down the stair."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/twelve-metres-2.webp",
+          "thumb": "signal/far-shore/twelve-metres-2-480.webp",
+          "thumbW": 480,
+          "alt": "The pleated hem of the gown just touches the water and breaks its reflection."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/twelve-metres-3.webp",
+          "thumb": "signal/far-shore/twelve-metres-3-480.webp",
+          "thumbW": 480,
+          "alt": "Two soaked work boots sit on a high stair beside the neatly coiled fabric train."
+        }
+      ]
+    },
+    {
+      "id": "fs-first-bell",
+      "set": "Far Shore",
+      "account": "@sluicechoir",
+      "title": "Soundcheck at North Intake",
+      "caption": "Turn your sound up. no sorry it’s a photo",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@rin.washday",
+          "text": "I did it twice."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/first-bell-1.webp",
+          "thumb": "signal/far-shore/first-bell-1-480.webp",
+          "thumbW": 480,
+          "alt": "Rows of enormous copper ducts loom over one salamander at a tiny console."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/first-bell-2.webp",
+          "thumb": "signal/far-shore/first-bell-2-480.webp",
+          "thumbW": 480,
+          "alt": "A cream salamander’s webbed hand holds a felt beater an inch from a ceramic bell."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/first-bell-3.webp",
+          "thumb": "signal/far-shore/first-bell-3-480.webp",
+          "thumbW": 480,
+          "alt": "Circular ripples appear in every shallow cup along a copper bench."
+        }
+      ]
+    },
+    {
+      "id": "fs-three-kinds-of-blue",
+      "set": "Far Shore",
+      "account": "@iva.afterhours",
+      "title": "Three kinds of blue",
+      "caption": "same roll, same window. no idea why the last one's pink.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@lampwick.oro",
+          "text": "That's your gill in front of the lens."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/three-kinds-of-blue-1.webp",
+          "thumb": "signal/far-shore/three-kinds-of-blue-1-480.webp",
+          "thumbW": 480,
+          "alt": "Cobalt salt terraces appear through raindrops on a tram window."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/three-kinds-of-blue-2.webp",
+          "thumb": "signal/far-shore/three-kinds-of-blue-2-480.webp",
+          "thumbW": 480,
+          "alt": "The same terraces turn turquoise under a break in the clouds."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/three-kinds-of-blue-3.webp",
+          "thumb": "signal/far-shore/three-kinds-of-blue-3-480.webp",
+          "thumbW": 480,
+          "alt": "A translucent pink fin veils most of the photograph, with blue water visible through its ribs."
+        }
+      ]
+    },
+    {
+      "id": "fs-lost-thread",
+      "set": "Far Shore",
+      "account": "@latchbird",
+      "title": "A repair at Sedge Reach",
+      "caption": "Mum did the first square, I did the green row, and then a hatchling did that little orange bit with its foot. We put that bit at the front.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@nell.of.the.reach",
+          "text": "She's shown everyone at the stop."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/lost-thread-1.webp",
+          "thumb": "signal/far-shore/lost-thread-1-480.webp",
+          "thumbW": 480,
+          "alt": "A frayed turquoise reed cradle waits on the ferry steps beside a spool of orange fibre."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/lost-thread-2.webp",
+          "thumb": "signal/far-shore/lost-thread-2-480.webp",
+          "thumbW": 480,
+          "alt": "Two ochre weaverbirds guide green fibre through a square of woven reeds."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/lost-thread-3.webp",
+          "thumb": "signal/far-shore/lost-thread-3-480.webp",
+          "thumbW": 480,
+          "alt": "The repaired cradle hangs from ferry posts, its small crooked orange stitch at the front."
+        }
+      ]
+    },
+    {
+      "id": "fs-old-mill",
+      "set": "Far Shore",
+      "account": "@whorl.records",
+      "title": "Last flour through the mill",
+      "caption": "You can see where Pavi rested her elbow. Thirty-one years in the same spot.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@templebarber",
+          "text": "I used to collect the sweepings for my hens."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/old-mill-1.webp",
+          "thumb": "signal/far-shore/old-mill-1-480.webp",
+          "thumbW": 480,
+          "alt": "A half-timbered tidal mill stands over a rust-red estuary at high water."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/old-mill-2.webp",
+          "thumb": "signal/far-shore/old-mill-2-480.webp",
+          "thumbW": 480,
+          "alt": "One polished patch breaks the flour dust on a worn wooden mill rail."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/old-mill-3.webp",
+          "thumb": "signal/far-shore/old-mill-3-480.webp",
+          "thumbW": 480,
+          "alt": "A grey beetle ties the final flour sack in a shaft of light."
+        }
+      ]
+    },
+    {
+      "id": "fs-borrowed-weather",
+      "set": "Far Shore",
+      "account": "@weather.by.oska",
+      "title": "Borrowed weather",
+      "caption": "rain quite local today",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@latchbird",
+          "text": "Quite."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/borrowed-weather-1.webp",
+          "thumb": "signal/far-shore/borrowed-weather-1-480.webp",
+          "thumbW": 480,
+          "alt": "A single salmon cloud hangs over one house among bone-white desert domes."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/borrowed-weather-2.webp",
+          "thumb": "signal/far-shore/borrowed-weather-2-480.webp",
+          "thumbW": 480,
+          "alt": "Rain falls only on a lantern toad’s front step while its neighbours’ steps stay dry."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/borrowed-weather-3.webp",
+          "thumb": "signal/far-shore/borrowed-weather-3-480.webp",
+          "thumbW": 480,
+          "alt": "The little pink cloud has moved just far enough to water one wilted pot."
+        }
+      ]
+    },
+    {
+      "id": "fs-moth-late",
+      "set": "Far Shore",
+      "account": "@sela.at.lowwater",
+      "title": "Last swimmer",
+      "caption": "me in the middle one apparently. christ my wings look massive",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@quarrychoir",
+          "text": "They *are* massive, Sela."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/moth-late-1.webp",
+          "thumb": "signal/far-shore/moth-late-1-480.webp",
+          "thumbW": 480,
+          "alt": "Rose-veined stone arches reflect in empty jade swimming baths."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/moth-late-2.webp",
+          "thumb": "signal/far-shore/moth-late-2-480.webp",
+          "thumbW": 480,
+          "alt": "A silver seal-moth with enormous wings leaps above the pool in a russet cap."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/moth-late-3.webp",
+          "thumb": "signal/far-shore/moth-late-3-480.webp",
+          "thumbW": 480,
+          "alt": "A russet cap drips from a tiled hook beside two enormous wing-shaped wet marks."
+        }
+      ]
+    },
+    {
+      "id": "fs-under-the-float",
+      "set": "Far Shore",
+      "account": "@yard.pip",
+      "title": "Down in the float yard",
+      "caption": "what it looks like underneath",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@firstlight.mina",
+          "text": "oh. pip. that broom."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/under-the-float-1.webp",
+          "thumb": "signal/far-shore/under-the-float-1-480.webp",
+          "thumbW": 480,
+          "alt": "A paper dragon fills a lamplit boat shed while three pillbug riggers stand below."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/under-the-float-2.webp",
+          "thumb": "signal/far-shore/under-the-float-2-480.webp",
+          "thumbW": 480,
+          "alt": "Under the dragon, a broom handle props up a crank among wires and papier-mâché ribs."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/under-the-float-3.webp",
+          "thumb": "signal/far-shore/under-the-float-3-480.webp",
+          "thumbW": 480,
+          "alt": "The enormous paper dragon glides past reflected lanterns on a quiet canal."
+        }
+      ]
+    },
+    {
+      "id": "fs-one-yellow-chair",
+      "set": "Far Shore",
+      "account": "@stoop.paint",
+      "title": "A seat for Fen",
+      "caption": "Fen’s chair in three sorts of light. She sat down before I could do the fourth.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@fen.tastes",
+          "text": "I live here, Narra."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/one-yellow-chair-1.webp",
+          "thumb": "signal/far-shore/one-yellow-chair-1-480.webp",
+          "thumbW": 480,
+          "alt": "A yellow chair casts a long plum shadow across the blue tiles of a stoop."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/one-yellow-chair-2.webp",
+          "thumb": "signal/far-shore/one-yellow-chair-2-480.webp",
+          "thumbW": 480,
+          "alt": "At noon the yellow chair sits inside a small square of shade."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/one-yellow-chair-3.webp",
+          "thumb": "signal/far-shore/one-yellow-chair-3-480.webp",
+          "thumbW": 480,
+          "alt": "Raindrops ring a puddle around the yellow chair and its lopsided reflection."
+        }
+      ]
+    },
+    {
+      "id": "fs-string-market",
+      "set": "Far Shore",
+      "account": "@scrap.on.tape",
+      "title": "I went back for the string",
+      "caption": "market tape 6. fan was a bit loud. there is more but the rest is my pocket",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@iva.afterhours",
+          "text": "Post the pocket bit."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/string-market-1.webp",
+          "thumb": "signal/far-shore/string-market-1-480.webp",
+          "thumbW": 480,
+          "alt": "A floating market of saffron awnings shines in a rose lagoon at blue hour."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/string-market-2.webp",
+          "thumb": "signal/far-shore/string-market-2-480.webp",
+          "thumbW": 480,
+          "alt": "Spools of brightly dyed string hang so close to the lens that their fibres show."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/string-market-3.webp",
+          "thumb": "signal/far-shore/string-market-3-480.webp",
+          "thumbW": 480,
+          "alt": "A narrow wedge of lagoon light leaks into the ribs of a rust-coloured corduroy pocket."
+        }
+      ]
+    },
+    {
+      "id": "fs-two-halves",
+      "set": "Far Shore",
+      "account": "@little.ochre",
+      "title": "Kiln opening",
+      "caption": "The lid broke coming out. Keeping both bits.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@nerit.window",
+          "text": "That blue made it through though."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/two-halves-1.webp",
+          "thumb": "signal/far-shore/two-halves-1-480.webp",
+          "thumbW": 480,
+          "alt": "A horned newt opens the small kiln as a burst of orange light reaches the cool yard."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/two-halves-2.webp",
+          "thumb": "signal/far-shore/two-halves-2-480.webp",
+          "thumbW": 480,
+          "alt": "Two pieces of an indigo lid rest on a heatproof brick beside the intact glazed bowl."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/two-halves-3.webp",
+          "thumb": "signal/far-shore/two-halves-3-480.webp",
+          "thumbW": 480,
+          "alt": "The two lid fragments hold salt and pepper beside the bowl at supper."
+        }
+      ]
+    },
+    {
+      "id": "fs-night-ferry",
+      "set": "Far Shore",
+      "account": "@firstlight.mina",
+      "title": "One blue bulb",
+      "caption": "For whoever fixes the lamps at North Sill. The blue one came back on last night. I could see my stop from the middle of the water again. Thank you.",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@avven.coil",
+          "text": "My apprentice will want to see this."
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ferry-1.webp",
+          "thumb": "signal/far-shore/night-ferry-1-480.webp",
+          "thumbW": 480,
+          "alt": "A single blue lamp marks a distant landing across dark water from the ferry deck."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ferry-2.webp",
+          "thumb": "signal/far-shore/night-ferry-2-480.webp",
+          "thumbW": 480,
+          "alt": "A heron’s reflection appears in the ferry glass beside the distant blue light."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/night-ferry-3.webp",
+          "thumb": "signal/far-shore/night-ferry-3-480.webp",
+          "thumbW": 480,
+          "alt": "A wet rope slides round a post under the repaired blue lamp."
+        }
+      ]
+    },
+    {
+      "id": "fs-short-cut",
+      "set": "Far Shore",
+      "account": "@tarn.breaks",
+      "title": "The short way",
+      "caption": "left at the tank. over the pink bit. if you can see the sea you missed it\n\nedit. other left",
+      "sponsored": false,
+      "comments": [
+        {
+          "account": "@fennel.shift",
+          "text": "at the sea"
+        }
+      ],
+      "placeholder": false,
+      "items": [
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/short-cut-1.webp",
+          "thumb": "signal/far-shore/short-cut-1-480.webp",
+          "thumbW": 480,
+          "alt": "A narrow path divides around a green tank watched by a small moss-coloured trilobite."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/short-cut-2.webp",
+          "thumb": "signal/far-shore/short-cut-2-480.webp",
+          "thumbW": 480,
+          "alt": "A footpath disappears into shoulder-high pink seedheads on the side of a hill."
+        },
+        {
+          "type": "image",
+          "w": 1024,
+          "h": 1280,
+          "src": "signal/far-shore/short-cut-3.webp",
+          "thumb": "signal/far-shore/short-cut-3-480.webp",
+          "thumbW": 480,
+          "alt": "The path ends at a vast turquoise sea beneath mauve cliffs."
+        }
+      ]
+    }
+  ],
+  "listings": [
+    {
+      "id": "fs-tideglass",
+      "title": "Tideglass with brass feet",
+      "price": 24,
+      "condition": "Good",
+      "seller": "@nerit.window",
+      "where": "North Sill, second stair",
+      "posted": "3h",
+      "pic": null,
+      "body": "Set it on the kitchen bench and the little silver tide inside rises at the same time as the real one. The brass foot at the back has a felt pad. It is meant to lean that way.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/tideglass.webp",
+          "alt": "A brass-footed glass tide gauge catches peach window light on a chipped blue sill."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@moss.delivery",
+          "messages": [
+            {
+              "by": "@moss.delivery",
+              "text": "Would it tell the tide at my place?"
+            },
+            {
+              "by": "@nerit.window",
+              "text": "It still thinks we live in North Sill. We moved in June."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-kite-reel",
+      "title": "Cloud kite and reel",
+      "price": 0,
+      "condition": "Patched",
+      "seller": "@rill.spare",
+      "where": "Windstairs, red footbridge",
+      "posted": "1d",
+      "pic": null,
+      "body": "Swap for a smaller reel. The kite is fine. Wind was fine too. The bridge has made a complaint.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/kite-reel.webp",
+          "alt": "A folded saffron kite and large wooden reel lie on sun-warmed bridge planks."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@latchbird",
+          "messages": [
+            {
+              "by": "@latchbird",
+              "text": "smaller by how much"
+            },
+            {
+              "by": "@rill.spare",
+              "text": "small enough for this to stop being my whole weekend"
+            }
+          ]
+        }
+      ],
+      "label": "swap"
+    },
+    {
+      "id": "fs-fog-teapot",
+      "title": "Low-fog teapot",
+      "price": 8,
+      "condition": "Well used",
+      "seller": "@mop.and.ladle",
+      "where": "Blue Steps, behind the bakery",
+      "posted": "19m",
+      "pic": null,
+      "body": "Makes three cups. First cup weak. Last cup has weather in it.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/fog-teapot.webp",
+          "alt": "A squat lilac teapot steams beside three unmatched cups on a kitchen step."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@fen.tastes",
+          "messages": [
+            {
+              "by": "@fen.tastes",
+              "text": "Could you keep it until lunch?"
+            },
+            {
+              "by": "@mop.and.ladle",
+              "text": "yep"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-salt-mirror",
+      "title": "Barber’s salt mirror",
+      "price": 65,
+      "condition": "Good",
+      "seller": "@templebarber",
+      "where": "West Arcade, chair four",
+      "posted": "2d",
+      "pic": null,
+      "body": "Closing the shop after 43 circuits. The silvering has gone at the bottom. I kept it like that because the kids could watch the gulls through it while I trimmed their feelers.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/salt-mirror.webp",
+          "alt": "A scalloped barber’s mirror reflects a lavender harbour through a dark shop doorway."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@eel.route",
+          "messages": [
+            {
+              "by": "@eel.route",
+              "text": "Could I collect on your last day?"
+            },
+            {
+              "by": "@templebarber",
+              "text": "Thursday after five. Bring a blanket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-moonfold-stool",
+      "title": "Folding moonwatch stool",
+      "price": 0,
+      "condition": "Sound",
+      "seller": "@pella.downstairs",
+      "where": "Talc Court, front landing",
+      "posted": "11m",
+      "pic": null,
+      "body": "It’s on the landing. Please take the STOOL. The striped thing on it is my cat.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/moonfold-stool.webp",
+          "alt": "A striped, six-legged pet naps on a folding canvas stool in the shade."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@bellows.nine",
+          "messages": [
+            {
+              "by": "@bellows.nine",
+              "text": "striped thing is on me now"
+            },
+            {
+              "by": "@pella.downstairs",
+              "text": "she does that"
+            }
+          ]
+        }
+      ],
+      "label": "free"
+    },
+    {
+      "id": "fs-rain-keys",
+      "title": "Rain piano, seven keys",
+      "price": 110,
+      "condition": "One sticky key",
+      "seller": "@oryx.reeds",
+      "where": "Canopy Ward, west lift",
+      "posted": "4h",
+      "pic": null,
+      "body": "Handmade rain piano from the old conservatory. Each key opens a different glass chute. The middle E sticks in humid weather, which I realise is inconvenient for a rain piano.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/rain-keys.webp",
+          "alt": "Seven opal glass chutes hang above the wooden keys of a small rain instrument."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@quarrychoir",
+          "messages": [
+            {
+              "by": "@quarrychoir",
+              "text": "Does it fit through a lift door?"
+            },
+            {
+              "by": "@oryx.reeds",
+              "text": "On its side, yes. Empty the reservoir first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-lobster-gloves",
+      "title": "Left-handed eclipse gloves",
+      "price": 3,
+      "condition": "Unused",
+      "seller": "@pincers.mum",
+      "where": "Soot Orchard, northern gate",
+      "posted": "5d",
+      "pic": null,
+      "body": "Bought both lefts. Only just noticed. THREE CREDITS THE PAIR.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/lobster-gloves.webp",
+          "alt": "Two left-handed claw gloves rest in tissue inside a peach cardboard box."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@ruskbag",
+          "messages": [
+            {
+              "by": "@ruskbag",
+              "text": "both lefts is what I need actually"
+            },
+            {
+              "by": "@pincers.mum",
+              "text": "Oh thank goodness. I'll wash the box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-inkbath",
+      "title": "Porcelain ink bath",
+      "price": 42,
+      "condition": "Hairline crack",
+      "seller": "@inkhouse.aunt",
+      "where": "Nacre Yard, loading ramp",
+      "posted": "1h",
+      "pic": null,
+      "body": "For a small cephalopod. She used it twice, got enormous, and now lives above a butcher’s. Holds ink overnight. The crack is only in the glaze.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/inkbath.webp",
+          "alt": "A pale shell-shaped basin sits on tiny feet, its glaze stained violet inside."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@tavi.nextdoor",
+          "messages": [
+            {
+              "by": "@tavi.nextdoor",
+              "text": "How small is small?"
+            },
+            {
+              "by": "@inkhouse.aunt",
+              "text": "Four arms in and the other four on the rim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-echo-sieve",
+      "title": "Two echo sieves",
+      "price": 9,
+      "condition": "One dented",
+      "seller": "@rin.washday",
+      "where": "Chalkwater, blue pump",
+      "posted": "7h",
+      "pic": null,
+      "body": "Nine for the round one. The dented one comes with it because I cannot separate them.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/echo-sieve.webp",
+          "alt": "Two interlocked copper sieves cast striped shadows on pale sandstone."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@jointworks",
+          "messages": [
+            {
+              "by": "@jointworks",
+              "text": "Tried hot water?"
+            },
+            {
+              "by": "@rin.washday",
+              "text": "Dad, I recognise your picture. You can just come round."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-lamp-moth",
+      "title": "Lamp for a night orchard",
+      "price": 38,
+      "condition": "Rewired",
+      "seller": "@avven.coil",
+      "where": "Night Orchard, west booth",
+      "posted": "2h",
+      "pic": null,
+      "body": "Tested it last night. Works lovely. I counted nineteen things looking back at me and came inside.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/lamp-moth.webp",
+          "alt": "An amber lantern on a bent iron stake glows between dark plum branches."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@northsillkid",
+          "messages": [
+            {
+              "by": "@northsillkid",
+              "text": "Does the stand come with it?"
+            },
+            {
+              "by": "@avven.coil",
+              "text": "Yes, peg too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-caravan-tile",
+      "title": "Blue roof tile, last one",
+      "price": 2,
+      "condition": "Weathered",
+      "seller": "@mara.tiles",
+      "where": "Vellum Downs, potter’s gate",
+      "posted": "6d",
+      "pic": null,
+      "body": "You can see which house it came off from the glaze. If it was yours please just come and get it.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/caravan-tile.webp",
+          "alt": "A glossy cobalt tile with a feather pattern rests in a dusty alien potter’s hand."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@fen.tastes",
+          "messages": [
+            {
+              "by": "@fen.tastes",
+              "text": "is that the east roof"
+            },
+            {
+              "by": "@mara.tiles",
+              "text": "Yes. The west ones have little fish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-starlace-camera",
+      "title": "Spare shutter for a star camera",
+      "price": 16,
+      "condition": "Working",
+      "seller": "@pin.drop",
+      "where": "Perihelion Baths, office",
+      "posted": "47m",
+      "pic": null,
+      "body": "SHUTTER ONLY. The camera in the photo belongs to the baths. The baths belong to the committee. I am authorised to sell one shutter.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/starlace-camera.webp",
+          "alt": "An iris shutter with brass blades lies on a towel beside the camera it fits."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@mop.and.ladle",
+          "messages": [
+            {
+              "by": "@mop.and.ladle",
+              "text": "Could you post the shutter?"
+            },
+            {
+              "by": "@pin.drop",
+              "text": "Yes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-ribbon-cradle",
+      "title": "Ferry cradle with ties",
+      "price": 31,
+      "condition": "Good",
+      "seller": "@nell.of.the.reach",
+      "where": "Sedge Reach, ferry steps",
+      "posted": "1d",
+      "pic": null,
+      "body": "All the ribbon ends are different colours so you can tie it by touch on the night boat. It got our two home through three rough seasons.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/ribbon-cradle.webp",
+          "alt": "A woven travel cradle with coloured ties hangs between two chipped ferry posts."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@kettle.east",
+          "messages": [
+            {
+              "by": "@kettle.east",
+              "text": "Still have the blue strap?"
+            },
+            {
+              "by": "@nell.of.the.reach",
+              "text": "It's tucked underneath. I can show you at the steps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-compass",
+      "title": "Quarry compass",
+      "price": 0,
+      "condition": "Accurate",
+      "seller": "@bench.silt",
+      "where": "Tern Quarry, weighbridge",
+      "posted": "3d",
+      "pic": null,
+      "body": "Points to the biggest stone within walking distance. Swap for any radio that gets the cricket.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/compass.webp",
+          "alt": "A palm-sized survey compass with a stone needle rests on folded grey felt."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@avven.coil",
+          "messages": [
+            {
+              "by": "@avven.coil",
+              "text": "What does it point at now?"
+            },
+            {
+              "by": "@bench.silt",
+              "text": "The quarry."
+            }
+          ]
+        }
+      ],
+      "label": "swap"
+    },
+    {
+      "id": "fs-folding-screen",
+      "title": "Ripple-glass folding screen",
+      "price": 90,
+      "condition": "Good",
+      "seller": "@salvage.auntie",
+      "where": "Tannin Quay, upper storeroom",
+      "posted": "20h",
+      "pic": null,
+      "body": "Four panels. Heavy. Please measure your doorway before visiting. Last bloke is still out there measuring his van.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/folding-screen.webp",
+          "alt": "Honey and rose ripple-glass panes scatter an estuary sunset across a storeroom."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@bellows.nine",
+          "messages": [
+            {
+              "by": "@bellows.nine",
+              "text": "Can two of us lift it?"
+            },
+            {
+              "by": "@salvage.auntie",
+              "text": "Two of YOU, yes. I have seen your arms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs-moss-lunchbox",
+      "title": "Insulated moss tin",
+      "price": 5,
+      "condition": "Clean",
+      "seller": "@tarn.breaks",
+      "where": "Morrow Viaduct, tea shed",
+      "posted": "35m",
+      "pic": null,
+      "body": "The clips work even with wet hands. Smells faintly of fennel. Or my shed. Could be the shed.",
+      "imgs": [
+        {
+          "src": "swap/far-shore/moss-lunchbox.webp",
+          "alt": "A green enamel lunch tin sits open with its divided tray on the edge of a footbridge."
+        }
+      ],
+      "chats": [
+        {
+          "with": "@pella.downstairs",
+          "messages": [
+            {
+              "by": "@pella.downstairs",
+              "text": "Five including the little tray?"
+            },
+            {
+              "by": "@tarn.breaks",
+              "text": "Yes love."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sights": [
+    {
+      "id": "far-shore/amber-weir",
+      "title": "The Amber Weir",
+      "caption": "The amber levels rise a handspan whenever the smaller sun is up.",
+      "alt": "A cascade of amber water descends six crescent terraces on a floating mineral island.",
+      "src": "drift/far-shore/amber-weir.webp",
+      "blend": "source-over",
+      "width": 630,
+      "cell": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "far-shore/spindle-tide",
+      "title": "Spindle Tide",
+      "caption": "On the return chart the tide goes the other way.",
+      "alt": "Pale rose and petrol-blue ribbons of light weave through a row of dark gaps.",
+      "src": "drift/far-shore/spindle-tide.webp",
+      "blend": "screen",
+      "width": 770,
+      "cell": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "far-shore/reedglass-wharf",
+      "title": "Reedglass Wharf",
+      "caption": "The ferry used to whistle here. The glass still answers.",
+      "alt": "An empty timber landing curves into a stand of tall translucent green reeds.",
+      "src": "drift/far-shore/reedglass-wharf.webp",
+      "blend": "source-over",
+      "width": 730,
+      "cell": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "far-shore/lacewing-transit",
+      "title": "The Lacewing Passage",
+      "caption": "Their wings go dark for a moment each time they turn.",
+      "alt": "Three translucent sail-shaped creatures pass one another in a long arc.",
+      "src": "drift/far-shore/lacewing-transit.webp",
+      "blend": "screen",
+      "width": 720,
+      "cell": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "far-shore/tidal-organ",
+      "title": "The Basalt Organ",
+      "caption": "Put an ear to the lower shaft. The note takes a while to arrive.",
+      "alt": "Hollow basalt pipes rise from a broken shelf, striped by warm mineral deposits.",
+      "src": "drift/far-shore/tidal-organ.webp",
+      "blend": "source-over",
+      "width": 680,
+      "cell": [
+        3,
+        -1
+      ]
+    },
+    {
+      "id": "far-shore/pearls-in-bank",
+      "title": "Pearlbank",
+      "caption": "The pearls drift together for six nights, then one invariably wanders off.",
+      "alt": "A curved bank of hundreds of pale lights gathers around several pearly knots.",
+      "src": "drift/far-shore/pearls-in-bank.webp",
+      "blend": "screen",
+      "width": 820,
+      "cell": [
+        3,
+        -2
+      ]
+    },
+    {
+      "id": "far-shore/umber-lock",
+      "title": "The Upstream Lock",
+      "caption": "The upper gate has been open since anyone can remember.",
+      "alt": "A curved aqueduct hangs in space with a little amber reservoir and two different gates.",
+      "src": "drift/far-shore/umber-lock.webp",
+      "blend": "source-over",
+      "width": 630,
+      "cell": [
+        2,
+        -2
+      ]
+    },
+    {
+      "id": "far-shore/spool-of-rain",
+      "title": "Spool of Rain",
+      "caption": "Nobody has found the cloud that winds it.",
+      "alt": "Fine copper rain revolves around an empty spindle-shaped space.",
+      "src": "drift/far-shore/spool-of-rain.webp",
+      "blend": "screen",
+      "width": 770,
+      "cell": [
+        1,
+        -2
+      ]
+    },
+    {
+      "id": "far-shore/waking-orchard",
+      "title": "The Waking Orchard",
+      "caption": "The trees on the eastern ledge bloom an hour before the rest.",
+      "alt": "A sliver of pale stone carries a wind-bent orchard in three stages of bloom.",
+      "src": "drift/far-shore/waking-orchard.webp",
+      "blend": "source-over",
+      "width": 730,
+      "cell": [
+        -1,
+        -2
+      ]
+    },
+    {
+      "id": "far-shore/lantern-isobars",
+      "title": "Lantern Isobars",
+      "caption": "The weather balloons here have never had strings.",
+      "alt": "Five offset loops of mist gather amber motes along their lower edges.",
+      "src": "drift/far-shore/lantern-isobars.webp",
+      "blend": "screen",
+      "width": 720,
+      "cell": [
+        -2,
+        -2
+      ]
+    },
+    {
+      "id": "far-shore/shell-kiln",
+      "title": "The Abandoned Shell Kiln",
+      "caption": "An empty rack has a place for one more bowl.",
+      "alt": "Three small clay kilns perch on a rust-red rock with turquoise bowls drying beside them.",
+      "src": "drift/far-shore/shell-kiln.webp",
+      "blend": "source-over",
+      "width": 680,
+      "cell": [
+        -3,
+        -1
+      ]
+    },
+    {
+      "id": "far-shore/vellum-shoal",
+      "title": "Vellum Shoal",
+      "caption": "Seen end-on, the whole shoal vanishes.",
+      "alt": "Paper-thin luminous creatures fold and unfold in a drifting procession.",
+      "src": "drift/far-shore/vellum-shoal.webp",
+      "blend": "screen",
+      "width": 820,
+      "cell": [
+        -3,
+        0
+      ]
+    },
+    {
+      "id": "far-shore/tram-on-a-thread",
+      "title": "Tram on a Thread",
+      "caption": "The inspection cabin still stops at both platforms.",
+      "alt": "Two little observatory platforms share a cable with an amber-glass cabin halfway across.",
+      "src": "drift/far-shore/tram-on-a-thread.webp",
+      "blend": "source-over",
+      "width": 630,
+      "cell": [
+        -3,
+        1
+      ]
+    },
+    {
+      "id": "far-shore/saffron-occultation",
+      "title": "The Saffron Occultation",
+      "caption": "For a few minutes there is a saffron thread all the way round.",
+      "alt": "A dark round silhouette crosses a layered orange and rose corona.",
+      "src": "drift/far-shore/saffron-occultation.webp",
+      "blend": "screen",
+      "width": 770,
+      "cell": [
+        -2,
+        2
+      ]
+    },
+    {
+      "id": "far-shore/nautilus-pool",
+      "title": "The Travelling Bathhouse",
+      "caption": "The steps have worn smooth on the warm side.",
+      "alt": "A shell-shaped open-air bathhouse holds steaming blue pools under ochre arches.",
+      "src": "drift/far-shore/nautilus-pool.webp",
+      "blend": "source-over",
+      "width": 730,
+      "cell": [
+        -3,
+        2
+      ]
+    },
+    {
+      "id": "far-shore/hinge-of-winter",
+      "title": "The Winter Hinge",
+      "caption": "Turn at the blue seam where the two sheets nearly touch.",
+      "alt": "Two great curtains of blue and rose ice-light fold towards a narrow golden seam.",
+      "src": "drift/far-shore/hinge-of-winter.webp",
+      "blend": "screen",
+      "width": 720,
+      "cell": [
+        1,
+        2
+      ]
+    }
+  ]
+}
